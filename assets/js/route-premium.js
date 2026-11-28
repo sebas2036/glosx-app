@@ -100,7 +100,7 @@
     document.head.appendChild(css);
     // primero la configuración de mapas (key de CARTO); si no carga, el mapa sigue con OpenStreetMap
     var cfg = document.createElement('script');
-    cfg.src = '/assets/js/map-config.js?v=1';
+    cfg.src = '/assets/js/map-config.js?v=2';
     cfg.onload = cfg.onerror = function () {
       var js = document.createElement('script');
       js.src = LEAFLET_JS;
