@@ -1337,6 +1337,8 @@ const content = {
     priceText: 'Las tarifas anticipadas comienzan desde {{price}}, aumentando a medida que se acerca la fecha.',
     hotelSectionTitle: 'Dónde alojarte',
     localInsightHeading: 'Dato interesante',
+    priceHeadOperator: 'Operador', priceHeadFrom: 'Desde', priceHeadTime: 'Duración', priceHeadFreq: 'Frecuencia',
+    priceFreq: 'Varios al día', priceNote: 'Los precios son tarifas anticipadas orientativas. Consulta la disponibilidad en vivo para tu fecha exacta.',
     bestFareTitle: 'Cómo conseguir la mejor tarifa',
     bestFareVariants: [
       [
@@ -1433,6 +1435,8 @@ const content = {
     priceText: 'Les tarifs anticipés commencent autour de {{price}} et augmentent à l\'approche de la date.',
     hotelSectionTitle: 'Où loger',
     localInsightHeading: 'Bon à savoir',
+    priceHeadOperator: 'Opérateur', priceHeadFrom: 'À partir de', priceHeadTime: 'Durée', priceHeadFreq: 'Fréquence',
+    priceFreq: 'Plusieurs par jour', priceNote: 'Les prix sont des tarifs indicatifs réservés à l\'avance. Vérifiez les disponibilités en temps réel pour votre date exacte.',
     bestFareTitle: 'Comment obtenir le meilleur tarif',
     bestFareVariants: [
       [
@@ -1529,6 +1533,8 @@ const content = {
     priceText: 'Le tariffe anticipate partono da circa {{price}} e aumentano con l\'avvicinarsi della data.',
     hotelSectionTitle: 'Dove alloggiare',
     localInsightHeading: 'Da sapere',
+    priceHeadOperator: 'Operatore', priceHeadFrom: 'Da', priceHeadTime: 'Durata', priceHeadFreq: 'Frequenza',
+    priceFreq: 'Più volte al giorno', priceNote: 'I prezzi sono tariffe indicative acquistate in anticipo. Controlla la disponibilità in tempo reale per la tua data esatta.',
     bestFareTitle: 'Come ottenere la tariffa migliore',
     bestFareVariants: [
       [
