@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Rotas", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Comboio de Miami para Boca Raton", "item": "https://glosx.app/rutas/miami-boca-raton/pt/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto tempo demora o comboio de Miami para Boca Raton?", "acceptedAnswer": {"@type": "Answer", "text": "O comboio direto mais rápido demora 51 min. A duração varia de comboio para comboio, por isso confirme a do que reservar."}}, {"@type": "Question", "name": "Quantos comboios por dia há de Miami para Boca Raton?", "acceptedAnswer": {"@type": "Answer", "text": "No horário da Brightline há 15 comboios diretos de Miami para Boca Raton nos dias úteis, 13 ao sábado e 12 ao domingo. No sentido inverso: 15, 13 e 14."}}, {"@type": "Question", "name": "A que horas parte o primeiro e o último comboio de Miami para Boca Raton?", "acceptedAnswer": {"@type": "Answer", "text": "Nos dias úteis o primeiro comboio direto parte de Miami às 05:45 e o último às 23:00 (hora local). De Boca Raton, o primeiro parte às 06:14 e o último às 23:33."}}, {"@type": "Question", "name": "Que estações usa o comboio?", "acceptedAnswer": {"@type": "Answer", "text": "Os comboios diretos vão de MiamiCentral para Brightline Boca Raton."}}, {"@type": "Question", "name": "Que documento preciso para o comboio de Miami para Boca Raton?", "acceptedAnswer": {"@type": "Answer", "text": "Documento: leve um documento oficial com fotografia válido."}}, {"@type": "Question", "name": "Há Wi-Fi no comboio de Miami para Boca Raton?", "acceptedAnswer": {"@type": "Answer", "text": "Consulte os serviços a bordo da Brightline ao reservar."}}, {"@type": "Question", "name": "Posso levar comida para o comboio?", "acceptedAnswer": {"@type": "Answer", "text": "Comida: pode levar a sua própria comida e bebida para consumir no lugar. O que comprar na carruagem-restaurante ou no bar consome-se lá."}}, {"@type": "Question", "name": "Posso viajar com o meu cão ou gato?", "acceptedAnswer": {"@type": "Answer", "text": "Animais na Brightline: cães e gatos em transportadora fechada, um por passageiro com 13 anos ou mais; 10 dólares entre as estações do sul da Florida e 45 dólares de ou para Orlando. Acrescente o animal à reserva com antecedência."}}]}, {"@type": "TrainTrip", "name": "Comboio de Miami para Boca Raton", "provider": {"@type": "Organization", "name": "Brightline"}, "departureStation": {"@type": "TrainStation", "name": "MiamiCentral"}, "arrivalStation": {"@type": "TrainStation", "name": "Brightline Boca Raton"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=miami&amp;to=boca%20raton" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'miami-boca-raton'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Reserve Miami → Boca Raton na Omio</span>
         <span class="klook-cta-sub">Brightline · 51 min · horários e preços para a sua data</span>
@@ -322,9 +321,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

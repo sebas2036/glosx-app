@@ -409,7 +409,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.trust-ops'), function (o) {
       if (/\b(jp-only|us-only)\b/.test(o.className)) return;
       var el = twin(o, 'div', 'trust-ops');
-      el.innerHTML = OPS.map(function (x) { return '<span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=' + x[1] + '" alt="' + x[0] + '" loading="lazy"/>' + x[0] + '</span>'; }).join('');
+      el.innerHTML = OPS.map(function (x) { return '<span class="op-chip"><img src="/assets/img/fav/' + x[1] + '.png" alt="' + x[0] + '" loading="lazy"/>' + x[0] + '</span>'; }).join('');
     });
     els.label = twin(euEl('[data-i18n="scenic_label"]'));
     els.lead = twin(euEl('[data-i18n="scenic_lead"]'));

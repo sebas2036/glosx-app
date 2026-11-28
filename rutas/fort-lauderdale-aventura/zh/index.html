@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "线路", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "劳德代尔堡到阿文图拉火车", "item": "https://glosx.app/rutas/fort-lauderdale-aventura/zh/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "劳德代尔堡到阿文图拉坐火车要多久？", "acceptedAnswer": {"@type": "Answer", "text": "最快的直达列车需14分钟。不同车次用时不同，请以你预订的车次为准。"}}, {"@type": "Question", "name": "劳德代尔堡到阿文图拉每天有多少班火车？", "acceptedAnswer": {"@type": "Answer", "text": "按Brightline时刻表，劳德代尔堡到阿文图拉的直达列车工作日18班，周六17班，周日18班。反方向分别为18班、17班和18班。"}}, {"@type": "Question", "name": "劳德代尔堡到阿文图拉的首班和末班车几点？", "acceptedAnswer": {"@type": "Answer", "text": "工作日从劳德代尔堡出发的首班直达车06:34发车，末班23:53发车（当地时间）。从阿文图拉出发，首班06:04，末班23:19。"}}, {"@type": "Question", "name": "列车停靠哪些车站？", "acceptedAnswer": {"@type": "Answer", "text": "直达列车从Brightline Fort Lauderdale开往Brightline Aventura。"}}, {"@type": "Question", "name": "从劳德代尔堡到阿文图拉坐火车需要什么证件？", "acceptedAnswer": {"@type": "Answer", "text": "证件：请携带有效的带照片官方证件。"}}, {"@type": "Question", "name": "从劳德代尔堡到阿文图拉的火车上有Wi-Fi吗？", "acceptedAnswer": {"@type": "Answer", "text": "预订时请查看Brightline的车上服务。"}}, {"@type": "Question", "name": "可以带食物上火车吗？", "acceptedAnswer": {"@type": "Answer", "text": "饮食：可以自带食物和饮料在座位上吃。在餐车或咖啡车厢买的东西须在那里食用。"}}, {"@type": "Question", "name": "可以带猫狗一起坐火车吗？", "acceptedAnswer": {"@type": "Answer", "text": "Brightline宠物：猫狗须装在封闭的宠物箱里，每位13岁及以上乘客限带一只；南佛罗里达各站之间10美元，往返奥兰多45美元。请提前加到订单里。"}}]}, {"@type": "TrainTrip", "name": "劳德代尔堡到阿文图拉火车", "provider": {"@type": "Organization", "name": "Brightline"}, "departureStation": {"@type": "TrainStation", "name": "Brightline Fort Lauderdale"}, "arrivalStation": {"@type": "TrainStation", "name": "Brightline Aventura"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=fort%20lauderdale&amp;to=aventura" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'fort-lauderdale-aventura'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">在 Omio 预订劳德代尔堡 → 阿文图拉</span>
         <span class="klook-cta-sub">Brightline · 14分钟 · 查看你所选日期的时刻和票价</span>
@@ -322,9 +321,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

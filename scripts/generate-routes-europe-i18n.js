@@ -262,7 +262,7 @@ function render(r, l) {
 
     <a href="${book}" class="klook-cta omio-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','omio_click',{source:'cta_block',route:'${r.slug}',lang:'${l}'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy">
       <div class="klook-cta-text">
         <span class="klook-cta-title">${u.cta(esc(o.A), esc(o.B))}</span>
         <span class="klook-cta-sub">${u.sub}</span>

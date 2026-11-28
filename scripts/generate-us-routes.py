@@ -354,7 +354,7 @@ def build(slug, r, l):
 
     <a href="{link}" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{{source:'cta_block',route:'{slug}'}});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">{e(fmt("cta"))}</span>
         <span class="klook-cta-sub">{e(fmt("ctasub"))}</span>

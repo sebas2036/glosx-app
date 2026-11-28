@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Rutas", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Tren de Baltimore a Savannah", "item": "https://glosx.app/rutas/baltimore-savannah/es/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto tarda el tren de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "El tren directo más rápido tarda 12 h 44 min. La duración cambia de un tren a otro, así que revisa la del que reserves."}}, {"@type": "Question", "name": "¿Cuántos trenes al día hay de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "En el horario de Amtrak hay 2 trenes directos de Baltimore a Savannah de lunes a viernes, 2 los sábados y 2 los domingos. En sentido contrario: 2, 2 y 2."}}, {"@type": "Question", "name": "¿A qué hora sale el primer y el último tren de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "De lunes a viernes el primer tren directo sale de Baltimore a las 08:41 y el último a las 17:38 (hora local). Desde Savannah, el primero sale a las 07:35 y el último a las 18:45."}}, {"@type": "Question", "name": "¿Qué estaciones usa el tren?", "acceptedAnswer": {"@type": "Answer", "text": "Los trenes directos van de Baltimore Penn Station a Savannah Station."}}, {"@type": "Question", "name": "¿Qué documento necesito para el tren de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "Documento: a los mayores de 18 años se les puede pedir un documento oficial con foto (pasaporte, licencia de conducir u otro). Es obligatorio si compras el billete a bordo o despachas equipaje, y tiene que estar vigente."}}, {"@type": "Question", "name": "¿Hay wifi en el tren de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak ofrece wifi gratis en la mayoría de sus trenes."}}, {"@type": "Question", "name": "¿Puedo llevar comida al tren?", "acceptedAnswer": {"@type": "Answer", "text": "Comida: puedes llevar tu propia comida y bebida para tomarla en tu asiento. Lo que compres en el coche comedor o en el coche cafetería se consume ahí. En un viaje largo, lleva algo más de comida por si hay retrasos."}}, {"@type": "Question", "name": "¿Hay coche cama de Baltimore a Savannah?", "acceptedAnswer": {"@type": "Answer", "text": "Este recorrido tiene tren con coche cama (Silver Meteor): en roomette o dormitorio las comidas habituales están incluidas y hay un encargado que prepara la cama y ayuda con el equipaje."}}, {"@type": "Question", "name": "¿Puedo viajar con mi perro o mi gato?", "acceptedAnswer": {"@type": "Answer", "text": "Mascotas: Amtrak solo acepta perros y gatos en viajes de hasta 7 horas, así que en este recorrido completo no pueden viajar. Los animales de servicio sí pueden ir en todos los trenes."}}, {"@type": "Question", "name": "¿Qué pasa si pierdo el tren?", "acceptedAnswer": {"@type": "Answer", "text": "Si no cancelas antes de la salida y no viajas, el billete se pierde. Si sabes que no llegas, cámbialo o cancélalo antes de la hora de salida; lo que se devuelve depende de la tarifa."}}]}, {"@type": "TrainTrip", "name": "Tren de Baltimore a Savannah", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Baltimore Penn Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Savannah Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=baltimore&amp;to=savannah" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'baltimore-savannah'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Reserva Baltimore → Savannah en Omio</span>
         <span class="klook-cta-sub">Amtrak · 12 h 44 min · horarios y precios para tu fecha</span>
@@ -330,9 +329,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

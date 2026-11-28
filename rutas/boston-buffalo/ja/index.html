@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "ルート", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "ボストンからバッファローへの鉄道", "item": "https://glosx.app/rutas/boston-buffalo/ja/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ボストンからバッファローまで列車で何時間かかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "最速の直通列車で11時間27分です。所要時間は列車によって異なるため、予約する列車でご確認ください。"}}, {"@type": "Question", "name": "ボストンからバッファローへの列車は1日に何本ありますか？", "acceptedAnswer": {"@type": "Answer", "text": "Amtrakの時刻表では、ボストンからバッファローへの直通列車は平日1本、土曜1本、日曜1本です。逆方向は1本、1本、1本です。"}}, {"@type": "Question", "name": "ボストンからバッファローへの始発と最終は何時ですか？", "acceptedAnswer": {"@type": "Answer", "text": "列車はボストンを1日1本、12:50（現地時間）に出発します。バッファロー発は09:05です。"}}, {"@type": "Question", "name": "列車はどの駅を利用しますか？", "acceptedAnswer": {"@type": "Answer", "text": "直通列車はBoston South StationからBuffalo-Depew Stationまで運行しています。"}}, {"@type": "Question", "name": "ボストンからバッファローへの列車にはどんな身分証明書が必要？", "acceptedAnswer": {"@type": "Answer", "text": "身分証明書：18歳以上は、写真付きの公的身分証明書（パスポートや運転免許証など）の提示を求められることがあります。車内できっぷを買う場合や荷物を預ける場合は必須で、有効期限内のものが必要です。"}}, {"@type": "Question", "name": "ボストンからバッファローへの列車にWi-Fiはある？", "acceptedAnswer": {"@type": "Answer", "text": "Amtrakはほとんどの列車で無料Wi-Fiを提供しています。"}}, {"@type": "Question", "name": "列車に食べ物を持ち込める？", "acceptedAnswer": {"@type": "Answer", "text": "食べ物：自分で持ち込んだ飲食物は座席で食べられます。食堂車やカフェ車両で買ったものは、その車両で食べるルールです。 長距離の旅では、遅れに備えて少し多めに食べ物を用意しましょう。"}}, {"@type": "Question", "name": "ボストンからバッファローまで寝台車はある？", "acceptedAnswer": {"@type": "Answer", "text": "この区間には寝台車付きの列車（Lake Shore Limited）があります。ルーメットや寝室では通常の食事が含まれ、係員がベッドの準備や荷物の手伝いをしてくれます。"}}, {"@type": "Question", "name": "犬や猫を連れて乗れる？", "acceptedAnswer": {"@type": "Answer", "text": "ペット：Amtrakが犬や猫を受け付けるのは7時間以内の乗車のみのため、この全区間には乗せられません。補助犬などのサービスアニマルはすべての列車に乗車できます。"}}, {"@type": "Question", "name": "列車に乗り遅れたらどうなる？", "acceptedAnswer": {"@type": "Answer", "text": "出発前にキャンセルせず乗車しなかった場合、きっぷは無効になります。間に合わないと分かったら、出発時刻までに変更かキャンセルをしましょう。払い戻し額は運賃によって異なります。"}}]}, {"@type": "TrainTrip", "name": "ボストンからバッファローへの鉄道", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Boston South Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Buffalo-Depew Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=boston&amp;to=buffalo" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'boston-buffalo'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Omioでボストン → バッファローを予約</span>
         <span class="klook-cta-sub">Amtrak · 11時間27分 · ご希望の日付の時刻と運賃</span>
@@ -330,9 +329,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

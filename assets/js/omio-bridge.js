@@ -93,7 +93,7 @@
 
   function cardHTML(r, tx) {
     return '<div class="omb-card" role="status" aria-live="polite">' +
-      '<div class="omb-brand"><img src="https://www.google.com/s2/favicons?sz=128&domain=omio.com" alt="" width="36" height="36"><span>Omio</span></div>' +
+      '<div class="omb-brand"><img src="/assets/img/fav/omio.com-128.png" alt="" width="36" height="36"><span>Omio</span></div>' +
       '<p class="omb-route"><span>' + esc(r.from) + '</span>' +
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
         '<span>' + esc(r.to) + '</span></p>' +
@@ -102,7 +102,7 @@
       '<div class="omb-track" aria-hidden="true">' +
         '<span class="omb-node is-glosx">W</span>' +
         '<div class="omb-bar"><i></i></div>' +
-        '<span class="omb-node is-omio"><img src="https://www.google.com/s2/favicons?sz=128&domain=omio.com" alt="" width="24" height="24"></span>' +
+        '<span class="omb-node is-omio"><img src="/assets/img/fav/omio.com-128.png" alt="" width="24" height="24"></span>' +
       '</div>' +
       '<p class="omb-fid">' + esc(tx.fidelity) + '</p>' +
     '</div>';

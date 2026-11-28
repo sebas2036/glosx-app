@@ -10,8 +10,8 @@
 (function () {
   'use strict';
 
-  var LEAFLET_JS = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-  var LEAFLET_CSS = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+  var LEAFLET_JS = '/assets/vendor/leaflet/leaflet.js';
+  var LEAFLET_CSS = '/assets/vendor/leaflet/leaflet.css';
 
   var L10N = {
     en: { noteC: "Journey time of the fastest direct train, from Klook data (checked 13 Nov 2026). Seats and fares for your date are shown on Klook.", noteC7: "Journey time of the fastest direct train, from Klook data (checked 28 Nov 2026). Seats and fares for your date are shown on Klook.", noteJ: 'Journey time of the fastest direct service, from Klook data (checked 5 Oct 2026). Seats and fares for your date are shown on Klook.', eyebrow: 'Travel options', title: 'How to get from {a} to {b}', train: 'Train', bus: 'Bus', flight: 'Flight', ferry: 'Ferry', h: ' h ', m: ' min', note: 'Approximate typical journey times and low-fare prices based on Omio data. Final prices depend on date, operator and how early you book.', noteT: 'Approximate typical journey times based on Omio and operator timetable data. Check live prices for your date.' },

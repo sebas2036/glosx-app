@@ -165,7 +165,7 @@ function render(r) {
 
     <a href="${r.book}" class="${ctaCls}" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','${r.partner.toLowerCase()}_click',{source:'cta_block',route:'${r.slug}',lang:'zh'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=${logo}" alt="${r.partner}" loading="lazy">
+      <img class="klook-cta-logo" src="/assets/img/fav/${logo}.png" alt="${r.partner}" loading="lazy">
       <div class="klook-cta-text">
         <span class="klook-cta-title">查看 <span class="klook-cta-city">${esc(r.A)}</span> &rarr; <span class="klook-cta-city">${esc(r.B)}</span> 的时刻并在 ${r.partner} 预订</span>
         <span class="klook-cta-sub">显示所选日期的实时时刻 · 票价每天变化</span>

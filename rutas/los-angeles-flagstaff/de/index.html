@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Strecken", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Mit dem Zug von Los Angeles nach Flagstaff", "item": "https://glosx.app/rutas/los-angeles-flagstaff/de/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie lange dauert die Zugfahrt von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Der schnellste Direktzug braucht 10 h 36 min. Die Fahrzeit ist je nach Zug unterschiedlich, prüfe also die deines Zuges."}}, {"@type": "Question", "name": "Wie viele Züge fahren täglich von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Im Fahrplan von Amtrak fährt jeden Tag ein Direktzug von Los Angeles nach Flagstaff und einer in der Gegenrichtung."}}, {"@type": "Question", "name": "Wann fährt der erste und der letzte Zug von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Der Zug fährt einmal täglich um 16:55 (Ortszeit) in Los Angeles ab. Ab Flagstaff fährt er um 20:55."}}, {"@type": "Question", "name": "Welche Bahnhöfe nutzt der Zug?", "acceptedAnswer": {"@type": "Answer", "text": "Die Direktzüge fahren von Los Angeles Union Station nach Flagstaff Station."}}, {"@type": "Question", "name": "Welchen Ausweis brauche ich für den Zug von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Ausweis: Reisende ab 18 können nach einem gültigen amtlichen Lichtbildausweis gefragt werden (Reisepass, Führerschein o. Ä.). Pflicht ist er, wenn du das Ticket an Bord kaufst oder Gepäck aufgibst; er darf nicht abgelaufen sein."}}, {"@type": "Question", "name": "Gibt es WLAN im Zug von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak bietet in den meisten Zügen kostenloses WLAN."}}, {"@type": "Question", "name": "Darf ich Essen mit in den Zug nehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Essen: Du darfst eigenes Essen und Getränke mitbringen und am Platz verzehren. Was du im Speise- oder Bistrowagen kaufst, wird dort verzehrt. Nimm für eine lange Fahrt etwas mehr zu essen mit, falls es Verspätungen gibt."}}, {"@type": "Question", "name": "Gibt es einen Schlafwagen von Los Angeles nach Flagstaff?", "acceptedAnswer": {"@type": "Answer", "text": "Auf dieser Strecke fährt ein Zug mit Schlafwagen (Southwest Chief): In Roomette oder Bedroom sind die regulären Mahlzeiten inklusive, und ein Betreuer macht das Bett und hilft mit dem Gepäck."}}, {"@type": "Question", "name": "Darf ich mit meinem Hund oder meiner Katze reisen?", "acceptedAnswer": {"@type": "Answer", "text": "Haustiere: Amtrak nimmt Hunde und Katzen nur auf Fahrten bis zu 7 Stunden mit, auf dieser ganzen Strecke also nicht. Assistenztiere dürfen in allen Zügen mitfahren."}}, {"@type": "Question", "name": "Was passiert, wenn ich den Zug verpasse?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn du nicht vor der Abfahrt stornierst und nicht fährst, verfällt das Ticket. Wenn du weißt, dass du es nicht schaffst, buche vor der Abfahrt um oder storniere; was erstattet wird, hängt vom Tarif ab."}}]}, {"@type": "TrainTrip", "name": "Mit dem Zug von Los Angeles nach Flagstaff", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Los Angeles Union Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Flagstaff Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=los%20angeles&amp;to=flagstaff" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'los-angeles-flagstaff'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Los Angeles → Flagstaff auf Omio buchen</span>
         <span class="klook-cta-sub">Amtrak · 10 h 36 min · Fahrzeiten und Preise für dein Datum</span>
@@ -330,9 +329,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

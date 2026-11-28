@@ -131,9 +131,8 @@ for lang, t in T.items():
   <meta property="og:url" content="%(url)s" />
   <meta property="og:image" content="https://glosx.app/og-image.jpg" />
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script type="application/ld+json">%(ld)s</script>
   <style>
     :root { --bg:#fafaf8; --text:#14151a; --muted:#55565f; --red:#C10016; --line:rgba(20,21,26,.12); }

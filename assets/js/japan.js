@@ -657,7 +657,7 @@
     jpEls.badge = twin(document.querySelector('[data-i18n="hero_badge"]'));
     jpEls.ops = Array.prototype.map.call(document.querySelectorAll('.trust-ops:not(.us-only)'), function (o) {
       var el = twin(o, 'div', 'trust-ops');
-      el.innerHTML = OPERATORS.map(function (o) { return '<span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=' + o[1] + '" alt="' + o[0] + '" loading="lazy"/>' + o[0] + '</span>'; }).join('');
+      el.innerHTML = OPERATORS.map(function (o) { return '<span class="op-chip"><img src="/assets/img/fav/' + o[1] + '.png" alt="' + o[0] + '" loading="lazy"/>' + o[0] + '</span>'; }).join('');
       return el;
     });
     jpEls.label = twin(document.querySelector('[data-i18n="scenic_label"]'));
@@ -849,7 +849,7 @@
     var panel = card.querySelector('[data-panel="hotels"]');
     if (panel) return panel;
     // Klook usa Poppins en su sitio: se carga solo al abrir Hoteles o Experiencias, para no pesar en la portada
-    if (!document.getElementById('poppinsFont')) { var pl = document.createElement('link'); pl.id = 'poppinsFont'; pl.rel = 'stylesheet'; pl.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap'; document.head.appendChild(pl); }
+    if (!document.getElementById('poppinsFont')) { var pl = document.createElement('link'); pl.id = 'poppinsFont'; pl.rel = 'stylesheet'; pl.href = '/assets/css/fonts-poppins.css?v=1'; document.head.appendChild(pl); }
     var u = HOTEL_UI[lang()] || HOTEL_UI.en;
     var cities = [];
     Array.prototype.forEach.call(src.querySelectorAll('.klook-city-item'), function (n) { cities.push(n.textContent.trim()); });
@@ -1565,7 +1565,7 @@
     // los operadores se pintan una vez al crear la portada: se vuelven a pintar con los de la región
     OPERATORS = d.operators;
     (jpEls.ops || []).forEach(function (el) {
-      el.innerHTML = OPERATORS.map(function (o) { return '<span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=' + o[1] + '" alt="' + o[0] + '" loading="lazy"/>' + o[0] + '</span>'; }).join('');
+      el.innerHTML = OPERATORS.map(function (o) { return '<span class="op-chip"><img src="/assets/img/fav/' + o[1] + '.png" alt="' + o[0] + '" loading="lazy"/>' + o[0] + '</span>'; }).join('');
     });
   }
   // ══ Chino simplificado (fase 6, 14-nov-2026): textos del buscador y de los modos Japón y China ══════════
@@ -1581,6 +1581,10 @@
   CN_TXT.zh = { ph: '例如：从北京到上海的火车', nopair: '请选择一条热门线路，或换一组中国城市试试。', ess: '中国篇。', badge: '中国火车 AI 规划', label: '中国经典线路', lead: '中国的高铁之旅——可直接在这里预订。', hs: '高铁', perday: '每天 {n} 班', note: '根据 Klook 数据（2026 年 11 月 14 日查询），这是最快直达列车的时长和当天的车次数量。你所选日期的座位和票价请在 Klook 查看。' };
   // nombres de ciudad en chino (lo que se escribe en el buscador también se reconoce)
   CN_DATA.valLoc.zh = { dunhuang: '敦煌', emeishan: '峨眉山', beijing: '北京', shanghai: '上海', hangzhou: '杭州', suzhou: '苏州', nanjing: '南京', xian: '西安', tianjin: '天津', guangzhou: '广州', shenzhen: '深圳', hongkong: '香港', chengdu: '成都', chongqing: '重庆', guilin: '桂林', huangshan: '黄山', qingdao: '青岛', harbin: '哈尔滨', luoyang: '洛阳', kunming: '昆明', dali: '大理', lijiang: '丽江', changsha: '长沙', zhangjiajie: '张家界', wuhan: '武汉', xiamen: '厦门', leshan: '乐山', shenyang: '沈阳', dalian: '大连', changchun: '长春', datong: '大同', lanzhou: '兰州', shaoxing: '绍兴', zhengzhou: '郑州', ningbo: '宁波', wuxi: '无锡', nanning: '南宁', haikou: '海口', sanya: '三亚', fuzhou: '福州', guiyang: '贵阳', jinan: '济南', taian: '泰安', qufu: '曲阜', taiyuan: '太原', zhuhai: '珠海', wenzhou: '温州', xining: '西宁', yantai: '烟台', hefei: '合肥', yangzhou: '扬州', yichang: '宜昌', shijiazhuang: '石家庄', nanchang: '南昌', hohhot: '呼和浩特', zhangye: '张掖', kaifeng: '开封', qinhuangdao: '秦皇岛', chengde: '承德', weihai: '威海', jingdezhen: '景德镇', jiujiang: '九江', beihai: '北海', quanzhou: '泉州', jiayuguan: '嘉峪关', changzhou: '常州', yinchuan: '银川' };
+  // Para los enlaces de mapas en China (Amap): nombres de ciudad y de estación en chino
+  window.glosxCnZh = CN_DATA.valLoc.zh;
+  window.glosxCnLoc = CN_DATA.valLoc;
+  window.glosxCnStationZh = {"Beijing South":"北京南站","Shanghai Hongqiao":"上海虹桥站","Hangzhou East":"杭州东站","Suzhou North":"苏州北站","Nanjing South":"南京南站","Beijing West":"北京西站","Xi'an North":"西安北站","Tianjin":"天津站","Guangzhou South":"广州南站","Shenzhen North":"深圳北站","Shenzhen North / Futian":"深圳北站、福田站","Hong Kong West Kowloon":"香港西九龙站","Chengdu East":"成都东站","Chongqing West":"重庆西站","Guilin West":"桂林西站","Hangzhou West":"杭州西站","Huangshan North":"黄山北站","Beijing Chaoyang":"北京朝阳站","Harbin West":"哈尔滨西站","Luoyang Longmen":"洛阳龙门站","Kunming":"昆明站","Dali":"大理站","Lijiang":"丽江站","Changsha":"长沙站","Changsha South":"长沙南站","Zhangjiajie West":"张家界西站","Wuhan":"武汉站","Guangzhou East":"广州东站","Xiamen North":"厦门北站","Leshan":"乐山站","Guilin North":"桂林北站","Qingdao":"青岛站","Suzhou":"苏州站","Shenyang North":"沈阳北站","Shenyang":"沈阳站","Dalian North":"大连北站","Changchun West":"长春西站","Qinghe":"清河站","Datong South":"大同南站","Lanzhou West":"兰州西站","Shaoxing North":"绍兴北站","Zhengzhou East":"郑州东站","Ningbo":"宁波站","Shanghai Station":"上海站","Wuxi":"无锡站","Nanning East":"南宁东站","Guilin":"桂林站","Haikou East":"海口东站","Sanya":"三亚站","Fuzhou South":"福州南站","Guiyang North":"贵阳北站","Guiyang East":"贵阳东站","Kunming South":"昆明南站","Jinan West":"济南西站","Jinan":"济南站","Suzhou South":"苏州南站","Chongqing North":"重庆北站","Qingdao West":"青岛西站","Qingdao North":"青岛北站","Taian":"泰安站","Qufu East":"曲阜东站","Beijing Fengtai":"北京丰台站","Taiyuan South":"太原南站","Zhuhai":"珠海站","Wenzhou South":"温州南站","Xining":"西宁站","Yantai":"烟台站","Hefei South":"合肥南站","Chengdu South":"成都南站","Yangzhou East":"扬州东站","Yangzhou":"扬州站","Yichang East":"宜昌东站","Shijiazhuang":"石家庄站","Nanchang West":"南昌西站","Nanchang":"南昌站","Hohhot East":"呼和浩特东站","Huhehaote East":"呼和浩特东站","Hohhot":"呼和浩特站","Zhangye West":"张掖西站","Zhangye":"张掖站","Kaifeng North":"开封北站","Kaifeng":"开封站","Chaoshan":"潮汕站","Chaozhou":"潮州站","Dalian":"大连站","Fuzhou":"福州站","Hankou":"汉口站","Beijing North":"北京北站","Beijing Station":"北京站","Qinhuangdao":"秦皇岛站","Chengde South":"承德南站","Weihai":"威海站","Nanchang East":"南昌东站","Jingdezhen North":"景德镇北站","Jiujiang":"九江站","Beihai":"北海站","Quanzhou":"泉州站","Lanzhou":"兰州站","Jiayuguan South":"嘉峪关南站","Changzhou":"常州站","Yinchuan":"银川站","Wuxi East":"无锡东站","Guangzhou Xintang":"广州新塘站","Longdongbao":"龙洞堡站","Guangzhou North":"广州北站","Guangzhou Baiyun":"广州白云站","Taiyuan":"太原站","Tianjin South":"天津南站","Dunhuang":"敦煌站","Emei":"峨眉站"};
   var JP_ZH = { tokyo: '东京', kyoto: '京都', osaka: '大阪', nagoya: '名古屋', hiroshima: '广岛', fukuoka: '福冈', sapporo: '札幌', sendai: '仙台', kanazawa: '金泽', yokohama: '横滨', kobe: '神户', okayama: '冈山', himeji: '姬路', nara: '奈良', hakone: '箱根', nikko: '日光', takayama: '高山', matsumoto: '松本', nagano: '长野', toyama: '富山', kagoshima: '鹿儿岛', kumamoto: '熊本', beppu: '别府', yufuin: '由布院', hakodate: '函馆', otaru: '小樽', aomori: '青森', akita: '秋田', morioka: '盛冈', niigata: '新潟', shinjuku: '新宿', asakusa: '浅草', karuizawa: '轻井泽', kawaguchiko: '河口湖', atami: '热海', ito: '伊东', odawara: '小田原', kinosaki: '城崎', naritaairport: '成田机场', kansaiairport: '关西机场', newchitoseairport: '新千岁机场', shizuoka: '静冈', kokura: '小仓', nagasaki: '长崎' };
   VAL_LOC.zh = JP_ZH;
   AIRPORT_LOC.zh = { naritaairport: '成田机场', kansaiairport: '关西机场', newchitoseairport: '新千岁机场' };
@@ -1751,8 +1755,8 @@
     var panel = document.createElement('div');
     panel.className = 'search-panel exp-panel'; panel.setAttribute('data-panel', 'experiences');
     panel.innerHTML = '<div class="exp-head"><h3 class="exp-title"></h3><p class="exp-sub"></p></div><div class="exp-grid">' +
-      '<a href="#" class="exp-card exp-klook" data-exp="klook"><img class="exp-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a>' +
-      '<a href="#" class="exp-card exp-gyg" data-exp="getyourguide"><img class="exp-logo" src="https://www.google.com/s2/favicons?sz=64&domain=getyourguide.com" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a></div>';
+      '<a href="#" class="exp-card exp-klook" data-exp="klook"><img class="exp-logo" src="/assets/img/fav/klook.com.png" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a>' +
+      '<a href="#" class="exp-card exp-gyg" data-exp="getyourguide"><img class="exp-logo" src="/assets/img/fav/getyourguide.com.png" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a></div>';
     card.appendChild(panel);
     function paint() {
       var u = EXP[lang()] || EXP.en;
@@ -1788,7 +1792,7 @@
     });
   }
   buildExperiences();
-  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-tab="experiences"]') && !document.getElementById('poppinsFont')) { var pl = document.createElement('link'); pl.id = 'poppinsFont'; pl.rel = 'stylesheet'; pl.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap'; document.head.appendChild(pl); } });
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-tab="experiences"]') && !document.getElementById('poppinsFont')) { var pl = document.createElement('link'); pl.id = 'poppinsFont'; pl.rel = 'stylesheet'; pl.href = '/assets/css/fonts-poppins.css?v=1'; document.head.appendChild(pl); } });
 
   // Para usa.js: leer o cambiar la región de este módulo (sin tocar la dirección) y repintar el buscador
   window.glosxJapanRegion = function (r) { if (r) setRegion(r, true); return region; };

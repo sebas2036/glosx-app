@@ -48,7 +48,7 @@ a.discover-cta-btn[href*="/affiliate/europe-train"]::before,
   margin-right: 10px;
   vertical-align: middle;
   border-radius: 6px;
-  background: #fff url("https://www.google.com/s2/favicons?sz=64&domain=omio.com") center / 16px 16px no-repeat;
+  background: #fff url("/assets/img/fav/omio.com.png") center / 16px 16px no-repeat;
   box-shadow: 0 0 0 1px rgba(15, 27, 92, 0.12);
 }
 
@@ -187,7 +187,7 @@ body.home-v2[data-region="japan"] .ai-segment-buy[data-klook] {
 body.home-v2[data-region="japan"] .ai-segment-buy[data-klook]:hover { background: #F06A22; border-color: #F06A22; box-shadow: 0 8px 20px rgba(255, 122, 51, .3); }
 body.home-v2[data-region="japan"] .ai-segment-buy[data-klook]::before {
   content: ""; display: inline-block; width: 22px; height: 22px; margin-right: 10px; vertical-align: middle; border-radius: 6px;
-  background: #fff url("https://www.google.com/s2/favicons?sz=64&domain=klook.com") center / 16px 16px no-repeat;
+  background: #fff url("/assets/img/fav/klook.com.png") center / 16px 16px no-repeat;
   box-shadow: 0 0 0 1px rgba(42, 33, 24, .12);
 }
 
@@ -251,7 +251,7 @@ body[data-region="japan"] a.discover-cta-btn[href*="/affiliate/europe-train"] {
 }
 body[data-region="japan"] a.discover-cta-btn[href*="/affiliate/europe-train"]:hover { background: #E65200; box-shadow: 0 8px 20px rgba(255, 91, 0, .45); }
 body[data-region="japan"] a.discover-cta-btn[href*="/affiliate/europe-train"]::before {
-  background: #fff url("https://www.google.com/s2/favicons?sz=64&domain=klook.com") center / 16px 16px no-repeat;
+  background: #fff url("/assets/img/fav/klook.com.png") center / 16px 16px no-repeat;
 }
 
 .hotels-all { appearance: none; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; padding: 9px 16px; border-radius: 999px; background: transparent; border: 1px dashed rgba(20,21,26,.35); color: #14151a; margin-top: 10px; }
@@ -333,7 +333,7 @@ body.home-v2:not([data-region="japan"]) .wt-stop-buy:hover,
 body.home-v2:not([data-region="japan"]) #wt-cta-slot a:hover { background: var(--omio-coral-hover, #F55A5B); }
 body.home-v2:not([data-region="japan"]) .wt-stop-buy::before {
   content: ""; flex: 0 0 22px; height: 22px; border-radius: 6px;
-  background: #fff url("https://www.google.com/s2/favicons?sz=64&domain=omio.com") center / 16px 16px no-repeat;
+  background: #fff url("/assets/img/fav/omio.com.png") center / 16px 16px no-repeat;
   box-shadow: 0 0 0 1px rgba(15, 27, 92, .12);
 }
 body.home-v2:not([data-region="japan"]) .scenic-cta { color: var(--omio-navy, #0F1B5C); background: rgba(251, 107, 108, .16); border-color: rgba(251, 107, 108, .7); }
@@ -510,7 +510,7 @@ body.home-v2[data-region="japan"].hotels-mode .search-tab:not(.on) { background:
   content: "";
   position: absolute; top: 12px; right: 12px;
   width: 26px; height: 26px; border-radius: 8px;
-  background: #fff url("https://www.google.com/s2/favicons?sz=64&domain=omio.com") center / 17px 17px no-repeat;
+  background: #fff url("/assets/img/fav/omio.com.png") center / 17px 17px no-repeat;
   box-shadow: 0 1px 6px rgba(15, 27, 92, .22);
 }
 
@@ -554,8 +554,8 @@ body:not([data-region="japan"]) .hotels-bar > .hotels-go-kl, body:not([data-regi
   content: ""; flex: 0 0 auto; width: 26px; height: 26px; border-radius: 8px;
   background: #fff center / 18px 18px no-repeat;
 }
-.hotels-go-kl::before { background-image: url("https://www.google.com/s2/favicons?sz=64&domain=klook.com"); }
-.hotels-go-bk::before { background-image: url("https://www.google.com/s2/favicons?sz=64&domain=booking.com"); }
+.hotels-go-kl::before { background-image: url("/assets/img/fav/klook.com.png"); }
+.hotels-go-bk::before { background-image: url("/assets/img/fav/booking.com.png"); }
 .exp-klook .exp-name { font-family: "Poppins", "Helvetica Neue", Arial, sans-serif; font-weight: 600; }
 
 /* Pestañas del buscador en 601–760 px (móviles grandes, plegables, horizontal): sin cortes; Europa/Japón/Hoteles en su fila y las cuatro pestañas repartidas */

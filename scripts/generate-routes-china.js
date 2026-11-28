@@ -334,7 +334,7 @@ function mainHtml(r, lang) {
 
     <a href="${bookUrl(r)}" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'${r.slug}'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" loading="lazy">
+      <img class="klook-cta-logo" src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy">
       <div class="klook-cta-text">
         <span class="klook-cta-title">${u.cta(esc(from), esc(to))}</span>
         <span class="klook-cta-sub">${u.sub}</span>

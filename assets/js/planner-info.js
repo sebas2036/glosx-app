@@ -137,7 +137,29 @@
     var l = String(document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
     return GO[l] ? l : 'en';
   }
+  // En China Google Maps está bloqueado: en el modo China el enlace abre Amap (高德) con el nombre chino de la estación
+  var AMAP_TIP = { en: 'Opens Amap (Gaode Maps), which works in mainland China', es: 'Abre Amap (Gaode), que funciona en China continental', fr: 'Ouvre Amap (Gaode), qui fonctionne en Chine continentale', de: 'Öffnet Amap (Gaode), das in Festlandchina funktioniert', it: 'Apre Amap (Gaode), che funziona nella Cina continentale', pt: 'Abre o Amap (Gaode), que funciona na China continental', ja: '中国本土で使える高徳地図（Amap）を開きます', zh: '打开高德地图（中国大陆可用）' };
+  function inChina() {
+    try { return typeof window.glosxJapanRegion === 'function' && window.glosxJapanRegion() === 'china'; } catch (e) { return false; }
+  }
+  function zhName(x) {
+    if (!x) return '';
+    x = String(x).trim();
+    if (/[\u4e00-\u9fff]/.test(x)) return x;   // ya está en chino
+    var st = window.glosxCnStationZh || {}, ci = window.glosxCnZh || {}, loc = window.glosxCnLoc || {};
+    if (st[x]) return st[x];
+    var k = x.toLowerCase().replace(/[^a-z]/g, '');
+    if (ci[k]) return ci[k];
+    // nombres de ciudad en otros idiomas (Pekín, Cantón, Nankín...)
+    for (var l in loc) { var m = loc[l]; for (var slug in m) { if (m[slug] === x && ci[slug]) return ci[slug]; } }
+    return '';
+  }
   function goUrl(station, city) {
+    if (inChina()) {
+      var zs = zhName(station), zc = zhName(city);
+      var kw = zs || (zc ? '火车站' : (station || city + ' railway station'));   // sin estación conocida: todas las estaciones de tren de la ciudad
+      return 'https://uri.amap.com/search?keyword=' + encodeURIComponent(kw) + (zc ? '&city=' + encodeURIComponent(zc) : '') + '&src=glosx.app&callnative=1';
+    }
     var q = station ? (city && station.toLowerCase().indexOf(String(city).toLowerCase()) < 0 ? station + ', ' + city : station) : city + ' train station';
     return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(q) + '&travelmode=transit';
   }
@@ -147,7 +169,7 @@
     a.className = 'pi-go' + (inline ? ' pi-go-inline' : '');
     a.href = goUrl(station, city);
     a.target = '_blank'; a.rel = 'noopener';
-    a.title = t.tip;
+    a.title = inChina() ? (AMAP_TIP[goLang()] || AMAP_TIP.en) : t.tip;
     a.innerHTML = PIN + '<span>' + esc(station ? t.st.replace('{s}', station) : t.ci.replace('{c}', city)) + '</span>';
     a.addEventListener('click', function () {
       try { if (window.gtag) gtag('event', 'station_directions', { source: source, kind: station ? 'station' : 'city', lang: goLang() }); } catch (e) {}

@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Itinéraires", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Train de Sacramento à Fresno", "item": "https://glosx.app/rutas/sacramento-fresno/fr/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien de temps dure le trajet en train de Sacramento à Fresno ?", "acceptedAnswer": {"@type": "Answer", "text": "Le train direct le plus rapide met 3 h 20 min. La durée varie d'un train à l'autre : vérifiez celle du train que vous réservez."}}, {"@type": "Question", "name": "Combien de trains par jour de Sacramento à Fresno ?", "acceptedAnswer": {"@type": "Answer", "text": "Dans l'horaire Amtrak Gold Runner, il y a 2 trains directs de Sacramento à Fresno en semaine, 2 le samedi et 2 le dimanche. Dans l'autre sens : 2, 2 et 2."}}, {"@type": "Question", "name": "À quelle heure partent le premier et le dernier train de Sacramento à Fresno ?", "acceptedAnswer": {"@type": "Answer", "text": "En semaine, le premier train direct quitte Sacramento à 07:09 et le dernier à 17:20 (heure locale). Au départ de Fresno, le premier part à 09:02 et le dernier à 20:04."}}, {"@type": "Question", "name": "Quelles gares le train dessert-il ?", "acceptedAnswer": {"@type": "Answer", "text": "Les trains directs relient Sacramento Valley Station à Fresno Station."}}, {"@type": "Question", "name": "Quelle pièce d’identité faut-il pour le train de Sacramento à Fresno ?", "acceptedAnswer": {"@type": "Answer", "text": "Pièce d’identité : à partir de 18 ans, on peut vous demander une pièce d’identité officielle avec photo (passeport, permis de conduire ou autre). Elle est obligatoire si vous achetez le billet à bord ou enregistrez des bagages, et doit être en cours de validité."}}, {"@type": "Question", "name": "Y a-t-il du Wi-Fi dans le train de Sacramento à Fresno ?", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak propose le Wi-Fi gratuit dans la plupart de ses trains."}}, {"@type": "Question", "name": "Peut-on apporter à manger dans le train ?", "acceptedAnswer": {"@type": "Answer", "text": "Repas : vous pouvez apporter votre propre nourriture et vos boissons pour les consommer à votre place. Ce que vous achetez au wagon-restaurant ou au wagon-café se consomme sur place."}}, {"@type": "Question", "name": "Puis-je voyager avec mon chien ou mon chat ?", "acceptedAnswer": {"@type": "Answer", "text": "Animaux : Amtrak accepte les chiens et les chats jusqu’à 20 livres (environ 9 kg) avec leur caisse, sur des trajets de 7 heures maximum, sur réservation et avec supplément. Tous les trains ne les acceptent pas : vérifiez-le lors de la réservation."}}, {"@type": "Question", "name": "Que se passe-t-il si je rate le train ?", "acceptedAnswer": {"@type": "Answer", "text": "Si vous n’annulez pas avant le départ et ne voyagez pas, le billet est perdu. Si vous savez que vous n’y serez pas, modifiez ou annulez avant l’heure de départ ; le remboursement dépend du tarif."}}]}, {"@type": "TrainTrip", "name": "Train de Sacramento à Fresno", "provider": {"@type": "Organization", "name": "Amtrak Gold Runner"}, "departureStation": {"@type": "TrainStation", "name": "Sacramento Valley Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Fresno Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=sacramento&amp;to=fresno" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'sacramento-fresno'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Réservez Sacramento → Fresno sur Omio</span>
         <span class="klook-cta-sub">Amtrak Gold Runner · 3 h 20 min · horaires et tarifs pour votre date</span>
@@ -326,9 +325,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

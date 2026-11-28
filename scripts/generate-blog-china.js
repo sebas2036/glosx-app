@@ -150,7 +150,7 @@ function body(l) {
   const t = T[l], sfx = l === 'en' ? '' : l + '/';
   const D = (a, b) => dur(tmin(a, b), l);
   const ctaBlock = (src, top) => `    <a href="${BOOK}" class="klook-cta"${top ? ' data-cta-extra="top"' : ''} target="_blank" rel="noopener sponsored" onclick="gtag('event','klook_click',{source:'${src}',route:'beijing-shanghai'});">
-      <img class="klook-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;" width="36" height="36">
+      <img class="klook-logo" src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;" width="36" height="36">
       <span class="klook-cta-text">
         <span class="klook-cta-title">${esc(t.cta[0])}</span>
         <span class="klook-cta-sub">${esc(t.cta[1])}</span>

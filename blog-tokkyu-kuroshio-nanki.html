@@ -30,9 +30,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the Kuroshio stop at Osaka Station?","acceptedAnswer":{"@type":"Answer","text":"Yes. Since 18 March 2023 it stops at the Umekita underground platforms of Osaka Station."}},{"@type":"Question","name":"How long is the Kuroshio from Osaka to Wakayama?","acceptedAnswer":{"@type":"Answer","text":"About 1 hour 2 minutes on the fastest trains, with no change."}},{"@type":"Question","name":"Can I go from Osaka to Shirahama without changing trains?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Kuroshio reaches Shirahama in about 2 hours 28 minutes, direct."}},{"@type":"Question","name":"Which station is closest to the Kumano Kodo?","acceptedAnswer":{"@type":"Answer","text":"Kii-Tanabe, the gateway to the Nakahechi route, about 2 hours 16 minutes from Osaka on the Kuroshio."}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
 
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
@@ -178,7 +177,7 @@
     .related-routes li a:hover { background: rgba(193,0,22,0.16); }
     .related-routes p a { font-size: 14px; font-weight: 600; color: #C10016; }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 </head>
 <body>
@@ -259,7 +258,7 @@
   });
 })();
 </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>

@@ -45,9 +45,8 @@ function page(d, lg) {
   <meta name="twitter:image" content="${img}" />
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
 
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
@@ -69,7 +68,7 @@ function page(d, lg) {
   ${ld({ '@context': 'https://schema.org', '@type': 'Article', headline: t.h1, description: t.desc, image: img, inLanguage: lg, author: Object.assign({}, org, { name: 'WoW Train' }), publisher: org, datePublished: '2026-10-17', dateModified: '2026-10-17', mainEntityOfPage: url })}
 
   ${css}
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
 </head>
 <body>
   <nav>
@@ -127,7 +126,7 @@ ${t.sections.map(([h, b]) => `    <h2>${h}</h2>\n    ${b}`).join('\n\n')}
   });
 })();
 </script>
-  <script src="/assets/js/omio-bridge.js?v=9" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=10" defer></script>
   <script src="/assets/js/klook-bridge.js?v=1" defer></script>
 </body>
 </html>

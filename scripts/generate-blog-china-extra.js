@@ -83,7 +83,7 @@ function body(P, l) {
   const item = s => { const x = R[s]; return `      <li><a href="/rutas/${s}/${sfx}"><strong>${esc(name(s))}</strong></a> · ${esc(STAT[l](dur(x.d.fastest_min, l), x.d.trains))}. ${esc(HIGHLIGHT[s][l])}</li>`; };
   const bk = R[P.book], ctaTxt = c.cta(CITY[bk.a][l], CITY[bk.b][l]);
   const cta = (src, top) => `    <a href="${API}?from=${bk.a}&to=${bk.b}" class="klook-cta"${top ? ' data-cta-extra="top"' : ''} target="_blank" rel="noopener sponsored" onclick="gtag('event','klook_click',{source:'${src}',route:'${P.book}'});">
-      <img class="klook-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;" width="36" height="36">
+      <img class="klook-logo" src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;" width="36" height="36">
       <span class="klook-cta-text">
         <span class="klook-cta-title">${esc(ctaTxt[0])}</span>
         <span class="klook-cta-sub">${esc(ctaTxt[1])}</span>

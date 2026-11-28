@@ -30,9 +30,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"新宿から松本まで特急あずさで何分かかりますか？","acceptedAnswer":{"@type":"Answer","text":"最速の列車で約2時間29分です。乗り換えなしの直通です。"}},{"@type":"Question","name":"東京駅から松本まで乗り換えなしで行けますか？","acceptedAnswer":{"@type":"Answer","text":"はい。東京駅発の特急あずさで約2時間55分、乗り換えなしで着きます。ただし東京駅発の本数は限られます。"}},{"@type":"Question","name":"特急あずさに自由席はありますか？","acceptedAnswer":{"@type":"Answer","text":"ありません。2019年3月16日から普通車は全車指定席で、席を決めずに乗る場合は座席未指定券を使います。"}},{"@type":"Question","name":"名古屋から松本へはどの列車が速いですか？","acceptedAnswer":{"@type":"Answer","text":"特急しなので最短約2時間3分、乗り換えなしです。"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
 
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
@@ -178,7 +177,7 @@
     .related-routes li a:hover { background: rgba(193,0,22,0.16); }
     .related-routes p a { font-size: 14px; font-weight: 600; color: #C10016; }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 </head>
 <body>
@@ -260,7 +259,7 @@
   });
 })();
 </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>

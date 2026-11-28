@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Routes", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Dallas to Austin by Train", "item": "https://glosx.app/rutas/dallas-austin/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long is the train from Dallas to Austin?", "acceptedAnswer": {"@type": "Answer", "text": "The fastest direct train takes 5 h 57 min. Journey times vary from train to train, so check the one you book."}}, {"@type": "Question", "name": "How many trains a day run from Dallas to Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Direct trains from Dallas to Austin in the Amtrak timetable: 2 on weekdays, 1 on Saturdays and 2 on Sundays. In the other direction: 1, 2 and 1."}}, {"@type": "Question", "name": "What time is the first and last train from Dallas to Austin?", "acceptedAnswer": {"@type": "Answer", "text": "On weekdays the first direct train leaves Dallas at 12:38 pm and the last at 12:38 pm (local time). From Austin, the first leaves at 9:26 am and the last at 9:26 am."}}, {"@type": "Question", "name": "Which stations does the train use?", "acceptedAnswer": {"@type": "Answer", "text": "Direct trains run from Dallas Union Station to Austin Station."}}, {"@type": "Question", "name": "What ID do I need for the train from Dallas to Austin?", "acceptedAnswer": {"@type": "Answer", "text": "ID: passengers 18 and over may be asked for a valid government-issued photo ID (passport, driver's license or similar). It is required if you buy a ticket on board or check bags, and it must not be expired."}}, {"@type": "Question", "name": "Is there Wi-Fi on the train from Dallas to Austin?", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak offers free Wi-Fi on most of its trains."}}, {"@type": "Question", "name": "Can I bring food on the train?", "acceptedAnswer": {"@type": "Answer", "text": "Food: you can bring your own food and drinks to have at your seat. Anything bought in the dining or café car is eaten there."}}, {"@type": "Question", "name": "Can I travel with my dog or cat?", "acceptedAnswer": {"@type": "Answer", "text": "Pets: Amtrak takes dogs and cats up to 20 lbs including the carrier, on trips of up to 7 hours, with a reservation and a fee. Not every train allows them: confirm when you book."}}, {"@type": "Question", "name": "What happens if I miss the train?", "acceptedAnswer": {"@type": "Answer", "text": "If you don't cancel before departure and don't travel, the ticket is forfeited. If you know you won't make it, change or cancel before departure time; what you get back depends on the fare."}}]}, {"@type": "TrainTrip", "name": "Dallas to Austin by Train", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Dallas Union Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Austin Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=dallas&amp;to=austin" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'dallas-austin'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Book Dallas → Austin on Omio</span>
         <span class="klook-cta-sub">Amtrak · 5 h 57 min · times and fares for your date</span>
@@ -326,9 +325,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

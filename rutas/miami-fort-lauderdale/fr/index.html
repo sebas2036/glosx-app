@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Itinéraires", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Train de Miami à Fort Lauderdale", "item": "https://glosx.app/rutas/miami-fort-lauderdale/fr/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien de temps dure le trajet en train de Miami à Fort Lauderdale ?", "acceptedAnswer": {"@type": "Answer", "text": "Le train direct le plus rapide met 33 min. La durée varie d'un train à l'autre : vérifiez celle du train que vous réservez."}}, {"@type": "Question", "name": "Combien de trains par jour de Miami à Fort Lauderdale ?", "acceptedAnswer": {"@type": "Answer", "text": "Dans l'horaire Brightline, il y a 18 trains directs de Miami à Fort Lauderdale en semaine, 17 le samedi et 18 le dimanche. Dans l'autre sens : 18, 17 et 18."}}, {"@type": "Question", "name": "À quelle heure partent le premier et le dernier train de Miami à Fort Lauderdale ?", "acceptedAnswer": {"@type": "Answer", "text": "En semaine, le premier train direct quitte Miami à 05:45 et le dernier à 23:00 (heure locale). Au départ de Fort Lauderdale, le premier part à 06:34 et le dernier à 23:53."}}, {"@type": "Question", "name": "Quelles gares le train dessert-il ?", "acceptedAnswer": {"@type": "Answer", "text": "Les trains directs relient MiamiCentral à Brightline Fort Lauderdale."}}, {"@type": "Question", "name": "Quelle pièce d’identité faut-il pour le train de Miami à Fort Lauderdale ?", "acceptedAnswer": {"@type": "Answer", "text": "Pièce d’identité : emportez une pièce d’identité officielle avec photo en cours de validité."}}, {"@type": "Question", "name": "Y a-t-il du Wi-Fi dans le train de Miami à Fort Lauderdale ?", "acceptedAnswer": {"@type": "Answer", "text": "Consultez les services à bord de Brightline lors de la réservation."}}, {"@type": "Question", "name": "Peut-on apporter à manger dans le train ?", "acceptedAnswer": {"@type": "Answer", "text": "Repas : vous pouvez apporter votre propre nourriture et vos boissons pour les consommer à votre place. Ce que vous achetez au wagon-restaurant ou au wagon-café se consomme sur place."}}, {"@type": "Question", "name": "Puis-je voyager avec mon chien ou mon chat ?", "acceptedAnswer": {"@type": "Answer", "text": "Animaux sur Brightline : chiens et chats dans une caisse fermée, un par passager de 13 ans ou plus ; 10 dollars entre les gares du sud de la Floride et 45 dollars vers ou depuis Orlando. Ajoutez l’animal à la réservation à l’avance."}}]}, {"@type": "TrainTrip", "name": "Train de Miami à Fort Lauderdale", "provider": {"@type": "Organization", "name": "Brightline"}, "departureStation": {"@type": "TrainStation", "name": "MiamiCentral"}, "arrivalStation": {"@type": "TrainStation", "name": "Brightline Fort Lauderdale"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=miami&amp;to=fort%20lauderdale" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'miami-fort-lauderdale'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Réservez Miami → Fort Lauderdale sur Omio</span>
         <span class="klook-cta-sub">Brightline · 33 min · horaires et tarifs pour votre date</span>
@@ -322,9 +321,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

@@ -44,9 +44,8 @@
   <!-- Una sola familia (Figtree): Poppins se pedía y no está en el CSS.
        3 pesos, display=swap. media=print + onload para no bloquear el primer paint
        en 3G; el sistema tipográfico pinta el H1 al toque. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fonts.css?v=1" media="print" onload="this.media='all'" />
   <noscript></noscript>
   <!-- LCP real en mobile: la primera foto del carrusel del título, no el mapa
        de fondo (hero-bg). Precargar los dos robaba banda al 3G. -->
@@ -330,7 +329,7 @@
   }
   </script>
 <script>try{localStorage.setItem('glosx_lang','es');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=70">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=71">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=8">
 </head>
 <body class="home-v2">
@@ -368,13 +367,13 @@
       <div class="partners-wrapper nav-extra">
         <a href="#partners" class="nav-partners-btn" onclick="togglePartners(event)" data-i18n="nav_essentials">Esenciales de viaje<span style="font-size:10px;opacity:0.6">▾</span></a>
         <div class="partners-dropdown" id="partnersDropdown">
-          <a href="#partners" onclick="goKlookMenu(event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF6A2B">Klook</span><span class="partner-sub" data-i18n="partner_hotels_city">Hoteles por ciudad →</span></a>
-          <a href="#" onclick="goPartner('tiqets',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=tiqets.com" alt="Tiqets" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF4E6A">Tiqets</span><span class="partner-sub" data-i18n="partner_attractions">Atracciones</span></a>
-          <a href="#" onclick="goPartner('kiwitaxi',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=kiwitaxi.com" alt="Kiwitaxi" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#F7B500">Kiwitaxi</span><span class="partner-sub" data-i18n="partner_transfers">Traslados</span></a>
-          <a href="#" onclick="goPartner('yesim',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=yesim.com" alt="Yesim" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#A78BFA">Yesim</span><span class="partner-sub" data-i18n="partner_esim">eSIM</span></a>
-          <a href="#" onclick="goPartner('insurance',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=ektatraveling.com" alt="EKTA" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#2DD4BF">EKTA</span><span class="partner-sub" data-i18n="partner_insurance">Seguro</span></a>
-          <a href="#" onclick="goPartner('storage',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=radicalstorage.com" alt="Radical Storage" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF5C8A">Radical Storage</span><span class="partner-sub" data-i18n="partner_luggage">Equipaje</span></a>
-          <a href="#" onclick="goPartner('booking',event)" class="partner-row"><img class="partner-logo" src="https://www.google.com/s2/favicons?sz=64&domain=booking.com" alt="Booking.com" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#5B9BFF">Booking.com</span><span class="partner-sub" data-i18n="partner_hotels">Hoteles</span></a>
+          <a href="#partners" onclick="goKlookMenu(event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/klook.com.png" alt="Klook" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF6A2B">Klook</span><span class="partner-sub" data-i18n="partner_hotels_city">Hoteles por ciudad →</span></a>
+          <a href="#" onclick="goPartner('tiqets',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/tiqets.com.png" alt="Tiqets" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF4E6A">Tiqets</span><span class="partner-sub" data-i18n="partner_attractions">Atracciones</span></a>
+          <a href="#" onclick="goPartner('kiwitaxi',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/kiwitaxi.com.png" alt="Kiwitaxi" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#F7B500">Kiwitaxi</span><span class="partner-sub" data-i18n="partner_transfers">Traslados</span></a>
+          <a href="#" onclick="goPartner('yesim',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/yesim.com.png" alt="Yesim" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#A78BFA">Yesim</span><span class="partner-sub" data-i18n="partner_esim">eSIM</span></a>
+          <a href="#" onclick="goPartner('insurance',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/ektatraveling.com.png" alt="EKTA" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#2DD4BF">EKTA</span><span class="partner-sub" data-i18n="partner_insurance">Seguro</span></a>
+          <a href="#" onclick="goPartner('storage',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/radicalstorage.com.png" alt="Radical Storage" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#FF5C8A">Radical Storage</span><span class="partner-sub" data-i18n="partner_luggage">Equipaje</span></a>
+          <a href="#" onclick="goPartner('booking',event)" class="partner-row"><img class="partner-logo" src="/assets/img/fav/booking.com.png" alt="Booking.com" onerror="this.style.visibility='hidden'" width="22" height="22"><span class="partner-name" style="color:#5B9BFF">Booking.com</span><span class="partner-sub" data-i18n="partner_hotels">Hoteles</span></a>
           <a href="#partners" class="partners-all" onclick="document.getElementById('partnersDropdown').classList.remove('open')" data-i18n="partners_see_all">Ver todos los esenciales →</a>
         </div>
       </div>
@@ -742,14 +741,14 @@
       <div class="hero-ops" aria-label="Rail operators">
         <div class="trust-ops">
           <span class="op-chip"><img width="64" height="64" src="/assets/icons/ops/renfe.png" alt="Renfe" loading="lazy"/>Renfe</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=sncf.com" alt="SNCF" loading="lazy"/>SNCF</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=bahn.de" alt="Deutsche Bahn" loading="lazy"/>Deutsche Bahn</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=sbb.ch" alt="SBB" loading="lazy"/>SBB</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=www.trenitalia.com" alt="Trenitalia" loading="lazy"/>Trenitalia</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=oebb.at" alt="ÖBB" loading="lazy"/>ÖBB</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=ns.nl" alt="NS" loading="lazy"/>NS</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=www.belgiantrain.be" alt="SNCB" loading="lazy"/>SNCB</span>
-          <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=cp.pt" alt="CP" loading="lazy"/>CP</span>
+          <span class="op-chip"><img src="/assets/img/fav/sncf.com.png" alt="SNCF" loading="lazy"/>SNCF</span>
+          <span class="op-chip"><img src="/assets/img/fav/bahn.de.png" alt="Deutsche Bahn" loading="lazy"/>Deutsche Bahn</span>
+          <span class="op-chip"><img src="/assets/img/fav/sbb.ch.png" alt="SBB" loading="lazy"/>SBB</span>
+          <span class="op-chip"><img src="/assets/img/fav/www.trenitalia.com.png" alt="Trenitalia" loading="lazy"/>Trenitalia</span>
+          <span class="op-chip"><img src="/assets/img/fav/oebb.at.png" alt="ÖBB" loading="lazy"/>ÖBB</span>
+          <span class="op-chip"><img src="/assets/img/fav/ns.nl.png" alt="NS" loading="lazy"/>NS</span>
+          <span class="op-chip"><img src="/assets/img/fav/www.belgiantrain.be.png" alt="SNCB" loading="lazy"/>SNCB</span>
+          <span class="op-chip"><img src="/assets/img/fav/cp.pt.png" alt="CP" loading="lazy"/>CP</span>
         </div>
         <p class="hero-ops-klook eu-only" data-i18n="trust_omio">Reservas procesadas oficialmente por Omio</p><p class="hero-ops-klook jp-only" data-i18n="trust_klook">Reservas procesadas oficialmente por Klook</p>
       </div>
@@ -837,21 +836,21 @@
     <p class="vip-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.7 1.4 6.8L12 17.8 5.9 20.5l1.4-6.8L2.2 9l6.9-.7z"/></svg><span data-i18n="vip_label">Partners de confianza</span></p>
     <div class="vip-inner">
       <a href="#" onclick="goPartner('booking',event)" class="vip-card">
-        <div class="vip-icon"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=booking.com" alt="Booking.com" loading="lazy"/></div>
+        <div class="vip-icon"><img src="/assets/img/fav/booking.com.png" alt="Booking.com" loading="lazy"/></div>
         <div class="vip-text">
           <span class="vip-brand">Booking.com</span>
           <span class="vip-sub" data-i18n="vip_booking">Hoteles y alojamiento →</span>
         </div>
       </a>
       <a href="#" onclick="goPartner('getyourguide',event)" class="vip-card">
-        <div class="vip-icon"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=getyourguide.com" alt="GetYourGuide" loading="lazy"/></div>
+        <div class="vip-icon"><img src="/assets/img/fav/getyourguide.com.png" alt="GetYourGuide" loading="lazy"/></div>
         <div class="vip-text">
           <span class="vip-brand">GetYourGuide</span>
           <span class="vip-sub" data-i18n="vip_tripadvisor">Tours y actividades →</span>
         </div>
       </a>
       <div class="vip-card klook-city-picker" style="position:relative;">
-        <div class="vip-icon"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=klook.com" alt="Klook" loading="lazy"/></div>
+        <div class="vip-icon"><img src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy"/></div>
         <div class="vip-text">
           <span class="vip-brand" data-hotels-brand>Hotels</span>
           <span class="vip-sub" data-i18n="vip_klook_hotels">Elige tu ciudad →</span>
@@ -1014,14 +1013,14 @@
     <p class="trust-label" data-i18n="trust_data">Viajes planificados con IA en las principales redes ferroviarias europeas</p>
     <div class="trust-ops">
       <span class="op-chip"><img width="64" height="64" src="/assets/icons/ops/renfe.png" alt="Renfe" loading="lazy"/>Renfe</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=sncf.com" alt="SNCF" loading="lazy"/>SNCF</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=bahn.de" alt="Deutsche Bahn" loading="lazy"/>Deutsche Bahn</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=sbb.ch" alt="SBB" loading="lazy"/>SBB</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=www.trenitalia.com" alt="Trenitalia" loading="lazy"/>Trenitalia</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=oebb.at" alt="ÖBB" loading="lazy"/>ÖBB</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=ns.nl" alt="NS" loading="lazy"/>NS</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=www.belgiantrain.be" alt="SNCB" loading="lazy"/>SNCB</span>
-      <span class="op-chip"><img src="https://www.google.com/s2/favicons?sz=64&amp;domain=cp.pt" alt="CP" loading="lazy"/>CP</span>
+      <span class="op-chip"><img src="/assets/img/fav/sncf.com.png" alt="SNCF" loading="lazy"/>SNCF</span>
+      <span class="op-chip"><img src="/assets/img/fav/bahn.de.png" alt="Deutsche Bahn" loading="lazy"/>Deutsche Bahn</span>
+      <span class="op-chip"><img src="/assets/img/fav/sbb.ch.png" alt="SBB" loading="lazy"/>SBB</span>
+      <span class="op-chip"><img src="/assets/img/fav/www.trenitalia.com.png" alt="Trenitalia" loading="lazy"/>Trenitalia</span>
+      <span class="op-chip"><img src="/assets/img/fav/oebb.at.png" alt="ÖBB" loading="lazy"/>ÖBB</span>
+      <span class="op-chip"><img src="/assets/img/fav/ns.nl.png" alt="NS" loading="lazy"/>NS</span>
+      <span class="op-chip"><img src="/assets/img/fav/www.belgiantrain.be.png" alt="SNCB" loading="lazy"/>SNCB</span>
+      <span class="op-chip"><img src="/assets/img/fav/cp.pt.png" alt="CP" loading="lazy"/>CP</span>
     </div>
     <div class="trust-badges">
       <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span data-i18n="trust_b1">Itinerarios generados con IA</span></span>
@@ -1365,12 +1364,12 @@
     .pwa-install-btn { margin-top: 10px; background: #C10016; border: none; color: #fff; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; }
     .pwa-install-btn:hover { background: #8b5cf6; }
     </style>
-  <script src="/assets/js/main.min.js?v=87" defer></script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/main.min.js?v=88" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/planner-info.js?v=34" defer></script>
-  <script src="/assets/js/japan.js?v=82" defer></script>
-  <script src="/assets/js/usa.js?v=12" defer></script>
+  <script src="/assets/js/planner-info.js?v=37" defer></script>
+  <script src="/assets/js/japan.js?v=84" defer></script>
+  <script src="/assets/js/usa.js?v=13" defer></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () {

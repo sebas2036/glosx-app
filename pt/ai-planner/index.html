@@ -27,9 +27,8 @@
   <meta name="twitter:image" content="https://glosx.app/hero-bg.jpg" />
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
 
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
@@ -320,7 +319,7 @@
       .hero { padding: 90px 20px 50px; }
     }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','pt');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
 </head>
@@ -524,7 +523,7 @@
   <h2 style="margin-bottom:12px;" data-i18n="ai_book_h2">Pronto para reservar?</h2>
   <p style="font-size:16px; color:var(--muted); margin-bottom:28px; line-height:1.7;" data-i18n="ai_book_p">Depois que a IA montar seu itinerário, reserve cada trecho na Omio — comparando preços entre datas e operadoras em um só lugar.</p>
   <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=London&to=Paris" class="klook-strip" target="_blank" rel="noopener sponsored" onclick="gtag('event','klook_click',{source:'ai_planner_page',route:'general'});">
-    <img src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" />
+    <img src="/assets/img/fav/omio.com.png" alt="Omio" />
     <span class="klook-strip-text">
       <span class="klook-strip-title" data-i18n="ai_klook_title">Comparar passagens de trem europeias na Omio</span>
       <span class="klook-strip-sub" data-i18n="ai_klook_sub">Preços, horários e reserva de todas as operadoras</span>
@@ -590,7 +589,7 @@
   }
   applyLangAI(detectLangAI());
 </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>

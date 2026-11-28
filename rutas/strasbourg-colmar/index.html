@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glosx.app/"},{"@type":"ListItem","position":2,"name":"Routes","item":"https://glosx.app/explore/"},{"@type":"ListItem","position":3,"name":"Strasbourg to Colmar by Train","item":"https://glosx.app/rutas/strasbourg-colmar/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What's the journey time between Strasbourg and Colmar?","acceptedAnswer":{"@type":"Answer","text":"Expect around 30 min on the fastest Strasbourg–Colmar train. Several trains run each day, so check the live timetable to pick your slot."}},{"@type":"Question","name":"Who operates trains between Strasbourg and Colmar?","acceptedAnswer":{"@type":"Answer","text":"TER Alsace (SNCF) runs this route. Looking at the full day's departures in one search makes it easier to match a good time with a good price."}},{"@type":"Question","name":"Can you go from Strasbourg to Colmar without changing trains?","acceptedAnswer":{"@type":"Answer","text":"TER Alsace (SNCF) services connect Strasbourg and Colmar — the live schedule for your specific date will show whether it's direct or involves a change."}},{"@type":"Question","name":"How far ahead should I book Strasbourg to Colmar tickets?","acceptedAnswer":{"@type":"Answer","text":"The lowest fares tend to appear weeks or months before departure and go quickly, so booking early — and avoiding peak days — usually pays off."}}]},{"@type":"Article","headline":"Strasbourg to Colmar by Train: About 30 Minutes","description":"Direct TER trains from Strasbourg to Colmar take about 30 minutes. See today's departures and book your ticket in a few clicks.","image":"https://glosx.app/assets/img/hero/colmar.jpg","datePublished":"2026-07-01","dateModified":"2026-07-25","author":{"@type":"Organization","name":"WoW Train","url":"https://glosx.app/","@id":"https://glosx.app/#organization"},"publisher":{"@type":"Organization","name":"WoW Train","logo":{"@type":"ImageObject","url":"https://glosx.app/logo.png"},"@id":"https://glosx.app/#organization","url":"https://glosx.app/","alternateName":["GLOSX","glosx.app"]},"mainEntityOfPage":"https://glosx.app/rutas/strasbourg-colmar/","inLanguage":"en"}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
     
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=strasbourg&to=colmar" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'strasbourg-colmar'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Book <span class="klook-cta-city">Strasbourg</span> &rarr; <span class="klook-cta-city">Colmar</span> on Omio</span>
         <span class="klook-cta-sub">TER Alsace (SNCF) · 30 min · times and fares on Omio</span>
@@ -400,9 +399,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

@@ -252,7 +252,7 @@ function hotelHtml(r, l, B) {
 `;
 }
 
-const template = fs.readFileSync(path.join(__dirname, 'route-template.html'), 'utf8').replace('<script src="/assets/js/omio-bridge.js?v=13" defer></script>', '<script src="/assets/js/lang-chip.js?v=1" defer></script>');
+const template = fs.readFileSync(path.join(__dirname, 'route-template.html'), 'utf8').replace('<script src="/assets/js/omio-bridge.js?v=14" defer></script>', '<script src="/assets/js/lang-chip.js?v=1" defer></script>');
 const head = template.slice(0, template.indexOf('<main>'));
 const tail = template.slice(template.indexOf('</main>') + '</main>'.length);
 const BY_SLUG = Object.fromEntries(ROUTES.map(r => [r.slug, r]));
@@ -271,7 +271,7 @@ function render(r, l) {
 
     <a href="${book}" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'${r.slug}',lang:'${l}'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" loading="lazy">
+      <img class="klook-cta-logo" src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy">
       <div class="klook-cta-text">
         <span class="klook-cta-title">${u.cta(esc(o.A), esc(o.B))}</span>
         <span class="klook-cta-sub">${u.sub}</span>

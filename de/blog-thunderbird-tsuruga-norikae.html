@@ -30,9 +30,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Fährt der Thunderbird noch nach Kanazawa?","acceptedAnswer":{"@type":"Answer","text":"Nein. Seit der Hokuriku-Shinkansen am 16. März 2024 Tsuruga erreicht hat, fährt der Thunderbird zwischen Osaka und Tsuruga. Nach Kanazawa steigst du in Tsuruga in den Shinkansen um."}},{"@type":"Question","name":"Wie lange fährt der Thunderbird von Osaka nach Tsuruga?","acceptedAnswer":{"@type":"Answer","text":"In den schnellsten Zügen etwa 1 Stunde 16 Minuten, ohne Umsteigen. Ab Kyoto etwa 52 Minuten."}},{"@type":"Question","name":"Ist der Umstieg in Tsuruga am selben Bahnsteig?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Thunderbird kommt auf Ebene 1 an; du gehst auf Ebene 2 durch die Umsteigesperren und auf Ebene 3 zu den Shinkansen-Bahnsteigen."}},{"@type":"Question","name":"Gilt der Japan Rail Pass im Thunderbird?","acceptedAnswer":{"@type":"Answer","text":"Ja, Thunderbird und Hokuriku-Shinkansen sind im landesweiten Japan Rail Pass enthalten; Platzreservierungen machst du für jeden Zug separat."}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
 
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
@@ -178,7 +177,7 @@
     .related-routes li a:hover { background: rgba(193,0,22,0.16); }
     .related-routes p a { font-size: 14px; font-weight: 600; color: #C10016; }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','de');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
 </head>
@@ -266,7 +265,7 @@
   });
 })();
 </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>

@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://glosx.app/"},{"@type":"ListItem","position":2,"name":"Itinéraires","item":"https://glosx.app/explore/"},{"@type":"ListItem","position":3,"name":"Train de Madrid à Grenade","item":"https://glosx.app/rutas/madrid-granada/fr/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien de temps dure le train de Madrid à Grenade ?","acceptedAnswer":{"@type":"Answer","text":"Les trains les plus rapides de Madrid à Grenade mettent environ 3h 30m, avec plusieurs départs tout au long de la journée."}},{"@type":"Question","name":"Quelles compagnies exploitent la ligne Madrid → Grenade ?","acceptedAnswer":{"@type":"Answer","text":"La ligne Madrid → Grenade est exploitée par Renfe AVE / Alvia. Comparer les départs du jour en une seule recherche donne le meilleur horaire et tarif."}},{"@type":"Question","name":"Y a-t-il un train direct de Madrid à Grenade ?","acceptedAnswer":{"@type":"Answer","text":"Renfe AVE / Alvia assure des services entre Madrid et Grenade — consultez les horaires en direct pour votre date afin de voir les trains directs et les correspondances."}},{"@type":"Question","name":"Quand est-il le moins cher de réserver les billets de train Madrid → Grenade ?","acceptedAnswer":{"@type":"Answer","text":"Les tarifs les moins chers de Madrid → Grenade sortent généralement quelques semaines à quelques mois à l'avance et partent en premier, donc réserver tôt et voyager en milieu de semaine ou en heures creuses donne le meilleur prix."}},{"@type":"Question","name":"À quelle heure part le premier train direct de Madrid à Granada ?","acceptedAnswer":{"@type":"Answer","text":"En semaine, le premier train direct à grande vitesse ou grandes lignes de Renfe de Madrid à Granada part à 07:20 ; dans l'autre sens, le premier de Granada à Madrid part à 06:09. Source : horaire ouvert de Renfe (CC BY 4.0), consulté le 17 octobre 2026 (semaine du 20 au 25 octobre). Les horaires changent selon la saison : vérifiez votre date avant de réserver."}},{"@type":"Question","name":"À quelle heure part le dernier train direct de Madrid à Granada ?","acceptedAnswer":{"@type":"Answer","text":"En semaine, le dernier train direct à grande vitesse ou grandes lignes de Renfe de Madrid à Granada part à 19:50 ; de Granada à Madrid, à 18:05. Source : horaire ouvert de Renfe (CC BY 4.0), consulté le 17 octobre 2026 (semaine du 20 au 25 octobre)."}},{"@type":"Question","name":"Combien de trains directs y a-t-il par jour de Madrid à Granada ?","acceptedAnswer":{"@type":"Answer","text":"Dans l'horaire de Renfe (grande vitesse et grandes lignes), il y a 5 trains directs par jour de Madrid à Granada en semaine, 5 le samedi et 5 le dimanche. De Granada à Madrid : 5, 5 et 5. Source : horaire ouvert de Renfe (CC BY 4.0), consulté le 17 octobre 2026 (semaine du 20 au 25 octobre)."}}]},{"@type":"Article","headline":"Madrid à Granada en Train : Guide 2026","description":"Trouvez les tarifs de train les moins chers, les horaires officiels et une comparaison des opérateurs pour Madrid → Granada. Réservation sécurisée dans votre monnaie.","image":"https://images.pexels.com/photos/19916757/pexels-photo-19916757.jpeg?auto=compress&cs=tinysrgb&w=1600","datePublished":"2026-07-01","dateModified":"2026-07-25","author":{"@type":"Organization","name":"WoW Train","url":"https://glosx.app/","@id":"https://glosx.app/#organization"},"publisher":{"@type":"Organization","name":"WoW Train","logo":{"@type":"ImageObject","url":"https://glosx.app/logo.png"},"@id":"https://glosx.app/#organization","url":"https://glosx.app/","alternateName":["GLOSX","glosx.app"]},"mainEntityOfPage":"https://glosx.app/rutas/madrid-granada/fr/","inLanguage":"fr"}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=8">
 </head>
 <body>
@@ -182,7 +181,7 @@
     
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=madrid&to=granada" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'madrid-granada'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Réservez <span class="klook-cta-city">Madrid</span> &rarr; <span class="klook-cta-city">Grenade</span> sur Omio</span>
         <span class="klook-cta-sub">Renfe AVE / Alvia · 3h 30m · horaires et tarifs sur Omio</span>
@@ -409,9 +408,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

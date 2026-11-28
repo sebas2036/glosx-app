@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Strecken", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Mit dem Zug von Miami nach Fort Lauderdale", "item": "https://glosx.app/rutas/miami-fort-lauderdale/de/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie lange dauert die Zugfahrt von Miami nach Fort Lauderdale?", "acceptedAnswer": {"@type": "Answer", "text": "Der schnellste Direktzug braucht 33 min. Die Fahrzeit ist je nach Zug unterschiedlich, prüfe also die deines Zuges."}}, {"@type": "Question", "name": "Wie viele Züge fahren täglich von Miami nach Fort Lauderdale?", "acceptedAnswer": {"@type": "Answer", "text": "Im Fahrplan von Brightline fahren an Werktagen 18 Direktzüge von Miami nach Fort Lauderdale, samstags 17 und sonntags 18. In der Gegenrichtung: 18, 17 und 18."}}, {"@type": "Question", "name": "Wann fährt der erste und der letzte Zug von Miami nach Fort Lauderdale?", "acceptedAnswer": {"@type": "Answer", "text": "An Werktagen fährt der erste Direktzug um 05:45 in Miami ab, der letzte um 23:00 (Ortszeit). Ab Fort Lauderdale fährt der erste um 06:34, der letzte um 23:53."}}, {"@type": "Question", "name": "Welche Bahnhöfe nutzt der Zug?", "acceptedAnswer": {"@type": "Answer", "text": "Die Direktzüge fahren von MiamiCentral nach Brightline Fort Lauderdale."}}, {"@type": "Question", "name": "Welchen Ausweis brauche ich für den Zug von Miami nach Fort Lauderdale?", "acceptedAnswer": {"@type": "Answer", "text": "Ausweis: Nimm einen gültigen amtlichen Lichtbildausweis mit."}}, {"@type": "Question", "name": "Gibt es WLAN im Zug von Miami nach Fort Lauderdale?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe die Leistungen an Bord von Brightline bei der Buchung."}}, {"@type": "Question", "name": "Darf ich Essen mit in den Zug nehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Essen: Du darfst eigenes Essen und Getränke mitbringen und am Platz verzehren. Was du im Speise- oder Bistrowagen kaufst, wird dort verzehrt."}}, {"@type": "Question", "name": "Darf ich mit meinem Hund oder meiner Katze reisen?", "acceptedAnswer": {"@type": "Answer", "text": "Haustiere bei Brightline: Hunde und Katzen in geschlossener Transportbox, eines pro Reisendem ab 13 Jahren; 10 Dollar zwischen den Bahnhöfen in Südflorida und 45 Dollar von oder nach Orlando. Füge das Tier rechtzeitig zur Buchung hinzu."}}]}, {"@type": "TrainTrip", "name": "Mit dem Zug von Miami nach Fort Lauderdale", "provider": {"@type": "Organization", "name": "Brightline"}, "departureStation": {"@type": "TrainStation", "name": "MiamiCentral"}, "arrivalStation": {"@type": "TrainStation", "name": "Brightline Fort Lauderdale"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=miami&amp;to=fort%20lauderdale" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'miami-fort-lauderdale'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Miami → Fort Lauderdale auf Omio buchen</span>
         <span class="klook-cta-sub">Brightline · 33 min · Fahrzeiten und Preise für dein Datum</span>
@@ -322,9 +321,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

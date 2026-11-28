@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "线路", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "芝加哥到密尔沃基火车", "item": "https://glosx.app/rutas/chicago-milwaukee/zh/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "芝加哥到密尔沃基坐火车要多久？", "acceptedAnswer": {"@type": "Answer", "text": "最快的直达列车需1小时29分钟。不同车次用时不同，请以你预订的车次为准。"}}, {"@type": "Question", "name": "芝加哥到密尔沃基每天有多少班火车？", "acceptedAnswer": {"@type": "Answer", "text": "按Amtrak时刻表，芝加哥到密尔沃基的直达列车工作日7班，周六7班，周日6班。反方向分别为7班、7班和6班。"}}, {"@type": "Question", "name": "芝加哥到密尔沃基的首班和末班车几点？", "acceptedAnswer": {"@type": "Answer", "text": "工作日从芝加哥出发的首班直达车06:10发车，末班20:05发车（当地时间）。从密尔沃基出发，首班06:15，末班19:35。"}}, {"@type": "Question", "name": "列车停靠哪些车站？", "acceptedAnswer": {"@type": "Answer", "text": "直达列车从Chicago Union Station开往Milwaukee Intermodal Station。"}}, {"@type": "Question", "name": "从芝加哥到密尔沃基坐火车需要什么证件？", "acceptedAnswer": {"@type": "Answer", "text": "证件：18岁及以上乘客可能会被要求出示带照片的官方证件（护照、驾照等）。在车上买票或托运行李时必须出示，且证件须在有效期内。"}}, {"@type": "Question", "name": "从芝加哥到密尔沃基的火车上有Wi-Fi吗？", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak大多数列车提供免费Wi-Fi。"}}, {"@type": "Question", "name": "可以带食物上火车吗？", "acceptedAnswer": {"@type": "Answer", "text": "饮食：可以自带食物和饮料在座位上吃。在餐车或咖啡车厢买的东西须在那里食用。"}}, {"@type": "Question", "name": "可以带猫狗一起坐火车吗？", "acceptedAnswer": {"@type": "Answer", "text": "宠物：Amtrak接受连同航空箱不超过20磅（约9公斤）的猫狗，限7小时以内的行程，需预订并另付费用。并非所有列车都接受，请在预订时确认。"}}, {"@type": "Question", "name": "错过火车怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "如果没有在发车前取消又没有乘车，车票作废。如果知道赶不上，请在发车前改签或取消；退款多少取决于票价类型。"}}]}, {"@type": "TrainTrip", "name": "芝加哥到密尔沃基火车", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Chicago Union Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Milwaukee Intermodal Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=chicago&amp;to=milwaukee" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'chicago-milwaukee'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">在 Omio 预订芝加哥 → 密尔沃基</span>
         <span class="klook-cta-sub">Amtrak · 1小时29分钟 · 查看你所选日期的时刻和票价</span>
@@ -326,9 +325,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

@@ -159,7 +159,7 @@ function body(l) {
     if (b[0] === 'p') return `    <p>\n      ${b[1]}\n    </p>`;
     if (b[0] === 'ul') return `    <ul>\n${b[1].map(x => `      <li>${x}</li>`).join('\n')}\n    </ul>`;
     if (b[0] === 'cta') return `    <a href="${BOOK}" class="klook-cta" target="_blank" rel="noopener sponsored" onclick="gtag('event','klook_click',{source:'blog_japan_${l}',route:'tokyo-kyoto'});">
-      <img class="klook-logo" src="https://www.google.com/s2/favicons?sz=64&domain=klook.com" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;">
+      <img class="klook-logo" src="/assets/img/fav/klook.com.png" alt="Klook" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;">
       <span class="klook-cta-text">
         <span class="klook-cta-title">${b[1]} · ${c.book}</span>
         <span class="klook-cta-sub">${b[2]}</span>

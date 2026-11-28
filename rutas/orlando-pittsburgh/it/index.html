@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Percorsi", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Treno da Orlando a Pittsburgh", "item": "https://glosx.app/rutas/orlando-pittsburgh/it/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto dura il viaggio in treno da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Il treno diretto più veloce impiega 28 h 40 min. La durata cambia da treno a treno, quindi controlla quella del treno che prenoti."}}, {"@type": "Question", "name": "Quanti treni al giorno ci sono da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Nell'orario Amtrak c'è un treno diretto al giorno da Orlando a Pittsburgh, tutti i giorni della settimana, e uno nel senso opposto."}}, {"@type": "Question", "name": "A che ora partono il primo e l'ultimo treno da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Il treno parte da Orlando una volta al giorno, alle 18:50 (ora locale). Da Pittsburgh parte alle 05:25."}}, {"@type": "Question", "name": "Quali stazioni usa il treno?", "acceptedAnswer": {"@type": "Answer", "text": "I treni diretti vanno da Orlando Amtrak Station a Pittsburgh Union Station."}}, {"@type": "Question", "name": "Che documento serve per il treno da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Documento: dai 18 anni in su può essere richiesto un documento ufficiale con foto (passaporto, patente o simili). È obbligatorio se compri il biglietto a bordo o spedisci bagagli, e deve essere valido."}}, {"@type": "Question", "name": "C’è il Wi-Fi sul treno da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Amtrak offre Wi-Fi gratuito sulla maggior parte dei suoi treni."}}, {"@type": "Question", "name": "Posso portare cibo sul treno?", "acceptedAnswer": {"@type": "Answer", "text": "Cibo: puoi portare cibo e bevande e consumarli al tuo posto. Quello che compri nella carrozza ristorante o bar si consuma lì. Per un viaggio lungo, porta qualcosa in più da mangiare in caso di ritardi."}}, {"@type": "Question", "name": "C’è il vagone letto da Orlando a Pittsburgh?", "acceptedAnswer": {"@type": "Answer", "text": "Su questo percorso c’è un treno con vagoni letto (Floridian): in roomette o camera i pasti principali sono inclusi e un addetto prepara il letto e aiuta con i bagagli."}}, {"@type": "Question", "name": "Posso viaggiare con il mio cane o il mio gatto?", "acceptedAnswer": {"@type": "Answer", "text": "Animali: Amtrak accetta cani e gatti solo su viaggi fino a 7 ore, quindi su questo percorso completo non possono viaggiare. Gli animali di servizio sono ammessi su tutti i treni."}}, {"@type": "Question", "name": "Cosa succede se perdo il treno?", "acceptedAnswer": {"@type": "Answer", "text": "Se non annulli prima della partenza e non viaggi, il biglietto è perso. Se sai che non ce la farai, cambia o annulla prima dell’orario di partenza; il rimborso dipende dalla tariffa."}}]}, {"@type": "TrainTrip", "name": "Treno da Orlando a Pittsburgh", "provider": {"@type": "Organization", "name": "Amtrak"}, "departureStation": {"@type": "TrainStation", "name": "Orlando Amtrak Station"}, "arrivalStation": {"@type": "TrainStation", "name": "Pittsburgh Union Station"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=orlando&amp;to=pittsburgh" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'orlando-pittsburgh'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Prenota Orlando → Pittsburgh su Omio</span>
         <span class="klook-cta-sub">Amtrak · 28 h 40 min · orari e prezzi per la tua data</span>
@@ -330,9 +329,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>

@@ -229,7 +229,7 @@ function body(l) {
     if (b[0] === 'p') return `    <p>\n      ${b[1]}\n    </p>`;
     if (b[0] === 'ul') return `    <ul>\n${b[1].map(x => `      <li>${x}</li>`).join('\n')}\n    </ul>`;
     if (b[0] === 'cta') return `    <a href="${API}/europe-train?from=${b[3]}&amp;to=${b[4]}&amp;src=blog_ahorro&amp;lang=${OMIO_LANG[l]}" class="klook-cta" target="_blank" rel="noopener sponsored" onclick="try{gtag('event','omio_click',{source:'blog_ahorro_${l}',route:'${b[3]}-${b[4]}'})}catch(e){}">
-      <img class="klook-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;">
+      <img class="klook-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" style="width:36px;height:36px;border-radius:8px;flex-shrink:0;">
       <span class="klook-cta-text">
         <span class="klook-cta-title">${b[1]}</span>
         <span class="klook-cta-sub">${b[2]}</span>

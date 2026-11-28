@@ -27,9 +27,8 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://glosx.app/"}, {"@type": "ListItem", "position": 2, "name": "Rutas", "item": "https://glosx.app/rutas/"}, {"@type": "ListItem", "position": 3, "name": "Tren de Fort Lauderdale a West Palm Beach", "item": "https://glosx.app/rutas/fort-lauderdale-west-palm-beach/es/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto tarda el tren de Fort Lauderdale a West Palm Beach?", "acceptedAnswer": {"@type": "Answer", "text": "El tren directo más rápido tarda 35 min. La duración cambia de un tren a otro, así que revisa la del que reserves."}}, {"@type": "Question", "name": "¿Cuántos trenes al día hay de Fort Lauderdale a West Palm Beach?", "acceptedAnswer": {"@type": "Answer", "text": "En el horario de Brightline hay 18 trenes directos de Fort Lauderdale a West Palm Beach de lunes a viernes, 17 los sábados y 18 los domingos. En sentido contrario: 18, 17 y 18."}}, {"@type": "Question", "name": "¿A qué hora sale el primer y el último tren de Fort Lauderdale a West Palm Beach?", "acceptedAnswer": {"@type": "Answer", "text": "De lunes a viernes el primer tren directo sale de Fort Lauderdale a las 06:20 y el último a las 23:35 (hora local). Desde West Palm Beach, el primero sale a las 05:50 y el último a las 23:09."}}, {"@type": "Question", "name": "¿Qué estaciones usa el tren?", "acceptedAnswer": {"@type": "Answer", "text": "Los trenes directos van de Brightline Fort Lauderdale a Brightline West Palm Beach."}}, {"@type": "Question", "name": "¿Qué documento necesito para el tren de Fort Lauderdale a West Palm Beach?", "acceptedAnswer": {"@type": "Answer", "text": "Documento: lleva un documento oficial con foto vigente."}}, {"@type": "Question", "name": "¿Hay wifi en el tren de Fort Lauderdale a West Palm Beach?", "acceptedAnswer": {"@type": "Answer", "text": "Revisa los servicios a bordo de Brightline al reservar."}}, {"@type": "Question", "name": "¿Puedo llevar comida al tren?", "acceptedAnswer": {"@type": "Answer", "text": "Comida: puedes llevar tu propia comida y bebida para tomarla en tu asiento. Lo que compres en el coche comedor o en el coche cafetería se consume ahí."}}, {"@type": "Question", "name": "¿Puedo viajar con mi perro o mi gato?", "acceptedAnswer": {"@type": "Answer", "text": "Mascotas en Brightline: perros y gatos en transportín cerrado, uno por pasajero de 13 años o más; cuesta 10 dólares entre las estaciones del sur de Florida y 45 dólares si el viaje es hacia o desde Orlando. Agrégala a la reserva con anticipación."}}]}, {"@type": "TrainTrip", "name": "Tren de Fort Lauderdale a West Palm Beach", "provider": {"@type": "Organization", "name": "Brightline"}, "departureStation": {"@type": "TrainStation", "name": "Brightline Fort Lauderdale"}, "arrivalStation": {"@type": "TrainStation", "name": "Brightline West Palm Beach"}}]}</script>
 
   <link rel="icon" type="image/png" href="/logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
   <script>/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -159,7 +158,7 @@
     .klook-cta:hover .klook-cta-btn { filter: brightness(1.07); }
     @media (max-width: 600px) { .klook-cta { flex-wrap: wrap; } .klook-cta-btn { width: 100%; justify-content: center; margin-top: 6px; } }
   </style>
-  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=8">
+  <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/route-premium.css?v=6">
 </head>
 <body>
@@ -182,7 +181,7 @@
 
     <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=fort%20lauderdale&amp;to=west%20palm%20beach" class="klook-cta" target="_blank" rel="noopener sponsored"
        onclick="gtag('event','klook_click',{source:'cta_block',route:'fort-lauderdale-west-palm-beach'});">
-      <img class="klook-cta-logo" src="https://www.google.com/s2/favicons?sz=64&domain=omio.com" alt="Omio" loading="lazy" width="40" height="40">
+      <img class="klook-cta-logo" src="/assets/img/fav/omio.com.png" alt="Omio" loading="lazy" width="40" height="40">
       <div class="klook-cta-text">
         <span class="klook-cta-title">Reserva Fort Lauderdale → West Palm Beach en Omio</span>
         <span class="klook-cta-sub">Brightline · 35 min · horarios y precios para tu fecha</span>
@@ -322,9 +321,9 @@
     })();
     document.addEventListener('click', function(){ document.querySelectorAll('.lang-dropdown.open').forEach(function(d){ d.classList.remove('open'); }); });
   </script>
-  <script src="/assets/js/omio-bridge.js?v=14" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
   <script src="/assets/js/klook-bridge.js?v=5" defer></script>
-  <script src="/assets/js/route-premium.js?v=7" defer></script>
+  <script src="/assets/js/route-premium.js?v=9" defer></script>
   <script src="/assets/js/route-embed.js?v=13" defer></script>
 </body>
 </html>
