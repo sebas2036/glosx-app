@@ -884,6 +884,27 @@
       try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking_deal' }); } catch (er) {}
     });
     var chosen = '';
+    // Modo EE. UU.: ciudades de usa.js y reserva solo por Booking (Klook no está verificado para hoteles de EE. UU.)
+    var isUs = function () { return typeof window.glosxUsaActive === 'function' && window.glosxUsaActive(); };
+    var usList = typeof window.glosxUsHotelCities === 'function' ? window.glosxUsHotelCities() : [];
+    var usPop = usList.filter(function (x) { return x.pop > -1; }).sort(function (a, b) { return a.pop - b.pop; });
+    function usMatches() {
+      var q = hnorm(inp.value);
+      if (!q) return usPop;
+      var has = function (x, f) { return x.keys.some(function (k) { return f(hnorm(k)); }); };
+      var st = usList.filter(function (x) { return has(x, function (k) { return k.indexOf(q) === 0; }); });
+      var inn = usList.filter(function (x) { return st.indexOf(x) === -1 && has(x, function (k) { return k.indexOf(q) > -1; }); });
+      return st.concat(inn);
+    }
+    function usSubmit() {
+      var v = inp.value.trim();
+      if (!v) { inp.focus(); paintList(); return; }
+      var hit = usList.filter(function (x) { return x.keys.some(function (k) { return hnorm(k) === hnorm(v); }); })[0] || usMatches()[0];
+      var q = hit ? hit.q : v, d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
+      var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
+      window.open(base + '/booking-hotel?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : ''), '_blank');
+      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking', city: q, region: 'usa' }); } catch (e) {}
+    }
     function pick(c) { chosen = c; inp.value = hname(lang(), c); list.classList.remove('open'); }
     function matches() {
       var q = hnorm(inp.value);
@@ -894,6 +915,18 @@
       return st.concat(inn);
     }
     function paintList() {
+      if (isUs()) {
+        var mu = usMatches().slice(0, 8);
+        list.innerHTML = '';
+        if (!mu.length) { var eu = document.createElement('div'); eu.className = 'hotels-none'; eu.textContent = u.none; list.appendChild(eu); }
+        mu.forEach(function (x) {
+          var bu = document.createElement('button'); bu.type = 'button'; bu.className = 'hotels-opt'; bu.textContent = x.label;
+          bu.addEventListener('mousedown', function (ev) { ev.preventDefault(); inp.value = x.label; list.classList.remove('open'); });
+          list.appendChild(bu);
+        });
+        list.classList.add('open');
+        return;
+      }
       var m = matches().slice(0, 8);
       list.innerHTML = '';
       if (!m.length) { var e = document.createElement('div'); e.className = 'hotels-none'; e.textContent = u.none; list.appendChild(e); }
@@ -905,6 +938,7 @@
       list.classList.add('open');
     }
     function submit(kind) {
+      if (isUs()) { usSubmit(); return; }
       var m = matches();
       var exact = cities.filter(function (c) { return hnorm(c) === hnorm(inp.value) || hnorm(hname(lang(), c)) === hnorm(inp.value); })[0];
       var city = exact || m[0];
@@ -922,12 +956,17 @@
     inp.addEventListener('focus', paintList);
     inp.addEventListener('input', paintList);
     inp.addEventListener('blur', function () { setTimeout(function () { list.classList.remove('open'); }, 120); });
-    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var first = list.querySelector('.hotels-opt'); if (list.classList.contains('open') && first && hnorm(inp.value) !== hnorm(first.textContent)) { var fc = cities.filter(function (c) { return hname(lang(), c) === first.textContent; })[0]; pick(fc || first.textContent); } else submit(); } });
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && isUs()) { e.preventDefault(); var fu = list.querySelector('.hotels-opt'); if (list.classList.contains('open') && fu && hnorm(inp.value) !== hnorm(fu.textContent)) { inp.value = fu.textContent; list.classList.remove('open'); } else usSubmit(); return; } if (e.key === 'Enter') { e.preventDefault(); var first = list.querySelector('.hotels-opt'); if (list.classList.contains('open') && first && hnorm(inp.value) !== hnorm(first.textContent)) { var fc = cities.filter(function (c) { return hname(lang(), c) === first.textContent; })[0]; pick(fc || first.textContent); } else submit(); } });
     go.addEventListener('click', function () { submit('kl'); });
     bk.addEventListener('click', function () { submit('bk'); });
     popEu.concat(popJp, popCn).forEach(function (c) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'hotels-city ' + (popJp.indexOf(c) !== -1 ? 'hc-jp' : popCn.indexOf(c) !== -1 ? 'hc-cn' : 'hc-eu'); b.textContent = hname(lang(), c);
       b.addEventListener('click', function () { pick(c); (ci.value ? co : ci).focus(); });
+      row.appendChild(b);
+    });
+    usPop.forEach(function (x) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'hotels-city hc-us'; b.textContent = x.label;
+      b.addEventListener('click', function () { inp.value = x.label; (ci.value ? co : ci).focus(); });
       row.appendChild(b);
     });
     // "Todas las ciudades": lista completa agrupada por país, desplegable dentro del propio panel

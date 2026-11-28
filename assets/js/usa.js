@@ -601,6 +601,13 @@
   // japan.js vuelve a pintar el buscador al cambiar de idioma: EE.\u00a0UU. se pinta después
   new MutationObserver(function () { setTimeout(paint, 160); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   window.glosxUsaActive = function () { return on; };
+  // Hoteles en modo EE. UU. (28-nov-2026): el panel de japan.js pide esta lista; la reserva va solo por Booking
+  var HOTEL_POP_US = ['new-york', 'washington', 'chicago', 'boston', 'philadelphia', 'los-angeles', 'san-diego', 'miami', 'orlando', 'new-orleans', 'denver', 'savannah'];
+  window.glosxUsHotelCities = function () {
+    return D.cities.map(function (c) {
+      return { label: nm(c.s), q: c.st ? c.en + ', ' + c.st : c.en, keys: [c.en, nm(c.s)].concat(EXTRA[c.s] || []), pop: HOTEL_POP_US.indexOf(c.s) };
+    });
+  };
 
   paintBtn();
   if (/^#(usa|us|eeuu|estados-unidos|etats-unis|amerika)$/i.test(location.hash)) enter();

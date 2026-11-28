@@ -1232,7 +1232,7 @@ button.faq-q:focus-visible { outline: 3px solid #C10016; outline-offset: 4px; bo
 
 /* Modo EE. UU. (27-nov-2026): piezas de Europa (.no-us) y sus versiones de EE. UU. (.us-only), ver assets/js/usa.js */
 body:not([data-region="usa"]) .us-only { display: none !important; }
-body[data-region="usa"] .no-us, body[data-region="usa"] .region-hotels, body[data-region="usa"] #aiRestoreBtn, body[data-region="usa"] #aiResults .omo { display: none !important; }
+body[data-region="usa"] .no-us, body[data-region="usa"] #aiRestoreBtn, body[data-region="usa"] #aiResults .omo { display: none !important; }
 /* Portada de EE. UU.: Amtrak entre las colinas de California (Pexels 30856553, Bill Silveira); el tren va abajo a la derecha */
 html body.home-v2[data-region="usa"] .hero-title-card::before {
   background-image: linear-gradient(180deg, rgba(10,12,14,.5) 0%, rgba(10,12,14,.16) 55%, rgba(10,12,14,.34) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-us-2000.webp') !important;
@@ -1257,3 +1257,21 @@ body.home-v2 .wt-timeline-wrap[data-route="us-ca"] .wt-timeline-head { backgroun
 body.home-v2 .wt-timeline-wrap.us-only .wt-stop-train { font-size: 13.5px; }
 body.home-v2 .wt-timeline-wrap.us-only .wt-stop { margin-bottom: 10px; }
 body.home-v2 .wt-timeline-wrap.us-only .wt-stop-buy { margin-top: 8px; }
+
+/* Selector de regiones (28-nov-2026): Hoteles con su ícono; en el celular, las 4 regiones en una fila y Hoteles abajo a todo el ancho */
+body.home-v2 .search-card .region-hotels::before {
+  content: ""; display: inline-block; width: 1.1em; height: 1em; margin-right: 6px; vertical-align: -0.14em; background: currentColor; opacity: .75;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6'/%3E%3Ccircle cx='7' cy='11' r='2'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6'/%3E%3Ccircle cx='7' cy='11' r='2'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+@media (max-width: 760px) {
+  body.home-v2 .search-card > .region-switch { flex-wrap: wrap; row-gap: 4px; border-radius: 18px; }
+  body.home-v2 .search-card > .region-switch .region-btn[data-region] { flex: 1 1 0; min-width: 0; padding: 9px 4px; }
+  body.home-v2 .search-card > .region-switch .region-hotels { flex: 1 1 100%; }
+}
+@media (max-width: 430px) { body.home-v2 .search-card > .region-switch .region-btn[data-region]::before { display: none; } }
+/* Hoteles en modo EE. UU.: ciudades de EE. UU. y solo Booking */
+.hotels-pop-row .hc-us { display: none; }
+body[data-region="usa"] .hotels-pop-row .hc-us { display: inline-flex; }
+body[data-region="usa"] .hotels-pop-row .hc-eu, body[data-region="usa"] .hotels-pop-row .hc-jp, body[data-region="usa"] .hotels-pop-row .hc-cn,
+body[data-region="usa"] .hotels-panel .hotels-all, body[data-region="usa"] .hotels-panel .hotels-allbox, body[data-region="usa"] .hotels-bar > .hotels-go-kl { display: none !important; }
+body[data-region="usa"] .hotels-bar > .hotels-go-bk { flex: 1 1 100% !important; }
