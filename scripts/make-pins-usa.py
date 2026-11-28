@@ -16,6 +16,10 @@ PINS = [
       title='Los Angeles to San Diego by train', stats=[('2h54','fastest'),('13','trains on weekdays'),('Ocean','views on the right')], foot='Sit on the right heading south'),
  dict(slug='usa-new-york-montreal-hudson', style='B', photo=px(3031200), kicker='Along the Hudson River',
       title='New York to Montreal by train', stats=[('12h01','journey'),('1','train a day'),('Left','side for the river')], foot='The Adirondack · bring your passport'),
+ dict(slug='usa-new-york-boston-train', style='D', photo=px(41104701), kicker='Northeast Corridor',
+      a='New York', b='Boston', time='3h47', n='18', sub='direct trains on weekdays', foot='Acela and Northeast Regional · first at 05:27'),
+ dict(slug='usa-los-angeles-santa-barbara-train', style='D', photo=px(39374455), kicker='Pacific Surfliner',
+      a='Los Angeles', b='Santa Barbara', time='2h17', n='7', sub='direct trains on weekdays', foot='Ocean views between Ventura and Santa Barbara'),
 ]
 CSS = f"""@font-face{{font-family:Figtree;src:url('file://{FONT}') format('woff2');font-weight:300 900}}
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1000px;height:1500px;overflow:hidden}}
@@ -59,6 +63,33 @@ h1{font-weight:700;font-size:76px;line-height:1.04;letter-spacing:-2px;margin-bo
 <div class="tag"><div class="brand" style="font-size:26px"><div class="logo" style="width:40px;height:40px;font-size:24px">W</div>WoW Train</div></div>
 <div class="panel"><div class="kicker">{e(p['kicker'])}</div><h1>{e(p['title'])}</h1>{stats_html(p['stats'],False)}
 <div class="foot"><span>{e(p['foot'])}</span><span class="cta">glosx.app</span></div></div>"""
+    elif s=='D':
+        css=CSS+"""body{background:#F3EEE7;color:#15161c}
+.ph{position:absolute;left:56px;right:56px;top:56px;height:900px;border-radius:36px;background:center/cover no-repeat}
+.tag{position:absolute;top:84px;left:84px;background:#fff;border-radius:999px;padding:12px 24px 12px 12px}
+.ticket{position:absolute;left:56px;right:56px;top:850px;background:#fff;border-radius:36px;box-shadow:0 24px 60px rgba(40,30,20,.14);display:grid;grid-template-columns:1fr 250px;overflow:hidden}
+.main{padding:52px 50px 46px}
+.kicker{color:#C10016;margin-bottom:26px;font-size:24px}
+.lab{font-size:22px;letter-spacing:3px;text-transform:uppercase;color:#8a8b94;font-weight:600}
+.city{font-size:74px;font-weight:700;letter-spacing:-2px;line-height:1.02;margin:6px 0 22px}
+.arrow{display:flex;align-items:center;gap:16px;margin:0 0 18px;color:#C10016}
+.arrow i{flex:1;height:2px;background:repeating-linear-gradient(90deg,#C10016 0 14px,transparent 14px 24px)}
+.arrow b{font-size:30px}
+.stub{border-left:3px dashed #e3d9cd;position:relative;padding:52px 30px;display:flex;flex-direction:column;justify-content:center;gap:34px;background:#FBF7F2}
+.stub:before,.stub:after{content:"";position:absolute;left:-22px;width:40px;height:40px;border-radius:50%;background:#F3EEE7}
+.stub:before{top:-20px}.stub:after{bottom:-20px}
+.stub b{display:block;font-size:62px;font-weight:700;letter-spacing:-1.5px;color:#C10016;line-height:1}
+.stub span{font-size:21px;color:#55565f}
+.foot{position:absolute;left:64px;right:64px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:24px;color:#55565f}
+.cta{background:#15161c;color:#fff;border-radius:999px;padding:16px 30px;font-weight:600;font-size:26px}"""
+        body=f"""<div class="ph" style="background-image:url('{p['photo']}')"></div>
+<div class="tag"><div class="brand" style="font-size:26px"><div class="logo" style="width:40px;height:40px;font-size:24px">W</div>WoW Train</div></div>
+<div class="ticket"><div class="main"><div class="kicker">{e(p['kicker'])}</div>
+<div class="lab">From</div><div class="city">{e(p['a'])}</div>
+<div class="arrow"><i></i><b>&rarr;</b></div>
+<div class="lab">To</div><div class="city" style="margin-bottom:0">{e(p['b'])}</div></div>
+<div class="stub"><div><b>{e(p['time'])}</b><span>fastest train</span></div><div><b>{e(p['n'])}</b><span>{e(p['sub'])}</span></div></div></div>
+<div class="foot"><span>{e(p['foot'])}</span><span class="cta">glosx.app</span></div>"""
     else:
         css=CSS+"""body{background:#121319;color:#fff}
 .frame{position:absolute;left:56px;right:56px;top:56px;height:860px;border-radius:40px;background:center/cover no-repeat;box-shadow:0 30px 80px rgba(0,0,0,.45)}

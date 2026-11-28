@@ -1,5 +1,5 @@
 {
- "_nota": "Pines de Pinterest solo de EE. UU. (28-nov-2026). Tramoya los toma en orden, 1 por día, cuando Pinterest apruebe el acceso Standard.",
+ "_nota": "Pines de Pinterest solo de EE. UU. (28-nov-2026). Tramoya los toma en orden, 1 por día, cuando Pinterest apruebe el acceso Standard. Estilos: A editorial, B tarjeta dividida, C revista, D billete; intercalados.",
  "pines": [
   {
    "id": "usa-first-trip-new-york",
@@ -7,6 +7,14 @@
    "titulo": "New York by train: the first-timer’s guide",
    "descripcion": "Penn Station, the Northeast Corridor to Philadelphia, Washington and Boston, the Hudson Valley to Montreal and overnight trains to Chicago and Miami, with real journey times.",
    "enlace": "https://glosx.app/blog-usa-first-trip-new-york-by-train.html",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-new-york-boston-train",
+   "imagen": "https://glosx.app/assets/img/pins/usa-new-york-boston-train.jpg",
+   "titulo": "New York to Boston by train in 3h47",
+   "descripcion": "18 direct trains on weekdays on the Northeast Corridor, with Acela and Northeast Regional. Times, trains and how to book.",
+   "enlace": "https://glosx.app/rutas/new-york-boston/",
    "tablero": "Train travel USA"
   },
   {
@@ -23,6 +31,14 @@
    "titulo": "California’s Pacific coast by train",
    "descripcion": "The Pacific Surfliner along the ocean from San Diego to Los Angeles and Santa Barbara, and the Coast Starlight to the San Francisco Bay Area.",
    "enlace": "https://glosx.app/blog-usa-california-by-train.html",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-los-angeles-santa-barbara-train",
+   "imagen": "https://glosx.app/assets/img/pins/usa-los-angeles-santa-barbara-train.jpg",
+   "titulo": "Los Angeles to Santa Barbara by train",
+   "descripcion": "The Pacific Surfliner in 2h17, with ocean views between Ventura and Santa Barbara. Times, trains and how to book.",
+   "enlace": "https://glosx.app/rutas/los-angeles-santa-barbara/",
    "tablero": "Train travel USA"
   },
   {
