@@ -21,7 +21,9 @@ const CODE = { en: 'EN', es: 'ES', fr: 'FR', it: 'IT', de: 'DE', pt: 'PT', ja: '
 const DATE = '2026-11-28';
 const POSTS = [require('./blog-usa-ny'), require('./blog-usa-miami'), require('./blog-usa-california')];
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const px = (id, w) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+// algunas fotos de Pexels solo existen en PNG (con .jpeg dan 404): revisar el formato con la API antes de usar una nueva
+const PNG = new Set([39639581]);
+const px = (id, w) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.${PNG.has(id) ? 'png' : 'jpeg'}?auto=compress&cs=tinysrgb&w=${w}`;
 const OMIO = 'https://voxa-production-dc15.up.railway.app/affiliate/europe-train';
 
 // Datos oficiales de usa.js
