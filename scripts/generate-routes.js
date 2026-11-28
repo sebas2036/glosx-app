@@ -1737,9 +1737,11 @@ function fillTokens(str, route, lang) {
 // trafico segun GA4 — dato historico/practico verificable, especifico de esa
 // ruta. Devuelve '' para rutas sin localInsight (la mayoria).
 function generateLocalInsight(route, lang) {
-  if (!route.localInsight) return '';
+  // las rutas sin localInsight propio toman el dato de route-insights-extra.json (28-nov-2026)
+  const li = route.localInsight || require('./route-insights-extra.json')[route.slug];
+  if (!li) return '';
   const langContent = content[lang];
-  const text = (route.localInsight && route.localInsight[lang]) || (lang === 'ja' ? INSIGHTS_JA[route.slug] : route.localInsight.en);
+  const text = li[lang] || (lang === 'ja' ? INSIGHTS_JA[route.slug] : li.en);
   if (!text) return '';
   return `
     <h2>${langContent.localInsightHeading}</h2>
