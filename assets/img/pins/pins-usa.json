@@ -1,0 +1,53 @@
+{
+ "_nota": "Pines de Pinterest solo de EE. UU. (28-nov-2026). Tramoya los toma en orden, 1 por día, cuando Pinterest apruebe el acceso Standard.",
+ "pines": [
+  {
+   "id": "usa-first-trip-new-york",
+   "imagen": "https://glosx.app/assets/img/pins/usa-first-trip-new-york.jpg",
+   "titulo": "New York by train: the first-timer’s guide",
+   "descripcion": "Penn Station, the Northeast Corridor to Philadelphia, Washington and Boston, the Hudson Valley to Montreal and overnight trains to Chicago and Miami, with real journey times.",
+   "enlace": "https://glosx.app/blog-usa-first-trip-new-york-by-train.html",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-miami-orlando-brightline",
+   "imagen": "https://glosx.app/assets/img/pins/usa-miami-orlando-brightline.jpg",
+   "titulo": "Miami to Orlando by train",
+   "descripcion": "Brightline from downtown Miami to Orlando airport in about 3h30, with stops in Fort Lauderdale and West Palm Beach. Which station to use and what the train does not reach.",
+   "enlace": "https://glosx.app/blog-usa-miami-florida-by-train.html",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-california-coast-train",
+   "imagen": "https://glosx.app/assets/img/pins/usa-california-coast-train.jpg",
+   "titulo": "California’s Pacific coast by train",
+   "descripcion": "The Pacific Surfliner along the ocean from San Diego to Los Angeles and Santa Barbara, and the Coast Starlight to the San Francisco Bay Area.",
+   "enlace": "https://glosx.app/blog-usa-california-by-train.html",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-new-york-washington-train",
+   "imagen": "https://glosx.app/assets/img/pins/usa-new-york-washington-train.jpg",
+   "titulo": "New York to Washington by train in 2h56",
+   "descripcion": "44 direct trains on weekdays on the Northeast Corridor, from Penn Station to Union Station. Times, trains and how to book.",
+   "enlace": "https://glosx.app/rutas/new-york-washington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-los-angeles-san-diego-train",
+   "imagen": "https://glosx.app/assets/img/pins/usa-los-angeles-san-diego-train.jpg",
+   "titulo": "Los Angeles to San Diego by train",
+   "descripcion": "The Pacific Surfliner in 2h54 with 13 trains on weekdays. Sit on the right heading south for the ocean views.",
+   "enlace": "https://glosx.app/rutas/los-angeles-san-diego/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-new-york-montreal-hudson",
+   "imagen": "https://glosx.app/assets/img/pins/usa-new-york-montreal-hudson.jpg",
+   "titulo": "New York to Montreal by train along the Hudson",
+   "descripcion": "The Adirondack, once a day in about 12 hours, along the Hudson River and Lake Champlain. Sit on the left for the river.",
+   "enlace": "https://glosx.app/rutas/new-york-montreal/",
+   "tablero": "Train travel USA"
+  }
+ ]
+}
