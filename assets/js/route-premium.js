@@ -98,10 +98,16 @@
     css.rel = 'stylesheet';
     css.href = LEAFLET_CSS;
     document.head.appendChild(css);
-    var js = document.createElement('script');
-    js.src = LEAFLET_JS;
-    js.onload = cb;
-    document.head.appendChild(js);
+    // primero la configuración de mapas (key de CARTO); si no carga, el mapa sigue con OpenStreetMap
+    var cfg = document.createElement('script');
+    cfg.src = '/assets/js/map-config.js?v=1';
+    cfg.onload = cfg.onerror = function () {
+      var js = document.createElement('script');
+      js.src = LEAFLET_JS;
+      js.onload = cb;
+      document.head.appendChild(js);
+    };
+    document.head.appendChild(cfg);
   }
 
   function draw(d, names) {
@@ -109,9 +115,24 @@
     if (!el || !window.L) return;
     var map = L.map(el, { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, touchZoom: false, boxZoom: false, keyboard: false, attributionControl: true });
     map.attributionControl.setPrefix(false);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-    }).addTo(map);
+    // Teselas: CARTO (Voyager) si hay key, porque OpenStreetMap no carga desde China; si CARTO falla, OpenStreetMap
+    var OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+    function osmLayer() { return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 12, attribution: OSM_ATTR }); }
+    var key = String(window.GLOSX_CARTO_KEY || '').trim();
+    if (key) {
+      var carto = L.tileLayer('https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=' + encodeURIComponent(key), {
+        maxZoom: 12, attribution: OSM_ATTR + ' contributors, &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+      });
+      var ok = 0, bad = 0;
+      carto.on('tileload', function () { ok++; });
+      carto.on('tileerror', function () {
+        bad++;
+        if (bad >= 3 && !ok && map.hasLayer(carto)) { map.removeLayer(carto); osmLayer().addTo(map); }
+      });
+      carto.addTo(map);
+    } else {
+      osmLayer().addTo(map);
+    }
     var line = arc(d.a, d.b);
     L.polyline(line, { color: '#C10016', weight: 3, opacity: 0.9, lineCap: 'round' }).addTo(map);
     function pin(pos, cls, label, dir) {
