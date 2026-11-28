@@ -1,5 +1,5 @@
 /*
- * Pestañas Europa / Japón / China en /rutas/ (todos los idiomas).
+ * Pestañas Europa / Japón / China / EE. UU. en /rutas/ (todos los idiomas).
  * Parte la lista única en tres paneles y muestra uno a la vez. Todo el HTML sigue en la página (Google lo lee igual).
  * Mientras se busca, se ven todos los paneles con resultados. Debe cargarse ANTES de rutas-search.js.
  */
@@ -13,12 +13,12 @@
 
   var LANG = (document.documentElement.lang || 'en').slice(0, 2);
   var NAMES = {
-    en: ['Europe', 'Japan', 'China'], es: ['Europa', 'Japón', 'China'], fr: ['Europe', 'Japon', 'Chine'],
-    de: ['Europa', 'Japan', 'China'], it: ['Europa', 'Giappone', 'Cina'], pt: ['Europa', 'Japão', 'China'],
-    ja: ['ヨーロッパ', '日本', '中国'], zh: ['欧洲', '日本', '中国']
+    en: ['Europe', 'Japan', 'China', 'USA'], es: ['Europa', 'Japón', 'China', 'EE.\u00a0UU.'], fr: ['Europe', 'Japon', 'Chine', 'États-Unis'],
+    de: ['Europa', 'Japan', 'China', 'USA'], it: ['Europa', 'Giappone', 'Cina', 'Stati Uniti'], pt: ['Europa', 'Japão', 'China', 'EUA'],
+    ja: ['ヨーロッパ', '日本', '中国', 'アメリカ'], zh: ['欧洲', '日本', '中国', '美国']
   };
   var N = NAMES[LANG] || NAMES.en;
-  var KEYS = ['europe', 'japan', 'china'];
+  var KEYS = ['europe', 'japan', 'china', 'usa'];
 
   var st = document.createElement('style');
   st.textContent =
@@ -50,10 +50,10 @@
   // Parte el contenido en paneles, cada uno con su H2. El id del H2 dice la región; sin id = Europa.
   // Si un H2 no tiene id (en la versión en inglés Japón tampoco lo tiene), toma el primer hueco libre en orden de aparición.
   var taken = {};
-  heads.forEach(function (h) { if (h.id === 'europe') taken[0] = 1; if (h.id === 'japan') taken[1] = 1; if (h.id === 'china') taken[2] = 1; });
+  heads.forEach(function (h) { if (h.id === 'europe') taken[0] = 1; if (h.id === 'japan') taken[1] = 1; if (h.id === 'china') taken[2] = 1; if (h.id === 'usa') taken[3] = 1; });
   var assigned = new Map();
   heads.forEach(function (h) {
-    var r = h.id === 'europe' ? 0 : (h.id === 'japan' ? 1 : (h.id === 'china' ? 2 : -1));
+    var r = h.id === 'europe' ? 0 : (h.id === 'japan' ? 1 : (h.id === 'china' ? 2 : (h.id === 'usa' ? 3 : -1)));
     if (r === -1) { r = 0; while (taken[r]) r++; taken[r] = 1; }
     assigned.set(h, r);
   });
