@@ -2,9 +2,6 @@
 /**
  * Agente diario de indexación de glosx.app (lo corre launchd todos los días; también a mano).
  *
- * Además, un grupo "LagarLab" (lagarlab.com) va PRIMERO y solo en Google: sus URLs salen de
- * ~/.config/glosx/lagarlab-google-cola.txt (IndexNow y Bing de LagarLab los hacen sus propios scripts).
- *
  * Orden de prioridad: 1) EE. UU. (288 rutas × 8 idiomas + /usa-trains/), 2) China nuevas (lote 7),
  * 3) el resto del sitemap. Cada día:
  *   - Google (Indexing API): hasta GOOGLE_DIA URLs todavía no enviadas, en ese orden.
@@ -28,7 +25,7 @@ const DIR = path.join(os.homedir(), '.config/glosx/indexacion');
 const REG = path.join(DIR, 'registro.json');
 const HTML = path.join(DIR, 'estado.html');
 const LOG = path.join(DIR, 'diario.log');
-const GOOGLE_DIA = 190;      // la Indexing API permite 200 por día
+const GOOGLE_DIA = 150;      // la Indexing API permite 200 por día; 40 son del agente de LagarLab (indexacion-lagarlab.mjs)
 const INDEXNOW_DIA = 500;
 const SOLO_ESTADO = process.argv.includes('--estado');
 
@@ -53,9 +50,7 @@ function grupos() {
   const cn = new Set(fs.readFileSync(path.join(ROOT, 'scripts/china-urls-lote7.txt'), 'utf8').split(/\s+/).filter(Boolean));
   const slug = u => (u.match(/\/rutas\/([^/]+)\//) || [])[1];
   const ingles = u => !/\/(es|fr|de|it|pt|ja|zh)\/$/.test(u) && !/glosx\.app\/(es|fr|de|it|pt|ja|zh)\//.test(u);
-  const G = { lagarlab: [], usa: [], china: [], resto: [] };
-  const colaLagarlab = path.join(os.homedir(), '.config/glosx/lagarlab-google-cola.txt');
-  if (fs.existsSync(colaLagarlab)) G.lagarlab = [...new Set(fs.readFileSync(colaLagarlab, 'utf8').split(/\s+/).filter(u => /^https:\/\/lagarlab\.com\//.test(u)))];
+  const G = { usa: [], china: [], resto: [] };
   for (const u of todas) {
     if ((slug(u) && us.has(slug(u))) || /\/usa-trains\/$/.test(u)) G.usa.push(u);
     else if (cn.has(u)) G.china.push(u);
@@ -65,13 +60,11 @@ function grupos() {
   for (const k of Object.keys(G)) G[k].sort((a, b) => (ingles(b) - ingles(a)));
   return G;
 }
-const NOMBRES = { lagarlab: 'LagarLab (solo Google)', usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };
+const NOMBRES = { usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };
 
 function pendientes(G, canal) {
   const out = [];
-  // LagarLab va primero y solo por Google: su IndexNow y su Bing usan otra clave y otro sitio.
-  const orden = canal === 'google' ? ['lagarlab', 'usa', 'china', 'resto'] : ['usa', 'china', 'resto'];
-  for (const k of orden) for (const u of G[k]) if (!reg[canal][u]) out.push(u);
+  for (const k of ['usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u]) out.push(u);
   return out;
 }
 
@@ -126,7 +119,7 @@ function panel(G) {
     const t = G[k].length, g = G[k].filter(u => reg.google[u]).length, n = G[k].filter(u => reg.indexnow[u]).length;
     return { k, t, g, n, rg: t - g, rn: t - n };
   };
-  const filas = ['lagarlab', 'usa', 'china', 'resto'].filter(k => G[k].length).map(fila);
+  const filas = ['usa', 'china', 'resto'].map(fila);
   const tot = filas.reduce((a, f) => ({ t: a.t + f.t, g: a.g + f.g, n: a.n + f.n }), { t: 0, g: 0, n: 0 });
   let color = 'verde', motivo = 'La última corrida salió bien.';
   if (!ult || horas > 30) { color = 'rojo'; motivo = ult ? `No corrió en las últimas ${Math.round(horas)} horas.` : 'Todavía no corrió nunca.'; }
@@ -159,16 +152,16 @@ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}th{f
 h2{font-size:15px;margin:22px 0 8px}.foot{color:var(--mut);font-size:13px}
 @media (max-width:560px){.num{grid-template-columns:1fr}.top{flex-direction:row}}
 </style></head><body><main>
-<h1>Indexación de glosx.app</h1><p class="sub">Agente diario · orden: LagarLab → EE. UU. → China nuevas → resto · actualizado ${esc(ahora())}</p>
+<h1>Indexación de glosx.app</h1><p class="sub">Agente diario · orden: EE. UU. → China nuevas → resto · actualizado ${esc(ahora())}</p>
 <div class="top"><div class="sem">${luz('rojo')}${luz('amarillo')}${luz('verde')}</div>
 <div class="estado"><b>${{ verde: 'Todo en orden', amarillo: 'Funciona, con avisos', rojo: 'Necesita atención' }[color]}</b><span>${esc(motivo)}</span></div></div>
 <div class="num">
-<div class="box"><div class="v">${tot.t.toLocaleString('es')}</div><div class="l">URLs en la fila</div></div>
+<div class="box"><div class="v">${tot.t.toLocaleString('es')}</div><div class="l">URLs en el sitemap</div></div>
 <div class="box"><div class="v">${tot.g.toLocaleString('es')}</div><div class="l">enviadas a Google</div></div>
 <div class="box"><div class="v">${(tot.t - tot.g).toLocaleString('es')}</div><div class="l">restan para Google${dias ? ` · ~${dias} día${dias > 1 ? 's' : ''}` : ''}</div></div>
 </div>
 <table><thead><tr><th>Grupo</th><th>Total</th><th>Google enviadas</th><th>Restan</th><th>Avance</th><th>IndexNow / Bing</th></tr></thead><tbody>
-${filas.map(f => `<tr><td><b>${NOMBRES[f.k]}</b></td><td>${f.t}</td><td>${f.g}</td><td>${f.rg}</td><td><div class="bar"><i style="width:${pct(f.g, f.t)}%"></i></div></td><td>${f.k === 'lagarlab' ? '—' : `${f.n} de ${f.t}`}</td></tr>`).join('')}
+${filas.map(f => `<tr><td><b>${NOMBRES[f.k]}</b></td><td>${f.t}</td><td>${f.g}</td><td>${f.rg}</td><td><div class="bar"><i style="width:${pct(f.g, f.t)}%"></i></div></td><td>${f.n} de ${f.t}</td></tr>`).join('')}
 </tbody></table>
 <h2>Últimas corridas</h2>
 <table><thead><tr><th>Cuándo</th><th>Google</th><th>IndexNow</th><th>Bing API</th><th>Estado</th></tr></thead><tbody>${hist || '<tr><td colspan="5">Todavía no hay corridas.</td></tr>'}</tbody></table>
