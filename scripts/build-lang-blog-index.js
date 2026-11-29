@@ -15,14 +15,14 @@ const LOCALE = { de: 'de_DE', pt: 'pt_PT', zh: 'zh_CN' };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const exists = f => fs.existsSync(path.join(ROOT, f));
 const T = {
-  de: { title: 'Blog: Bahnreisen in Europa, Japan und China erklärt — WoW Train · glosx.app', desc: 'Guides, Panoramastrecken und praktische Tipps für Bahnreisen in Europa, Japan und China – von WoW Train.',
-    badge: 'Das Journal', h1: 'Bahnreisen,<br/>einfach erklärt.', lead: 'Guides, Panoramastrecken und praktische Tipps für Bahnreisen. Von Reisenden für Reisende geschrieben.', back: '← Startseite',
+  de: { title: 'Bahnreise-Blog: Europa, Japan, China und USA — WoW Train · glosx.app', desc: 'Der WoW-Train-Blog: Guides für Bahnreisen, Panoramastrecken und praktische Tipps für Europa, Japan, China und die USA – Fahrpläne, Fahrzeiten und Buchung.',
+    badge: 'Der WoW-Train-Blog', h1: 'Bahnreisen weltweit,<br/>einfach erklärt.', lead: 'Guides, Panoramastrecken und praktische Tipps für Bahnreisen in Europa, Japan, China und den USA. Von Reisenden für Reisende geschrieben.', back: '← Startseite',
     more: 'Weitere Artikel auf Englisch →', months: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'], read: n => `${n} Min. Lesezeit` },
-  pt: { title: 'Blog: viagens de comboio na Europa, Japão e China explicadas — WoW Train · glosx.app', desc: 'Guias, rotas panorâmicas e conselhos práticos para viajar de comboio na Europa, no Japão e na China – da WoW Train.',
-    badge: 'O Diário', h1: 'Viajar de comboio,<br/>explicado.', lead: 'Guias, rotas panorâmicas e conselhos práticos para viajar de comboio. Escrito por viajantes, para viajantes.', back: '← Início',
+  pt: { title: 'Blog de viagens de comboio: Europa, Japão, China e EUA — WoW Train · glosx.app', desc: 'O blog da WoW Train: guias de viagem de comboio, rotas panorâmicas e conselhos práticos para a Europa, o Japão, a China e os Estados Unidos — horários, durações e como reservar.',
+    badge: 'O blog da WoW Train', h1: 'Viajar de comboio pelo mundo,<br/>explicado.', lead: 'Guias, rotas panorâmicas e conselhos práticos para viajar de comboio na Europa, no Japão, na China e nos Estados Unidos. Escrito por viajantes, para viajantes.', back: '← Início',
     more: 'Mais artigos em inglês →', months: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'], read: n => `${n} min de leitura` },
-  zh: { title: '博客：欧洲、日本和中国火车旅行指南 — WoW Train · glosx.app', desc: 'WoW Train 的火车旅行指南、风景线路和实用建议，覆盖欧洲、日本和中国。',
-    badge: '旅行笔记', h1: '火车旅行，<br/>讲清楚。', lead: '火车旅行指南、风景线路和实用建议。由旅行者写给旅行者。', back: '← 首页',
+  zh: { title: '火车旅行博客：欧洲、日本、中国和美国 — WoW Train · glosx.app', desc: 'WoW Train 博客：欧洲、日本、中国和美国的火车旅行指南、风景线路和实用建议——时刻表、行程时间和预订方法。',
+    badge: 'WoW Train 博客', h1: '全球火车旅行，<br/>讲清楚。', lead: '欧洲、日本、中国和美国的火车旅行指南、风景线路和实用建议。由旅行者写给旅行者。', back: '← 首页',
     more: '更多英文文章 →', months: null, read: n => `阅读约 ${n} 分钟` }
 };
 const TAGS = {
