@@ -1,7 +1,7 @@
 # Genera los pines de Pinterest de EE. UU. (1000x1500) con Chrome headless. Uso: python3 scripts/make-pins-usa.py <carpeta_salida> (las fotos van descargadas en ./img/<id>.<ext>)
 import html, os, subprocess, sys
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'fonts', 'figtree-latin.woff2')
-OUT = sys.argv[1]
+OUT = sys.argv[1] if len(sys.argv) > 1 else '.'
 def px(i, ext='jpeg'): return 'file://'+os.path.abspath(f'img/{i}.{ext}')
 PINS = [
  dict(slug='usa-first-trip-new-york', style='A', photo=px(15877695), kicker='First time in the USA by train',
@@ -104,8 +104,15 @@ h1{position:absolute;left:64px;right:64px;top:1130px;font-weight:600;font-size:6
 <div class="foot"><span>{e(p['foot'])}</span><div class="brand"><div class="logo">W</div>glosx.app</div></div>"""
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
 CH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-for p in PINS:
-    f=os.path.abspath(f"{p['slug']}.html"); open(f,'w',encoding='utf8').write(page(p))
-    png=os.path.join(OUT,f"{p['slug']}.png")
+def render(p, out):
+    f=os.path.abspath(os.path.join(out, f"{p['slug']}.html")); open(f,'w',encoding='utf8').write(page(p))
+    png=os.path.join(out,f"{p['slug']}.png")
     subprocess.run([CH,'--headless=new','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--window-size=1000,1500','--virtual-time-budget=8000','--allow-file-access-from-files',f'--screenshot={png}','file://'+f],capture_output=True,timeout=90)
-    print(p['slug'], os.path.exists(png) and os.path.getsize(png))
+    os.remove(f)
+    return png
+if __name__ == '__main__':
+  for p in PINS:
+      f=os.path.abspath(f"{p['slug']}.html"); open(f,'w',encoding='utf8').write(page(p))
+      png=os.path.join(OUT,f"{p['slug']}.png")
+      subprocess.run([CH,'--headless=new','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--window-size=1000,1500','--virtual-time-budget=8000','--allow-file-access-from-files',f'--screenshot={png}','file://'+f],capture_output=True,timeout=90)
+      print(p['slug'], os.path.exists(png) and os.path.getsize(png))

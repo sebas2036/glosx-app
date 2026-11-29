@@ -1,0 +1,2308 @@
+{
+ "rutas": [
+  {
+   "id": "usa-route-new-york-philadelphia",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-philadelphia.jpg",
+   "titulo": "New York to Philadelphia by train in 1h06",
+   "descripcion": "Amtrak: the fastest train takes 1h06, with 59 direct trains on weekdays and the first departure at 00:11. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-philadelphia/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-washington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-washington.jpg",
+   "titulo": "New York to Washington by train in 2h56",
+   "descripcion": "Amtrak: the fastest train takes 2h56, with 44 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-washington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-washington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-washington.jpg",
+   "titulo": "Philadelphia to Washington by train in 1h43",
+   "descripcion": "Amtrak: the fastest train takes 1h43, with 45 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-washington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-boston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-boston.jpg",
+   "titulo": "New York to Boston by train in 3h47",
+   "descripcion": "Amtrak: the fastest train takes 3h47, with 18 direct trains on weekdays and the first departure at 05:27. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-boston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-philadelphia",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-philadelphia.jpg",
+   "titulo": "Boston to Philadelphia by train in 5h08",
+   "descripcion": "Amtrak: the fastest train takes 5h08, with 17 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-philadelphia/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-boston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-boston.jpg",
+   "titulo": "Washington to Boston by train in 6h54",
+   "descripcion": "Amtrak: the fastest train takes 6h54, with 16 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-boston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-san-diego",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-san-diego.jpg",
+   "titulo": "Los Angeles to San Diego by train in 2h54",
+   "descripcion": "Amtrak: the fastest train takes 2h54, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-san-diego/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-orlando.jpg",
+   "titulo": "Miami to Orlando by train in 3h29",
+   "descripcion": "Brightline: the fastest train takes 3h29, with 10 direct trains on weekdays and the first departure at 05:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-newark.jpg",
+   "titulo": "New York to Newark by train in 13 min",
+   "descripcion": "Amtrak: the fastest train takes 13 min, with 51 direct trains on weekdays and the first departure at 00:11. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-baltimore.jpg",
+   "titulo": "New York to Baltimore by train in 2h18",
+   "descripcion": "Amtrak: the fastest train takes 2h18, with 41 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-newark.jpg",
+   "titulo": "Philadelphia to Newark by train in 55 min",
+   "descripcion": "Amtrak: the fastest train takes 55 min, with 56 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-newark.jpg",
+   "titulo": "Washington to Newark by train in 2h35",
+   "descripcion": "Amtrak: the fastest train takes 2h35, with 41 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-baltimore.jpg",
+   "titulo": "Philadelphia to Baltimore by train in 1h05",
+   "descripcion": "Amtrak: the fastest train takes 1h05, with 42 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-baltimore.jpg",
+   "titulo": "Washington to Baltimore by train in 30 min",
+   "descripcion": "Amtrak: the fastest train takes 30 min, with 41 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-stamford.jpg",
+   "titulo": "New York to Stamford by train in 43 min",
+   "descripcion": "Amtrak: the fastest train takes 43 min, with 19 direct trains on weekdays and the first departure at 05:27. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-new-haven.jpg",
+   "titulo": "New York to New Haven by train in 1h34",
+   "descripcion": "Amtrak: the fastest train takes 1h34, with 19 direct trains on weekdays and the first departure at 05:27. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-stamford.jpg",
+   "titulo": "Philadelphia to Stamford by train in 2h10",
+   "descripcion": "Amtrak: the fastest train takes 2h10, with 18 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-new-haven.jpg",
+   "titulo": "Philadelphia to New Haven by train in 3h04",
+   "descripcion": "Amtrak: the fastest train takes 3h04, with 18 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-providence.jpg",
+   "titulo": "New York to Providence by train in 3h03",
+   "descripcion": "Amtrak: the fastest train takes 3h03, with 18 direct trains on weekdays and the first departure at 05:27. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-providence.jpg",
+   "titulo": "Boston to Providence by train in 34 min",
+   "descripcion": "Amtrak: the fastest train takes 34 min, with 18 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-west-palm-beach",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-west-palm-beach.jpg",
+   "titulo": "Miami to West Palm Beach by train in 1h11",
+   "descripcion": "Brightline: the fastest train takes 1h11, with 18 direct trains on weekdays and the first departure at 05:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-west-palm-beach/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-fort-lauderdale",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-fort-lauderdale.jpg",
+   "titulo": "Miami to Fort Lauderdale by train in 33 min",
+   "descripcion": "Brightline: the fastest train takes 33 min, with 18 direct trains on weekdays and the first departure at 05:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-fort-lauderdale/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-stamford.jpg",
+   "titulo": "Washington to Stamford by train in 3h53",
+   "descripcion": "Amtrak: the fastest train takes 3h53, with 17 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-new-haven.jpg",
+   "titulo": "Washington to New Haven by train in 4h45",
+   "descripcion": "Amtrak: the fastest train takes 4h45, with 17 direct trains on weekdays and the first departure at 05:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-providence.jpg",
+   "titulo": "Philadelphia to Providence by train in 4h30",
+   "descripcion": "Amtrak: the fastest train takes 4h30, with 17 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-newark.jpg",
+   "titulo": "Boston to Newark by train in 4h13",
+   "descripcion": "Amtrak: the fastest train takes 4h13, with 17 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-stamford.jpg",
+   "titulo": "Boston to Stamford by train in 2h44",
+   "descripcion": "Amtrak: the fastest train takes 2h44, with 18 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-new-haven.jpg",
+   "titulo": "Boston to New Haven by train in 2h05",
+   "descripcion": "Amtrak: the fastest train takes 2h05, with 17 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-providence.jpg",
+   "titulo": "Washington to Providence by train in 6h12",
+   "descripcion": "Amtrak: the fastest train takes 6h12, with 16 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-albany",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-albany.jpg",
+   "titulo": "New York to Albany by train in 2h25",
+   "descripcion": "Amtrak: the fastest train takes 2h25, with 13 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-albany/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-baltimore.jpg",
+   "titulo": "Boston to Baltimore by train in 6h19",
+   "descripcion": "Amtrak: the fastest train takes 6h19, with 14 direct trains on weekdays and the first departure at 05:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-anaheim",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-anaheim.jpg",
+   "titulo": "Los Angeles to Anaheim by train in 38 min",
+   "descripcion": "Amtrak: the fastest train takes 38 min, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-anaheim/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-anaheim",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-anaheim.jpg",
+   "titulo": "San Diego to Anaheim by train in 2h07",
+   "descripcion": "Amtrak: the fastest train takes 2h07, with 13 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-anaheim/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-west-palm-beach",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-west-palm-beach.jpg",
+   "titulo": "Orlando to West Palm Beach by train in 2h08",
+   "descripcion": "Brightline: the fastest train takes 2h08, with 10 direct trains on weekdays and the first departure at 05:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-west-palm-beach/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fort-lauderdale-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fort-lauderdale-orlando.jpg",
+   "titulo": "Fort Lauderdale to Orlando by train in 2h54",
+   "descripcion": "Brightline: the fastest train takes 2h54, with 10 direct trains on weekdays and the first departure at 06:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fort-lauderdale-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-richmond.jpg",
+   "titulo": "Washington to Richmond by train in 2h09",
+   "descripcion": "Amtrak: the fastest train takes 2h09, with 8 direct trains on weekdays and the first departure at 07:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-richmond.jpg",
+   "titulo": "Philadelphia to Richmond by train in 4h41",
+   "descripcion": "Amtrak: the fastest train takes 4h41, with 7 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-milwaukee",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-milwaukee.jpg",
+   "titulo": "Chicago to Milwaukee by train in 1h29",
+   "descripcion": "Amtrak: the fastest train takes 1h29, with 7 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-milwaukee/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-santa-barbara",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-santa-barbara.jpg",
+   "titulo": "Los Angeles to Santa Barbara by train in 2h17",
+   "descripcion": "Amtrak: the fastest train takes 2h17, with 7 direct trains on weekdays and the first departure at 05:13. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-santa-barbara/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-orlando.jpg",
+   "titulo": "Washington to Orlando by train in 17h40",
+   "descripcion": "Amtrak: the fastest train takes 17h40, with 2 direct trains on weekdays and the first departure at 13:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-miami",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-miami.jpg",
+   "titulo": "Washington to Miami by train in 23h35",
+   "descripcion": "Amtrak: the fastest train takes 23h35, with 2 direct trains on weekdays and the first departure at 13:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-miami/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-richmond.jpg",
+   "titulo": "New York to Richmond by train in 6h08",
+   "descripcion": "Amtrak: the fastest train takes 6h08, with 7 direct trains on weekdays and the first departure at 06:03. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-newark.jpg",
+   "titulo": "Baltimore to Newark by train in 2h03",
+   "descripcion": "Amtrak: the fastest train takes 2h03, with 38 direct trains on weekdays and the first departure at 05:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fort-lauderdale-west-palm-beach",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fort-lauderdale-west-palm-beach.jpg",
+   "titulo": "Fort Lauderdale to West Palm Beach by train in 36 min",
+   "descripcion": "Brightline: the fastest train takes 36 min, with 18 direct trains on weekdays and the first departure at 06:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fort-lauderdale-west-palm-beach/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-stamford.jpg",
+   "titulo": "Newark to Stamford by train in 1h13",
+   "descripcion": "Amtrak: the fastest train takes 1h13, with 17 direct trains on weekdays and the first departure at 04:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-new-haven.jpg",
+   "titulo": "Newark to New Haven by train in 2h04",
+   "descripcion": "Amtrak: the fastest train takes 2h04, with 17 direct trains on weekdays and the first departure at 04:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-stamford-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/stamford-new-haven.jpg",
+   "titulo": "Stamford to New Haven by train in 49 min",
+   "descripcion": "Amtrak: the fastest train takes 49 min, with 17 direct trains on weekdays and the first departure at 06:14. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/stamford-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-st-louis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-st-louis.jpg",
+   "titulo": "Chicago to St. Louis by train in 4h46",
+   "descripcion": "Amtrak: the fastest train takes 4h46, with 6 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-st-louis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-portland-maine",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-portland-maine.jpg",
+   "titulo": "Boston to Portland, Maine by train in 2h26",
+   "descripcion": "Amtrak: the fastest train takes 2h26, with 5 direct trains on weekdays and the first departure at 08:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-portland-maine/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-santa-barbara",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-santa-barbara.jpg",
+   "titulo": "San Diego to Santa Barbara by train in 5h44",
+   "descripcion": "Amtrak: the fastest train takes 5h44, with 5 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-santa-barbara/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-emeryville.jpg",
+   "titulo": "Sacramento to Emeryville by train in 1h37",
+   "descripcion": "Amtrak: the fastest train takes 1h37, with 16 direct trains on weekdays and the first departure at 04:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-oakland",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-oakland.jpg",
+   "titulo": "Sacramento to Oakland by train in 1h50",
+   "descripcion": "Amtrak: the fastest train takes 1h50, with 16 direct trains on weekdays and the first departure at 04:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-oakland/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-emeryville.jpg",
+   "titulo": "Oakland to Emeryville by train in 8 min",
+   "descripcion": "Amtrak: the fastest train takes 8 min, with 16 direct trains on weekdays and the first departure at 05:28. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-providence.jpg",
+   "titulo": "Newark to Providence by train in 3h33",
+   "descripcion": "Amtrak: the fastest train takes 3h33, with 16 direct trains on weekdays and the first departure at 04:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-providence-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/providence-stamford.jpg",
+   "titulo": "Providence to Stamford by train in 2h09",
+   "descripcion": "Amtrak: the fastest train takes 2h09, with 18 direct trains on weekdays and the first departure at 05:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/providence-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-providence-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/providence-new-haven.jpg",
+   "titulo": "Providence to New Haven by train in 1h29",
+   "descripcion": "Amtrak: the fastest train takes 1h29, with 17 direct trains on weekdays and the first departure at 05:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/providence-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-stamford.jpg",
+   "titulo": "Baltimore to Stamford by train in 3h17",
+   "descripcion": "Amtrak: the fastest train takes 3h17, with 14 direct trains on weekdays and the first departure at 05:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-new-haven.jpg",
+   "titulo": "Baltimore to New Haven by train in 4h11",
+   "descripcion": "Amtrak: the fastest train takes 4h11, with 14 direct trains on weekdays and the first departure at 05:44. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-buffalo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-buffalo.jpg",
+   "titulo": "New York to Buffalo by train in 8h01",
+   "descripcion": "Amtrak: the fastest train takes 8h01, with 4 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-buffalo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-providence.jpg",
+   "titulo": "Baltimore to Providence by train in 5h37",
+   "descripcion": "Amtrak: the fastest train takes 5h37, with 13 direct trains on weekdays and the first departure at 05:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-orlando.jpg",
+   "titulo": "New York to Orlando by train in 22h34",
+   "descripcion": "Amtrak: the fastest train takes 22h34, with 1 direct train a day and the first departure at 14:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-miami",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-miami.jpg",
+   "titulo": "New York to Miami by train in 28h29",
+   "descripcion": "Amtrak: the fastest train takes 28h29, with 1 direct train a day and the first departure at 14:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-miami/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-orlando.jpg",
+   "titulo": "Philadelphia to Orlando by train in 20h49",
+   "descripcion": "Amtrak: the fastest train takes 20h49, with 1 direct train a day and the first departure at 16:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-miami",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-miami.jpg",
+   "titulo": "Philadelphia to Miami by train in 26h44",
+   "descripcion": "Amtrak: the fastest train takes 26h44, with 1 direct train a day and the first departure at 16:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-miami/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-washington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-washington.jpg",
+   "titulo": "Chicago to Washington by train in 17h30",
+   "descripcion": "Amtrak: the fastest train takes 17h30, with 2 direct trains on weekdays and the first departure at 17:55. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-washington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-chicago",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-chicago.jpg",
+   "titulo": "New York to Chicago by train in 19h32",
+   "descripcion": "Amtrak: the fastest train takes 19h32, with 1 direct train a day and the first departure at 15:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-chicago/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-denver",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-denver.jpg",
+   "titulo": "Chicago to Denver by train in 18h56",
+   "descripcion": "Amtrak: the fastest train takes 18h56, with 1 direct train a day and the first departure at 14:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-denver/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-miami",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-miami.jpg",
+   "titulo": "Chicago to Miami by train in 46h29",
+   "descripcion": "Amtrak: the fastest train takes 46h29, with 1 direct train a day and the first departure at 18:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-miami/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-orlando",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-orlando.jpg",
+   "titulo": "Chicago to Orlando by train in 38h25",
+   "descripcion": "Amtrak: the fastest train takes 38h25, with 1 direct train a day and the first departure at 18:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-orlando/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-dallas",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-dallas.jpg",
+   "titulo": "Chicago to Dallas by train in 21h58",
+   "descripcion": "Amtrak: the fastest train takes 21h58, with 2 direct trains on weekdays and the first departure at 14:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-dallas/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-los-angeles",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-los-angeles.jpg",
+   "titulo": "Chicago to Los Angeles by train in 43h57",
+   "descripcion": "Amtrak: the fastest train takes 43h57, with 2 direct trains on weekdays and the first departure at 13:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-los-angeles/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-atlanta",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-atlanta.jpg",
+   "titulo": "New York to Atlanta by train in 18h43",
+   "descripcion": "Amtrak: the fastest train takes 18h43, with 1 direct train a day and the first departure at 14:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-atlanta/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-new-orleans",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-new-orleans.jpg",
+   "titulo": "New York to New Orleans by train in 32h12",
+   "descripcion": "Amtrak: the fastest train takes 32h12, with 1 direct train a day and the first departure at 14:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-new-orleans/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-atlanta",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-atlanta.jpg",
+   "titulo": "Philadelphia to Atlanta by train in 17h05",
+   "descripcion": "Amtrak: the fastest train takes 17h05, with 1 direct train a day and the first departure at 15:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-atlanta/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-new-orleans",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-new-orleans.jpg",
+   "titulo": "Philadelphia to New Orleans by train in 30h34",
+   "descripcion": "Amtrak: the fastest train takes 30h34, with 1 direct train a day and the first departure at 15:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-new-orleans/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-atlanta",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-atlanta.jpg",
+   "titulo": "Washington to Atlanta by train in 14h13",
+   "descripcion": "Amtrak: the fastest train takes 14h13, with 1 direct train a day and the first departure at 18:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-atlanta/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-new-orleans",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-new-orleans.jpg",
+   "titulo": "Washington to New Orleans by train in 27h42",
+   "descripcion": "Amtrak: the fastest train takes 27h42, with 1 direct train a day and the first departure at 18:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-new-orleans/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-atlanta-new-orleans",
+   "imagen": "https://glosx.app/assets/img/pins/usa/atlanta-new-orleans.jpg",
+   "titulo": "Atlanta to New Orleans by train in 13h04",
+   "descripcion": "Amtrak: the fastest train takes 13h04, with 1 direct train a day and the first departure at 09:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/atlanta-new-orleans/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-new-orleans",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-new-orleans.jpg",
+   "titulo": "Chicago to New Orleans by train in 19h42",
+   "descripcion": "Amtrak: the fastest train takes 19h42, with 1 direct train a day and the first departure at 20:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-new-orleans/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-boston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-boston.jpg",
+   "titulo": "Chicago to Boston by train in 22h02",
+   "descripcion": "Amtrak: the fastest train takes 22h02, with 1 direct train a day and the first departure at 21:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-boston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-savannah.jpg",
+   "titulo": "Washington to Savannah by train in 11h19",
+   "descripcion": "Amtrak: the fastest train takes 11h19, with 3 direct trains on weekdays and the first departure at 09:59. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-niagara-falls",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-niagara-falls.jpg",
+   "titulo": "New York to Niagara Falls by train in 9h08",
+   "descripcion": "Amtrak: the fastest train takes 9h08, with 3 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-niagara-falls/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-st-paul",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-st-paul.jpg",
+   "titulo": "Chicago to St. Paul by train in 7h31",
+   "descripcion": "Amtrak: the fastest train takes 7h31, with 3 direct trains on weekdays and the first departure at 11:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-st-paul/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-detroit",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-detroit.jpg",
+   "titulo": "Chicago to Detroit by train in 5h20",
+   "descripcion": "Amtrak: the fastest train takes 5h20, with 3 direct trains on weekdays and the first departure at 06:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-detroit/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-trenton.jpg",
+   "titulo": "New York to Trenton by train in 49 min",
+   "descripcion": "Amtrak: the fastest train takes 49 min, with 33 direct trains on weekdays and the first departure at 00:11. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-wilmington.jpg",
+   "titulo": "New York to Wilmington by train in 1h30",
+   "descripcion": "Amtrak: the fastest train takes 1h30, with 40 direct trains on weekdays and the first departure at 04:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-trenton.jpg",
+   "titulo": "Philadelphia to Trenton by train in 25 min",
+   "descripcion": "Amtrak: the fastest train takes 25 min, with 32 direct trains on weekdays and the first departure at 05:58. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-wilmington.jpg",
+   "titulo": "Philadelphia to Wilmington by train in 17 min",
+   "descripcion": "Amtrak: the fastest train takes 17 min, with 41 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-wilmington.jpg",
+   "titulo": "Washington to Wilmington by train in 1h14",
+   "descripcion": "Amtrak: the fastest train takes 1h14, with 40 direct trains on weekdays and the first departure at 05:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-san-jose",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-san-jose.jpg",
+   "titulo": "Sacramento to San Jose by train in 3h09",
+   "descripcion": "Amtrak: the fastest train takes 3h09, with 8 direct trains on weekdays and the first departure at 04:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-san-jose/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-jose-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-jose-emeryville.jpg",
+   "titulo": "San Jose to Emeryville by train in 1h14",
+   "descripcion": "Amtrak: the fastest train takes 1h14, with 8 direct trains on weekdays and the first departure at 06:18. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-jose-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-san-jose",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-san-jose.jpg",
+   "titulo": "Oakland to San Jose by train in 1h05",
+   "descripcion": "Amtrak: the fastest train takes 1h05, with 8 direct trains on weekdays and the first departure at 06:13. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-san-jose/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-trenton.jpg",
+   "titulo": "Washington to Trenton by train in 2h17",
+   "descripcion": "Amtrak: the fastest train takes 2h17, with 19 direct trains on weekdays and the first departure at 05:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-aventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-aventura.jpg",
+   "titulo": "Miami to Aventura by train in 17 min",
+   "descripcion": "Brightline: the fastest train takes 17 min, with 18 direct trains on weekdays and the first departure at 05:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-aventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-richmond.jpg",
+   "titulo": "Baltimore to Richmond by train in 3h20",
+   "descripcion": "Amtrak: the fastest train takes 3h20, with 7 direct trains on weekdays and the first departure at 06:04. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fresno-bakersfield",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fresno-bakersfield.jpg",
+   "titulo": "Fresno to Bakersfield by train in 2h06",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 2h06, with 7 direct trains on weekdays and the first departure at 10:33. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fresno-bakersfield/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-charleston.jpg",
+   "titulo": "New York to Charleston by train in 13h27",
+   "descripcion": "Amtrak: the fastest train takes 13h27, with 2 direct trains on weekdays and the first departure at 06:03. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-savannah.jpg",
+   "titulo": "New York to Savannah by train in 15h22",
+   "descripcion": "Amtrak: the fastest train takes 15h22, with 2 direct trains on weekdays and the first departure at 06:03. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-charleston.jpg",
+   "titulo": "Philadelphia to Charleston by train in 12h",
+   "descripcion": "Amtrak: the fastest train takes 12h, with 2 direct trains on weekdays and the first departure at 07:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-savannah.jpg",
+   "titulo": "Philadelphia to Savannah by train in 13h55",
+   "descripcion": "Amtrak: the fastest train takes 13h55, with 2 direct trains on weekdays and the first departure at 07:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-charleston.jpg",
+   "titulo": "Washington to Charleston by train in 9h24",
+   "descripcion": "Amtrak: the fastest train takes 9h24, with 2 direct trains on weekdays and the first departure at 09:59. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-jacksonville.jpg",
+   "titulo": "Washington to Jacksonville by train in 14h",
+   "descripcion": "Amtrak: the fastest train takes 14h, with 2 direct trains on weekdays and the first departure at 13:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-savannah.jpg",
+   "titulo": "Orlando to Savannah by train in 6h01",
+   "descripcion": "Amtrak: the fastest train takes 6h01, with 2 direct trains on weekdays and the first departure at 12:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-savannah.jpg",
+   "titulo": "Miami to Savannah by train in 11h32",
+   "descripcion": "Amtrak: the fastest train takes 11h32, with 2 direct trains on weekdays and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-jacksonville.jpg",
+   "titulo": "Orlando to Jacksonville by train in 3h15",
+   "descripcion": "Amtrak: the fastest train takes 3h15, with 2 direct trains on weekdays and the first departure at 12:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-jacksonville.jpg",
+   "titulo": "Miami to Jacksonville by train in 8h46",
+   "descripcion": "Amtrak: the fastest train takes 8h46, with 2 direct trains on weekdays and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-pittsburgh.jpg",
+   "titulo": "Philadelphia to Pittsburgh by train in 7h27",
+   "descripcion": "Amtrak: the fastest train takes 7h27, with 2 direct trains on weekdays and the first departure at 07:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-pittsburgh.jpg",
+   "titulo": "New York to Pittsburgh by train in 9h24",
+   "descripcion": "Amtrak: the fastest train takes 9h24, with 2 direct trains on weekdays and the first departure at 05:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-buffalo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-buffalo.jpg",
+   "titulo": "Chicago to Buffalo by train in 10h23",
+   "descripcion": "Amtrak: the fastest train takes 10h23, with 2 direct trains on weekdays and the first departure at 21:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-buffalo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-raleigh.jpg",
+   "titulo": "Washington to Raleigh by train in 5h53",
+   "descripcion": "Amtrak: the fastest train takes 5h53, with 2 direct trains on weekdays and the first departure at 11:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-kansas-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-kansas-city.jpg",
+   "titulo": "Chicago to Kansas City by train in 7h23",
+   "descripcion": "Amtrak: the fastest train takes 7h23, with 2 direct trains on weekdays and the first departure at 09:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-kansas-city/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-charlotte.jpg",
+   "titulo": "New York to Charlotte by train in 12h30",
+   "descripcion": "Amtrak: the fastest train takes 12h30, with 2 direct trains on weekdays and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-charlotte.jpg",
+   "titulo": "Philadelphia to Charlotte by train in 10h52",
+   "descripcion": "Amtrak: the fastest train takes 10h52, with 2 direct trains on weekdays and the first departure at 08:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-charlotte.jpg",
+   "titulo": "Washington to Charlotte by train in 8h",
+   "descripcion": "Amtrak: the fastest train takes 8h, with 2 direct trains on weekdays and the first departure at 11:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-richmond.jpg",
+   "titulo": "Boston to Richmond by train in 10h37",
+   "descripcion": "Amtrak: the fastest train takes 10h37, with 3 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-williamsburg.jpg",
+   "titulo": "Philadelphia to Williamsburg by train in 6h14",
+   "descripcion": "Amtrak: the fastest train takes 6h14, with 2 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-williamsburg.jpg",
+   "titulo": "Washington to Williamsburg by train in 3h39",
+   "descripcion": "Amtrak: the fastest train takes 3h39, with 2 direct trains on weekdays and the first departure at 07:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-boca-raton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-boca-raton.jpg",
+   "titulo": "Miami to Boca Raton by train in 51 min",
+   "descripcion": "Brightline: the fastest train takes 51 min, with 15 direct trains on weekdays and the first departure at 05:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-boca-raton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-richmond.jpg",
+   "titulo": "Newark to Richmond by train in 5h52",
+   "descripcion": "Amtrak: the fastest train takes 5h52, with 7 direct trains on weekdays and the first departure at 06:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-harrisburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-harrisburg.jpg",
+   "titulo": "Philadelphia to Harrisburg by train in 1h42",
+   "descripcion": "Amtrak: the fastest train takes 1h42, with 14 direct trains on weekdays and the first departure at 05:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-harrisburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-lancaster",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-lancaster.jpg",
+   "titulo": "Philadelphia to Lancaster by train in 1h05",
+   "descripcion": "Amtrak: the fastest train takes 1h05, with 14 direct trains on weekdays and the first departure at 05:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-lancaster/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-wilmington.jpg",
+   "titulo": "Boston to Wilmington by train in 5h31",
+   "descripcion": "Amtrak: the fastest train takes 5h31, with 14 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-fullerton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-fullerton.jpg",
+   "titulo": "Los Angeles to Fullerton by train in 29 min",
+   "descripcion": "Amtrak: the fastest train takes 29 min, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-fullerton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-santa-ana",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-santa-ana.jpg",
+   "titulo": "Los Angeles to Santa Ana by train in 50 min",
+   "descripcion": "Amtrak: the fastest train takes 50 min, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-santa-ana/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-oceanside",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-oceanside.jpg",
+   "titulo": "Los Angeles to Oceanside by train in 1h54",
+   "descripcion": "Amtrak: the fastest train takes 1h54, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-oceanside/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-fullerton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-fullerton.jpg",
+   "titulo": "San Diego to Fullerton by train in 2h16",
+   "descripcion": "Amtrak: the fastest train takes 2h16, with 13 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-fullerton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-santa-ana",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-santa-ana.jpg",
+   "titulo": "San Diego to Santa Ana by train in 1h58",
+   "descripcion": "Amtrak: the fastest train takes 1h58, with 13 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-santa-ana/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-oceanside",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-oceanside.jpg",
+   "titulo": "San Diego to Oceanside by train in 54 min",
+   "descripcion": "Amtrak: the fastest train takes 54 min, with 13 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-oceanside/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-harrisburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-harrisburg.jpg",
+   "titulo": "New York to Harrisburg by train in 3h16",
+   "descripcion": "Amtrak: the fastest train takes 3h16, with 12 direct trains on weekdays and the first departure at 05:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-harrisburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-lancaster",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-lancaster.jpg",
+   "titulo": "New York to Lancaster by train in 2h39",
+   "descripcion": "Amtrak: the fastest train takes 2h39, with 12 direct trains on weekdays and the first departure at 05:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-lancaster/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-albany-buffalo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/albany-buffalo.jpg",
+   "titulo": "Albany to Buffalo by train in 5h09",
+   "descripcion": "Amtrak: the fastest train takes 5h09, with 5 direct trains on weekdays and the first departure at 10:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/albany-buffalo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-santa-barbara-anaheim",
+   "imagen": "https://glosx.app/assets/img/pins/usa/santa-barbara-anaheim.jpg",
+   "titulo": "Santa Barbara to Anaheim by train in 3h44",
+   "descripcion": "Amtrak: the fastest train takes 3h44, with 6 direct trains on weekdays and the first departure at 06:53. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/santa-barbara-anaheim/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-emeryville-bakersfield",
+   "imagen": "https://glosx.app/assets/img/pins/usa/emeryville-bakersfield.jpg",
+   "titulo": "Emeryville to Bakersfield by train in 6h05",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 6h05, with 5 direct trains on weekdays and the first departure at 08:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/emeryville-bakersfield/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-bakersfield",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-bakersfield.jpg",
+   "titulo": "Oakland to Bakersfield by train in 6h17",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 6h17, with 5 direct trains on weekdays and the first departure at 08:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-bakersfield/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-emeryville-fresno",
+   "imagen": "https://glosx.app/assets/img/pins/usa/emeryville-fresno.jpg",
+   "titulo": "Emeryville to Fresno by train in 3h52",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 3h52, with 5 direct trains on weekdays and the first departure at 08:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/emeryville-fresno/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-fresno",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-fresno.jpg",
+   "titulo": "Oakland to Fresno by train in 4h04",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 4h04, with 5 direct trains on weekdays and the first departure at 08:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-fresno/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-bridgeport.jpg",
+   "titulo": "Philadelphia to Bridgeport by train in 2h44",
+   "descripcion": "Amtrak: the fastest train takes 2h44, with 13 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-bridgeport.jpg",
+   "titulo": "New York to Bridgeport by train in 1h12",
+   "descripcion": "Amtrak: the fastest train takes 1h12, with 13 direct trains on weekdays and the first departure at 05:44. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-poughkeepsie",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-poughkeepsie.jpg",
+   "titulo": "New York to Poughkeepsie by train in 1h21",
+   "descripcion": "Amtrak: the fastest train takes 1h21, with 13 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-poughkeepsie/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-aventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-aventura.jpg",
+   "titulo": "Orlando to Aventura by train in 3h06",
+   "descripcion": "Brightline: the fastest train takes 3h06, with 10 direct trains on weekdays and the first departure at 05:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-aventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-alexandria",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-alexandria.jpg",
+   "titulo": "Washington to Alexandria by train in 15 min",
+   "descripcion": "Amtrak: the fastest train takes 15 min, with 11 direct trains on weekdays and the first departure at 07:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-alexandria/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-bridgeport.jpg",
+   "titulo": "Washington to Bridgeport by train in 4h37",
+   "descripcion": "Amtrak: the fastest train takes 4h37, with 12 direct trains on weekdays and the first departure at 05:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-new-london",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-new-london.jpg",
+   "titulo": "Philadelphia to New London by train in 4h14",
+   "descripcion": "Amtrak: the fastest train takes 4h14, with 9 direct trains on weekdays and the first departure at 03:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-new-london/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-new-london",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-new-london.jpg",
+   "titulo": "New York to New London by train in 2h29",
+   "descripcion": "Amtrak: the fastest train takes 2h29, with 9 direct trains on weekdays and the first departure at 05:44. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-new-london/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-new-london",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-new-london.jpg",
+   "titulo": "Boston to New London by train in 1h33",
+   "descripcion": "Amtrak: the fastest train takes 1h33, with 9 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-new-london/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-boca-raton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-boca-raton.jpg",
+   "titulo": "Orlando to Boca Raton by train in 2h32",
+   "descripcion": "Brightline: the fastest train takes 2h32, with 9 direct trains on weekdays and the first departure at 05:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-boca-raton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-jacksonville.jpg",
+   "titulo": "New York to Jacksonville by train in 18h54",
+   "descripcion": "Amtrak: the fastest train takes 18h54, with 1 direct train a day and the first departure at 14:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-newark.jpg",
+   "titulo": "Orlando to Newark by train in 22h01",
+   "descripcion": "Amtrak: the fastest train takes 22h01, with 1 direct train a day and the first departure at 12:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-newark.jpg",
+   "titulo": "Miami to Newark by train in 27h32",
+   "descripcion": "Amtrak: the fastest train takes 27h32, with 1 direct train a day and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-alexandria",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-alexandria.jpg",
+   "titulo": "Philadelphia to Alexandria by train in 2h44",
+   "descripcion": "Amtrak: the fastest train takes 2h44, with 10 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-alexandria/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-jacksonville.jpg",
+   "titulo": "Philadelphia to Jacksonville by train in 17h09",
+   "descripcion": "Amtrak: the fastest train takes 17h09, with 1 direct train a day and the first departure at 16:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-baltimore.jpg",
+   "titulo": "Orlando to Baltimore by train in 19h31",
+   "descripcion": "Amtrak: the fastest train takes 19h31, with 1 direct train a day and the first departure at 12:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-baltimore.jpg",
+   "titulo": "Miami to Baltimore by train in 25h02",
+   "descripcion": "Amtrak: the fastest train takes 25h02, with 1 direct train a day and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-charleston.jpg",
+   "titulo": "Orlando to Charleston by train in 7h49",
+   "descripcion": "Amtrak: the fastest train takes 7h49, with 1 direct train a day and the first departure at 12:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-charleston.jpg",
+   "titulo": "Miami to Charleston by train in 13h20",
+   "descripcion": "Amtrak: the fastest train takes 13h20, with 1 direct train a day and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-montreal",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-montreal.jpg",
+   "titulo": "New York to Montreal by train in 12h01",
+   "descripcion": "Amtrak: the fastest train takes 12h01, with 1 direct train a day and the first departure at 08:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-montreal/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-denver-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/denver-emeryville.jpg",
+   "titulo": "Denver to Emeryville by train in 33h28",
+   "descripcion": "Amtrak: the fastest train takes 33h28, with 1 direct train a day and the first departure at 08:46. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/denver-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-emeryville.jpg",
+   "titulo": "Chicago to Emeryville by train in 53h14",
+   "descripcion": "Amtrak: the fastest train takes 53h14, with 1 direct train a day and the first departure at 14:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-denver-salt-lake-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/denver-salt-lake-city.jpg",
+   "titulo": "Denver to Salt Lake City by train in 14h42",
+   "descripcion": "Amtrak: the fastest train takes 14h42, with 1 direct train a day and the first departure at 08:46. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/denver-salt-lake-city/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-salt-lake-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-salt-lake-city.jpg",
+   "titulo": "Chicago to Salt Lake City by train in 34h28",
+   "descripcion": "Amtrak: the fastest train takes 34h28, with 1 direct train a day and the first departure at 14:00. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-salt-lake-city/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-tampa",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-tampa.jpg",
+   "titulo": "Miami to Tampa by train in 5h26",
+   "descripcion": "Amtrak: the fastest train takes 5h26, with 1 direct train a day and the first departure at 11:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-tampa/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-miami-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/miami-raleigh.jpg",
+   "titulo": "Miami to Raleigh by train in 22h01",
+   "descripcion": "Amtrak: the fastest train takes 22h01, with 1 direct train a day and the first departure at 11:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/miami-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-tampa",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-tampa.jpg",
+   "titulo": "Orlando to Tampa by train in 2h08",
+   "descripcion": "Amtrak: the fastest train takes 2h08, with 1 direct train a day and the first departure at 10:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-tampa/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-tampa",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-tampa.jpg",
+   "titulo": "Washington to Tampa by train in 22h39",
+   "descripcion": "Amtrak: the fastest train takes 22h39, with 1 direct train a day and the first departure at 13:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-tampa/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-raleigh.jpg",
+   "titulo": "Orlando to Raleigh by train in 14h16",
+   "descripcion": "Amtrak: the fastest train takes 14h16, with 1 direct train a day and the first departure at 18:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-orlando-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/orlando-pittsburgh.jpg",
+   "titulo": "Orlando to Pittsburgh by train in 28h50",
+   "descripcion": "Amtrak: the fastest train takes 28h50, with 1 direct train a day and the first departure at 18:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/orlando-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-raleigh.jpg",
+   "titulo": "Chicago to Raleigh by train in 24h01",
+   "descripcion": "Amtrak: the fastest train takes 24h01, with 1 direct train a day and the first departure at 18:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-richmond",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-richmond.jpg",
+   "titulo": "Chicago to Richmond by train in 20h17",
+   "descripcion": "Amtrak: the fastest train takes 20h17, with 1 direct train a day and the first departure at 18:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-richmond/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-pittsburgh.jpg",
+   "titulo": "Washington to Pittsburgh by train in 7h43",
+   "descripcion": "Amtrak: the fastest train takes 7h43, with 1 direct train a day and the first departure at 15:57. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-pittsburgh.jpg",
+   "titulo": "Chicago to Pittsburgh by train in 9h25",
+   "descripcion": "Amtrak: the fastest train takes 9h25, with 1 direct train a day and the first departure at 18:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-bridgeport.jpg",
+   "titulo": "Boston to Bridgeport by train in 2h42",
+   "descripcion": "Amtrak: the fastest train takes 2h42, with 8 direct trains on weekdays and the first departure at 08:12. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-dallas-san-antonio",
+   "imagen": "https://glosx.app/assets/img/pins/usa/dallas-san-antonio.jpg",
+   "titulo": "Dallas to San Antonio by train in 10h08",
+   "descripcion": "Amtrak: the fastest train takes 10h08, with 2 direct trains on weekdays and the first departure at 12:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/dallas-san-antonio/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-san-antonio",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-san-antonio.jpg",
+   "titulo": "Chicago to San Antonio by train in 32h36",
+   "descripcion": "Amtrak: the fastest train takes 32h36, with 2 direct trains on weekdays and the first departure at 14:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-san-antonio/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-dallas-austin",
+   "imagen": "https://glosx.app/assets/img/pins/usa/dallas-austin.jpg",
+   "titulo": "Dallas to Austin by train in 6h29",
+   "descripcion": "Amtrak: the fastest train takes 6h29, with 2 direct trains on weekdays and the first departure at 12:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/dallas-austin/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-austin",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-austin.jpg",
+   "titulo": "Chicago to Austin by train in 28h57",
+   "descripcion": "Amtrak: the fastest train takes 28h57, with 2 direct trains on weekdays and the first departure at 14:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-austin/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-dallas-fort-worth",
+   "imagen": "https://glosx.app/assets/img/pins/usa/dallas-fort-worth.jpg",
+   "titulo": "Dallas to Fort Worth by train in 1h07",
+   "descripcion": "Amtrak: the fastest train takes 1h07, with 2 direct trains on weekdays and the first departure at 12:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/dallas-fort-worth/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-fort-worth",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-fort-worth.jpg",
+   "titulo": "Chicago to Fort Worth by train in 23h35",
+   "descripcion": "Amtrak: the fastest train takes 23h35, with 2 direct trains on weekdays and the first departure at 14:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-fort-worth/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-dallas-st-louis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/dallas-st-louis.jpg",
+   "titulo": "Dallas to St. Louis by train in 15h47",
+   "descripcion": "Amtrak: the fastest train takes 15h47, with 1 direct train a day and the first departure at 15:43. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/dallas-st-louis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-flagstaff",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-flagstaff.jpg",
+   "titulo": "Los Angeles to Flagstaff by train in 10h36",
+   "descripcion": "Amtrak: the fastest train takes 10h36, with 1 direct train a day and the first departure at 16:55. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-flagstaff/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-albuquerque",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-albuquerque.jpg",
+   "titulo": "Los Angeles to Albuquerque by train in 16h46",
+   "descripcion": "Amtrak: the fastest train takes 16h46, with 1 direct train a day and the first departure at 16:55. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-albuquerque/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-albuquerque",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-albuquerque.jpg",
+   "titulo": "Chicago to Albuquerque by train in 25h54",
+   "descripcion": "Amtrak: the fastest train takes 25h54, with 1 direct train a day and the first departure at 13:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-albuquerque/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-sacramento",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-sacramento.jpg",
+   "titulo": "Los Angeles to Sacramento by train in 13h58",
+   "descripcion": "Amtrak: the fastest train takes 13h58, with 1 direct train a day and the first departure at 09:51. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-sacramento/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-emeryville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-emeryville.jpg",
+   "titulo": "Los Angeles to Emeryville by train in 11h40",
+   "descripcion": "Amtrak: the fastest train takes 11h40, with 1 direct train a day and the first departure at 09:51. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-emeryville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-oakland",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-oakland.jpg",
+   "titulo": "Los Angeles to Oakland by train in 11h15",
+   "descripcion": "Amtrak: the fastest train takes 11h15, with 1 direct train a day and the first departure at 09:51. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-oakland/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-san-jose",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-san-jose.jpg",
+   "titulo": "Los Angeles to San Jose by train in 9h55",
+   "descripcion": "Amtrak: the fastest train takes 9h55, with 1 direct train a day and the first departure at 09:51. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-san-jose/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-atlanta-newark",
+   "imagen": "https://glosx.app/assets/img/pins/usa/atlanta-newark.jpg",
+   "titulo": "Atlanta to Newark by train in 18h48",
+   "descripcion": "Amtrak: the fastest train takes 18h48, with 1 direct train a day and the first departure at 01:59. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/atlanta-newark/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-atlanta-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/atlanta-baltimore.jpg",
+   "titulo": "Atlanta to Baltimore by train in 15h48",
+   "descripcion": "Amtrak: the fastest train takes 15h48, with 1 direct train a day and the first departure at 01:59. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/atlanta-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-orleans-baltimore",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-orleans-baltimore.jpg",
+   "titulo": "New Orleans to Baltimore by train in 29h07",
+   "descripcion": "Amtrak: the fastest train takes 29h07, with 1 direct train a day and the first departure at 11:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-orleans-baltimore/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-atlanta-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/atlanta-charlotte.jpg",
+   "titulo": "Atlanta to Charlotte by train in 5h37",
+   "descripcion": "Amtrak: the fastest train takes 5h37, with 1 direct train a day and the first departure at 01:59. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/atlanta-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-orleans-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-orleans-charlotte.jpg",
+   "titulo": "New Orleans to Charlotte by train in 18h56",
+   "descripcion": "Amtrak: the fastest train takes 18h56, with 1 direct train a day and the first departure at 11:40. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-orleans-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-trenton.jpg",
+   "titulo": "Boston to Trenton by train in 5h18",
+   "descripcion": "Amtrak: the fastest train takes 5h18, with 8 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-williamsburg.jpg",
+   "titulo": "Boston to Williamsburg by train in 16h14",
+   "descripcion": "Amtrak: the fastest train takes 16h14, with 1 direct train a day and the first departure at 18:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-williamsburg.jpg",
+   "titulo": "New York to Williamsburg by train in 8h07",
+   "descripcion": "Amtrak: the fastest train takes 8h07, with 2 direct trains on weekdays and the first departure at 11:35. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-orleans-memphis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-orleans-memphis.jpg",
+   "titulo": "New Orleans to Memphis by train in 8h40",
+   "descripcion": "Amtrak: the fastest train takes 8h40, with 1 direct train a day and the first departure at 13:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-orleans-memphis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-memphis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-memphis.jpg",
+   "titulo": "Chicago to Memphis by train in 10h37",
+   "descripcion": "Amtrak: the fastest train takes 10h37, with 1 direct train a day and the first departure at 20:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-memphis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-raleigh.jpg",
+   "titulo": "New York to Raleigh by train in 10h17",
+   "descripcion": "Amtrak: the fastest train takes 10h17, with 1 direct train a day and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-raleigh.jpg",
+   "titulo": "Philadelphia to Raleigh by train in 8h46",
+   "descripcion": "Amtrak: the fastest train takes 8h46, with 1 direct train a day and the first departure at 08:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-buffalo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-buffalo.jpg",
+   "titulo": "Boston to Buffalo by train in 11h39",
+   "descripcion": "Amtrak: the fastest train takes 11h39, with 1 direct train a day and the first departure at 12:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-buffalo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-albany",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-albany.jpg",
+   "titulo": "Boston to Albany by train in 5h20",
+   "descripcion": "Amtrak: the fastest train takes 5h20, with 1 direct train a day and the first departure at 12:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-albany/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-savannah.jpg",
+   "titulo": "Richmond to Savannah by train in 8h54",
+   "descripcion": "Amtrak: the fastest train takes 8h54, with 3 direct trains on weekdays and the first departure at 12:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-albany-niagara-falls",
+   "imagen": "https://glosx.app/assets/img/pins/usa/albany-niagara-falls.jpg",
+   "titulo": "Albany to Niagara Falls by train in 6h18",
+   "descripcion": "Amtrak: the fastest train takes 6h18, with 3 direct trains on weekdays and the first departure at 10:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/albany-niagara-falls/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-buffalo-niagara-falls",
+   "imagen": "https://glosx.app/assets/img/pins/usa/buffalo-niagara-falls.jpg",
+   "titulo": "Buffalo to Niagara Falls by train in 1h01",
+   "descripcion": "Amtrak: the fastest train takes 1h01, with 3 direct trains on weekdays and the first departure at 15:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/buffalo-niagara-falls/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-milwaukee-st-paul",
+   "imagen": "https://glosx.app/assets/img/pins/usa/milwaukee-st-paul.jpg",
+   "titulo": "Milwaukee to St. Paul by train in 5h52",
+   "descripcion": "Amtrak: the fastest train takes 5h52, with 3 direct trains on weekdays and the first departure at 12:49. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/milwaukee-st-paul/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-raleigh-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/raleigh-charlotte.jpg",
+   "titulo": "Raleigh to Charlotte by train in 2h58",
+   "descripcion": "Amtrak: the fastest train takes 2h58, with 3 direct trains on weekdays and the first departure at 06:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/raleigh-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-alexandria",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-alexandria.jpg",
+   "titulo": "New York to Alexandria by train in 4h11",
+   "descripcion": "Amtrak: the fastest train takes 4h11, with 9 direct trains on weekdays and the first departure at 06:03. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-alexandria/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-new-london",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-new-london.jpg",
+   "titulo": "Washington to New London by train in 6h08",
+   "descripcion": "Amtrak: the fastest train takes 6h08, with 8 direct trains on weekdays and the first departure at 05:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-new-london/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-oxnard",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-oxnard.jpg",
+   "titulo": "Los Angeles to Oxnard by train in 1h27",
+   "descripcion": "Amtrak: the fastest train takes 1h27, with 7 direct trains on weekdays and the first departure at 05:13. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-oxnard/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-ventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-ventura.jpg",
+   "titulo": "Los Angeles to Ventura by train in 1h49",
+   "descripcion": "Amtrak: the fastest train takes 1h49, with 6 direct trains on weekdays and the first departure at 05:13. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-ventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-trenton.jpg",
+   "titulo": "Newark to Trenton by train in 32 min",
+   "descripcion": "Amtrak: the fastest train takes 32 min, with 33 direct trains on weekdays and the first departure at 00:28. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-wilmington.jpg",
+   "titulo": "Newark to Wilmington by train in 1h15",
+   "descripcion": "Amtrak: the fastest train takes 1h15, with 37 direct trains on weekdays and the first departure at 05:06. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-wilmington.jpg",
+   "titulo": "Baltimore to Wilmington by train in 42 min",
+   "descripcion": "Amtrak: the fastest train takes 42 min, with 37 direct trains on weekdays and the first departure at 05:44. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-trenton.jpg",
+   "titulo": "Baltimore to Trenton by train in 1h38",
+   "descripcion": "Amtrak: the fastest train takes 1h38, with 19 direct trains on weekdays and the first departure at 05:44. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-west-palm-beach-aventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/west-palm-beach-aventura.jpg",
+   "titulo": "West Palm Beach to Aventura by train in 51 min",
+   "descripcion": "Brightline: the fastest train takes 51 min, with 18 direct trains on weekdays and the first departure at 05:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/west-palm-beach-aventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fort-lauderdale-aventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fort-lauderdale-aventura.jpg",
+   "titulo": "Fort Lauderdale to Aventura by train in 14 min",
+   "descripcion": "Brightline: the fastest train takes 14 min, with 18 direct trains on weekdays and the first departure at 06:34. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fort-lauderdale-aventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-bloomington-normal",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-bloomington-normal.jpg",
+   "titulo": "Chicago to Bloomington-Normal by train in 1h58",
+   "descripcion": "Amtrak: the fastest train takes 1h58, with 6 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-bloomington-normal/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-springfield-il",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-springfield-il.jpg",
+   "titulo": "Chicago to Springfield, Illinois by train in 2h55",
+   "descripcion": "Amtrak: the fastest train takes 2h55, with 6 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-springfield-il/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-fredericksburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-fredericksburg.jpg",
+   "titulo": "Philadelphia to Fredericksburg by train in 3h38",
+   "descripcion": "Amtrak: the fastest train takes 3h38, with 6 direct trains on weekdays and the first departure at 04:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-fredericksburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-fredericksburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-fredericksburg.jpg",
+   "titulo": "Washington to Fredericksburg by train in 1h03",
+   "descripcion": "Amtrak: the fastest train takes 1h03, with 6 direct trains on weekdays and the first departure at 07:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-fredericksburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-ventura",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-ventura.jpg",
+   "titulo": "San Diego to Ventura by train in 5h01",
+   "descripcion": "Amtrak: the fastest train takes 5h01, with 5 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-ventura/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-oxnard",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-oxnard.jpg",
+   "titulo": "San Diego to Oxnard by train in 4h47",
+   "descripcion": "Amtrak: the fastest train takes 4h47, with 5 direct trains on weekdays and the first departure at 04:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-oxnard/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-st-louis-kansas-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/st-louis-kansas-city.jpg",
+   "titulo": "St. Louis to Kansas City by train in 5h40",
+   "descripcion": "Amtrak: the fastest train takes 5h40, with 2 direct trains on weekdays and the first departure at 08:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/st-louis-kansas-city/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-davis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-davis.jpg",
+   "titulo": "Sacramento to Davis by train in 13 min",
+   "descripcion": "Amtrak: the fastest train takes 13 min, with 16 direct trains on weekdays and the first departure at 04:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-davis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-martinez",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-martinez.jpg",
+   "titulo": "Sacramento to Martinez by train in 59 min",
+   "descripcion": "Amtrak: the fastest train takes 59 min, with 16 direct trains on weekdays and the first departure at 04:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-martinez/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-emeryville-davis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/emeryville-davis.jpg",
+   "titulo": "Emeryville to Davis by train in 1h25",
+   "descripcion": "Amtrak: the fastest train takes 1h25, with 17 direct trains on weekdays and the first departure at 05:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/emeryville-davis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-davis",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-davis.jpg",
+   "titulo": "Oakland to Davis by train in 1h35",
+   "descripcion": "Amtrak: the fastest train takes 1h35, with 16 direct trains on weekdays and the first departure at 05:28. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-davis/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-emeryville-martinez",
+   "imagen": "https://glosx.app/assets/img/pins/usa/emeryville-martinez.jpg",
+   "titulo": "Emeryville to Martinez by train in 33 min",
+   "descripcion": "Amtrak: the fastest train takes 33 min, with 17 direct trains on weekdays and the first departure at 05:38. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/emeryville-martinez/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-oakland-martinez",
+   "imagen": "https://glosx.app/assets/img/pins/usa/oakland-martinez.jpg",
+   "titulo": "Oakland to Martinez by train in 47 min",
+   "descripcion": "Amtrak: the fastest train takes 47 min, with 16 direct trains on weekdays and the first departure at 05:28. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/oakland-martinez/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-charleston.jpg",
+   "titulo": "Newark to Charleston by train in 13h11",
+   "descripcion": "Amtrak: the fastest train takes 13h11, with 2 direct trains on weekdays and the first departure at 06:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-charleston.jpg",
+   "titulo": "Baltimore to Charleston by train in 10h49",
+   "descripcion": "Amtrak: the fastest train takes 10h49, with 2 direct trains on weekdays and the first departure at 08:41. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-savannah.jpg",
+   "titulo": "Baltimore to Savannah by train in 12h44",
+   "descripcion": "Amtrak: the fastest train takes 12h44, with 2 direct trains on weekdays and the first departure at 08:41. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-charleston.jpg",
+   "titulo": "Richmond to Charleston by train in 6h59",
+   "descripcion": "Amtrak: the fastest train takes 6h59, with 2 direct trains on weekdays and the first departure at 12:19. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-jacksonville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-jacksonville.jpg",
+   "titulo": "Richmond to Jacksonville by train in 11h35",
+   "descripcion": "Amtrak: the fastest train takes 11h35, with 2 direct trains on weekdays and the first departure at 16:07. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-jacksonville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-savannah-charleston",
+   "imagen": "https://glosx.app/assets/img/pins/usa/savannah-charleston.jpg",
+   "titulo": "Savannah to Charleston by train in 1h33",
+   "descripcion": "Amtrak: the fastest train takes 1h33, with 2 direct trains on weekdays and the first departure at 07:35. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/savannah-charleston/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-jacksonville-savannah",
+   "imagen": "https://glosx.app/assets/img/pins/usa/jacksonville-savannah.jpg",
+   "titulo": "Jacksonville to Savannah by train in 2h20",
+   "descripcion": "Amtrak: the fastest train takes 2h20, with 2 direct trains on weekdays and the first departure at 16:11. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/jacksonville-savannah/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-pittsburgh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-pittsburgh.jpg",
+   "titulo": "Newark to Pittsburgh by train in 9h07",
+   "descripcion": "Amtrak: the fastest train takes 9h07, with 2 direct trains on weekdays and the first departure at 06:07. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-pittsburgh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-raleigh",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-raleigh.jpg",
+   "titulo": "Richmond to Raleigh by train in 3h34",
+   "descripcion": "Amtrak: the fastest train takes 3h34, with 2 direct trains on weekdays and the first departure at 13:36. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-raleigh/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-haven-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-haven-wilmington.jpg",
+   "titulo": "New Haven to Wilmington by train in 3h15",
+   "descripcion": "Amtrak: the fastest train takes 3h15, with 17 direct trains on weekdays and the first departure at 06:12. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-haven-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-charlotte.jpg",
+   "titulo": "Newark to Charlotte by train in 12h10",
+   "descripcion": "Amtrak: the fastest train takes 12h10, with 2 direct trains on weekdays and the first departure at 07:24. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-charlotte",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-charlotte.jpg",
+   "titulo": "Baltimore to Charlotte by train in 9h30",
+   "descripcion": "Amtrak: the fastest train takes 9h30, with 2 direct trains on weekdays and the first departure at 09:53. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-charlotte/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-providence",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-providence.jpg",
+   "titulo": "Richmond to Providence by train in 10h06",
+   "descripcion": "Amtrak: the fastest train takes 10h06, with 2 direct trains on weekdays and the first departure at 05:54. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-providence/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-new-haven",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-new-haven.jpg",
+   "titulo": "Richmond to New Haven by train in 8h19",
+   "descripcion": "Amtrak: the fastest train takes 8h19, with 2 direct trains on weekdays and the first departure at 05:54. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-new-haven/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-stamford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-stamford.jpg",
+   "titulo": "Richmond to Stamford by train in 7h22",
+   "descripcion": "Amtrak: the fastest train takes 7h22, with 2 direct trains on weekdays and the first departure at 05:54. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-stamford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-baltimore-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/baltimore-williamsburg.jpg",
+   "titulo": "Baltimore to Williamsburg by train in 4h55",
+   "descripcion": "Amtrak: the fastest train takes 4h55, with 2 direct trains on weekdays and the first departure at 06:04. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/baltimore-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-richmond-williamsburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/richmond-williamsburg.jpg",
+   "titulo": "Richmond to Williamsburg by train in 1h19",
+   "descripcion": "Amtrak: the fastest train takes 1h19, with 2 direct trains on weekdays and the first departure at 09:34. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/richmond-williamsburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-fresno",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-fresno.jpg",
+   "titulo": "Sacramento to Fresno by train in 3h20",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 3h20, with 2 direct trains on weekdays and the first departure at 07:09. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-fresno/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-sacramento-bakersfield",
+   "imagen": "https://glosx.app/assets/img/pins/usa/sacramento-bakersfield.jpg",
+   "titulo": "Sacramento to Bakersfield by train in 5h31",
+   "descripcion": "Amtrak Gold Runner: the fastest train takes 5h31, with 2 direct trains on weekdays and the first departure at 07:09. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/sacramento-bakersfield/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fort-lauderdale-boca-raton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fort-lauderdale-boca-raton.jpg",
+   "titulo": "Fort Lauderdale to Boca Raton by train in 16 min",
+   "descripcion": "Brightline: the fastest train takes 16 min, with 15 direct trains on weekdays and the first departure at 06:20. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fort-lauderdale-boca-raton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-west-palm-beach-boca-raton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/west-palm-beach-boca-raton.jpg",
+   "titulo": "West Palm Beach to Boca Raton by train in 22 min",
+   "descripcion": "Brightline: the fastest train takes 22 min, with 15 direct trains on weekdays and the first departure at 05:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/west-palm-beach-boca-raton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-stamford-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/stamford-wilmington.jpg",
+   "titulo": "Stamford to Wilmington by train in 2h30",
+   "descripcion": "Amtrak: the fastest train takes 2h30, with 17 direct trains on weekdays and the first departure at 07:04. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/stamford-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-fredericksburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-fredericksburg.jpg",
+   "titulo": "New York to Fredericksburg by train in 5h07",
+   "descripcion": "Amtrak: the fastest train takes 5h07, with 6 direct trains on weekdays and the first departure at 07:05. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-fredericksburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-syracuse",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-syracuse.jpg",
+   "titulo": "New York to Syracuse by train in 5h39",
+   "descripcion": "Amtrak: the fastest train takes 5h39, with 4 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-syracuse/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-rochester",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-rochester.jpg",
+   "titulo": "New York to Rochester by train in 6h55",
+   "descripcion": "Amtrak: the fastest train takes 6h55, with 4 direct trains on weekdays and the first departure at 07:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-rochester/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-kalamazoo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-kalamazoo.jpg",
+   "titulo": "Chicago to Kalamazoo by train in 2h06",
+   "descripcion": "Amtrak: the fastest train takes 2h06, with 4 direct trains on weekdays and the first departure at 06:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-kalamazoo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-boston-alexandria",
+   "imagen": "https://glosx.app/assets/img/pins/usa/boston-alexandria.jpg",
+   "titulo": "Boston to Alexandria by train in 8h43",
+   "descripcion": "Amtrak: the fastest train takes 8h43, with 4 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/boston-alexandria/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-los-angeles-san-luis-obispo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/los-angeles-san-luis-obispo.jpg",
+   "titulo": "Los Angeles to San Luis Obispo by train in 5h01",
+   "descripcion": "Amtrak: the fastest train takes 5h01, with 4 direct trains on weekdays and the first departure at 05:13. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/los-angeles-san-luis-obispo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-providence-wilmington",
+   "imagen": "https://glosx.app/assets/img/pins/usa/providence-wilmington.jpg",
+   "titulo": "Providence to Wilmington by train in 4h54",
+   "descripcion": "Amtrak: the fastest train takes 4h54, with 14 direct trains on weekdays and the first departure at 06:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/providence-wilmington/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-anaheim-fullerton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/anaheim-fullerton.jpg",
+   "titulo": "Anaheim to Fullerton by train in 7 min",
+   "descripcion": "Amtrak: the fastest train takes 7 min, with 13 direct trains on weekdays and the first departure at 06:10. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/anaheim-fullerton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-anaheim-santa-ana",
+   "imagen": "https://glosx.app/assets/img/pins/usa/anaheim-santa-ana.jpg",
+   "titulo": "Anaheim to Santa Ana by train in 11 min",
+   "descripcion": "Amtrak: the fastest train takes 11 min, with 13 direct trains on weekdays and the first departure at 06:49. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/anaheim-santa-ana/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-anaheim-oceanside",
+   "imagen": "https://glosx.app/assets/img/pins/usa/anaheim-oceanside.jpg",
+   "titulo": "Anaheim to Oceanside by train in 1h15",
+   "descripcion": "Amtrak: the fastest train takes 1h15, with 13 direct trains on weekdays and the first departure at 06:49. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/anaheim-oceanside/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-harrisburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-harrisburg.jpg",
+   "titulo": "Newark to Harrisburg by train in 2h59",
+   "descripcion": "Amtrak: the fastest train takes 2h59, with 12 direct trains on weekdays and the first departure at 05:47. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-harrisburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-lancaster",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-lancaster.jpg",
+   "titulo": "Newark to Lancaster by train in 2h22",
+   "descripcion": "Amtrak: the fastest train takes 2h22, with 12 direct trains on weekdays and the first departure at 05:47. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-lancaster/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-albany-poughkeepsie",
+   "imagen": "https://glosx.app/assets/img/pins/usa/albany-poughkeepsie.jpg",
+   "titulo": "Albany to Poughkeepsie by train in 56 min",
+   "descripcion": "Amtrak: the fastest train takes 56 min, with 11 direct trains on weekdays and the first departure at 06:50. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/albany-poughkeepsie/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-newark-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/newark-bridgeport.jpg",
+   "titulo": "Newark to Bridgeport by train in 1h42",
+   "descripcion": "Amtrak: the fastest train takes 1h42, with 12 direct trains on weekdays and the first departure at 04:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/newark-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-stamford-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/stamford-bridgeport.jpg",
+   "titulo": "Stamford to Bridgeport by train in 27 min",
+   "descripcion": "Amtrak: the fastest train takes 27 min, with 12 direct trains on weekdays and the first departure at 06:34. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/stamford-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-haven-bridgeport",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-haven-bridgeport.jpg",
+   "titulo": "New Haven to Bridgeport by train in 17 min",
+   "descripcion": "Amtrak: the fastest train takes 17 min, with 11 direct trains on weekdays and the first departure at 06:12. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-haven-bridgeport/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-haven-trenton",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-haven-trenton.jpg",
+   "titulo": "New Haven to Trenton by train in 2h45",
+   "descripcion": "Amtrak: the fastest train takes 2h45, with 11 direct trains on weekdays and the first departure at 06:12. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-haven-trenton/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-champaign",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-champaign.jpg",
+   "titulo": "Chicago to Champaign by train in 2h31",
+   "descripcion": "Amtrak: the fastest train takes 2h31, with 3 direct trains on weekdays and the first departure at 08:15. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-champaign/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-charlottesville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-charlottesville.jpg",
+   "titulo": "Washington to Charlottesville by train in 2h17",
+   "descripcion": "Amtrak: the fastest train takes 2h17, with 3 direct trains on weekdays and the first departure at 07:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-charlottesville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-charlottesville",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-charlottesville.jpg",
+   "titulo": "Philadelphia to Charlottesville by train in 5h02",
+   "descripcion": "Amtrak: the fastest train takes 5h02, with 3 direct trains on weekdays and the first departure at 04:57. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-charlottesville/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-philadelphia-lynchburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/philadelphia-lynchburg.jpg",
+   "titulo": "Philadelphia to Lynchburg by train in 6h25",
+   "descripcion": "Amtrak: the fastest train takes 6h25, with 3 direct trains on weekdays and the first departure at 04:57. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/philadelphia-lynchburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-lynchburg",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-lynchburg.jpg",
+   "titulo": "Washington to Lynchburg by train in 3h40",
+   "descripcion": "Amtrak: the fastest train takes 3h40, with 3 direct trains on weekdays and the first departure at 07:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-lynchburg/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-ann-arbor",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-ann-arbor.jpg",
+   "titulo": "Chicago to Ann Arbor by train in 4h14",
+   "descripcion": "Amtrak: the fastest train takes 4h14, with 3 direct trains on weekdays and the first departure at 06:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-ann-arbor/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-springfield-ma",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-springfield-ma.jpg",
+   "titulo": "New York to Springfield, Massachusetts by train in 3h28",
+   "descripcion": "Amtrak: the fastest train takes 3h28, with 3 direct trains on weekdays and the first departure at 11:33. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-springfield-ma/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-hartford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-hartford.jpg",
+   "titulo": "New York to Hartford by train in 2h41",
+   "descripcion": "Amtrak: the fastest train takes 2h41, with 3 direct trains on weekdays and the first departure at 11:33. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-hartford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-haven-springfield-ma",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-haven-springfield-ma.jpg",
+   "titulo": "New Haven to Springfield, Massachusetts by train in 1h23",
+   "descripcion": "Amtrak: the fastest train takes 1h23, with 9 direct trains on weekdays and the first departure at 09:42. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-haven-springfield-ma/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-haven-hartford",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-haven-hartford.jpg",
+   "titulo": "New Haven to Hartford by train in 38 min",
+   "descripcion": "Amtrak: the fastest train takes 38 min, with 9 direct trains on weekdays and the first departure at 09:42. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-haven-hartford/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-albany-montreal",
+   "imagen": "https://glosx.app/assets/img/pins/usa/albany-montreal.jpg",
+   "titulo": "Albany to Montreal by train in 8h31",
+   "descripcion": "Amtrak: the fastest train takes 8h31, with 1 direct train a day and the first departure at 11:45. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/albany-montreal/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-emeryville-salt-lake-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/emeryville-salt-lake-city.jpg",
+   "titulo": "Emeryville to Salt Lake City by train in 17h47",
+   "descripcion": "Amtrak: the fastest train takes 17h47, with 1 direct train a day and the first departure at 08:08. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/emeryville-salt-lake-city/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-antonio-austin",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-antonio-austin.jpg",
+   "titulo": "San Antonio to Austin by train in 2h28",
+   "descripcion": "Amtrak: the fastest train takes 2h28, with 1 direct train a day and the first departure at 06:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-antonio-austin/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-antonio-fort-worth",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-antonio-fort-worth.jpg",
+   "titulo": "San Antonio to Fort Worth by train in 7h09",
+   "descripcion": "Amtrak: the fastest train takes 7h09, with 1 direct train a day and the first departure at 06:48. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-antonio-fort-worth/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-austin-fort-worth",
+   "imagen": "https://glosx.app/assets/img/pins/usa/austin-fort-worth.jpg",
+   "titulo": "Austin to Fort Worth by train in 4h31",
+   "descripcion": "Amtrak: the fastest train takes 4h31, with 1 direct train a day and the first departure at 09:26. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/austin-fort-worth/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-flagstaff-albuquerque",
+   "imagen": "https://glosx.app/assets/img/pins/usa/flagstaff-albuquerque.jpg",
+   "titulo": "Flagstaff to Albuquerque by train in 6h02",
+   "descripcion": "Amtrak: the fastest train takes 6h02, with 1 direct train a day and the first departure at 04:39. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/flagstaff-albuquerque/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-kansas-city-albuquerque",
+   "imagen": "https://glosx.app/assets/img/pins/usa/kansas-city-albuquerque.jpg",
+   "titulo": "Kansas City to Albuquerque by train in 17h47",
+   "descripcion": "Amtrak: the fastest train takes 17h47, with 1 direct train a day and the first departure at 21:37. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/kansas-city-albuquerque/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-new-york-norfolk",
+   "imagen": "https://glosx.app/assets/img/pins/usa/new-york-norfolk.jpg",
+   "titulo": "New York to Norfolk by train in 8h34",
+   "descripcion": "Amtrak: the fastest train takes 8h34, with 2 direct trains on weekdays and the first departure at 10:35. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/new-york-norfolk/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-washington-norfolk",
+   "imagen": "https://glosx.app/assets/img/pins/usa/washington-norfolk.jpg",
+   "titulo": "Washington to Norfolk by train in 4h34",
+   "descripcion": "Amtrak: the fastest train takes 4h34, with 2 direct trains on weekdays and the first departure at 14:35. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/washington-norfolk/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-san-diego-san-luis-obispo",
+   "imagen": "https://glosx.app/assets/img/pins/usa/san-diego-san-luis-obispo.jpg",
+   "titulo": "San Diego to San Luis Obispo by train in 8h36",
+   "descripcion": "Amtrak: the fastest train takes 8h36, with 2 direct trains on weekdays and the first departure at 06:01. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/san-diego-san-luis-obispo/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-chicago-grand-rapids",
+   "imagen": "https://glosx.app/assets/img/pins/usa/chicago-grand-rapids.jpg",
+   "titulo": "Chicago to Grand Rapids by train in 4h04",
+   "descripcion": "Amtrak: the fastest train takes 4h04, with 1 direct train a day and the first departure at 18:30. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/chicago-grand-rapids/",
+   "tablero": "Train travel USA"
+  },
+  {
+   "id": "usa-route-fort-worth-oklahoma-city",
+   "imagen": "https://glosx.app/assets/img/pins/usa/fort-worth-oklahoma-city.jpg",
+   "titulo": "Fort Worth to Oklahoma City by train in 4h02",
+   "descripcion": "Amtrak: the fastest train takes 4h02, with 1 direct train a day and the first departure at 17:25. Times, trains and how to book on glosx.app.",
+   "enlace": "https://glosx.app/rutas/fort-worth-oklahoma-city/",
+   "tablero": "Train travel USA"
+  }
+ ]
+}
