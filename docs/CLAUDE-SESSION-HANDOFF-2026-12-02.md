@@ -59,3 +59,9 @@ Con base en los datos de palabras clave orgánicas de Ahrefs (búsquedas de alto
 ## 8. Enlazado Interno Directo por País desde Portada (`index.html` y `es/index.html`)
 - **Commit `0052d10f52`:** Añadido un bloque `<div class="footer-links" aria-label="Trains by country">` en el pie de `index.html` y `es/index.html` con 13 enlaces directos hacia los hubs de cada país (`/swiss-trains/`, `/france-trains/`, `/germany-trains/`, `/italy-trains/`, `/spain-trains/` y `/horarios-trenes-espana/`, `/austria-trains/`, `/benelux-trains/`, `/norway-trains/`, `/sweden-trains/`, `/finland-trains/`, `/blog-japan-train-guide.html` y `/blog-blogs-viajar-tren-japon.html`, `/china-trains/`, `/usa-trains/`).
 - **Protección para Claude:** Conservar ambos bloques `.footer-links` en el `<footer>` de `index.html` y `es/index.html` al editar las portadas.
+
+## 9. Limpieza Visual en `rutas/index.html` y Nuevo Hub en Español `es/china-trains/`
+- **Limpieza de `rutas/index.html` (Commit `4bfb7f42ca`):** Eliminados los 323 recuadros redundantes `<a class="ri-es" ...>ES</a>` debajo de cada tarjeta de ruta, dejando una grilla limpia de una sola tarjeta por ruta (el índice en español vive en `es/rutas/index.html`).
+- **Nuevo hub en español `es/china-trains/index.html` (Commit `79af797ef1`):** Creada la guía pilar de trenes en China en español con los 167 corredores de alta velocidad enlazados a `/rutas/<slug>/es/`, estaciones principales, FAQ y cita al DOI `10.5281/zenodo.24758100`.
+- **Conexión `hreflang` y enlaces internos:** Añadido `hreflang="es"` recíproco entre `/china-trains/` y `/es/china-trains/`, y actualizados `es/index.html` y `es/rutas/index.html` para apuntar directamente a `/es/china-trains/` y `/es/usa-trains/`.
+- **Protección para Claude:** No regenerar recuadros `.ri-es` en `rutas/index.html` y conservar `es/china-trains/index.html` y los enlaces en español de `es/index.html`.
