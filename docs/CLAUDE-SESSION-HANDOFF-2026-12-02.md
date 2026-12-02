@@ -55,3 +55,7 @@ Con base en los datos de palabras clave orgánicas de Ahrefs (búsquedas de alto
 - **Kaggle (China):** [https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026](https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026)
 - **Kaggle (Japón):** [https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026](https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026)
 - **Estado final del ecosistema de datos abiertos:** Los 4 bloques regionales de `glosx.app` (Europa — 6-Country GTFS Subset, Estados Unidos, China y Japón) cuentan con su respectivo DOI en Zenodo y su dataset público en Kaggle enlazados desde `README.md`.
+
+## 8. Enlazado Interno Directo por País desde Portada (`index.html` y `es/index.html`)
+- **Commit `0052d10f52`:** Añadido un bloque `<div class="footer-links" aria-label="Trains by country">` en el pie de `index.html` y `es/index.html` con 13 enlaces directos hacia los hubs de cada país (`/swiss-trains/`, `/france-trains/`, `/germany-trains/`, `/italy-trains/`, `/spain-trains/` y `/horarios-trenes-espana/`, `/austria-trains/`, `/benelux-trains/`, `/norway-trains/`, `/sweden-trains/`, `/finland-trains/`, `/blog-japan-train-guide.html` y `/blog-blogs-viajar-tren-japon.html`, `/china-trains/`, `/usa-trains/`).
+- **Protección para Claude:** Conservar ambos bloques `.footer-links` en el `<footer>` de `index.html` y `es/index.html` al editar las portadas.
