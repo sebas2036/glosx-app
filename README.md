@@ -16,3 +16,5 @@ Free AI-powered rail trip planner and open-data timetable explorer covering **30
 - **Zenodo Open Dataset (Japan — 196 Shinkansen & Limited Express Corridors):** [Japan Shinkansen & Limited Express Train Timetable Summaries (DOI: 10.5281/zenodo.24758440)](https://doi.org/10.5281/zenodo.24758440)
 - **Kaggle Open Dataset (Europe):** [European Train Timetables: 6 Countries](https://www.kaggle.com/datasets/sebastianjasinsky/european-train-timetables-6-countries)
 - **Kaggle Open Dataset (United States):** [US Intercity Train Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/1-us-intercity-train-timetables-2026)
+- **Kaggle Open Dataset (China):** [China High-Speed Rail Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026)
+- **Kaggle Open Dataset (Japan):** [Japan Shinkansen & Limited Express Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026)

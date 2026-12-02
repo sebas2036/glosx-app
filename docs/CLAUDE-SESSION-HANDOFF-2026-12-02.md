@@ -50,3 +50,8 @@ Con base en los datos de palabras clave orgánicas de Ahrefs (búsquedas de alto
 - **Zenodo (DOI permanente):** Publicado bajo licencia CC BY 4.0 con DOI **`10.5281/zenodo.24758440`** (`https://doi.org/10.5281/zenodo.24758440`).
 - **Aclaración de cobertura europea:** Actualizados `README.md` y `llms.txt` para reflejar explícitamente la cobertura de **30 países en Europa** (indicando que `10.5281/zenodo.23827431` corresponde al subconjunto GTFS abierto de 6 países).
 - **Protección adicional para Claude:** Al regenerar `china-trains/index.html`, conservar el bloque `<h2>Open-Data Dataset &amp; Citation</h2>` al final de `<main>`.
+
+## 7. Publicación en Kaggle de China y Japón
+- **Kaggle (China):** [https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026](https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026)
+- **Kaggle (Japón):** [https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026](https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026)
+- **Estado final del ecosistema de datos abiertos:** Los 4 bloques regionales de `glosx.app` (Europa — 6-Country GTFS Subset, Estados Unidos, China y Japón) cuentan con su respectivo DOI en Zenodo y su dataset público en Kaggle enlazados desde `README.md`.
