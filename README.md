@@ -12,5 +12,6 @@ Free AI-powered rail trip planner and open-data timetable explorer covering **Eu
 - **Open Transport Data Switzerland (SBB) Official Showcase:** [WoW Train on opentransportdata.swiss](https://data.opentransportdata.swiss/en/showcase/wow-train) — using official GTFS timetable data (`Timetable 2026`) for [Swiss train connections](https://glosx.app/swiss-trains/).
 - **Zenodo Open Dataset (Europe — 6 Countries):** [European Train Timetable Summaries (DOI: 10.5281/zenodo.23827431)](https://doi.org/10.5281/zenodo.23827431)
 - **Zenodo Open Dataset (United States — Amtrak, Brightline, Gold Runner):** [US Intercity Train Timetable Summaries (DOI: 10.5281/zenodo.24755716)](https://doi.org/10.5281/zenodo.24755716)
+- **Zenodo Open Dataset (China — 167 High-Speed Corridors):** [China High-Speed Rail Timetable Summaries (DOI: 10.5281/zenodo.24758100)](https://doi.org/10.5281/zenodo.24758100)
 - **Kaggle Open Dataset (Europe):** [European Train Timetables: 6 Countries](https://www.kaggle.com/datasets/sebastianjasinsky/european-train-timetables-6-countries)
 - **Kaggle Open Dataset (United States):** [US Intercity Train Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/1-us-intercity-train-timetables-2026)
