@@ -3,12 +3,13 @@
 Free AI-powered rail trip planner and open-data timetable explorer covering **Europe, Japan, China, and the United States**.
 
 - **Live Web App:** [https://glosx.app/](https://glosx.app/)
-- **Route Guides (8 languages):** [https://glosx.app](https://glosx.app)
-- **AI & Agent Discovery Manifest (ARD):** [https://glosx.app](https://glosx.app)
-- **LLM Context File:** [https://glosx.app](https://glosx.app)
+- **Route Guides (8 languages):** [https://glosx.app/rutas/](https://glosx.app/rutas/)
+- **AI & Agent Discovery Manifest (ARD):** [https://glosx.app/.well-known/ard.json](https://glosx.app/.well-known/ard.json)
+- **LLM Context File:** [https://glosx.app/llms.txt](https://glosx.app/llms.txt)
 
 ## Official Showcases & Open-Data Publications
 
 - **Open Transport Data Switzerland (SBB) Official Showcase:** [WoW Train on opentransportdata.swiss](https://data.opentransportdata.swiss/en/showcase/wow-train) — using official GTFS timetable data (`Timetable 2026`) for [Swiss train connections](https://glosx.app/swiss-trains/).
-- **Kaggle Open Dataset:** [European Train Timetables: 6 Countries](https://://kaggle.com)
-- **Zenodo Open Dataset:** [European Train Timetables (DOI: 10.5281/zenodo.23827431)](https://doi.org/10.5281/zenodo.23827431)
+- **Zenodo Open Dataset (Europe — 6 Countries):** [European Train Timetable Summaries (DOI: 10.5281/zenodo.23827431)](https://doi.org/10.5281/zenodo.23827431)
+- **Zenodo Open Dataset (United States — Amtrak, Brightline, Gold Runner):** [US Intercity Train Timetable Summaries (DOI: 10.5281/zenodo.24755716)](https://doi.org/10.5281/zenodo.24755716)
+- **Kaggle Open Dataset:** [European Train Timetables: 6 Countries](https://www.kaggle.com)
