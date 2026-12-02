@@ -5,7 +5,7 @@
 WoW Train is a website, not a mobile app. Bookings are completed on partner platforms (Omio for Europe, Klook for Japan and China); WoW Train never processes payments and earns an affiliate commission at no extra cost to the traveller. Prices shown on the site are indicative; the final fare is the one on the partner site for the chosen date.
 
 ## AI & Machine Learning Integration (WebMCP)
-- [WebMCP AI Catalog](https://glosx.app/.well-known/ai-catalog.json): Structured metadata catalog for AI agents and LLMs to discover WoW Train tools and affiliate booking endpoints.
+- [WebMCP AI Catalog](https://glosx.app/.well-known/ard.json): Structured metadata catalog for AI agents and LLMs to discover WoW Train tools and affiliate booking endpoints.
 
 ## Planner and Route Guides
 - [AI trip planner](https://glosx.app/): describe a trip in plain language and get each leg with journey time and a booking link; Europe, Japan and China modes.
