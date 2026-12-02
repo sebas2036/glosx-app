@@ -1,0 +1,39 @@
+# Handoff y Registro de Cambios — `glosx.app` (2026-12-02)
+
+## 1. Manifiesto Agéntico ARD (`/.well-known/ard.json`) — Validado 4/4 en PageSpeed Insights
+- **Archivo creado:** `.well-known/ard.json` siguiendo el esquema oficial de Agent Resource Discovery (`entries` con `urn:air:glosx.app:webmcp:plan-train-itinerary`, `displayName`, `type`, `representativeQueries` y `data.tools`), incluyendo `"United States"` en el `enum` de regiones soportadas.
+- **Compatibilidad:** Se conservó `.well-known/ai-catalog.json` para clientes heredados.
+- **Actualización de `llms.txt`:** Se actualizó la referencia WebMCP hacia `https://glosx.app/.well-known/ard.json`.
+- **Resultado:** La auditoría de *Navegación agéntica* en PageSpeed Insights / Lighthouse subió de **3/4** a **4/4 (verde)** tanto en Ordenador como en Móvil.
+
+## 2. Enlazado Interno Estratégico para Rutas de Japón (Shinkansen / Yakumo)
+Con base en los datos de palabras clave orgánicas de Ahrefs (búsquedas de alto volumen posicionadas entre los puestos 4 y 10 en japonés), se agregaron 4 enlaces internos directos en las guías principales de Japón:
+- **`blog-japan-train-guide.html` (EN):**
+  - `/rutas/okayama-fukuyama/`
+  - `/rutas/nagoya-maibara/`
+  - `/rutas/morioka-akita/`
+  - `/rutas/okayama-yonago/`
+- **`ja/blog-japan-train-guide.html` (JA):**
+  - `/rutas/okayama-fukuyama/ja/` (岡山駅 → 福山駅（新幹線）)
+  - `/rutas/nagoya-maibara/ja/` (名古屋 → 米原（新幹線）)
+  - `/rutas/morioka-akita/ja/` (盛岡駅 → 秋田駅（新幹線）)
+  - `/rutas/okayama-yonago/ja/` (岡山駅 → 米子駅（やくも）)
+
+## 3. Publicación de Dataset Oficial de Estados Unidos (Zenodo + Kaggle) y Puentes de Autoridad
+- **Dataset generado (`train-times-usa.csv` — 1,728 filas):** Compilado desde feeds oficiales GTFS de diciembre 2026 (**Amtrak**, **Brightline** y **Gold Runner / San Joaquins**) con columnas de estaciones oficiales, horarios de primer/último tren, frecuencia diaria, duración mínima, servicios y URLs de referencia hacia `https://glosx.app/rutas/<slug>/` y `https://glosx.app/usa-trains/`.
+- **Zenodo (DOI permanente):** Publicado bajo licencia CC BY 4.0 con DOI **`10.5281/zenodo.24755716`** (`https://doi.org/10.5281/zenodo.24755716`).
+- **Kaggle (Backlink DR 90):** Publicado como dataset público en `https://www.kaggle.com/datasets/sebastianjasinsky/1-us-intercity-train-timetables-2026`.
+- **Conexión en el repositorio y sitio web:**
+  - **`usa-trains/index.html`:** Añadida sección *"Open-Data Dataset & Citation"* enlazando a `https://doi.org/10.5281/zenodo.24755716`.
+  - **`llms.txt`:** Añadida entrada del dataset de EE. UU. y su DOI (`https://doi.org/10.5281/zenodo.24755716`) en la sección *Open-Data Timetables & Official Showcases*.
+  - **`README.md` (raíz de `sebas2036/glosx-app`):** Creado y sincronizado en `main` (commit `5473ac54e3`) enlazando `https://glosx.app/`, `https://glosx.app/rutas/`, `https://glosx.app/.well-known/ard.json`, `https://glosx.app/llms.txt`, el Showcase oficial de Suiza (`https://data.opentransportdata.swiss/en/showcase/wow-train`), ambos DOIs de Zenodo (`https://doi.org/10.5281/zenodo.23827431` y `https://doi.org/10.5281/zenodo.24755716`) y ambos datasets de Kaggle.
+  - **`docs/ARD-MANIFEST-UPDATE-2026-12-02.md`:** Documentación técnica guardada en el repositorio.
+
+## 4. Indexación y Seguimiento Pendiente
+- **Google Search Console:** Solicitada manualmente la reindexación de:
+  1. `https://glosx.app/usa-trains/`
+  2. `https://glosx.app/blog-japan-train-guide.html`
+  3. `https://glosx.app/ja/blog-japan-train-guide.html`
+- **Próximos pasos sugeridos para Claude:**
+  - No sobrescribir `README.md`, `llms.txt`, `usa-trains/index.html`, `blog-japan-train-guide.html`, `ja/blog-japan-train-guide.html` ni `.well-known/ard.json` sin conservar estas adiciones.
+  - Si se generan nuevos lotes de rutas o scripts de actualización de `usa-trains/`, mantener el bloque `<h2>Open-Data Dataset &amp; Citation</h2>` al final de `<main>`.
