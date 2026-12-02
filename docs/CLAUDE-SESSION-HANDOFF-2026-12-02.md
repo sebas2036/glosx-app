@@ -37,3 +37,16 @@ Con base en los datos de palabras clave orgánicas de Ahrefs (búsquedas de alto
 - **Próximos pasos sugeridos para Claude:**
   - No sobrescribir `README.md`, `llms.txt`, `usa-trains/index.html`, `blog-japan-train-guide.html`, `ja/blog-japan-train-guide.html` ni `.well-known/ard.json` sin conservar estas adiciones.
   - Si se generan nuevos lotes de rutas o scripts de actualización de `usa-trains/`, mantener el bloque `<h2>Open-Data Dataset &amp; Citation</h2>` al final de `<main>`.
+
+## 5. Dataset Oficial de China (Zenodo) y Enlazado
+- **Dataset generado (`train-times-china.csv` — 167 corredores):** Extraído desde `china-trains/index.html` con estaciones principales, tiempos más rápidos y categorías de tren (`G`, `D`, `C`).
+- **Zenodo (DOI permanente):** Publicado bajo licencia CC BY 4.0 con DOI **`10.5281/zenodo.24758100`** (`https://doi.org/10.5281/zenodo.24758100`).
+- **Conexión en el repositorio y sitio web:**
+  - **`china-trains/index.html`:** Añadida sección *"Open-Data Dataset & Citation"* al final de `<main>` enlazando a `https://doi.org/10.5281/zenodo.24758100`.
+  - **`llms.txt` y `README.md`:** Añadido el dataset de China y su DOI oficial.
+
+## 6. Dataset Oficial de Japón (Zenodo) y Aclaración de Cobertura Europea (30 Países)
+- **Dataset generado (`train-times-japan.csv` — 196 corredores):** Compilado desde `scripts/japan-pairs-data.json` y `scripts/japan-cities-meta.js` con regiones, tiempos mínimos en minutos, categoría (`Shinkansen` / `Limited Express`) y nombres de servicios (`Nozomi`, `Hikari`, `Hayabusa`, `Komachi`, `Haruka`, `Narita Express`, `Yakumo`, etc.).
+- **Zenodo (DOI permanente):** Publicado bajo licencia CC BY 4.0 con DOI **`10.5281/zenodo.24758440`** (`https://doi.org/10.5281/zenodo.24758440`).
+- **Aclaración de cobertura europea:** Actualizados `README.md` y `llms.txt` para reflejar explícitamente la cobertura de **30 países en Europa** (indicando que `10.5281/zenodo.23827431` corresponde al subconjunto GTFS abierto de 6 países).
+- **Protección adicional para Claude:** Al regenerar `china-trains/index.html`, conservar el bloque `<h2>Open-Data Dataset &amp; Citation</h2>` al final de `<main>`.
