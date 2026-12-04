@@ -980,8 +980,100 @@
     });
     allBtn.addEventListener('click', function () { allBox.hidden = !allBox.hidden; allBtn.textContent = u.all + ' (' + cities.length + ') ' + (allBox.hidden ? '▾' : '▴'); });
     panel.querySelector('.hotels-pop').appendChild(allBtn); panel.querySelector('.hotels-pop').appendChild(allBox);
+    buildPlan(panel, ci, co, cities);
     card.appendChild(panel);
     return panel;
+  }
+  // Plan de viaje por ciudad dentro de Hoteles (4-dic-2026): "3 días en Roma" -> días con mañana, tarde y noche
+  // (glosx-backend /api/city-plan), la zona para dormir con Klook/Booking y cada actividad reservable con GetYourGuide.
+  // Sin precios: la IA solo arma el recorrido.
+  var PLAN_UI = {
+    en: { lab: 'What do you want to do?', ph: '3 days in Rome', go: 'Plan my trip', ex: ['Weekend in Paris', '3 days in Rome', '2 days in Vienna', '4 days in Tokyo'], load: 'Putting your plan together…', err: 'We could not build that plan. Try a city and a number of days, like "3 days in Rome".', rate: 'Too many requests. Try again in a minute.', day: 'Day', w: { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening' }, stay: 'Where to stay', kl: 'Hotels on Klook', bk: 'Hotels on Booking', gyg: 'Tickets on GetYourGuide', train: 'Plan the train to {c}', trainTxt: 'Train to {c} from ', dates: 'Add your dates above the city list to see availability.', ai: 'Plan made with AI: check opening hours before you go.' },
+    es: { lab: '¿Qué quieres hacer?', ph: '3 días en Roma', go: 'Armar mi plan', ex: ['Fin de semana en París', '3 días en Roma', '2 días en Viena', '4 días en Tokio'], load: 'Armando tu plan…', err: 'No pudimos armar ese plan. Prueba con una ciudad y los días, por ejemplo «3 días en Roma».', rate: 'Demasiadas consultas seguidas. Prueba de nuevo en un minuto.', day: 'Día', w: { morning: 'Mañana', afternoon: 'Tarde', evening: 'Noche' }, stay: 'Dónde dormir', kl: 'Hoteles en Klook', bk: 'Hoteles en Booking', gyg: 'Entradas en GetYourGuide', train: 'Planificar el tren a {c}', trainTxt: 'Tren a {c} desde ', dates: 'Pon tus fechas de entrada y salida para ver la disponibilidad.', ai: 'Plan armado con IA: revisa los horarios antes de ir.' },
+    fr: { lab: 'Que voulez-vous faire ?', ph: '3 jours à Rome', go: 'Créer mon programme', ex: ['Week-end à Paris', '3 jours à Rome', '2 jours à Vienne', '4 jours à Tokyo'], load: 'Préparation de votre programme…', err: 'Impossible de créer ce programme. Essayez une ville et un nombre de jours, comme « 3 jours à Rome ».', rate: 'Trop de demandes. Réessayez dans une minute.', day: 'Jour', w: { morning: 'Matin', afternoon: 'Après-midi', evening: 'Soir' }, stay: 'Où dormir', kl: 'Hôtels sur Klook', bk: 'Hôtels sur Booking', gyg: 'Billets sur GetYourGuide', train: 'Préparer le train pour {c}', trainTxt: 'Train pour {c} depuis ', dates: 'Indiquez vos dates d’arrivée et de départ pour voir les disponibilités.', ai: 'Programme créé avec l’IA : vérifiez les horaires avant d’y aller.' },
+    it: { lab: 'Cosa vuoi fare?', ph: '3 giorni a Roma', go: 'Crea il mio piano', ex: ['Weekend a Parigi', '3 giorni a Roma', '2 giorni a Vienna', '4 giorni a Tokyo'], load: 'Sto preparando il tuo piano…', err: 'Non siamo riusciti a creare il piano. Prova con una città e i giorni, ad esempio «3 giorni a Roma».', rate: 'Troppe richieste. Riprova tra un minuto.', day: 'Giorno', w: { morning: 'Mattina', afternoon: 'Pomeriggio', evening: 'Sera' }, stay: 'Dove dormire', kl: 'Hotel su Klook', bk: 'Hotel su Booking', gyg: 'Biglietti su GetYourGuide', train: 'Organizza il treno per {c}', trainTxt: 'Treno per {c} da ', dates: 'Inserisci le date di arrivo e partenza per vedere la disponibilità.', ai: 'Piano creato con l’IA: controlla gli orari prima di andare.' },
+    de: { lab: 'Was möchtest du machen?', ph: '3 Tage in Rom', go: 'Plan erstellen', ex: ['Wochenende in Paris', '3 Tage in Rom', '2 Tage in Wien', '4 Tage in Tokio'], load: 'Dein Plan wird erstellt…', err: 'Dieser Plan ließ sich nicht erstellen. Versuch es mit Stadt und Tagen, z. B. „3 Tage in Rom“.', rate: 'Zu viele Anfragen. Versuch es in einer Minute noch einmal.', day: 'Tag', w: { morning: 'Vormittag', afternoon: 'Nachmittag', evening: 'Abend' }, stay: 'Wo übernachten', kl: 'Hotels bei Klook', bk: 'Hotels bei Booking', gyg: 'Tickets bei GetYourGuide', train: 'Zug nach {c} planen', trainTxt: 'Zug nach {c} ab ', dates: 'Gib An- und Abreise an, um die Verfügbarkeit zu sehen.', ai: 'Mit KI erstellt: prüfe die Öffnungszeiten vor dem Besuch.' },
+    pt: { lab: 'O que quer fazer?', ph: '3 dias em Roma', go: 'Criar o meu plano', ex: ['Fim de semana em Paris', '3 dias em Roma', '2 dias em Viena', '4 dias em Tóquio'], load: 'A preparar o seu plano…', err: 'Não conseguimos criar esse plano. Tente uma cidade e os dias, por exemplo «3 dias em Roma».', rate: 'Pedidos a mais. Tente de novo dentro de um minuto.', day: 'Dia', w: { morning: 'Manhã', afternoon: 'Tarde', evening: 'Noite' }, stay: 'Onde ficar', kl: 'Hotéis na Klook', bk: 'Hotéis na Booking', gyg: 'Bilhetes na GetYourGuide', train: 'Planear o comboio para {c}', trainTxt: 'Comboio para {c} desde ', dates: 'Indique as datas de entrada e saída para ver a disponibilidade.', ai: 'Plano feito com IA: confirme os horários antes de ir.' },
+    ja: { lab: '何をしたいですか？', ph: 'ローマで3日間', go: 'プランを作る', ex: ['パリで週末', 'ローマで3日間', 'ウィーンで2日間', '東京で4日間'], load: 'プランを作成中…', err: 'プランを作れませんでした。「ローマで3日間」のように、都市と日数を入れてください。', rate: 'リクエストが多すぎます。1分後にもう一度お試しください。', day: '日目', w: { morning: '午前', afternoon: '午後', evening: '夜' }, stay: '泊まるエリア', kl: 'Klookでホテルを見る', bk: 'Bookingでホテルを見る', gyg: 'GetYourGuideでチケット', train: '{c}への列車を調べる', trainTxt: '{c}行きの列車　出発地：', dates: 'チェックインとチェックアウトの日付を入れると空室を確認できます。', ai: 'AIで作成したプランです。出かける前に営業時間を確認してください。' },
+    zh: { lab: '你想怎么玩？', ph: '罗马3天', go: '生成行程', ex: ['巴黎周末', '罗马3天', '维也纳2天', '东京4天'], load: '正在生成行程…', err: '无法生成这个行程。请输入城市和天数，例如“罗马3天”。', rate: '请求过多，请一分钟后再试。', day: '第{n}天', w: { morning: '上午', afternoon: '下午', evening: '晚上' }, stay: '住在哪里', kl: '在Klook看酒店', bk: '在Booking看酒店', gyg: '在GetYourGuide买票', train: '规划去{c}的火车', trainTxt: '去{c}的火车，出发地：', dates: '填写入住和退房日期即可查看空房。', ai: '行程由AI生成，出发前请确认开放时间。' }
+  };
+  var PLAN_API = 'https://glosx-backend-production.up.railway.app/api/city-plan';
+  function planDay(u, n) { return u.day.indexOf('{n}') !== -1 ? u.day.replace('{n}', n) : (lang() === 'ja' ? n + u.day : u.day + ' ' + n); }
+  function buildPlan(panel, ci, co, cities) {
+    var u = PLAN_UI[lang()] || PLAN_UI.en;
+    var aff = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
+    var box = document.createElement('div'); box.className = 'plan-box';
+    box.innerHTML = '<form class="plan-ask"><label class="plan-field"><span class="plan-lab"></span><input type="text" class="plan-input" maxlength="120" autocomplete="off" /></label><button type="submit" class="plan-go"></button></form><div class="plan-ex"></div><div class="plan-out" aria-live="polite"></div>';
+    var form = box.querySelector('.plan-ask'), inp = box.querySelector('.plan-input'), go = box.querySelector('.plan-go'), out = box.querySelector('.plan-out');
+    box.querySelector('.plan-lab').textContent = u.lab; inp.placeholder = u.ph; go.textContent = u.go;
+    u.ex.forEach(function (x) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'plan-chip'; b.textContent = x;
+      b.addEventListener('click', function () { inp.value = x; run(); });
+      box.querySelector('.plan-ex').appendChild(b);
+    });
+    function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+    function dates() { var d1 = ci.value && co.value && co.value > ci.value ? ci.value : ''; return { d1: d1, d2: d1 ? co.value : '' }; }
+    function track(src, extra) { try { if (typeof gtag === 'function') gtag('event', 'ui_click', Object.assign({ source: src }, extra || {})); } catch (e) {} }
+    function render(p) {
+      out.innerHTML = '';
+      var head = el('div', 'plan-head'); head.appendChild(el('h3', 'plan-title', p.title)); if (p.summary) head.appendChild(el('p', 'plan-sum', p.summary)); out.appendChild(head);
+      var grid = el('div', 'plan-grid'), col = el('div', 'plan-days'), side = el('aside', 'plan-side');
+      p.days.forEach(function (d) {
+        var day = el('section', 'plan-day'), h = el('h4'); h.appendChild(el('span', 'plan-dn', planDay(u, d.n))); h.appendChild(document.createTextNode(d.theme || '')); day.appendChild(h);
+        d.blocks.forEach(function (b) {
+          var row = el('div', 'plan-step'); row.appendChild(el('div', 'plan-when', u.w[b.when] || ''));
+          var txt = el('div', 'plan-what'); txt.appendChild(el('strong', null, b.activity)); if (b.note) txt.appendChild(el('span', 'plan-note', b.note));
+          if (b.bookable && b.search_en) {
+            var a = el('a', 'plan-gyg', u.gyg); a.href = aff + '/getyourguide?q=' + encodeURIComponent(b.search_en); a.target = '_blank'; a.rel = 'noopener sponsored';
+            a.addEventListener('click', function () { track('plan_getyourguide', { city: p.city_en }); }); txt.appendChild(a);
+          }
+          row.appendChild(txt); day.appendChild(row);
+        });
+        col.appendChild(day);
+      });
+      var stay = el('div', 'plan-stay'); stay.appendChild(el('small', null, u.stay)); stay.appendChild(el('b', null, p.stay.area || p.city_en)); if (p.stay.why) stay.appendChild(el('p', null, p.stay.why)); side.appendChild(stay);
+      var kc = cities.filter(function (c) { return hnorm(c) === hnorm(p.city_en); })[0];
+      var btns = el('div', 'plan-hotels');
+      if (kc) {
+        var k = el('button', 'plan-kl', u.kl); k.type = 'button';
+        k.addEventListener('click', function () { var d = dates(); if (typeof window.goKlookHotelCity === 'function') window.goKlookHotelCity(kc, d.d1, d.d2); track('plan_hotels_klook', { city: kc }); });
+        btns.appendChild(k);
+      }
+      var bkb = el('button', 'plan-bk', u.bk); bkb.type = 'button';
+      bkb.addEventListener('click', function () {
+        var d = dates(), q = (p.stay.area_en ? p.stay.area_en + ', ' : '') + p.city_en;
+        window.open(aff + '/booking-hotel?city=' + encodeURIComponent(q) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : ''), '_blank', 'noopener');
+        track('plan_hotels_booking', { city: p.city_en });
+      });
+      btns.appendChild(bkb); side.appendChild(btns);
+      if (!dates().d1) side.appendChild(el('p', 'plan-tip', u.dates));
+      var cName = hname(lang(), kc || p.city_en);
+      var tr = el('button', 'plan-train', u.train.replace('{c}', cName)); tr.type = 'button';
+      tr.addEventListener('click', function () {
+        track('plan_train', { city: p.city_en });
+        if (typeof closeHotels === 'function') closeHotels();
+        var ai = document.getElementById('aiInput');
+        if (ai) { ai.value = u.trainTxt.replace('{c}', cName); ai.focus(); try { ai.setSelectionRange(ai.value.length, ai.value.length); } catch (e) {} ai.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+      });
+      side.appendChild(tr);
+      grid.appendChild(col); grid.appendChild(side); out.appendChild(grid);
+      out.appendChild(el('p', 'plan-ai', u.ai));
+    }
+    function run() {
+      var q = inp.value.trim(); if (q.length < 3) { inp.focus(); return; }
+      out.innerHTML = ''; out.appendChild(el('p', 'plan-load', u.load)); go.disabled = true; box.classList.add('busy');
+      track('plan_submit', { q: q.slice(0, 60) });
+      fetch(PLAN_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: q, lang: lang() }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (x) {
+          if (x.j && x.j.valid && x.j.days) { render(x.j); return; }
+          out.innerHTML = ''; out.appendChild(el('p', 'plan-err', x.s === 429 ? u.rate : (x.j && x.j.error && x.j.error.length > 6 ? x.j.error : u.err)));
+        })
+        .catch(function () { out.innerHTML = ''; out.appendChild(el('p', 'plan-err', u.err)); })
+        .then(function () { go.disabled = false; box.classList.remove('busy'); });
+    }
+    form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+    panel.insertBefore(box, panel.firstChild);
   }
   // Mosaico de fotos de hotel que sustituye a la foto del tren mientras está activo el chip Hoteles.
   function ensureMosaic() {
