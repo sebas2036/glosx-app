@@ -1338,3 +1338,12 @@ html body.home-v2 .search-card > .region-switch .region-hotels:not(.on):hover { 
   .plan-step { grid-template-columns: 1fr; gap: 2px; }
   .plan-title { font-size: 21px; }
 }
+
+/* Recorridos de 2 a 4 tramos en el celular (4-dic-2026): una tarjeta por fila (antes 2 columnas de ~140 px con texto
+   palabra por palabra) y el botón de Omio arriba, justo debajo de la ruta y el tipo de tren. */
+@media (max-width: 760px) {
+  body.home-v2 .search-card .ai-results .ai-segments:is(.cols-2, .cols-3, .cols-4) { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  body.home-v2 .search-card .ai-results .ai-segments:is(.cols-2, .cols-3, .cols-4) > .ai-segment > .ai-segment-header { order: -4; }
+  body.home-v2 .search-card .ai-results .ai-segments:is(.cols-2, .cols-3, .cols-4) > .ai-segment > .ai-segment-train { order: -3; }
+  body.home-v2 .search-card .ai-results .ai-segments:is(.cols-2, .cols-3, .cols-4) > .ai-segment > .ai-segment-buy { order: -2; width: 100%; margin: 10px 0 6px; }
+}
