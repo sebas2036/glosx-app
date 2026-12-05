@@ -67,7 +67,7 @@ Orden para repetirlo: generar, enlazar, repartir sitemaps. Los dos primeros son 
 - Auditoría de las plantillas de `/rutas/`: 6.236 páginas, 6.232 bloques JSON-LD, 0 errores de sintaxis. Tipos presentes: FAQPage, BreadcrumbList, Article con ImageObject, TrainTrip, TrainStation, PostalAddress, Organization y VideoObject (20 páginas). Se comprobaron las propiedades requeridas y recomendadas por Google de cada tipo: no falta ninguna.
 - Auditoría de los 56 `Dataset` del resto del sitio: `license` (URL), `spatialCoverage`, `temporalCoverage` y `contentUrl` correctos en todos. La causa de las advertencias eran las 8 páginas `last-train-europe` (una por idioma), que no declaraban `distribution`.
 - Corrección: se agregó `distribution` con los 6 CSV que ya existen en `assets/data/` (Suiza, Austria, Suecia, Finlandia, Noruega y España, formato text/csv) y `inLanguage`. No se inventó ningún dato.
-- Errores de texto corregidos en `spatialCoverage`: "Finlandiaia" (italiano) pasa a "Finlandia", "Finlandee" (francés) pasa a "Finlande". La página en español tenía los países en inglés y ahora usa Suiza, Austria, Suecia, Finlandia, Noruega y España.
+- Errores de texto corregidos en `spatialCoverage`: "Finlandiaia" y "Finlandiaiaia" (italiano, en el dato estructurado y en el texto visible) pasan a "Finlandia", y "Finlandee" (francés, en ambos sitios) pasa a "Finlande". La página en español tenía los países en inglés y ahora usa Suiza, Austria, Suecia, Finlandia, Noruega y España.
 
 ### 4. Verificación
 - 224 archivos HTML de itinerarios, 0 emojis, JSON-LD válido en todos.
