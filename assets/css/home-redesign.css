@@ -1494,3 +1494,14 @@ body.home-v2.hotels-mode #aiResults { display: none !important; }
 .plan-hotels > .plan-bk { order: 1; grid-column: 1 / -1; }
 .plan-hotels > .plan-kl { order: 2; grid-column: 1 / -1; border: 0; background: transparent; box-shadow: none; padding: 6px 10px; font-size: 13px; font-weight: 600; color: #c94600; text-decoration: underline; text-underline-offset: 3px; }
 .plan-hotels > .plan-kl:hover { box-shadow: none; color: #a13800; }
+
+/* plan: esenciales de viaje bajo el itinerario */
+.plan-ess { margin-top: 16px; padding: 16px 20px 18px; border: 1px solid #e8e6e3; border-radius: 16px; background: #fff; }
+.plan-ess-title { font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #6b6f7d; margin-bottom: 10px; }
+.plan-ess-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.plan-ess-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 11px 14px; border: 1.5px solid #e3e5ec; border-radius: 12px; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+.plan-ess-item::after { content: "\2192"; color: #C10016; font-weight: 700; }
+.plan-ess-item:hover { border-color: #C10016; color: #C10016; }
+.plan-ess-item:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+@media (max-width: 560px) { .plan-ess-row { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .plan-ess-item { transition: none; } }

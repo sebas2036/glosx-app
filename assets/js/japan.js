@@ -1298,6 +1298,25 @@
         }, target !== current ? 250 : 0);
       });
       side.appendChild(tr);
+      // esenciales de viaje bajo el itinerario (mismos aliados de la sección Esenciales; sin datos del visitante)
+      var ESS = {
+        es: ['Esenciales para tu viaje', ['Traslado desde el aeropuerto', 'eSIM de datos', 'Entradas a atracciones', 'Guardar equipaje']],
+        en: ['Travel essentials', ['Airport transfer', 'Data eSIM', 'Attraction tickets', 'Luggage storage']],
+        fr: ['Essentiels du voyage', ['Transfert depuis l\u2019aéroport', 'eSIM de données', 'Billets d\u2019attractions', 'Consigne à bagages']],
+        it: ['Essenziali di viaggio', ['Transfer dall\u2019aeroporto', 'eSIM dati', 'Biglietti per le attrazioni', 'Deposito bagagli']],
+        de: ['Reise-Essentials', ['Flughafentransfer', 'Daten-eSIM', 'Eintrittskarten', 'Gepäckaufbewahrung']],
+        pt: ['Essenciais da viagem', ['Transfer do aeroporto', 'eSIM de dados', 'Ingressos para atrações', 'Guarda-volumes']],
+        ja: ['旅の必需品', ['空港送迎', 'データeSIM', '観光施設のチケット', '荷物預かり']],
+        zh: ['旅行必备', ['机场接送', '流量eSIM', '景点门票', '行李寄存']]
+      };
+      var es = ESS[lang()] || ESS.en, ess = el('div', 'plan-ess'); ess.appendChild(el('div', 'plan-ess-title', es[0]));
+      var essRow = el('div', 'plan-ess-row');
+      ['kiwitaxi', 'yesim', 'tiqets', 'storage'].forEach(function (k, i) {
+        var a = el('a', 'plan-ess-item', es[1][i]); a.href = aff + '/' + k; a.target = '_blank'; a.rel = 'noopener sponsored';
+        a.addEventListener('click', function () { track('plan_essential_' + k, { city: p.city_en }); });
+        essRow.appendChild(a);
+      });
+      ess.appendChild(essRow); col.appendChild(ess);
       grid.appendChild(col); grid.appendChild(side); out.appendChild(grid);
       var aiNote = el('p', 'plan-ai', u.ai + ' ' + u.photos + ' '); var pxl = el('a', null, 'Pexels'); pxl.href = 'https://www.pexels.com'; pxl.target = '_blank'; pxl.rel = 'noopener'; aiNote.appendChild(pxl); out.appendChild(aiNote);
     }
