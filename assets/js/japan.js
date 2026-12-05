@@ -1006,6 +1006,26 @@
       'Eiffel Tower': { photo: px(17501700), hotel: { n: 'Hôtel le Derby Alma by Inwood Hotels', s: 4 } },
       'Louvre': { photo: px(25053918), hotel: { n: 'Hôtel Brighton - Esprit de France', s: 4 } },
       'Le Marais': { photo: px(32566682), hotel: { n: 'Charles V', s: 4 } }
+    },
+    Rome: {
+      'Colosseum': { photo: px(15562413), hotel: { n: 'Mercure Roma Centro Colosseo', s: 4 } },
+      'Vatican': { photo: px(12044711), hotel: { n: 'Hotel Della Conciliazione', s: 4 } },
+      'Trastevere': { photo: px(36810433), hotel: { n: 'Loly Boutique Hotel Roma', s: 4 } }
+    },
+    Barcelona: {
+      'Sagrada Familia': { photo: px(16984552), hotel: { n: 'Sercotel Hotel Rosellon', s: 4 } },
+      'Gothic Quarter': { photo: px(10936417), hotel: { n: 'Hotel Medinaceli', s: 4 } },
+      'Plaça de Catalunya': { photo: px(27020835), hotel: { n: 'Hotel Royal Ramblas', s: 4 } }
+    },
+    London: {
+      'Westminster': { photo: px(30029654), hotel: { n: 'The Grand at Trafalgar Square', s: 4 } },
+      'Covent Garden': { photo: px(30847182), hotel: { n: 'Page8, Page Hotels', s: 4 } },
+      'Kensington': { photo: px(34715004), hotel: { n: 'The Gore London - Starhotels Collezione', s: 4 } }
+    },
+    Amsterdam: {
+      'Dam Square': { photo: px(36266235), hotel: { n: 'Hotel Estheréa', s: 4 } },
+      'Museumplein': { photo: px(40231231), hotel: { n: 'Park Centraal Amsterdam', s: 4 } },
+      'Jordaan': { photo: px(37034526), hotel: { n: 'Hotel Mercier', s: 4 } }
     }
   };
   var PLAN_API = 'https://glosx-backend-production.up.railway.app/api/city-plan';
