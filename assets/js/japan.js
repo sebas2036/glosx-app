@@ -1268,8 +1268,15 @@
       tr.addEventListener('click', function () {
         track('plan_train', { city: p.city_en });
         if (typeof closeHotels === 'function') closeHotels();
-        var ai = document.getElementById('aiInput');
-        if (ai) { ai.value = u.trainTxt.replace('{c}', cName); ai.focus(); try { ai.setSelectionRange(ai.value.length, ai.value.length); } catch (e) {} ai.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+        // La pestaña de trenes es la del país de la ciudad del plan (Roma -> Europa), no la que estaba abierta antes (p. ej. Japón).
+        var cty = String(p.country_en || '').toLowerCase();
+        var target = /japan/.test(cty) ? 'japan' : /china/.test(cty) ? 'china' : /united states|usa|^us$|america/.test(cty) ? 'usa' : 'europe';
+        var current = (typeof window.glosxUsaActive === 'function' && window.glosxUsaActive()) ? 'usa' : region;
+        if (target !== current) { var rb = document.querySelector('.region-switch .region-btn[data-region="' + target + '"]'); if (rb) rb.click(); }
+        setTimeout(function () {
+          var ai = document.getElementById('aiInput');
+          if (ai) { ai.value = u.trainTxt.replace('{c}', cName); ai.focus(); try { ai.setSelectionRange(ai.value.length, ai.value.length); } catch (e) {} ai.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+        }, target !== current ? 250 : 0);
       });
       side.appendChild(tr);
       grid.appendChild(col); grid.appendChild(side); out.appendChild(grid);
