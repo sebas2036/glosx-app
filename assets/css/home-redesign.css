@@ -1515,3 +1515,11 @@ body[data-region="japan"] .plan-ess-ico { color: #FF5B00; }
 .plan-more { display: inline-block; margin: 2px 0 6px; font-size: 14px; font-weight: 600; color: #C10016; text-decoration: underline; text-underline-offset: 3px; }
 .plan-more:hover { color: #8f0011; }
 .plan-more:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; border-radius: 4px; }
+
+/* portada: enlace a /itinerarios/ bajo el planificador */
+.home-itin { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 4px 0 2px; padding: 9px 16px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; color: #3d4152; text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+.home-itin strong { color: #1d2030; font-weight: 700; }
+.home-itin:hover { border-color: #C10016; color: #C10016; } .home-itin:hover strong { color: #C10016; }
+.home-itin:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+body.hotels-mode .home-itin { display: none; }
+@media (prefers-reduced-motion: reduce) { .home-itin { transition: none; } }

@@ -1442,6 +1442,27 @@
       }
     }, 250);
   })();
+  // Enlace visible desde la portada a las páginas indexables /itinerarios/ (qué hacer y dónde dormir por ciudad)
+  (function () {
+    var LAB = {
+      es: ['Itinerarios por ciudad', 'qué hacer y dónde dormir'], en: ['City itineraries', 'what to do and where to stay'],
+      fr: ['Itinéraires par ville', 'que faire et où dormir'], it: ['Itinerari per città', 'cosa fare e dove dormire'],
+      de: ['Reisepläne nach Stadt', 'Programm und Unterkunft'], pt: ['Roteiros por cidade', 'o que fazer e onde ficar'],
+      ja: ['都市別の旅程', '何をするか・どこに泊まるか'], zh: ['城市行程', '玩什么、住哪里']
+    };
+    function add() {
+      var note = document.querySelector('.search-panel[data-panel="ai"] .search-note, .search-note');
+      if (!note || document.querySelector('.home-itin')) return !!document.querySelector('.home-itin');
+      var l = LAB[lang()] || LAB.en;
+      var a = document.createElement('a'); a.className = 'home-itin'; a.href = (lang() === 'es' ? '/itinerarios/es/' : '/itinerarios/');
+      var b = document.createElement('strong'); b.textContent = l[0]; a.appendChild(b);
+      a.appendChild(document.createTextNode(' \u00b7 ' + l[1] + ' \u2192'));
+      a.addEventListener('click', function () { try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'home_itinerarios' }); } catch (e) {} });
+      note.parentNode.insertBefore(a, note.nextSibling);
+      return true;
+    }
+    var n = 0, t = setInterval(function () { if (add() || ++n > 40) clearInterval(t); }, 250);
+  })();
   // Mosaico de fotos de hotel que sustituye a la foto del tren mientras está activo el chip Hoteles.
   function ensureMosaic() {
     var card = document.querySelector('.hero-title-card');
