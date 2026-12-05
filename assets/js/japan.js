@@ -1350,7 +1350,7 @@
         a.addEventListener('click', function () { track('plan_essential_' + k, { city: p.city_en }); });
         essRow.appendChild(a);
       });
-      ess.appendChild(essRow); col.appendChild(ess);
+      ess.appendChild(essRow); side.appendChild(ess);   // al final de la tarjeta, después de Dónde dormir y los botones
       grid.appendChild(col); grid.appendChild(side); out.appendChild(grid);
       var aiNote = el('p', 'plan-ai', u.ai + ' ' + u.photos + ' '); var pxl = el('a', null, 'Pexels'); pxl.href = 'https://www.pexels.com'; pxl.target = '_blank'; pxl.rel = 'noopener'; aiNote.appendChild(pxl); out.appendChild(aiNote);
     }
