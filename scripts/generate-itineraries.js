@@ -21,6 +21,7 @@ const slugify = (q) => String(q).toLowerCase().normalize('NFD').replace(/[̀-ͯ]
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
+const LANGS_ORDER = ['es', 'en', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
 const HREFLANG = { zh: 'zh-Hans' };
 const homeOf = (lg) => (lg === 'en' ? '/' : `/${lg}/`);
 const dayLbl = { ja: (n) => `${n}日目`, zh: (n) => `第${n}天` };
@@ -507,6 +508,16 @@ ${trainsHtml}
   const data = {}; items.forEach((x) => { data[x.slug] = { q: x.q, langs: x.langs, city: citySlugOf(x.slug) }; });
   fs.mkdirSync(path.join(ROOT, 'scripts', 'data'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'scripts', 'data', 'itinerarios.json'), JSON.stringify(data, null, 1));
+  // frases y ciudades en los 8 idiomas para que el planificador reescriba el texto al cambiar de idioma (japan.js, entre las marcas)
+  try {
+    const jp = path.join(ROOT, 'assets', 'js', 'japan.js');
+    const phrases = items.map((x) => LANGS_ORDER.map((l) => x.q[l] || ''));
+    const cities = items.filter((x) => /^3-days-in-/.test(x.slug)).map((x) => LANGS_ORDER.map((l) => cityFromQ(l, x.q[l] || '', x.plans.en ? x.plans.en.city_en : '')));
+    let js = fs.readFileSync(jp, 'utf8');
+    const rep = `/*PLAN_PHRASES_START*/var PLAN_PHRASES = ${JSON.stringify(phrases)}, PLAN_CITIES = ${JSON.stringify(cities)};/*PLAN_PHRASES_END*/`;
+    js = js.replace(/\/\*PLAN_PHRASES_START\*\/[\s\S]*?\/\*PLAN_PHRASES_END\*\//, () => rep);
+    fs.writeFileSync(jp, js);
+  } catch (e) { console.warn('frases del planificador:', e.message); }
   fs.writeFileSync(path.join(ROOT, 'scripts', 'itinerarios-urls.txt'), written.join('\n') + '\n');
   const per = {}; LANGS.forEach((x) => { per[x] = items.filter((i) => i.plans[x]).length; });
   console.log('itinerarios:', items.length, 'planes ·', written.length, 'páginas ·', JSON.stringify(per), '·', add ? 'sitemap regenerado' : 'sitemap sin cambios');
