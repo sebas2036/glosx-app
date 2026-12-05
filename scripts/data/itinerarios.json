@@ -17,7 +17,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "rome"
  },
@@ -39,7 +40,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "paris"
  },
@@ -61,7 +63,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "london"
  },
@@ -83,7 +86,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "barcelona"
  },
@@ -105,7 +109,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "madrid"
  },
@@ -127,7 +132,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "amsterdam"
  },
@@ -149,7 +155,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "berlin"
  },
@@ -171,7 +178,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "prague"
  },
@@ -193,7 +201,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "vienna"
  },
@@ -215,7 +224,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "lisbon"
  },
@@ -237,7 +247,8 @@
    "it",
    "de",
    "pt",
-   "ja"
+   "ja",
+   "zh"
   ],
   "city": "venice"
  },
@@ -258,7 +269,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "florence"
  },
@@ -279,7 +292,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "budapest"
  },
@@ -300,7 +315,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "munich"
  },
@@ -321,7 +338,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "zurich"
  },
@@ -342,7 +361,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "tokyo"
  },
@@ -363,7 +384,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "kyoto"
  },
@@ -384,7 +407,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "osaka"
  },
@@ -405,7 +430,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "new-york"
  },
@@ -426,7 +453,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "los-angeles"
  },
@@ -447,7 +476,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "miami"
  },
@@ -468,7 +498,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "beijing"
  },
@@ -489,7 +521,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "shanghai"
  },
@@ -511,6 +545,7 @@
    "it",
    "de",
    "pt",
+   "ja",
    "zh"
   ],
   "city": "paris"
@@ -532,7 +567,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "vienna"
  },
@@ -553,7 +590,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "tokyo"
  },
@@ -574,7 +613,9 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja",
+   "zh"
   ],
   "city": "prague"
  }
