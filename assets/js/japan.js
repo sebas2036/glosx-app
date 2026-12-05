@@ -1466,23 +1466,18 @@
       }
     }, 250);
   })();
-  // Enlace visible desde la portada a las páginas indexables /itinerarios/ (qué hacer y dónde dormir por ciudad)
+  // "Itinerarios": enlace en la barra de regiones, justo a continuación de "Hoteles y planes" (lleva a /itinerarios/ de este idioma)
   (function () {
-    var LAB = {
-      es: ['Itinerarios por ciudad', 'qué hacer y dónde dormir'], en: ['City itineraries', 'what to do and where to stay'],
-      fr: ['Itinéraires par ville', 'que faire et où dormir'], it: ['Itinerari per città', 'cosa fare e dove dormire'],
-      de: ['Reisepläne nach Stadt', 'Programm und Unterkunft'], pt: ['Roteiros por cidade', 'o que fazer e onde ficar'],
-      ja: ['都市別の旅程', '何をするか・どこに泊まるか'], zh: ['城市行程', '玩什么、住哪里']
-    };
+    var LAB = { es: 'Itinerarios', en: 'Itineraries', fr: 'Itinéraires', it: 'Itinerari', de: 'Reisepläne', pt: 'Roteiros', ja: '旅程', zh: '行程' };
     function add() {
-      var note = document.querySelector('.search-panel[data-panel="ai"] .search-note, .search-note');
-      if (!note || document.querySelector('.home-itin')) return !!document.querySelector('.home-itin');
-      var l = LAB[lang()] || LAB.en;
-      var a = document.createElement('a'); a.className = 'home-itin'; a.href = (lang() === 'en' ? '/itinerarios/' : '/itinerarios/' + lang() + '/');
-      var b = document.createElement('strong'); b.textContent = l[0]; a.appendChild(b);
-      a.appendChild(document.createTextNode(' \u00b7 ' + l[1] + ' \u2192'));
-      a.addEventListener('click', function () { try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'home_itinerarios' }); } catch (e) {} });
-      note.parentNode.insertBefore(a, note.nextSibling);
+      var hc = document.querySelector('.region-switch .region-hotels');
+      if (!hc) return false;
+      if (document.querySelector('.region-switch .region-itin')) return true;
+      var a = document.createElement('a'); a.className = 'region-btn region-itin';
+      a.href = (lang() === 'en' ? '/itinerarios/' : '/itinerarios/' + lang() + '/');
+      a.textContent = LAB[lang()] || LAB.en;
+      a.addEventListener('click', function () { try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'home_itinerarios_chip' }); } catch (e) {} });
+      hc.parentNode.insertBefore(a, hc.nextSibling);
       return true;
     }
     var n = 0, t = setInterval(function () { if (add() || ++n > 40) clearInterval(t); }, 250);

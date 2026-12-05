@@ -1516,10 +1516,10 @@ body[data-region="japan"] .plan-ess-ico { color: #FF5B00; }
 .plan-more:hover { color: #8f0011; }
 .plan-more:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; border-radius: 4px; }
 
-/* portada: enlace a /itinerarios/ bajo el planificador */
-.home-itin { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 4px 0 2px; padding: 9px 16px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; color: #3d4152; text-decoration: none; transition: border-color .15s ease, color .15s ease; }
-.home-itin strong { color: #1d2030; font-weight: 700; }
-.home-itin:hover { border-color: #C10016; color: #C10016; } .home-itin:hover strong { color: #C10016; }
-.home-itin:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
-body.hotels-mode .home-itin { display: none; }
-@media (prefers-reduced-motion: reduce) { .home-itin { transition: none; } }
+/* portada: "Itinerarios" en la barra de regiones, a continuación de Hoteles y planes */
+body.home-v2 .region-switch a.region-itin { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; cursor: pointer; }
+body.home-v2 .region-switch a.region-itin::after { content: "\2192"; font-weight: 700; opacity: .7; }
+body.home-v2 .region-switch a.region-itin:hover::after { opacity: 1; }
+@media (max-width: 760px) {
+  body.home-v2 .region-switch a.region-itin { flex: 1 1 100%; justify-content: center; padding: 12px 14px; border: 1.5px solid rgba(20,21,26,.12); border-radius: 999px; background: #fff; color: #3d4152; }
+}
