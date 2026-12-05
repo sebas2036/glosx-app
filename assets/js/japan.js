@@ -1152,10 +1152,8 @@
     }
     function showHint() {
       out.innerHTML = '';
-      var box2 = el('div', 'plan-hint'); box2.appendChild(el('p', null, u.hint));
-      var row = el('div', 'plan-hint-ex');
-      u.ex.forEach(function (x) { var b = el('button', 'plan-chip', x); b.type = 'button'; b.addEventListener('click', function () { inp.value = x; run(); }); row.appendChild(b); });
-      box2.appendChild(row); out.appendChild(box2);
+      var box2 = el('div', 'plan-hint'); box2.appendChild(el('p', null, u.hint.replace(/\s*(Por ejemplo|For example|Par exemple|Ad esempio|Zum Beispiel|Por exemplo|例如|例)\s*[:：]?\s*$/i, '').replace(/[：:]\s*$/, '.')));
+      out.appendChild(box2); // los ejemplos ya están justo arriba: no se repiten aquí
     }
     // Zonas sin foto elegida a mano: se pide al servidor una foto del barrio (Pexels, con crédito); si no hay, la tarjeta queda sin foto.
     function zonePhoto(card, area, city) {
