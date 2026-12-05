@@ -482,7 +482,7 @@ ${trainsHtml}
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
     ${grid}
-    <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}" onclick="itLang('${lg}');itClick('itin_hub_build')">${l.build} →</a></div>`;
+    <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}#hoteles" onclick="itLang('${lg}');itClick('itin_hub_build')">${l.build} →</a></div>`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: l.hubH1, description: l.hubDesc, inLanguage: hl(lg), url },
       { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(x.slug, lg), name: cap(x.q[lg]) })) },

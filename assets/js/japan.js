@@ -1487,6 +1487,23 @@
     }
     var n = 0, t = setInterval(function () { if (add() || ++n > 40) clearInterval(t); }, 250);
   })();
+  // Enlace /#hoteles (por ejemplo "Arma tu propio plan con IA" de /itinerarios/): abre Hoteles y planes con el cuadro del plan listo
+  (function () {
+    if (!/^#(hoteles|hotels)$/.test(location.hash || '')) return;
+    var tries = 0;
+    var t = setInterval(function () {
+      tries++;
+      var chip = document.querySelector('.region-hotels');
+      if (chip && tries % 4 === 0 && !document.body.classList.contains('hotels-mode')) chip.click();
+      var inp = document.querySelector('.plan-input');
+      if (document.body.classList.contains('hotels-mode') && inp) {
+        clearInterval(t);
+        var box = document.querySelector('.plan-box'); if (box && box.scrollIntoView) box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 500);
+      }
+      if (tries > 80) clearInterval(t);
+    }, 250);
+  })();
   // Mosaico de fotos de hotel que sustituye a la foto del tren mientras está activo el chip Hoteles.
   function ensureMosaic() {
     var card = document.querySelector('.hero-title-card');
