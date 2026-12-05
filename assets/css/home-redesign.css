@@ -1424,3 +1424,13 @@ html body.home-v2.hotels-mode[data-region] .hero-title-card::before {
 .plan-chip-saved { background: #fbeaec; border-color: #C10016; color: #a30013; }
 .plan-chip-saved::before { display: none; }
 .plan-ex { gap: 10px; }
+
+/* Plan con pestañas: un día y un barrio a la vez, compra a la vista (5-dic-2026) */
+.plan-out [hidden] { display: none !important; }
+.plan-tabs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; margin: 0 0 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.plan-tabs::-webkit-scrollbar { display: none; }
+.plan-zones .plan-tabs { margin-bottom: 0; }
+.plan-tab { flex: none; border: 1.5px solid #ecc9ce; background: #fff; color: #14151a; border-radius: 100px; padding: 7px 15px; font-family: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.plan-tab:hover { border-color: #C10016; }
+.plan-tab[aria-selected="true"] { background: #C10016; border-color: #C10016; color: #fff; }
+.plan-tab:focus-visible { outline: 3px solid #14151a; outline-offset: 2px; }

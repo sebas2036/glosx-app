@@ -1155,6 +1155,16 @@
       var box2 = el('div', 'plan-hint'); box2.appendChild(el('p', null, u.hint.replace(/\s*(Por ejemplo|For example|Par exemple|Ad esempio|Zum Beispiel|Por exemplo|例如|例)\s*[:：]?\s*$/i, '').replace(/[：:]\s*$/, '.')));
       out.appendChild(box2); // los ejemplos ya están justo arriba: no se repiten aquí
     }
+    // Pestañas del plan (5-dic-2026): un día y un barrio a la vez, para que los botones de compra queden a la vista sin bajar.
+    function tabGroup(bar) {
+      var items = [];
+      return { add: function (label, panel, on, onPick) {
+        var b = el('button', 'plan-tab', label); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', on ? 'true' : 'false');
+        panel.hidden = !on; panel.setAttribute('role', 'tabpanel');
+        b.addEventListener('click', function () { items.forEach(function (it) { var sel = it.b === b; it.b.setAttribute('aria-selected', sel ? 'true' : 'false'); it.p.hidden = !sel; }); if (onPick) onPick(); });
+        items.push({ b: b, p: panel }); bar.appendChild(b);
+      } };
+    }
     // Zonas sin foto elegida a mano: se pide al servidor una foto del barrio (Pexels, con crédito); si no hay, la tarjeta queda sin foto.
     function zonePhoto(card, area, city) {
       var base = PLAN_API.replace('/api/city-plan', '/api/zone-image');
@@ -1212,7 +1222,8 @@
       }
       acts.appendChild(fb); out.appendChild(acts);
       var grid = el('div', 'plan-grid'), col = el('div', 'plan-days'), side = el('aside', 'plan-side');
-      p.days.forEach(function (d) {
+      var dayTabs = el('div', 'plan-tabs'); dayTabs.setAttribute('role', 'tablist'); col.appendChild(dayTabs); var dg = tabGroup(dayTabs);
+      p.days.forEach(function (d, di) {
         var day = el('section', 'plan-day'), h = el('h4'); h.appendChild(el('span', 'plan-dn', planDay(u, d.n))); h.appendChild(document.createTextNode(d.theme || '')); day.appendChild(h);
         d.blocks.forEach(function (b) {
           var row = el('div', 'plan-step'); row.appendChild(el('div', 'plan-when', u.w[b.when] || ''));
@@ -1224,11 +1235,14 @@
           row.appendChild(txt); day.appendChild(row);
         });
         col.appendChild(day);
+        dg.add(planDay(u, d.n), day, di === 0, function () { track('plan_tab_day', { city: p.city_en, n: d.n }); });
       });
+      if (p.days.length < 2) dayTabs.hidden = true;
       var picks = HOTEL_PICKS[p.city_en] || {};
       var stays = (p.stays && p.stays.length ? p.stays : [p.stay]).filter(function (z) { return z && z.area; });
       var zbox = el('div', 'plan-zones'); zbox.appendChild(el('h5', null, u.stay));
-      stays.forEach(function (z) {
+      var zTabs = el('div', 'plan-tabs'); zTabs.setAttribute('role', 'tablist'); zbox.appendChild(zTabs); var zg = tabGroup(zTabs);
+      stays.forEach(function (z, zi) {
         var key = Object.keys(picks).filter(function (k) { return hnorm(k) === hnorm(z.area_en || z.area); })[0];
         var pz = key ? picks[key] : null;
         var card = el('div', 'plan-zone' + (pz && pz.photo ? ' has-photo' : ''));
@@ -1246,7 +1260,9 @@
         go.href = bk(q, zt);
         go.addEventListener('click', function () { go.href = bk(q, zt); track(pz && pz.hotel ? 'plan_pick_booking' : 'plan_zone_booking', { city: p.city_en, area: z.area_en || z.area }); });
         tx.appendChild(go); card.appendChild(tx); zbox.appendChild(card);
+        zg.add(z.area, card, zi === 0, function () { track('plan_tab_zone', { city: p.city_en, area: z.area_en || z.area }); });
       });
+      if (stays.length < 2) zTabs.hidden = true;
       side.appendChild(zbox);
       var kc = cities.filter(function (c) { return hnorm(c) === hnorm(p.city_en); })[0];
       var btns = el('div', 'plan-hotels');
@@ -1291,7 +1307,7 @@
       fetch(PLAN_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: q, lang: lang() }) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
         .then(function (x) {
-          if (x.j && x.j.valid && x.j.days) { render(x.j); return; }
+          if (x.j && x.j.valid && x.j.days) { render(x.j); var hd = out.querySelector('.plan-head'); if (hd) { hd.style.scrollMarginTop = '100px'; setTimeout(function () { try { hd.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 60); } return; }
           out.innerHTML = ''; out.appendChild(el('p', 'plan-err', x.s === 429 ? u.rate : (x.j && x.j.error && x.j.error.length > 6 ? x.j.error : u.err)));
         })
         .catch(function () { out.innerHTML = ''; out.appendChild(el('p', 'plan-err', u.err)); })
