@@ -1269,7 +1269,7 @@
       var kc = cities.filter(function (c) { return hnorm(c) === hnorm(p.city_en); })[0];
       var btns = el('div', 'plan-hotels');
       var asiaK = /^(japan|china)$/i.test(String(p.country_en || ''));   // Klook solo vende hoteles útiles en Japón y China; en el resto, solo Booking
-      if (false && kc && asiaK) {   // Booking es el buscador principal del plan (verificado también en China); Klook queda desactivado aquí
+      if (kc && asiaK) {   // Booking es el principal; Klook queda como opción secundaria solo en Japón y China (también da comisión)
         var k = el('button', 'plan-kl', u.kl); k.type = 'button';
         k.addEventListener('click', function () { var d = dates(); window.open(aff + '/klook-hotel?city=' + encodeURIComponent(kc) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : '') + '&adults=' + adults() + '&sub=' + encodeURIComponent('plan-' + slug(p.city_en) + '-klook'), '_blank', 'noopener'); track('plan_hotels_klook', { city: kc }); });
         btns.appendChild(k);
