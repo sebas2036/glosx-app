@@ -265,7 +265,7 @@ const hl = (lg) => HREFLANG[lg] || lg;
 // alt: { idioma: url } solo de los idiomas que existen para esta página
 function shell({ lg, title, desc, url, alt, ogImage, jsonld, body }) {
   const l = L[lg], langs = LANGS.filter((x) => alt[x]);
-  const dd = langs.map((x) => `<a class="lang-option${x === lg ? ' active' : ''}" href="${alt[x]}">${LANG_NAMES[x]}</a>`).join('');
+  const dd = langs.map((x) => `<a class="lang-option${x === lg ? ' active' : ''}" href="${alt[x]}" onclick="itLang('${x}')">${LANG_NAMES[x]}</a>`).join('');
   const xdef = alt.en || alt[langs[0]];
   return `<!DOCTYPE html>
 <html lang="${hl(lg)}">
@@ -297,6 +297,7 @@ ${langs.map((x) => `  <link rel="alternate" hreflang="${hl(x)}" href="${alt[x]}"
     gtag('js', new Date());
     gtag('config', 'G-XPTSM1EJQJ');
     window.itClick = function (src) { try { gtag('event', 'ui_click', { source: src }); } catch (e) {} };
+    window.itLang = function (l) { try { localStorage.setItem('glosx_lang', l); localStorage.setItem('glosx_lang_manual', '1'); } catch (e) {} };
   </script>
 
   ${jsonld.map(ld).join('\n  ')}
@@ -443,8 +444,8 @@ ${trainsHtml}
     <div class="it-cta">
       <strong>${l.build}</strong>
       <p>${l.buildTxt}</p>
-      <a class="it-btn it-btn-red" href="${planUrl}" onclick="itClick('itin_build')">${l.build} →</a>
-      <a class="it-btn" style="margin-left:6px" href="${homeOf(lg)}" onclick="itClick('itin_train')">${l.train.replace('{c}', esc(cityLabel))}</a>
+      <a class="it-btn it-btn-red" href="${planUrl}" onclick="itLang('${lg}');itClick('itin_build')">${l.build} →</a>
+      <a class="it-btn" style="margin-left:6px" href="${homeOf(lg)}" onclick="itLang('${lg}');itClick('itin_train')">${l.train.replace('{c}', esc(cityLabel))}</a>
     </div>
 
     <h2>${l.ess}</h2>
@@ -474,13 +475,13 @@ ${trainsHtml}
   for (const lg of hubLangs) {
     const l = L[lg], url = urlOf('', lg), list = items.filter((x) => x.plans[lg]);
     const small = (u) => u ? u.replace(/&h=\d+/, '').replace(/&w=\d+/, '') + '&fit=crop&w=640&h=420' : '';
-    const card = (x) => `<li class="it-card"><a class="it-card-main" href="${homeOf(lg)}?plan=${encodeURIComponent(x.q[lg])}" onclick="itClick('itin_hub_card')">${x.photo ? `<span class="it-card-img"><img src="${esc(small(x.photo.url))}" alt="" width="640" height="420" loading="lazy" decoding="async" /></span>` : ''}<span class="it-card-body"><strong>${esc(cap(x.q[lg]))}</strong><small>${l.meta(x.plans[lg].days.length, (x.plans[lg].stays || []).length)}</small><span class="it-card-go">${l.cardGo} →</span></span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`;
+    const card = (x) => `<li class="it-card"><a class="it-card-main" href="${homeOf(lg)}?plan=${encodeURIComponent(x.q[lg])}" onclick="itLang('${lg}');itClick('itin_hub_card')">${x.photo ? `<span class="it-card-img"><img src="${esc(small(x.photo.url))}" alt="" width="640" height="420" loading="lazy" decoding="async" /></span>` : ''}<span class="it-card-body"><strong>${esc(cap(x.q[lg]))}</strong><small>${l.meta(x.plans[lg].days.length, (x.plans[lg].stays || []).length)}</small><span class="it-card-go">${l.cardGo} →</span></span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`;
     const grid = [['eu', l.regEu], ['asia', l.regAsia], ['usa', l.regUsa]].map(([k, name]) => { const g = list.filter((x) => regOf(x) === k); return g.length ? `<h2>${name}</h2>\n    <ul class="it-hub">${g.map(card).join('')}</ul>` : ''; }).join('\n    ');
     const body = `    <p style="margin:0 0 6px;font-size:14px;"><a href="${homeOf(lg)}">${l.crumbHome}</a> › ${l.crumb}</p>
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
     ${grid}
-    <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}" onclick="itClick('itin_hub_build')">${l.build} →</a></div>`;
+    <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}" onclick="itLang('${lg}');itClick('itin_hub_build')">${l.build} →</a></div>`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: l.hubH1, description: l.hubDesc, inLanguage: hl(lg), url },
       { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(x.slug, lg), name: cap(x.q[lg]) })) },
