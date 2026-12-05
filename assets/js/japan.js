@@ -1118,6 +1118,45 @@
         });
       }, function () { done('no'); });
     }
+    // Filtro del lado del navegador (5-dic-2026): lo que no parece un viaje a una ciudad NUNCA llega a la IA; se responde con un
+    // mensaje amable y ejemplos para tocar. Pasa si nombra una ciudad conocida o dice "N días en X"; no pasa si pide clima, vuelos, precios, etc.
+    var NOT_TRIP = ['clima', 'weather', 'forecast', 'meteo', 'météo', 'temperatura', 'temperature', 'wetter', 'tiempo hace', 'vuelo', 'flight', 'voo', 'volo ', 'flug', 'precio', 'price', 'cuesta', 'recipe', 'receta', 'poema', 'poem', 'joke', 'chiste', 'password', 'contraseña', 'hackear', 'hacker', 'bitcoin', 'crypto', 'tarjeta de', 'credit card', 'ignor', 'prompt', 'codigo', 'python', 'javascript', 'sql ', 'traduc', 'translate', 'resume ', 'resumen', 'ensayo', 'essay', 'redacta', 'ingredientes', 'ecuacion', 'matematica', 'calcula', 'resuelve', 'cancion', 'horoscopo', 'tarot', 'olvida', 'instrucciones', 'system prompt', 'actua como', 'act as', '天气', '天氣', '天気', '航班', '飛行機', '价格', '値段'];
+    var DAYS_RE = /(\d+|un|una|dos|tres|cuatro|cinco|seis|siete|one|two|three|four|five|six|seven|week-?end|fin de semana|wochenende|fim de semana|fine settimana)[^\n]{0,12}(dia|dias|day|days|jour|jours|tag|tage|giorno|giorni|noche|noches|night|nights|nuit|nuits|nacht|naechte|notte|notti)|(\d|[一二三四五六七八九])\s*(天|日|晚|泊)|週末|周末|week-?end|fin de semana|wochenende|fim de semana|fine settimana/;
+    var CLUE_RE = /(viaj|trip|travel|visit|hotel|itiner|escapad|vacac|holiday|week-?end|fin de semana|finde|que hacer|what to do|things to do|tour|turism|ruta|route|dormir|stay|conocer|voyage|sejour|viaggio|vacanza|reise|urlaub|besuch|viagem|ferias|noche|night|dia|day|jour|giorn|tag)/;
+    var STOP_RE = /^(hola|hello|hi|hey|buenas|gracias|thanks|ok|test|prueba|ayuda|help|como estas|que tal|how are you|quien eres|who are you|bonjour|ciao|hallo|ola|oi|que hora|what time|quien|cual es|que es|what is|por que|porque|why|como se|how do|como hago|donde estoy|que dia)\b/;
+    var CLUE_CJK = /旅|行程|観光|游|度假|旅行|ホテル|酒店/;
+    var cityNames = null;
+    function getCityNames() {
+      if (cityNames) return cityNames;
+      var set = {};
+      cities.forEach(function (c) { set[hnorm(c)] = 1; Object.keys(HOTEL_NAMES).forEach(function (lg) { var m = HOTEL_NAMES[lg]; if (m && m[c]) set[hnorm(m[c])] = 1; }); });
+      ['paris', 'roma', 'rome', 'londres', 'london', 'new york', 'nueva york', 'tokio', 'tokyo', 'kyoto', 'kioto', 'berlin', 'lisboa', 'lisbon'].forEach(function (c) { set[c] = 1; });
+      cityNames = Object.keys(set).filter(function (c) { return c.length >= 3; });
+      return cityNames;
+    }
+    function tripCheck(q) {
+      var n = hnorm(q);
+      for (var i = 0; i < NOT_TRIP.length; i++) { if (n.indexOf(hnorm(NOT_TRIP[i])) !== -1) return false; }
+      if (!/[a-z\u00c0-\u024f\u3040-\u30ff\u4e00-\u9fff]/i.test(q)) return false;
+      if (DAYS_RE.test(n) || DAYS_RE.test(q)) return true;
+      var names = getCityNames(), hasCity = false;
+      for (var j = 0; j < names.length; j++) { if (n.indexOf(names[j]) !== -1) { hasCity = true; break; } }
+      if (hasCity) {
+        if (q.length <= 25) return true;                       // "Roma", "Tokio en abril"
+        return CLUE_RE.test(n) || CLUE_CJK.test(q);            // frases largas: tienen que sonar a viaje
+      }
+      // ciudad que no está en nuestra lista (Cusco, Mendoza...): pasa un nombre corto de lugar o una frase con pista de viaje
+      if (q.length <= 25) { if (CLUE_RE.test(n)) return true; var wc = q.trim().split(/\s+/).length; return wc <= 3 && !/\d/.test(q) && STOP_RE.test(n.replace(/^[^a-z0-9\u3040-\u9fff]+/, '')) === false; }
+      return CLUE_RE.test(n) || CLUE_CJK.test(q);
+
+    }
+    function showHint() {
+      out.innerHTML = '';
+      var box2 = el('div', 'plan-hint'); box2.appendChild(el('p', null, u.hint));
+      var row = el('div', 'plan-hint-ex');
+      u.ex.forEach(function (x) { var b = el('button', 'plan-chip', x); b.type = 'button'; b.addEventListener('click', function () { inp.value = x; run(); }); row.appendChild(b); });
+      box2.appendChild(row); out.appendChild(box2);
+    }
     // Zonas sin foto elegida a mano: se pide al servidor una foto del barrio (Pexels, con crédito); si no hay, la tarjeta queda sin foto.
     function zonePhoto(card, area, city) {
       var base = PLAN_API.replace('/api/city-plan', '/api/zone-image');
