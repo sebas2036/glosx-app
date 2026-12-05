@@ -252,6 +252,7 @@ const extraCss = `<style>
     .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
     .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
     .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
+    .it-top-cta { margin: 4px 0 14px; }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>`;
@@ -430,6 +431,7 @@ async function build() {
     <h1>${esc(h1)}</h1>
     <p class="meta">${esc(plan.title)}${plan.summary ? ' — ' + esc(plan.summary) : ''}</p>
     <p class="it-tldr">${esc(tldr)}</p>
+    <p class="it-top-cta"><a class="it-btn it-btn-red" href="${planUrl}" onclick="itLang('${lg}');itClick('itin_build_top')">${l.build} →</a></p>
 ${photoHtml}
     <h2>${esc(g.q1(cityLabel, nDays))}</h2>
 ${table}
@@ -481,6 +483,7 @@ ${trainsHtml}
     const body = `    <p style="margin:0 0 6px;font-size:14px;"><a href="${homeOf(lg)}">${l.crumbHome}</a> › ${l.crumb}</p>
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
+    <p class="it-top-cta"><a class="it-btn it-btn-red" href="${homeOf(lg)}#hoteles" onclick="itLang('${lg}');itClick('itin_hub_build_top')">${l.build} →</a></p>
     ${grid}
     <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}#hoteles" onclick="itLang('${lg}');itClick('itin_hub_build')">${l.build} →</a></div>`;
     const jsonld = [
