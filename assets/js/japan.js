@@ -988,14 +988,14 @@
   // (glosx-backend /api/city-plan), la zona para dormir con Klook/Booking y cada actividad reservable con GetYourGuide.
   // Sin precios: la IA solo arma el recorrido.
   var PLAN_UI = {
-    en: { zone: 'Hotels in {a}', pick: 'Hotels we picked in {a}', see: 'See on Booking', lab: 'What do you want to do?', ph: '3 days in Rome', go: 'Plan my trip', ex: ['Weekend in Paris', '3 days in Rome', '2 days in Vienna', '4 days in Tokyo'], load: 'Putting your plan together…', err: 'We could not build that plan. Try a city and a number of days, like "3 days in Rome".', rate: 'Too many requests. Try again in a minute.', day: 'Day', w: { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening' }, stay: 'Where to stay', kl: 'Hotels on Klook', bk: 'Hotels on Booking', gyg: 'Tickets on GetYourGuide', train: 'Plan the train to {c}', trainTxt: 'Train to {c} from ', dates: 'Add your dates above the city list to see availability.', ai: 'Plan made with AI: check opening hours before you go.' },
-    es: { zone: 'Hoteles en {a}', pick: 'Hoteles elegidos en {a}', see: 'Ver en Booking', lab: '¿Qué quieres hacer?', ph: '3 días en Roma', go: 'Armar mi plan', ex: ['Fin de semana en París', '3 días en Roma', '2 días en Viena', '4 días en Tokio'], load: 'Armando tu plan…', err: 'No pudimos armar ese plan. Prueba con una ciudad y los días, por ejemplo «3 días en Roma».', rate: 'Demasiadas consultas seguidas. Prueba de nuevo en un minuto.', day: 'Día', w: { morning: 'Mañana', afternoon: 'Tarde', evening: 'Noche' }, stay: 'Dónde dormir', kl: 'Hoteles en Klook', bk: 'Hoteles en Booking', gyg: 'Entradas en GetYourGuide', train: 'Planificar el tren a {c}', trainTxt: 'Tren a {c} desde ', dates: 'Pon tus fechas de entrada y salida para ver la disponibilidad.', ai: 'Plan armado con IA: revisa los horarios antes de ir.' },
-    fr: { zone: 'Hôtels à {a}', pick: 'Hôtels sélectionnés à {a}', see: 'Voir sur Booking', lab: 'Que voulez-vous faire ?', ph: '3 jours à Rome', go: 'Créer mon programme', ex: ['Week-end à Paris', '3 jours à Rome', '2 jours à Vienne', '4 jours à Tokyo'], load: 'Préparation de votre programme…', err: 'Impossible de créer ce programme. Essayez une ville et un nombre de jours, comme « 3 jours à Rome ».', rate: 'Trop de demandes. Réessayez dans une minute.', day: 'Jour', w: { morning: 'Matin', afternoon: 'Après-midi', evening: 'Soir' }, stay: 'Où dormir', kl: 'Hôtels sur Klook', bk: 'Hôtels sur Booking', gyg: 'Billets sur GetYourGuide', train: 'Préparer le train pour {c}', trainTxt: 'Train pour {c} depuis ', dates: 'Indiquez vos dates d’arrivée et de départ pour voir les disponibilités.', ai: 'Programme créé avec l’IA : vérifiez les horaires avant d’y aller.' },
-    it: { zone: 'Hotel a {a}', pick: 'Hotel scelti a {a}', see: 'Vedi su Booking', lab: 'Cosa vuoi fare?', ph: '3 giorni a Roma', go: 'Crea il mio piano', ex: ['Weekend a Parigi', '3 giorni a Roma', '2 giorni a Vienna', '4 giorni a Tokyo'], load: 'Sto preparando il tuo piano…', err: 'Non siamo riusciti a creare il piano. Prova con una città e i giorni, ad esempio «3 giorni a Roma».', rate: 'Troppe richieste. Riprova tra un minuto.', day: 'Giorno', w: { morning: 'Mattina', afternoon: 'Pomeriggio', evening: 'Sera' }, stay: 'Dove dormire', kl: 'Hotel su Klook', bk: 'Hotel su Booking', gyg: 'Biglietti su GetYourGuide', train: 'Organizza il treno per {c}', trainTxt: 'Treno per {c} da ', dates: 'Inserisci le date di arrivo e partenza per vedere la disponibilità.', ai: 'Piano creato con l’IA: controlla gli orari prima di andare.' },
-    de: { zone: 'Hotels in {a}', pick: 'Ausgewählte Hotels in {a}', see: 'Bei Booking ansehen', lab: 'Was möchtest du machen?', ph: '3 Tage in Rom', go: 'Plan erstellen', ex: ['Wochenende in Paris', '3 Tage in Rom', '2 Tage in Wien', '4 Tage in Tokio'], load: 'Dein Plan wird erstellt…', err: 'Dieser Plan ließ sich nicht erstellen. Versuch es mit Stadt und Tagen, z. B. „3 Tage in Rom“.', rate: 'Zu viele Anfragen. Versuch es in einer Minute noch einmal.', day: 'Tag', w: { morning: 'Vormittag', afternoon: 'Nachmittag', evening: 'Abend' }, stay: 'Wo übernachten', kl: 'Hotels bei Klook', bk: 'Hotels bei Booking', gyg: 'Tickets bei GetYourGuide', train: 'Zug nach {c} planen', trainTxt: 'Zug nach {c} ab ', dates: 'Gib An- und Abreise an, um die Verfügbarkeit zu sehen.', ai: 'Mit KI erstellt: prüfe die Öffnungszeiten vor dem Besuch.' },
-    pt: { zone: 'Hotéis em {a}', pick: 'Hotéis escolhidos em {a}', see: 'Ver na Booking', lab: 'O que quer fazer?', ph: '3 dias em Roma', go: 'Criar o meu plano', ex: ['Fim de semana em Paris', '3 dias em Roma', '2 dias em Viena', '4 dias em Tóquio'], load: 'A preparar o seu plano…', err: 'Não conseguimos criar esse plano. Tente uma cidade e os dias, por exemplo «3 dias em Roma».', rate: 'Pedidos a mais. Tente de novo dentro de um minuto.', day: 'Dia', w: { morning: 'Manhã', afternoon: 'Tarde', evening: 'Noite' }, stay: 'Onde ficar', kl: 'Hotéis na Klook', bk: 'Hotéis na Booking', gyg: 'Bilhetes na GetYourGuide', train: 'Planear o comboio para {c}', trainTxt: 'Comboio para {c} desde ', dates: 'Indique as datas de entrada e saída para ver a disponibilidade.', ai: 'Plano feito com IA: confirme os horários antes de ir.' },
-    ja: { zone: '{a}のホテル', pick: '{a}のおすすめホテル', see: 'Bookingで見る', lab: '何をしたいですか？', ph: 'ローマで3日間', go: 'プランを作る', ex: ['パリで週末', 'ローマで3日間', 'ウィーンで2日間', '東京で4日間'], load: 'プランを作成中…', err: 'プランを作れませんでした。「ローマで3日間」のように、都市と日数を入れてください。', rate: 'リクエストが多すぎます。1分後にもう一度お試しください。', day: '日目', w: { morning: '午前', afternoon: '午後', evening: '夜' }, stay: '泊まるエリア', kl: 'Klookでホテルを見る', bk: 'Bookingでホテルを見る', gyg: 'GetYourGuideでチケット', train: '{c}への列車を調べる', trainTxt: '{c}行きの列車　出発地：', dates: 'チェックインとチェックアウトの日付を入れると空室を確認できます。', ai: 'AIで作成したプランです。出かける前に営業時間を確認してください。' },
-    zh: { zone: '{a}的酒店', pick: '{a}精选酒店', see: '在Booking查看', lab: '你想怎么玩？', ph: '罗马3天', go: '生成行程', ex: ['巴黎周末', '罗马3天', '维也纳2天', '东京4天'], load: '正在生成行程…', err: '无法生成这个行程。请输入城市和天数，例如“罗马3天”。', rate: '请求过多，请一分钟后再试。', day: '第{n}天', w: { morning: '上午', afternoon: '下午', evening: '晚上' }, stay: '住在哪里', kl: '在Klook看酒店', bk: '在Booking看酒店', gyg: '在GetYourGuide买票', train: '规划去{c}的火车', trainTxt: '去{c}的火车，出发地：', dates: '填写入住和退房日期即可查看空房。', ai: '行程由AI生成，出发前请确认开放时间。' }
+    en: { ci: 'Check-in', co: 'Check-out', ad: 'Guests', save: 'Save my plan', saved: 'Plan saved', copy: 'Copy link', copied: 'Link copied', zone: 'Hotels in {a}', pick: 'Hotels we picked in {a}', see: 'See on Booking', lab: 'What do you want to do?', ph: '3 days in Rome', go: 'Plan my trip', ex: ['Weekend in Paris', '3 days in Rome', '2 days in Vienna', '4 days in Tokyo'], load: 'Putting your plan together…', err: 'We could not build that plan. Try a city and a number of days, like "3 days in Rome".', rate: 'Too many requests. Try again in a minute.', day: 'Day', w: { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening' }, stay: 'Where to stay', kl: 'Hotels on Klook', bk: 'Hotels on Booking', gyg: 'Tickets on GetYourGuide', train: 'Plan the train to {c}', trainTxt: 'Train to {c} from ', dates: 'Add your dates above the city list to see availability.', ai: 'Plan made with AI: check opening hours before you go.' },
+    es: { ci: 'Entrada', co: 'Salida', ad: 'Personas', save: 'Guardar mi plan', saved: 'Plan guardado', copy: 'Copiar enlace', copied: 'Enlace copiado', zone: 'Hoteles en {a}', pick: 'Hoteles elegidos en {a}', see: 'Ver en Booking', lab: '¿Qué quieres hacer?', ph: '3 días en Roma', go: 'Armar mi plan', ex: ['Fin de semana en París', '3 días en Roma', '2 días en Viena', '4 días en Tokio'], load: 'Armando tu plan…', err: 'No pudimos armar ese plan. Prueba con una ciudad y los días, por ejemplo «3 días en Roma».', rate: 'Demasiadas consultas seguidas. Prueba de nuevo en un minuto.', day: 'Día', w: { morning: 'Mañana', afternoon: 'Tarde', evening: 'Noche' }, stay: 'Dónde dormir', kl: 'Hoteles en Klook', bk: 'Hoteles en Booking', gyg: 'Entradas en GetYourGuide', train: 'Planificar el tren a {c}', trainTxt: 'Tren a {c} desde ', dates: 'Pon tus fechas de entrada y salida para ver la disponibilidad.', ai: 'Plan armado con IA: revisa los horarios antes de ir.' },
+    fr: { ci: 'Arrivée', co: 'Départ', ad: 'Voyageurs', save: 'Enregistrer mon programme', saved: 'Programme enregistré', copy: 'Copier le lien', copied: 'Lien copié', zone: 'Hôtels à {a}', pick: 'Hôtels sélectionnés à {a}', see: 'Voir sur Booking', lab: 'Que voulez-vous faire ?', ph: '3 jours à Rome', go: 'Créer mon programme', ex: ['Week-end à Paris', '3 jours à Rome', '2 jours à Vienne', '4 jours à Tokyo'], load: 'Préparation de votre programme…', err: 'Impossible de créer ce programme. Essayez une ville et un nombre de jours, comme « 3 jours à Rome ».', rate: 'Trop de demandes. Réessayez dans une minute.', day: 'Jour', w: { morning: 'Matin', afternoon: 'Après-midi', evening: 'Soir' }, stay: 'Où dormir', kl: 'Hôtels sur Klook', bk: 'Hôtels sur Booking', gyg: 'Billets sur GetYourGuide', train: 'Préparer le train pour {c}', trainTxt: 'Train pour {c} depuis ', dates: 'Indiquez vos dates d’arrivée et de départ pour voir les disponibilités.', ai: 'Programme créé avec l’IA : vérifiez les horaires avant d’y aller.' },
+    it: { ci: 'Arrivo', co: 'Partenza', ad: 'Persone', save: 'Salva il piano', saved: 'Piano salvato', copy: 'Copia il link', copied: 'Link copiato', zone: 'Hotel a {a}', pick: 'Hotel scelti a {a}', see: 'Vedi su Booking', lab: 'Cosa vuoi fare?', ph: '3 giorni a Roma', go: 'Crea il mio piano', ex: ['Weekend a Parigi', '3 giorni a Roma', '2 giorni a Vienna', '4 giorni a Tokyo'], load: 'Sto preparando il tuo piano…', err: 'Non siamo riusciti a creare il piano. Prova con una città e i giorni, ad esempio «3 giorni a Roma».', rate: 'Troppe richieste. Riprova tra un minuto.', day: 'Giorno', w: { morning: 'Mattina', afternoon: 'Pomeriggio', evening: 'Sera' }, stay: 'Dove dormire', kl: 'Hotel su Klook', bk: 'Hotel su Booking', gyg: 'Biglietti su GetYourGuide', train: 'Organizza il treno per {c}', trainTxt: 'Treno per {c} da ', dates: 'Inserisci le date di arrivo e partenza per vedere la disponibilità.', ai: 'Piano creato con l’IA: controlla gli orari prima di andare.' },
+    de: { ci: 'Anreise', co: 'Abreise', ad: 'Personen', save: 'Plan speichern', saved: 'Plan gespeichert', copy: 'Link kopieren', copied: 'Link kopiert', zone: 'Hotels in {a}', pick: 'Ausgewählte Hotels in {a}', see: 'Bei Booking ansehen', lab: 'Was möchtest du machen?', ph: '3 Tage in Rom', go: 'Plan erstellen', ex: ['Wochenende in Paris', '3 Tage in Rom', '2 Tage in Wien', '4 Tage in Tokio'], load: 'Dein Plan wird erstellt…', err: 'Dieser Plan ließ sich nicht erstellen. Versuch es mit Stadt und Tagen, z. B. „3 Tage in Rom“.', rate: 'Zu viele Anfragen. Versuch es in einer Minute noch einmal.', day: 'Tag', w: { morning: 'Vormittag', afternoon: 'Nachmittag', evening: 'Abend' }, stay: 'Wo übernachten', kl: 'Hotels bei Klook', bk: 'Hotels bei Booking', gyg: 'Tickets bei GetYourGuide', train: 'Zug nach {c} planen', trainTxt: 'Zug nach {c} ab ', dates: 'Gib An- und Abreise an, um die Verfügbarkeit zu sehen.', ai: 'Mit KI erstellt: prüfe die Öffnungszeiten vor dem Besuch.' },
+    pt: { ci: 'Entrada', co: 'Saída', ad: 'Pessoas', save: 'Guardar o meu plano', saved: 'Plano guardado', copy: 'Copiar ligação', copied: 'Ligação copiada', zone: 'Hotéis em {a}', pick: 'Hotéis escolhidos em {a}', see: 'Ver na Booking', lab: 'O que quer fazer?', ph: '3 dias em Roma', go: 'Criar o meu plano', ex: ['Fim de semana em Paris', '3 dias em Roma', '2 dias em Viena', '4 dias em Tóquio'], load: 'A preparar o seu plano…', err: 'Não conseguimos criar esse plano. Tente uma cidade e os dias, por exemplo «3 dias em Roma».', rate: 'Pedidos a mais. Tente de novo dentro de um minuto.', day: 'Dia', w: { morning: 'Manhã', afternoon: 'Tarde', evening: 'Noite' }, stay: 'Onde ficar', kl: 'Hotéis na Klook', bk: 'Hotéis na Booking', gyg: 'Bilhetes na GetYourGuide', train: 'Planear o comboio para {c}', trainTxt: 'Comboio para {c} desde ', dates: 'Indique as datas de entrada e saída para ver a disponibilidade.', ai: 'Plano feito com IA: confirme os horários antes de ir.' },
+    ja: { ci: 'チェックイン', co: 'チェックアウト', ad: '人数', save: 'プランを保存', saved: '保存しました', copy: 'リンクをコピー', copied: 'コピーしました', zone: '{a}のホテル', pick: '{a}のおすすめホテル', see: 'Bookingで見る', lab: '何をしたいですか？', ph: 'ローマで3日間', go: 'プランを作る', ex: ['パリで週末', 'ローマで3日間', 'ウィーンで2日間', '東京で4日間'], load: 'プランを作成中…', err: 'プランを作れませんでした。「ローマで3日間」のように、都市と日数を入れてください。', rate: 'リクエストが多すぎます。1分後にもう一度お試しください。', day: '日目', w: { morning: '午前', afternoon: '午後', evening: '夜' }, stay: '泊まるエリア', kl: 'Klookでホテルを見る', bk: 'Bookingでホテルを見る', gyg: 'GetYourGuideでチケット', train: '{c}への列車を調べる', trainTxt: '{c}行きの列車　出発地：', dates: 'チェックインとチェックアウトの日付を入れると空室を確認できます。', ai: 'AIで作成したプランです。出かける前に営業時間を確認してください。' },
+    zh: { ci: '入住', co: '退房', ad: '人数', save: '保存行程', saved: '已保存', copy: '复制链接', copied: '已复制', zone: '{a}的酒店', pick: '{a}精选酒店', see: '在Booking查看', lab: '你想怎么玩？', ph: '罗马3天', go: '生成行程', ex: ['巴黎周末', '罗马3天', '维也纳2天', '东京4天'], load: '正在生成行程…', err: '无法生成这个行程。请输入城市和天数，例如“罗马3天”。', rate: '请求过多，请一分钟后再试。', day: '第{n}天', w: { morning: '上午', afternoon: '下午', evening: '晚上' }, stay: '住在哪里', kl: '在Klook看酒店', bk: '在Booking看酒店', gyg: '在GetYourGuide买票', train: '规划去{c}的火车', trainTxt: '去{c}的火车，出发地：', dates: '填写入住和退房日期即可查看空房。', ai: '行程由AI生成，出发前请确认开放时间。' }
   };
   // Hoteles elegidos a mano por ciudad (4-dic-2026): nombre, estrellas y zona tomados de Booking por el usuario; la foto
   // es de la zona (Pexels), nunca de Booking. El botón busca ese hotel en Booking con el marker de afiliado.
@@ -1065,20 +1065,69 @@
     var u = PLAN_UI[lang()] || PLAN_UI.en;
     var aff = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
     var box = document.createElement('div'); box.className = 'plan-box';
-    box.innerHTML = '<form class="plan-ask"><label class="plan-field"><span class="plan-lab"></span><input type="text" class="plan-input" maxlength="120" autocomplete="off" /></label><button type="submit" class="plan-go"></button></form><div class="plan-ex"></div><div class="plan-out" aria-live="polite"></div>';
+    box.innerHTML = '<form class="plan-ask"><label class="plan-field"><span class="plan-lab"></span><input type="text" class="plan-input" maxlength="120" autocomplete="off" /></label><label class="plan-field plan-mini"><span class="plan-lab plan-lab-ci"></span><input type="date" class="plan-ci" /></label><label class="plan-field plan-mini"><span class="plan-lab plan-lab-co"></span><input type="date" class="plan-co" /></label><label class="plan-field plan-mini plan-mini-ad"><span class="plan-lab plan-lab-ad"></span><select class="plan-ad"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></label><button type="submit" class="plan-go"></button></form><div class="plan-ex"></div><div class="plan-out" aria-live="polite"></div>';
     var form = box.querySelector('.plan-ask'), inp = box.querySelector('.plan-input'), go = box.querySelector('.plan-go'), out = box.querySelector('.plan-out');
     box.querySelector('.plan-lab').textContent = u.lab; inp.placeholder = u.ph; go.textContent = u.go;
+    var pci = box.querySelector('.plan-ci'), pco = box.querySelector('.plan-co'), pad = box.querySelector('.plan-ad');
+    box.querySelector('.plan-lab-ci').textContent = u.ci; box.querySelector('.plan-lab-co').textContent = u.co; box.querySelector('.plan-lab-ad').textContent = u.ad;
+    pad.value = '2';
+    var todayIso = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    pci.min = todayIso; pco.min = todayIso;
+    pci.value = ci.value || ''; pco.value = co.value || '';
+    function syncOut() { ci.value = pci.value; co.value = pco.value; }
+    pci.addEventListener('change', function () { if (pci.value && (!pco.value || pco.value <= pci.value)) { var n = new Date(pci.value + 'T00:00:00'); n.setDate(n.getDate() + 1); pco.value = n.toISOString().slice(0, 10); } pco.min = pci.value || todayIso; syncOut(); });
+    pco.addEventListener('change', syncOut);
+    ci.addEventListener('change', function () { pci.value = ci.value; });
+    co.addEventListener('change', function () { pco.value = co.value; });
+    function slug(x) { return String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 18); }
+    function adults() { var n = parseInt(pad.value, 10); return n >= 1 && n <= 8 ? n : 2; }
+    function bk(q, tag) { var d = dates(); return aff + '/booking-hotel?city=' + encodeURIComponent(q) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : '') + '&adults=' + adults() + '&sub=' + encodeURIComponent(tag); }
+    var lastQ = '';
     u.ex.forEach(function (x) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'plan-chip'; b.textContent = x;
       b.addEventListener('click', function () { inp.value = x; run(); });
       box.querySelector('.plan-ex').appendChild(b);
     });
     function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-    function dates() { var d1 = ci.value && co.value && co.value > ci.value ? ci.value : ''; return { d1: d1, d2: d1 ? co.value : '' }; }
+    function dates() { var d1 = pci.value && pco.value && pco.value > pci.value ? pci.value : ''; return { d1: d1, d2: d1 ? pco.value : '' }; }
     function track(src, extra) { try { if (typeof gtag === 'function') gtag('event', 'ui_click', Object.assign({ source: src }, extra || {})); } catch (e) {} }
+    function planUrl() { var d = dates(), u2 = location.origin + location.pathname + '?plan=' + encodeURIComponent(lastQ || inp.value.trim()); if (d.d1) u2 += '&ci=' + d.d1 + '&co=' + d.d2; return u2 + '&ad=' + adults(); }
+    function copyLink(done) {
+      var link = planUrl();
+      function fallback() { var t = document.createElement('textarea'); t.value = link; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(done, fallback); else fallback();
+    }
+    function readSaved() { try { var a = JSON.parse(localStorage.getItem('glosx_plans') || '[]'); return Array.isArray(a) ? a.filter(function (x) { return x && typeof x.q === 'string'; }) : []; } catch (e) { return []; } }
+    function savePlan() {
+      var d = dates(), q = lastQ || inp.value.trim(); if (!q) return;
+      var a = readSaved().filter(function (x) { return x.q.toLowerCase() !== q.toLowerCase(); });
+      a.unshift({ q: q, ci: d.d1, co: d.d2, ad: adults() }); a = a.slice(0, 4);
+      try { localStorage.setItem('glosx_plans', JSON.stringify(a)); } catch (e) {}
+      paintSaved();
+    }
+    function paintSaved() {
+      var ex = box.querySelector('.plan-ex'); Array.prototype.forEach.call(ex.querySelectorAll('.plan-chip-saved'), function (n) { n.remove(); });
+      readSaved().slice().reverse().forEach(function (x) {
+        var b = el('button', 'plan-chip plan-chip-saved', '\u2605 ' + x.q); b.type = 'button';
+        b.addEventListener('click', function () { api(x.q, x.ci, x.co, x.ad); });
+        ex.insertBefore(b, ex.firstChild);
+      });
+    }
+    function api(q, d1, d2, ad) {
+      inp.value = q;
+      var iso = /^\d{4}-\d{2}-\d{2}$/;
+      if (iso.test(d1 || '') && iso.test(d2 || '') && d2 > d1 && d1 >= todayIso) { pci.value = d1; pco.value = d2; pco.min = d1; syncOut(); }
+      var n = parseInt(ad, 10); if (n >= 1 && n <= 8) pad.value = String(n);
+      run();
+    }
+    window.glosxPlanRun = api;
     function render(p) {
       out.innerHTML = '';
       var head = el('div', 'plan-head'); head.appendChild(el('h3', 'plan-title', p.title)); if (p.summary) head.appendChild(el('p', 'plan-sum', p.summary)); out.appendChild(head);
+      var acts = el('div', 'plan-actions'), bs = el('button', 'plan-act', '\u2605 ' + u.save), bc = el('button', 'plan-act', u.copy), fb = el('span', 'plan-fb'); bs.type = 'button'; bc.type = 'button'; fb.setAttribute('aria-live', 'polite');
+      bs.addEventListener('click', function () { savePlan(); fb.textContent = u.saved; track('plan_save', { city: p.city_en }); setTimeout(function () { fb.textContent = ''; }, 2500); });
+      bc.addEventListener('click', function () { copyLink(function () { fb.textContent = u.copied; setTimeout(function () { fb.textContent = ''; }, 2500); }); track('plan_copy', { city: p.city_en }); });
+      acts.appendChild(bs); acts.appendChild(bc); acts.appendChild(fb); out.appendChild(acts);
       var grid = el('div', 'plan-grid'), col = el('div', 'plan-days'), side = el('aside', 'plan-side');
       p.days.forEach(function (d) {
         var day = el('section', 'plan-day'), h = el('h4'); h.appendChild(el('span', 'plan-dn', planDay(u, d.n))); h.appendChild(document.createTextNode(d.theme || '')); day.appendChild(h);
@@ -1086,7 +1135,7 @@
           var row = el('div', 'plan-step'); row.appendChild(el('div', 'plan-when', u.w[b.when] || ''));
           var txt = el('div', 'plan-what'); txt.appendChild(el('strong', null, b.activity)); if (b.note) txt.appendChild(el('span', 'plan-note', b.note));
           if (b.bookable && b.search_en) {
-            var a = el('a', 'plan-gyg', u.gyg); a.href = aff + '/getyourguide?q=' + encodeURIComponent(b.search_en); a.target = '_blank'; a.rel = 'noopener sponsored';
+            var a = el('a', 'plan-gyg', u.gyg); a.href = aff + '/getyourguide?q=' + encodeURIComponent(b.search_en) + '&sub=' + encodeURIComponent('plan-' + slug(p.city_en) + '-gyg'); a.target = '_blank'; a.rel = 'noopener sponsored';
             a.addEventListener('click', function () { track('plan_getyourguide', { city: p.city_en }); }); txt.appendChild(a);
           }
           row.appendChild(txt); day.appendChild(row);
@@ -1109,8 +1158,9 @@
           tx.appendChild(ho); q = pz.hotel.n + ', ' + p.city_en; label = u.see;
         } else { q = (z.area_en || z.area) + ', ' + p.city_en; label = u.zone.replace('{a}', z.area); }
         var go = el('a', 'plan-zone-go', label); go.target = '_blank'; go.rel = 'noopener sponsored';
-        go.href = aff + '/booking-hotel?city=' + encodeURIComponent(q);
-        go.addEventListener('click', function () { var d = dates(); go.href = aff + '/booking-hotel?city=' + encodeURIComponent(q) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : ''); track(pz && pz.hotel ? 'plan_pick_booking' : 'plan_zone_booking', { city: p.city_en, area: z.area_en || z.area }); });
+        var zt = 'plan-' + slug(p.city_en) + '-' + slug(z.area_en || z.area);
+        go.href = bk(q, zt);
+        go.addEventListener('click', function () { go.href = bk(q, zt); track(pz && pz.hotel ? 'plan_pick_booking' : 'plan_zone_booking', { city: p.city_en, area: z.area_en || z.area }); });
         tx.appendChild(go); card.appendChild(tx); zbox.appendChild(card);
       });
       side.appendChild(zbox);
@@ -1123,8 +1173,8 @@
       }
       var bkb = el('button', 'plan-bk', u.bk); bkb.type = 'button';
       bkb.addEventListener('click', function () {
-        var d = dates(), q = (p.stay.area_en ? p.stay.area_en + ', ' : '') + p.city_en;
-        window.open(aff + '/booking-hotel?city=' + encodeURIComponent(q) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : ''), '_blank', 'noopener');
+        var q = (p.stay.area_en ? p.stay.area_en + ', ' : '') + p.city_en;
+        window.open(bk(q, 'plan-' + slug(p.city_en) + '-general'), '_blank', 'noopener');
         track('plan_hotels_booking', { city: p.city_en });
       });
       btns.appendChild(bkb); side.appendChild(btns);
@@ -1143,6 +1193,7 @@
     }
     function run() {
       var q = inp.value.trim(); if (q.length < 3) { inp.focus(); return; }
+      lastQ = q;
       out.innerHTML = ''; out.appendChild(el('p', 'plan-load', u.load)); go.disabled = true; box.classList.add('busy');
       track('plan_submit', { q: q.slice(0, 60) });
       fetch(PLAN_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: q, lang: lang() }) })
@@ -1154,9 +1205,27 @@
         .catch(function () { out.innerHTML = ''; out.appendChild(el('p', 'plan-err', u.err)); })
         .then(function () { go.disabled = false; box.classList.remove('busy'); });
     }
+    paintSaved();
     form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
     panel.insertBefore(box, panel.firstChild);
   }
+  // Enlace de plan compartido (?plan=3+días+en+Roma&ci=&co=&ad=): abre Hoteles y arma el plan al cargar la página (5-dic-2026)
+  (function () {
+    var sp; try { sp = new URLSearchParams(location.search); } catch (e) { return; }
+    var q = sp.get('plan'); if (!q) return;
+    var tries = 0;
+    var t = setInterval(function () {
+      tries++;
+      var chip = document.querySelector('.region-hotels');
+      if (chip && tries % 4 === 0 && !document.body.classList.contains('hotels-mode')) chip.click();
+      if (window.glosxPlanRun && document.querySelector('.plan-input')) {
+        clearInterval(t);
+        window.glosxPlanRun(q.slice(0, 120), sp.get('ci') || '', sp.get('co') || '', sp.get('ad') || '');
+        var box = document.querySelector('.plan-box'); if (box && box.scrollIntoView) setTimeout(function () { box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 400);
+      }
+      if (tries > 80) clearInterval(t);
+    }, 250);
+  })();
   // Mosaico de fotos de hotel que sustituye a la foto del tren mientras está activo el chip Hoteles.
   function ensureMosaic() {
     var card = document.querySelector('.hero-title-card');
