@@ -244,7 +244,8 @@
     var parts = raw ? raw.split('|') : [];
     var vals = parts[0] ? parts[0].split(',').map(Number) : [];
     var prices = parts[1] ? parts[1].split(',').map(Number) : [];
-    var present = MODES.filter(function (k, i) { return vals[i] > 0; });
+    // Solo tren (5-dic-2026): se quitan autobús, avión y ferri del comparador; queda la línea «Tren · ≈ 27 €».
+    var present = MODES.filter(function (k, i) { return k === 'train' && vals[i] > 0; });
     var html = '';
     if (present.length && !multi) {
       var max = Math.max.apply(null, present.map(function (k) { return vals[MODES.indexOf(k)]; }));
