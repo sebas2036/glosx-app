@@ -1376,6 +1376,57 @@
       if (tries > 80) clearInterval(t);
     }, 250);
   })();
+  // Cambio de idioma en la portada: cada idioma es su propia página, así que se guarda dónde estabas
+  // (pestaña, Hoteles y planes, plan armado, fechas, posición) y se recupera al cargar la del otro idioma (5-dic-2026)
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('.lang-option') : null;
+    if (!t) return;
+    try {
+      var v = function (sel) { var n = document.querySelector(sel); return n ? n.value : ''; };
+      var tab = document.querySelector('.search-tab.on'), hp = document.querySelector('.hotels-panel');
+      sessionStorage.setItem('glosx_keep', JSON.stringify({
+        t: Date.now(), from: lang(), y: Math.round(window.scrollY || 0),
+        tab: tab ? tab.getAttribute('data-tab') : '', hotels: document.body.classList.contains('hotels-mode'),
+        mode: hp ? hp.getAttribute('data-mode') : '', plan: !!document.querySelector('.plan-head'),
+        pq: v('.plan-input'), pci: v('.plan-ci'), pco: v('.plan-co'), pad: v('.plan-ad'),
+        hq: v('.hotels-input'), hci: v('.hotels-ci'), hco: v('.hotels-co'), ai: v('#aiInput')
+      }));
+    } catch (er) {}
+  }, true);
+  (function () {
+    var st; try { st = JSON.parse(sessionStorage.getItem('glosx_keep') || 'null'); sessionStorage.removeItem('glosx_keep'); } catch (e) { return; }
+    if (!st || Date.now() - st.t > 30000 || st.from === lang()) return;
+    try { if (new URLSearchParams(location.search).get('plan')) return; } catch (e) {}
+    var tries = 0, step = 0;
+    var t = setInterval(function () {
+      tries++;
+      if (tries > 80) { clearInterval(t); return; }
+      if (st.hotels) {
+        var chip = document.querySelector('.region-hotels');
+        if (step === 0) {
+          if (chip && tries % 4 === 0 && !document.body.classList.contains('hotels-mode')) chip.click();
+          if (!document.body.classList.contains('hotels-mode') || !document.querySelector('.plan-input')) return;
+          step = 1;
+        }
+        var set = function (sel, val) { var n = document.querySelector(sel); if (n && val) n.value = val; };
+        set('.hotels-input', st.hq); set('.hotels-ci', st.hci); set('.hotels-co', st.hco);
+        if (st.mode === 'hotel') { var mb = document.querySelector('.hotels-mode-btn[data-mode="hotel"]'); if (mb) mb.click(); }
+        if (st.plan && st.pq && window.glosxPlanRun) {
+          window.glosxPlanRun(st.pq.slice(0, 120), st.pci || '', st.pco || '', st.pad || '');
+          var box = document.querySelector('.plan-box'); if (box && box.scrollIntoView) setTimeout(function () { box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 400);
+        } else {
+          set('.plan-input', st.pq); set('.plan-ci', st.pci); set('.plan-co', st.pco);
+          setTimeout(function () { window.scrollTo(0, st.y || 0); }, 300);
+        }
+        clearInterval(t);
+      } else {
+        if (st.tab && st.tab !== 'ai') { var tb = document.querySelector('.search-tab[data-tab="' + st.tab + '"]'); if (tb) tb.click(); else return; }
+        var ai = document.getElementById('aiInput'); if (ai && st.ai) ai.value = st.ai;
+        setTimeout(function () { window.scrollTo(0, st.y || 0); }, 300);
+        clearInterval(t);
+      }
+    }, 250);
+  })();
   // Mosaico de fotos de hotel que sustituye a la foto del tren mientras está activo el chip Hoteles.
   function ensureMosaic() {
     var card = document.querySelector('.hero-title-card');
