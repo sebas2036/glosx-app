@@ -1472,3 +1472,17 @@ body.home-v2 .hotels-all { border-style: dashed; border-color: #c9cddb; }
 @media (prefers-reduced-motion: reduce) {
   body.home-v2 .hotels-field, body.home-v2 .hotels-promo, body.home-v2 .hotels-city, body.home-v2 .hotels-all { transition: none; }
 }
+
+/* Hoteles y planes: un solo buscador a la vez */
+body.home-v2 .hotels-modes { display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 16px; background: #eef0f5; border-radius: 12px; }
+body.home-v2 .hotels-mode-btn {
+  appearance: none; border: 0; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; color: #3d4152;
+  background: transparent; padding: 9px 18px; border-radius: 9px; transition: background-color .15s ease, color .15s ease;
+}
+body.home-v2 .hotels-mode-btn:hover { background: rgba(20,21,26,.06); }
+body.home-v2 .hotels-mode-btn.on { background: #fff; color: #C10016; box-shadow: 0 1px 3px rgba(20,21,26,.14); }
+body.home-v2 .hotels-mode-btn:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+body.home-v2 .hotels-panel[data-mode="plan"] > :not(.plan-box):not(.hotels-modes) { display: none !important; }
+body.home-v2 .hotels-panel[data-mode="hotel"] > .plan-box { display: none !important; }
+@media (max-width: 760px) { body.home-v2 .hotels-modes { display: flex; } body.home-v2 .hotels-mode-btn { flex: 1 1 0; padding: 10px 8px; font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { body.home-v2 .hotels-mode-btn { transition: none; } }

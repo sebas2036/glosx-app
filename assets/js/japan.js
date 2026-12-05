@@ -826,6 +826,7 @@
     ja: { kl: 'Klookで探す', bk: 'Bookingで探す' }
   };
   // Oferta de Booking (comunicado de Travelpayouts, 5-oct-2026): al menos 15 % en alojamientos participantes; reservas hasta el 7-ene-2027
+  var BK_DEAL_END = '2027-01-07';   // último día de la oferta de Booking: cambiar aquí (y el texto de BK_DEAL) en cada campaña
   var BK_DEAL = {
     en: { tag: 'Booking.com deal', t: 'Last-minute deals: at least 15% off on participating stays. Book by 7 Jan 2027.', go: 'See deals' },
     es: { tag: 'Oferta Booking', t: 'Ofertas de última hora: al menos un 15 % de descuento en alojamientos participantes. Reserva hasta el 7 de enero de 2027.', go: 'Ver ofertas' },
@@ -875,7 +876,7 @@
       if (!co.value || co.value <= ci.value) co.value = plus(ci.value, 1);
     }); inp.placeholder = u.ph; var bt = HOTEL_BTN[lang()] || HOTEL_BTN.en; go.querySelector('.go-eu').textContent = bt.kl; go.querySelector('.go-jp').textContent = u.go; bk.textContent = bt.bk; popLab.textContent = u.pop;
     var promo = panel.querySelector('.hotels-promo'), pd = BK_DEAL[lang()] || BK_DEAL.en;
-    if (new Date() > new Date('2027-01-08T00:00:00')) promo.hidden = true;   // la oferta termina el 7-ene-2027
+    if (new Date() > new Date(BK_DEAL_END + 'T23:59:59')) promo.hidden = true;   // la oferta se oculta sola al pasar BK_DEAL_END
     promo.querySelector('.hotels-promo-tag').textContent = pd.tag; promo.querySelector('.hotels-promo-text').textContent = pd.t; promo.querySelector('.hotels-promo-go').textContent = pd.go + ' →';
     promo.addEventListener('click', function (e) {
       e.preventDefault();
@@ -1317,6 +1318,26 @@
     paintSaved();
     form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
     panel.insertBefore(box, panel.firstChild);
+    // un solo buscador visible a la vez: itinerario con IA o solo hotel
+    var MODE_UI = {
+      es: ['Armar itinerario con IA', 'Buscar solo hotel'], en: ['Build an AI itinerary', 'Search a hotel only'],
+      fr: ['Créer un itinéraire avec l\u2019IA', 'Chercher un hôtel seul'], it: ['Crea un itinerario con l\u2019IA', 'Cerca solo un hotel'],
+      de: ['Reiseplan mit KI erstellen', 'Nur Hotel suchen'], pt: ['Montar roteiro com IA', 'Buscar só hotel'],
+      ja: ['AIで旅程を作る', 'ホテルだけ探す'], zh: ['用AI生成行程', '只搜索酒店']
+    };
+    var mu = MODE_UI[lang()] || MODE_UI.en;
+    var sw = el('div', 'hotels-modes'); sw.setAttribute('role', 'tablist');
+    var mbs = ['plan', 'hotel'].map(function (k, i) {
+      var b = el('button', 'hotels-mode-btn', mu[i]); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('data-mode', k); return b;
+    });
+    function setMode(k) {
+      panel.setAttribute('data-mode', k);
+      mbs.forEach(function (b) { var on = b.getAttribute('data-mode') === k; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      try { track('hotels_mode', { mode: k }); } catch (er) {}
+    }
+    mbs.forEach(function (b) { sw.appendChild(b); b.addEventListener('click', function () { setMode(b.getAttribute('data-mode')); }); });
+    panel.insertBefore(sw, panel.firstChild);
+    panel.setAttribute('data-mode', 'plan'); mbs[0].classList.add('on'); mbs[0].setAttribute('aria-selected', 'true');
   }
   // Enlace de plan compartido (?plan=3+días+en+Roma&ci=&co=&ad=): abre Hoteles y arma el plan al cargar la página (5-dic-2026)
   (function () {
