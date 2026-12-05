@@ -1118,6 +1118,17 @@
         });
       }, function () { done('no'); });
     }
+    // Zonas sin foto elegida a mano: se pide al servidor una foto del barrio (Pexels, con crédito); si no hay, la tarjeta queda sin foto.
+    function zonePhoto(card, area, city) {
+      var base = PLAN_API.replace('/api/city-plan', '/api/zone-image');
+      fetch(base + '?q=' + encodeURIComponent(area + ' ' + city)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.url || !card.isConnected) return;
+        var wrap = el('div', 'plan-zone-photo'), im = document.createElement('img');
+        im.src = j.url; im.alt = area; im.loading = 'lazy'; im.className = 'plan-zone-img'; wrap.appendChild(im);
+        if (j.link) { var c = el('a', 'plan-zone-credit', 'Pexels \u00b7 ' + (j.credit || '')); c.href = j.link; c.target = '_blank'; c.rel = 'noopener'; wrap.appendChild(c); }
+        card.classList.add('has-photo'); card.insertBefore(wrap, card.firstChild);
+      }).catch(function () {});
+    }
     function planUrl() { var d = dates(), u2 = location.origin + location.pathname + '?plan=' + encodeURIComponent(lastQ || inp.value.trim()); if (d.d1) u2 += '&ci=' + d.d1 + '&co=' + d.d2; return u2 + '&ad=' + adults(); }
     function copyLink(done) {
       var link = planUrl();
@@ -1186,6 +1197,7 @@
         var pz = key ? picks[key] : null;
         var card = el('div', 'plan-zone' + (pz && pz.photo ? ' has-photo' : ''));
         if (pz && pz.photo) { var im = document.createElement('img'); im.src = pz.photo; im.alt = z.area; im.loading = 'lazy'; im.className = 'plan-zone-img'; card.appendChild(im); }
+        else zonePhoto(card, z.area_en || z.area, p.city_en);
         var tx = el('div', 'plan-zone-txt'); tx.appendChild(el('b', null, z.area)); if (z.why) tx.appendChild(el('p', null, z.why));
         var q, label;
         if (pz && pz.hotel) {

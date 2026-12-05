@@ -1409,3 +1409,8 @@ html body.home-v2.hotels-mode[data-region] .hero-title-card::before {
 .plan-hint { margin: 18px 0 0; padding: 16px 18px; border-radius: 16px; background: #f2f1ed; }
 .plan-hint p { margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: #14151a; }
 .plan-hint-ex { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Foto de zona traída del servidor (5-dic-2026) */
+.plan-zone-photo { position: relative; }
+.plan-zone-credit { position: absolute; left: 8px; bottom: 8px; background: rgba(20,21,26,.62); color: #fff; font-size: 11px; line-height: 1.2; padding: 3px 8px; border-radius: 6px; text-decoration: none; }
+.plan-zone-credit:hover, .plan-zone-credit:focus-visible { background: rgba(20,21,26,.85); outline: none; }
