@@ -1003,7 +1003,7 @@
   function px(id) { return PX.replace(/\{id\}/g, id); }
   var HOTEL_PICKS = {
     Paris: {
-      'Eiffel Tower': { photo: px(17501700) },
+      'Eiffel Tower': { photo: px(17501700), hotel: { n: 'Hôtel le Derby Alma by Inwood Hotels', s: 4 } },
       'Louvre': { photo: px(25053918), hotel: { n: 'Hôtel Brighton - Esprit de France', s: 4 } },
       'Le Marais': { photo: px(32566682), hotel: { n: 'Charles V', s: 4 } }
     }
