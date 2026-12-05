@@ -1371,6 +1371,22 @@
     var hp = document.querySelector('[data-panel="hotels"]'); if (hp) hp.classList.remove('on');
     var ai = document.querySelector('.search-tab[data-tab="ai"]'); if (ai) ai.click();
   }
+  // si venías de un resultado de tren, el plan se arma para el destino de ese viaje (el último tramo), no para un ejemplo
+  var PLAN_SEED = { es: '3 días en {c}', en: '3 days in {c}', fr: '3 jours à {c}', it: '3 giorni a {c}', de: '3 Tage in {c}', pt: '3 dias em {c}', ja: '{c} 3日間', zh: '{c}3天' };
+  function seedPlanFromRoute(hp) {
+    try {
+      var res = document.getElementById('aiResults'), t = document.getElementById('aiRouteTitle');
+      if (!res || !t || res.style.display === 'none' || !t.textContent) return;
+      var parts = t.textContent.split(/\s*(?:→|->|➔|—|–)\s*/).map(function (x) { return x.trim(); }).filter(Boolean);
+      if (parts.length < 2) return;
+      var dest = parts[parts.length - 1], pin = hp.querySelector('.plan-input');
+      if (!dest || dest.length > 40 || !pin) return;
+      var norm = function (x) { return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+      if (norm(pin.value).indexOf(norm(dest)) !== -1) return;
+      pin.value = (PLAN_SEED[lang()] || PLAN_SEED.en).replace('{c}', dest);
+      var po = hp.querySelector('.plan-out'); if (po) po.innerHTML = '';
+    } catch (e) {}
+  }
   function toggleHotels(chip) {
     if (document.body.classList.contains('hotels-mode')) { closeHotels(); return; }
     var hp = buildHotels(); if (!hp) return;
@@ -1378,6 +1394,7 @@
     document.querySelectorAll('.search-tab').forEach(function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
     document.querySelectorAll('.search-panel').forEach(function (x) { x.classList.toggle('on', x === hp); });
     ensureMosaic();
+    seedPlanFromRoute(hp);
     document.body.classList.add('hotels-mode');
     chip.classList.add('on'); chip.setAttribute('aria-pressed', 'true');
   }

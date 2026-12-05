@@ -1486,3 +1486,6 @@ body.home-v2 .hotels-panel[data-mode="plan"] > :not(.plan-box):not(.hotels-modes
 body.home-v2 .hotels-panel[data-mode="hotel"] > .plan-box { display: none !important; }
 @media (max-width: 760px) { body.home-v2 .hotels-modes { display: flex; } body.home-v2 .hotels-mode-btn { flex: 1 1 0; padding: 10px 8px; font-size: 14px; } }
 @media (prefers-reduced-motion: reduce) { body.home-v2 .hotels-mode-btn { transition: none; } }
+
+/* en Hoteles y planes no se muestra el resultado de tren de la pestaña anterior (el plan toma su destino) */
+body.home-v2.hotels-mode #aiResults { display: none !important; }
