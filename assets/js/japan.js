@@ -1026,6 +1026,37 @@
       'Dam Square': { photo: px(36266235), hotel: { n: 'Hotel Estheréa', s: 4 } },
       'Museumplein': { photo: px(40231231), hotel: { n: 'Park Centraal Amsterdam', s: 4 } },
       'Jordaan': { photo: px(37034526), hotel: { n: 'Hotel Mercier', s: 4 } }
+    },
+    Madrid: {
+      'Puerta del Sol': { photo: px(20875773), hotel: { n: 'Hotel Atlántico', s: 4 } },
+      'Gran Vía': { photo: px(37187351), hotel: { n: 'Riu Plaza España', s: 4 } },
+      'Plaza Mayor': { photo: px(14366474), hotel: { n: 'Eurostars Plaza Mayor', s: 4 } }
+    },
+    Berlin: {
+      'Brandenburg Gate': { photo: px(37120347), hotel: { n: 'Maritim proArte Hotel Berlin', s: 4 } },
+      'Alexanderplatz': { photo: px(32386767), hotel: { n: 'Park Inn by Radisson Berlin Alexanderplatz', s: 4 } },
+      'Kurfürstendamm': { photo: px(34970394), hotel: { n: "H10 Berlin Ku'Damm", s: 4 } }
+    },
+    Prague: {
+      'Old Town Square': { photo: px(17307596), hotel: { n: 'Astoria Hotel', s: 4 } },
+      'Wenceslas Square': { photo: px(6443003), hotel: { n: 'Majestic Plaza Hotel Prague', s: 4 } }
+    },
+    Vienna: {
+      'Stephansplatz': { photo: px(38401702), hotel: { n: 'Hotel Domizil', s: 4 } },
+      'Schönbrunn': { photo: px(16292000), hotel: { n: 'Austria Trend Hotel Maximilian', s: 4 } }
+    },
+    Venice: {
+      'San Marco': { photo: px(29066447), hotel: { n: 'Hotel Dei Dragomanni', s: 4 } },
+      'Cannaregio': { photo: px(27136196), hotel: { n: 'Carnival Palace - Venice Collection', s: 4 } }
+    },
+    Florence: {
+      'Duomo': { photo: px(30789595), hotel: { n: 'Palazzo Alfieri - Place of Charme', s: 4 } },
+      'Santa Maria Novella': { photo: px(8053917), hotel: { n: 'Grand Hotel Adriatico', s: 4 } }
+    },
+    Lisbon: {
+      'Baixa': { photo: px(35397660), hotel: { n: 'Eurostars Lisboa Baixa', s: 4 } },
+      'Alfama': { photo: px(35697448), hotel: { n: 'Vincci Alfama', s: 4 } },
+      'Avenida da Liberdade': { photo: px(36859537), hotel: { n: 'Inspira Liberdade Boutique Hotel', s: 4 } }
     }
   };
   var PLAN_API = 'https://glosx-backend-production.up.railway.app/api/city-plan';
