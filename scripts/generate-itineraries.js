@@ -194,6 +194,14 @@ const GEO = {
 const listJoin = (lg, a) => (lg === 'ja' || lg === 'zh' ? a.join('、') : a.join(', '));
 const tldrDay = (lg, n, t) => lg === 'ja' ? `${n}日目 ${t}` : lg === 'zh' ? `第${n}天 ${t}` : `${GEO[lg].dayW} ${n} ${t}`;
 
+
+// Nombres de región para los títulos clicables del índice (cada uno lleva a esa región de la portada)
+const REGN = {
+  en: { jp: 'Japan', cn: 'China' }, es: { jp: 'Japón', cn: 'China' }, fr: { jp: 'Japon', cn: 'Chine' }, it: { jp: 'Giappone', cn: 'Cina' },
+  de: { jp: 'Japan', cn: 'China' }, pt: { jp: 'Japão', cn: 'China' }, ja: { jp: '日本', cn: '中国' }, zh: { jp: '日本', cn: '中国' }
+};
+const REG_HASH = { eu: '', jp: '#japan', cn: '#china', us: '#usa' };
+
 const ESS_ICO = [
   '<path d="M5 17h14v-5l-2-6H7L5 12z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/>',
   '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 11h.01"/><path d="M12 15h.01"/><path d="M10 13h4"/>',
@@ -252,6 +260,11 @@ const extraCss = `<style>
     .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
     .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
     .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
+    .it-reg a { color: inherit; text-decoration: none; display: inline-flex; align-items: baseline; gap: 10px; }
+    .it-reg a span { color: var(--primary); font-size: .8em; transition: transform .15s ease; }
+    .it-reg a:hover { color: var(--primary); } .it-reg a:hover span { transform: translateX(4px); }
+    .it-reg a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; border-radius: 6px; }
+    @media (prefers-reduced-motion: reduce) { .it-reg a span { transition: none; } .it-reg a:hover span { transform: none; } }
     .it-top-cta { margin: 4px 0 14px; }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
@@ -360,7 +373,7 @@ const cityFromQ = (lg, q, fb) => {
   return fb;
 };
 const dayText = (lg, n) => (dayLbl[lg] ? dayLbl[lg](n) : `${L[lg].day} ${n}`);
-const regOf = (x) => { const p = x.plans.en || Object.values(x.plans)[0]; const c = (p.country_en || '').toLowerCase(); return /japan|china/.test(c) ? 'asia' : /united states|usa|america/.test(c) ? 'usa' : 'eu'; };
+const regOf = (x) => { const p = x.plans.en || Object.values(x.plans)[0]; const c = (p.country_en || '').toLowerCase(); return /japan/.test(c) ? 'jp' : /china/.test(c) ? 'cn' : /united states|usa|america/.test(c) ? 'us' : 'eu'; };
 
 
 // Rutas de tren reales (páginas /rutas/) que salen o llegan a la ciudad del plan
@@ -479,7 +492,7 @@ ${trainsHtml}
     const l = L[lg], url = urlOf('', lg), list = items.filter((x) => x.plans[lg]);
     const small = (u) => u ? u.replace(/&h=\d+/, '').replace(/&w=\d+/, '') + '&fit=crop&w=640&h=420' : '';
     const card = (x) => `<li class="it-card"><a class="it-card-main" href="${homeOf(lg)}?plan=${encodeURIComponent(x.q[lg])}" onclick="itLang('${lg}');itClick('itin_hub_card')">${x.photo ? `<span class="it-card-img"><img src="${esc(small(x.photo.url))}" alt="" width="640" height="420" loading="lazy" decoding="async" /></span>` : ''}<span class="it-card-body"><strong>${esc(cap(x.q[lg]))}</strong><small>${l.meta(x.plans[lg].days.length, (x.plans[lg].stays || []).length)}</small><span class="it-card-go">${l.cardGo} →</span></span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`;
-    const grid = [['eu', l.regEu], ['asia', l.regAsia], ['usa', l.regUsa]].map(([k, name]) => { const g = list.filter((x) => regOf(x) === k); return g.length ? `<h2>${name}</h2>\n    <ul class="it-hub">${g.map(card).join('')}</ul>` : ''; }).join('\n    ');
+    const grid = [['eu', l.regEu], ['jp', REGN[lg].jp], ['cn', REGN[lg].cn], ['us', l.regUsa]].map(([k, name]) => { const g = list.filter((x) => regOf(x) === k); return g.length ? `<h2 class="it-reg"><a href="${homeOf(lg)}${REG_HASH[k]}" onclick="itLang('${lg}');itClick('itin_region_${k}')">${name} <span aria-hidden="true">→</span></a></h2>\n    <ul class="it-hub">${g.map(card).join('')}</ul>` : ''; }).join('\n    ');
     const body = `    <p style="margin:0 0 6px;font-size:14px;"><a href="${homeOf(lg)}">${l.crumbHome}</a> › ${l.crumb}</p>
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
