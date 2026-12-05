@@ -1237,7 +1237,7 @@
       var btns = el('div', 'plan-hotels');
       if (kc) {
         var k = el('button', 'plan-kl', u.kl); k.type = 'button';
-        k.addEventListener('click', function () { var d = dates(); if (typeof window.goKlookHotelCity === 'function') window.goKlookHotelCity(kc, d.d1, d.d2); track('plan_hotels_klook', { city: kc }); });
+        k.addEventListener('click', function () { var d = dates(); window.open(aff + '/klook-hotel?city=' + encodeURIComponent(kc) + (d.d1 ? '&checkin=' + encodeURIComponent(d.d1) + '&checkout=' + encodeURIComponent(d.d2) : '') + '&adults=' + adults() + '&sub=' + encodeURIComponent('plan-' + slug(p.city_en) + '-klook'), '_blank', 'noopener'); track('plan_hotels_klook', { city: kc }); });
         btns.appendChild(k);
       }
       var bkb = el('button', 'plan-bk', u.bk); bkb.type = 'button';
