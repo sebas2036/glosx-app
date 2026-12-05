@@ -12895,4 +12895,22 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/2-days-in-prague/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-los-angeles/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-miami/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-miami/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-miami/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
+  </url>
 </urlset>
