@@ -50,6 +50,12 @@ for (const f of walk(ROOT)) {
       if (ce !== -1) { const at = fi + ce; s = s.slice(0, at) + `<p class="itin-foot" style="margin-top:8px;"><a href="${hubOf(lg)}">${FOOT[lg]}</a></p>\n` + s.slice(at); footer++; } else noPriv++;
     }
   }
+  // 1b) páginas con contenido pero sin <footer> (p. ej. /hoy/ y 404): una línea antes de </body>. Las redirecciones no se tocan.
+  if (fi === -1 && !/http-equiv="refresh"|location\.replace|Redirecting/.test(s) && !s.includes('href="/itinerarios/') && s.lastIndexOf('</body>') !== -1) {
+    const at = s.lastIndexOf('</body>');
+    s = s.slice(0, at) + `<p class="itin-foot" style="text-align:center;margin:22px 0 28px;font-size:15px;"><a href="${hubOf(lg)}">${FOOT[lg]}</a></p>\n` + s.slice(at);
+    footer++;
+  }
   // 2) puente desde rutas a itinerarios (destino = segunda ciudad del par)
   const rm = path.relative(ROOT, f).split(path.sep);
   if (rm[0] === 'rutas' && rm.length >= 3 && !s.includes('<!-- itin-bridge -->')) {

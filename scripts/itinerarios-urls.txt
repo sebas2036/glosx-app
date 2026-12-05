@@ -165,6 +165,7 @@ https://glosx.app/itinerarios/3-days-in-miami/it/
 https://glosx.app/itinerarios/3-days-in-miami/de/
 https://glosx.app/itinerarios/3-days-in-miami/pt/
 https://glosx.app/itinerarios/3-days-in-miami/ja/
+https://glosx.app/itinerarios/3-days-in-miami/zh/
 https://glosx.app/itinerarios/3-days-in-beijing/
 https://glosx.app/itinerarios/3-days-in-beijing/es/
 https://glosx.app/itinerarios/3-days-in-beijing/fr/

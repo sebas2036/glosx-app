@@ -49,3 +49,32 @@ Orden para repetirlo: generar, enlazar, repartir sitemaps. Los dos primeros son 
 - `scripts/indexacion-diaria.js`, `llms.txt`, `sitemap*.xml`, `assets/js/japan.js`, `assets/css/home-redesign.css`.
 - `itinerarios/**` (páginas generadas) y los pies de página y rutas que reciben los enlaces.
 - Servidor (`glosx-backend`): `city-plan.js`, `server.js`.
+
+## Ajustes finales del 6 de diciembre de 2026
+
+### 1. Miami en chino y recuento final
+- El modelo rechazaba "迈阿密3天" ("fuera de cobertura") aunque el prompt no lo decía. Se agregó al prompt del servidor (`city-plan.js`, regla 7) que Europa, Japón, China y EE. UU. son destinos válidos. El despliegue limpió además el rechazo que el servidor recuerda una hora.
+- Plan generado con 3 zonas: 南海滩 (South Beach), 布里克尔 (Brickell) y 椰林 (Coconut Grove).
+- Resultado: 27 planes en los 8 idiomas, 224 páginas (27 planes + 1 índice por idioma, por 8 idiomas). `sitemap.xml` tiene 224 URLs de itinerarios y `sitemap-zh.xml` 28.
+- El panel del agente de indexación muestra "Itinerarios (nuevos): 224 total, 0 enviadas, 224 restan".
+
+### 2. Enlace en el pie de página: las 17 páginas restantes
+- Eran 17 páginas sin `<footer>`: 8 redirecciones (`blog-klook-vs-trainline` en 4 idiomas y `rutas/naples-rome` en 4 idiomas), 8 páginas reales de la ruleta `/hoy/` (una por idioma) y `404.html`.
+- Las 8 redirecciones se omiten a propósito: son archivos de 400 a 700 bytes que redirigen al instante y no muestran contenido.
+- A las 9 páginas con contenido se les agregó una línea con el enlace "Itinerarios" en su idioma, antes de `</body>`. Cobertura: todas las páginas con contenido del sitio (6.762 de 6.770; las 8 restantes son las redirecciones).
+
+### 3. Datos estructurados de `/rutas/` y conjuntos de datos
+- Auditoría de las plantillas de `/rutas/`: 6.236 páginas, 6.232 bloques JSON-LD, 0 errores de sintaxis. Tipos presentes: FAQPage, BreadcrumbList, Article con ImageObject, TrainTrip, TrainStation, PostalAddress, Organization y VideoObject (20 páginas). Se comprobaron las propiedades requeridas y recomendadas por Google de cada tipo: no falta ninguna.
+- Auditoría de los 56 `Dataset` del resto del sitio: `license` (URL), `spatialCoverage`, `temporalCoverage` y `contentUrl` correctos en todos. La causa de las advertencias eran las 8 páginas `last-train-europe` (una por idioma), que no declaraban `distribution`.
+- Corrección: se agregó `distribution` con los 6 CSV que ya existen en `assets/data/` (Suiza, Austria, Suecia, Finlandia, Noruega y España, formato text/csv) y `inLanguage`. No se inventó ningún dato.
+- Errores de texto corregidos en `spatialCoverage`: "Finlandiaia" (italiano) pasa a "Finlandia", "Finlandee" (francés) pasa a "Finlande". La página en español tenía los países en inglés y ahora usa Suiza, Austria, Suecia, Finlandia, Noruega y España.
+
+### 4. Verificación
+- 224 archivos HTML de itinerarios, 0 emojis, JSON-LD válido en todos.
+- Comprobación en producción tras el despliegue: ver el informe de la sesión.
+
+## Archivos modificados en esta tanda
+- `scripts/add-itinerary-links.js` (soporta páginas sin `<footer>`), `llms.txt` sin cambios, `sitemap*.xml`, `scripts/data/itinerarios.json`, `itinerarios/**`.
+- `last-train-europe/index.html` y sus 7 versiones por idioma (`es/ultimo-tren-europa`, `fr/`, `it/`, `de/`, `pt/`, `ja/`, `zh/`).
+- 9 páginas con la línea de enlace nueva: `404.html` y las 8 de `/hoy/`.
+- Servidor `glosx-backend`: `city-plan.js` (regla 7 del prompt).
