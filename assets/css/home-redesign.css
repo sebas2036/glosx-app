@@ -1511,3 +1511,7 @@ body[data-region="japan"] .plan-ess-ico { color: #FF5B00; }
 .plan-ess-lab { flex: 1 1 auto; min-width: 0; }
 .plan-ess-item:hover .plan-ess-ico { transform: scale(1.08); }
 @media (prefers-reduced-motion: reduce) { .plan-ess-ico { transition: none; } .plan-ess-item:hover .plan-ess-ico { transform: none; } }
+
+.plan-more { display: inline-block; margin: 2px 0 6px; font-size: 14px; font-weight: 600; color: #C10016; text-decoration: underline; text-underline-offset: 3px; }
+.plan-more:hover { color: #8f0011; }
+.plan-more:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; border-radius: 4px; }

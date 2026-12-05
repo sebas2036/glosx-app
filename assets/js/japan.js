@@ -1090,6 +1090,14 @@
       b.addEventListener('click', function () { inp.value = x; run(); });
       box.querySelector('.plan-ex').appendChild(b);
     });
+    // enlace a las páginas indexables /itinerarios/ (planes populares ya armados)
+    (function () {
+      var IT_LAB = { es: 'Ver itinerarios populares', en: 'Browse popular itineraries', fr: 'Voir les itinéraires populaires', it: 'Vedi gli itinerari popolari', de: 'Beliebte Reisepläne ansehen', pt: 'Ver roteiros populares', ja: '人気の旅程を見る', zh: '查看热门行程' };
+      var ex = box.querySelector('.plan-ex'); if (!ex || !ex.parentNode) return;
+      var a = document.createElement('a'); a.className = 'plan-more'; a.href = (lang() === 'es' ? '/itinerarios/es/' : '/itinerarios/');
+      a.textContent = (IT_LAB[lang()] || IT_LAB.en) + ' \u2192';
+      ex.parentNode.insertBefore(a, ex.nextSibling);
+    })();
     function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
     function dates() { var d1 = pci.value && pco.value && pco.value > pci.value ? pci.value : ''; return { d1: d1, d2: d1 ? pco.value : '' }; }
     function track(src, extra) { try { if (typeof gtag === 'function') gtag('event', 'ui_click', Object.assign({ source: src }, extra || {})); } catch (e) {} }
