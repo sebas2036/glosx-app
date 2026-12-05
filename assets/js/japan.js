@@ -1309,10 +1309,17 @@
         ja: ['旅の必需品', ['空港送迎', 'データeSIM', '観光施設のチケット', '荷物預かり']],
         zh: ['旅行必备', ['机场接送', '流量eSIM', '景点门票', '行李寄存']]
       };
+      var SV = function (d) { return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; };
+      var ESS_ICO = [
+        SV('<path d="M5 17h14v-5l-2-6H7L5 12z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/>'),
+        SV('<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 11h.01"/><path d="M12 15h.01"/><path d="M10 13h4"/>'),
+        SV('<path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/>'),
+        SV('<rect width="16" height="14" x="4" y="6" rx="2"/><path d="M9 6V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M8 22h.01"/><path d="M16 22h.01"/>')
+      ];
       var es = ESS[lang()] || ESS.en, ess = el('div', 'plan-ess'); ess.appendChild(el('div', 'plan-ess-title', es[0]));
       var essRow = el('div', 'plan-ess-row');
       ['kiwitaxi', 'yesim', 'tiqets', 'storage'].forEach(function (k, i) {
-        var a = el('a', 'plan-ess-item', es[1][i]); a.href = aff + '/' + k; a.target = '_blank'; a.rel = 'noopener sponsored';
+        var a = el('a', 'plan-ess-item'); a.innerHTML = '<span class="plan-ess-ico" aria-hidden="true">' + ESS_ICO[i] + '</span><span class="plan-ess-lab"></span>'; a.querySelector('.plan-ess-lab').textContent = es[1][i]; a.href = aff + '/' + k; a.target = '_blank'; a.rel = 'noopener sponsored';
         a.addEventListener('click', function () { track('plan_essential_' + k, { city: p.city_en }); });
         essRow.appendChild(a);
       });
