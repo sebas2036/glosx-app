@@ -1,0 +1,561 @@
+{
+ "3-days-in-rome": {
+  "q": {
+   "es": "3 días en Roma",
+   "en": "3 days in Rome",
+   "fr": "3 jours à Rome",
+   "it": "3 giorni a Roma",
+   "de": "3 Tage in Rom",
+   "pt": "3 dias em Roma",
+   "ja": "ローマで3日間",
+   "zh": "罗马3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "rome"
+ },
+ "3-days-in-paris": {
+  "q": {
+   "es": "3 días en París",
+   "en": "3 days in Paris",
+   "fr": "3 jours à Paris",
+   "it": "3 giorni a Parigi",
+   "de": "3 Tage in Paris",
+   "pt": "3 dias em Paris",
+   "ja": "パリで3日間",
+   "zh": "巴黎3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "paris"
+ },
+ "3-days-in-london": {
+  "q": {
+   "es": "3 días en Londres",
+   "en": "3 days in London",
+   "fr": "3 jours à Londres",
+   "it": "3 giorni a Londra",
+   "de": "3 Tage in London",
+   "pt": "3 dias em Londres",
+   "ja": "ロンドンで3日間",
+   "zh": "伦敦3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "london"
+ },
+ "3-days-in-barcelona": {
+  "q": {
+   "es": "3 días en Barcelona",
+   "en": "3 days in Barcelona",
+   "fr": "3 jours à Barcelone",
+   "it": "3 giorni a Barcellona",
+   "de": "3 Tage in Barcelona",
+   "pt": "3 dias em Barcelona",
+   "ja": "バルセロナで3日間",
+   "zh": "巴塞罗那3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "barcelona"
+ },
+ "3-days-in-madrid": {
+  "q": {
+   "es": "3 días en Madrid",
+   "en": "3 days in Madrid",
+   "fr": "3 jours à Madrid",
+   "it": "3 giorni a Madrid",
+   "de": "3 Tage in Madrid",
+   "pt": "3 dias em Madri",
+   "ja": "マドリードで3日間",
+   "zh": "马德里3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "madrid"
+ },
+ "3-days-in-amsterdam": {
+  "q": {
+   "es": "3 días en Ámsterdam",
+   "en": "3 days in Amsterdam",
+   "fr": "3 jours à Amsterdam",
+   "it": "3 giorni a Amsterdam",
+   "de": "3 Tage in Amsterdam",
+   "pt": "3 dias em Amsterdã",
+   "ja": "アムステルダムで3日間",
+   "zh": "阿姆斯特丹3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "amsterdam"
+ },
+ "3-days-in-berlin": {
+  "q": {
+   "es": "3 días en Berlín",
+   "en": "3 days in Berlin",
+   "fr": "3 jours à Berlin",
+   "it": "3 giorni a Berlino",
+   "de": "3 Tage in Berlin",
+   "pt": "3 dias em Berlim",
+   "ja": "ベルリンで3日間",
+   "zh": "柏林3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "berlin"
+ },
+ "3-days-in-prague": {
+  "q": {
+   "es": "3 días en Praga",
+   "en": "3 days in Prague",
+   "fr": "3 jours à Prague",
+   "it": "3 giorni a Praga",
+   "de": "3 Tage in Prag",
+   "pt": "3 dias em Praga",
+   "ja": "プラハで3日間",
+   "zh": "布拉格3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "prague"
+ },
+ "3-days-in-vienna": {
+  "q": {
+   "es": "3 días en Viena",
+   "en": "3 days in Vienna",
+   "fr": "3 jours à Vienne",
+   "it": "3 giorni a Vienna",
+   "de": "3 Tage in Wien",
+   "pt": "3 dias em Viena",
+   "ja": "ウィーンで3日間",
+   "zh": "维也纳3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "vienna"
+ },
+ "3-days-in-lisbon": {
+  "q": {
+   "es": "3 días en Lisboa",
+   "en": "3 days in Lisbon",
+   "fr": "3 jours à Lisbonne",
+   "it": "3 giorni a Lisbona",
+   "de": "3 Tage in Lissabon",
+   "pt": "3 dias em Lisboa",
+   "ja": "リスボンで3日間",
+   "zh": "里斯本3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "lisbon"
+ },
+ "3-days-in-venice": {
+  "q": {
+   "es": "3 días en Venecia",
+   "en": "3 days in Venice",
+   "fr": "3 jours à Venise",
+   "it": "3 giorni a Venezia",
+   "de": "3 Tage in Venedig",
+   "pt": "3 dias em Veneza",
+   "ja": "ベネチアで3日間",
+   "zh": "威尼斯3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "venice"
+ },
+ "3-days-in-florence": {
+  "q": {
+   "es": "3 días en Florencia",
+   "en": "3 days in Florence",
+   "fr": "3 jours à Florence",
+   "it": "3 giorni a Firenze",
+   "de": "3 Tage in Florenz",
+   "pt": "3 dias em Florença",
+   "ja": "フィレンツェで3日間",
+   "zh": "佛罗伦萨3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "florence"
+ },
+ "3-days-in-budapest": {
+  "q": {
+   "es": "3 días en Budapest",
+   "en": "3 days in Budapest",
+   "fr": "3 jours à Budapest",
+   "it": "3 giorni a Budapest",
+   "de": "3 Tage in Budapest",
+   "pt": "3 dias em Budapeste",
+   "ja": "ブダペストで3日間",
+   "zh": "布达佩斯3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "budapest"
+ },
+ "3-days-in-munich": {
+  "q": {
+   "es": "3 días en Múnich",
+   "en": "3 days in Munich",
+   "fr": "3 jours à Munich",
+   "it": "3 giorni a Monaco di Baviera",
+   "de": "3 Tage in München",
+   "pt": "3 dias em Munique",
+   "ja": "ミュンヘンで3日間",
+   "zh": "慕尼黑3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "munich"
+ },
+ "3-days-in-zurich": {
+  "q": {
+   "es": "3 días en Zúrich",
+   "en": "3 days in Zurich",
+   "fr": "3 jours à Zurich",
+   "it": "3 giorni a Zurigo",
+   "de": "3 Tage in Zürich",
+   "pt": "3 dias em Zurique",
+   "ja": "チューリッヒで3日間",
+   "zh": "苏黎世3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "zurich"
+ },
+ "3-days-in-tokyo": {
+  "q": {
+   "es": "3 días en Tokio",
+   "en": "3 days in Tokyo",
+   "fr": "3 jours à Tokyo",
+   "it": "3 giorni a Tokyo",
+   "de": "3 Tage in Tokio",
+   "pt": "3 dias em Tóquio",
+   "ja": "東京で3日間",
+   "zh": "东京3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "tokyo"
+ },
+ "3-days-in-kyoto": {
+  "q": {
+   "es": "3 días en Kioto",
+   "en": "3 days in Kyoto",
+   "fr": "3 jours à Kyoto",
+   "it": "3 giorni a Kyoto",
+   "de": "3 Tage in Kyoto",
+   "pt": "3 dias em Quioto",
+   "ja": "京都で3日間",
+   "zh": "京都3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "kyoto"
+ },
+ "3-days-in-osaka": {
+  "q": {
+   "es": "3 días en Osaka",
+   "en": "3 days in Osaka",
+   "fr": "3 jours à Osaka",
+   "it": "3 giorni a Osaka",
+   "de": "3 Tage in Osaka",
+   "pt": "3 dias em Osaka",
+   "ja": "大阪で3日間",
+   "zh": "大阪3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt"
+  ],
+  "city": "osaka"
+ },
+ "3-days-in-new-york": {
+  "q": {
+   "es": "3 días en Nueva York",
+   "en": "3 days in New York",
+   "fr": "3 jours à New York",
+   "it": "3 giorni a New York",
+   "de": "3 Tage in New York",
+   "pt": "3 dias em Nova York",
+   "ja": "ニューヨークで3日間",
+   "zh": "纽约3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "new-york"
+ },
+ "3-days-in-los-angeles": {
+  "q": {
+   "es": "3 días en Los Ángeles",
+   "en": "3 days in Los Angeles",
+   "fr": "3 jours à Los Angeles",
+   "it": "3 giorni a Los Angeles",
+   "de": "3 Tage in Los Angeles",
+   "pt": "3 dias em Los Angeles",
+   "ja": "ロサンゼルスで3日間",
+   "zh": "洛杉矶3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "los-angeles"
+ },
+ "3-days-in-miami": {
+  "q": {
+   "es": "3 días en Miami",
+   "en": "3 days in Miami",
+   "fr": "3 jours à Miami",
+   "it": "3 giorni a Miami",
+   "de": "3 Tage in Miami",
+   "pt": "3 dias em Miami",
+   "ja": "マイアミで3日間",
+   "zh": "迈阿密3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "miami"
+ },
+ "3-days-in-beijing": {
+  "q": {
+   "es": "3 días en Pekín",
+   "en": "3 days in Beijing",
+   "fr": "3 jours à Pékin",
+   "it": "3 giorni a Pechino",
+   "de": "3 Tage in Peking",
+   "pt": "3 dias em Pequim",
+   "ja": "北京で3日間",
+   "zh": "北京3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "beijing"
+ },
+ "3-days-in-shanghai": {
+  "q": {
+   "es": "3 días en Shanghái",
+   "en": "3 days in Shanghai",
+   "fr": "3 jours à Shanghai",
+   "it": "3 giorni a Shanghai",
+   "de": "3 Tage in Shanghai",
+   "pt": "3 dias em Xangai",
+   "ja": "上海で3日間",
+   "zh": "上海3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "shanghai"
+ },
+ "weekend-in-paris": {
+  "q": {
+   "es": "Fin de semana en París",
+   "en": "Weekend in Paris",
+   "fr": "Week-end à Paris",
+   "it": "Weekend a Parigi",
+   "de": "Wochenende in Paris",
+   "pt": "Fim de semana em Paris",
+   "ja": "パリで週末",
+   "zh": "巴黎周末"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "zh"
+  ],
+  "city": "paris"
+ },
+ "2-days-in-vienna": {
+  "q": {
+   "es": "2 días en Viena",
+   "en": "2 days in Vienna",
+   "fr": "2 jours à Vienne",
+   "it": "2 giorni a Vienna",
+   "de": "2 Tage in Wien",
+   "pt": "2 dias em Viena",
+   "ja": "ウィーンで2日間",
+   "zh": "维也纳2天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "vienna"
+ },
+ "4-days-in-tokyo": {
+  "q": {
+   "es": "4 días en Tokio",
+   "en": "4 days in Tokyo",
+   "fr": "4 jours à Tokyo",
+   "it": "4 giorni a Tokyo",
+   "de": "4 Tage in Tokio",
+   "pt": "4 dias em Tóquio",
+   "ja": "東京で4日間",
+   "zh": "东京4天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "tokyo"
+ },
+ "2-days-in-prague": {
+  "q": {
+   "es": "2 días en Praga",
+   "en": "2 days in Prague",
+   "fr": "2 jours à Prague",
+   "it": "2 giorni a Praga",
+   "de": "2 Tage in Prag",
+   "pt": "2 dias em Praga",
+   "ja": "プラハで2日間",
+   "zh": "布拉格2天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de"
+  ],
+  "city": "prague"
+ }
+}

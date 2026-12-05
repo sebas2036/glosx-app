@@ -12639,4 +12639,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/blog-usa-california-by-train.html"/>
     <lastmod>2026-11-28</lastmod>
   </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/zh/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/weekend-in-paris/zh/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/weekend-in-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/weekend-in-paris/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
+  </url>
 </urlset>

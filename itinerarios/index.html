@@ -5,9 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>City Itineraries: Day-by-Day Plans With Where to Stay | WoW Train</title>
   <meta name="description" content="Ready-made city itineraries for Europe, Japan, China and the USA: day-by-day plans, the best areas to stay and ticket links. Or build your own with AI." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://glosx.app/itinerarios/" />
   <link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/" />
   <link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/es/" />
+  <link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/fr/" />
+  <link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
+  <link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
+  <link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
   <link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="City Itineraries: Day-by-Day Plans With Where to Stay | WoW Train" />
@@ -378,6 +384,14 @@
     .it-card-see:hover { color: var(--primary); }
     .it-card-main:focus-visible, .it-card-see:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
     @media (prefers-reduced-motion: reduce) { .it-card, .it-card-img img { transition: none; } .it-card:hover .it-card-img img { transform: none; } }
+    .it-tldr { font-size: 17px; line-height: 1.55; margin: 6px 0 14px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+    .it-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 8px 0 18px; font-size: 15px; display: block; overflow-x: auto; }
+    .it-table th, .it-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(20,21,26,0.08); vertical-align: top; }
+    .it-table th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(20,21,26,0.03); }
+    .it-table tbody tr:last-child td { border-bottom: 0; }
+    .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
+    .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
@@ -386,7 +400,7 @@
   <nav>
     <a href="/" class="nav-logo wt-logo" aria-label="WoW Train" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin-right:12px;flex-shrink:0;"><svg class="wt-logo-icon" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#C10016"/><polyline points="8,12 15,29 20,18 25,29 32,12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="12" r="2.6" fill="#fff"/><circle cx="20" cy="18" r="2.6" fill="#fff"/><circle cx="32" cy="12" r="2.6" fill="#fff"/></svg><span class="wt-logo-word" style="font-size:clamp(17px,4.6vw,22px);line-height:1;letter-spacing:-.04em;color:#14151a;white-space:nowrap;"><b style="font-weight:700;">WoW</b> <i style="font-style:normal;font-weight:300;">Train</i></span></a>
     <div class="nav-right">
-      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>EN</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option active" href="https://glosx.app/itinerarios/">English</a><a class="lang-option" href="https://glosx.app/itinerarios/es/">Español</a></div></div>
+      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>EN</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option active" href="https://glosx.app/itinerarios/">English</a><a class="lang-option" href="https://glosx.app/itinerarios/es/">Español</a><a class="lang-option" href="https://glosx.app/itinerarios/fr/">Français</a><a class="lang-option" href="https://glosx.app/itinerarios/it/">Italiano</a><a class="lang-option" href="https://glosx.app/itinerarios/de/">Deutsch</a><a class="lang-option" href="https://glosx.app/itinerarios/pt/">Português</a><a class="lang-option" href="https://glosx.app/itinerarios/zh/">简体中文</a></div></div>
       <a href="/#discover" class="nav-back">← Discover</a>
     </div>
   </nav>

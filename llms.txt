@@ -15,6 +15,12 @@ WoW Train is a website, not a mobile app. Bookings are completed on partner plat
   - Japan: [Tokyo to Kyoto](https://glosx.app/rutas/tokyo-kyoto/), [Tokyo to Osaka](https://glosx.app/rutas/tokyo-osaka/), [Tokyo to Kanazawa](https://glosx.app/rutas/tokyo-kanazawa/), [Osaka to Hiroshima](https://glosx.app/rutas/osaka-hiroshima/).
   - China: [Beijing to Shanghai](https://glosx.app/rutas/beijing-shanghai/), [Shanghai to Hangzhou](https://glosx.app/rutas/shanghai-hangzhou/), [Guangzhou to Hong Kong](https://glosx.app/rutas/guangzhou-hong-kong/), [Chengdu to Chongqing](https://glosx.app/rutas/chengdu-chongqing/).
 
+## City Itineraries (day-by-day plans with where to stay)
+Day-by-day city itineraries built with AI and curated by WoW Train: morning, afternoon and evening plan for each day, three recommended areas to sleep, ticket links and the train routes that reach the city. 27 city plans in 8 languages. No prices or ratings are shown; bookings are completed on partner platforms.
+- [City itineraries (English)](https://glosx.app/itinerarios/): index of all plans.
+- [Itinerarios por ciudad (Español)](https://glosx.app/itinerarios/es/), [Itinéraires par ville (Français)](https://glosx.app/itinerarios/fr/), [Itinerari per città (Italiano)](https://glosx.app/itinerarios/it/), [Reisepläne nach Stadt (Deutsch)](https://glosx.app/itinerarios/de/), [Roteiros por cidade (Português)](https://glosx.app/itinerarios/pt/), [都市別の旅程 (日本語)](https://glosx.app/itinerarios/ja/), [城市行程 (简体中文)](https://glosx.app/itinerarios/zh/).
+- Featured plans: [3 days in Rome](https://glosx.app/itinerarios/3-days-in-rome/), [3 days in Paris](https://glosx.app/itinerarios/3-days-in-paris/), [3 days in London](https://glosx.app/itinerarios/3-days-in-london/), [3 days in Barcelona](https://glosx.app/itinerarios/3-days-in-barcelona/), [3 days in Tokyo](https://glosx.app/itinerarios/3-days-in-tokyo/), [3 days in New York](https://glosx.app/itinerarios/3-days-in-new-york/).
+
 ## Open-Data Timetables & Official Showcases
 Calculated by glosx.app from official open GTFS/timetable data; each page states its source, method, and a CSV download. The combined dataset (Switzerland, Austria, Norway, Sweden, Finland, Spain) is published on Zenodo: https://doi.org/10.5281/zenodo.23827431
 - [Trains in the United States (Open Dataset)](https://glosx.app/usa-trains/): timetable summaries from Amtrak, Brightline, and Gold Runner GTFS feeds, published on Zenodo: https://doi.org/10.5281/zenodo.24755716

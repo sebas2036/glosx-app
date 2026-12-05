@@ -5,9 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3 días en Londres: itinerario día a día, dónde dormir y entradas | WoW Train</title>
   <meta name="description" content="3 días en Londres: Explora los iconos, museos y barrios de Londres en tres días a pie y en tren Plan día a día con mañana, tarde y noche, dónde dormir y enlaces para entradas." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://glosx.app/itinerarios/3-days-in-london/es/" />
   <link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-london/" />
   <link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-london/es/" />
+  <link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-london/fr/" />
+  <link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
+  <link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
+  <link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
   <link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="3 días en Londres: itinerario día a día, dónde dormir y entradas | WoW Train" />
@@ -68,26 +73,116 @@
   "description": "Explora los iconos, museos y barrios de Londres en tres días a pie y en tren",
   "inLanguage": "es",
   "touristType": "Leisure",
+  "url": "https://glosx.app/itinerarios/3-days-in-london/es/",
+  "provider": {
+    "@type": "Organization",
+    "name": "WoW Train",
+    "url": "https://glosx.app/"
+  },
   "itinerary": {
     "@type": "ItemList",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Día 1: Historia y símbolos",
-        "description": "Paseo por el Palacio de Westminster y Big Ben · Recorrido por la Torre de Londres · Paseo por el South Bank"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 1: Historia y símbolos",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Paseo por el Palacio de Westminster y Big Ben"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Recorrido por la Torre de Londres"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Paseo por el South Bank"
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Día 2: Museos y cultura",
-        "description": "Visita al British Museum · Recorrido por la Galería Nacional · Explora Soho"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 2: Museos y cultura",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Visita al British Museum"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Recorrido por la Galería Nacional"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Explora Soho"
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Día 3: Parques y vistas",
-        "description": "Paseo por Hyde Park · Visita al Museo de Historia Natural · Mirador en el Sky Garden"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 3: Parques y vistas",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Paseo por Hyde Park"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Visita al Museo de Historia Natural"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Mirador en el Sky Garden"
+              }
+            }
+          ]
+        }
       }
     ]
   }
@@ -266,6 +361,14 @@
     .it-card-see:hover { color: var(--primary); }
     .it-card-main:focus-visible, .it-card-see:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
     @media (prefers-reduced-motion: reduce) { .it-card, .it-card-img img { transition: none; } .it-card:hover .it-card-img img { transform: none; } }
+    .it-tldr { font-size: 17px; line-height: 1.55; margin: 6px 0 14px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+    .it-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 8px 0 18px; font-size: 15px; display: block; overflow-x: auto; }
+    .it-table th, .it-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(20,21,26,0.08); vertical-align: top; }
+    .it-table th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(20,21,26,0.03); }
+    .it-table tbody tr:last-child td { border-bottom: 0; }
+    .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
+    .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
@@ -274,7 +377,7 @@
   <nav>
     <a href="/" class="nav-logo wt-logo" aria-label="WoW Train" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin-right:12px;flex-shrink:0;"><svg class="wt-logo-icon" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#C10016"/><polyline points="8,12 15,29 20,18 25,29 32,12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="12" r="2.6" fill="#fff"/><circle cx="20" cy="18" r="2.6" fill="#fff"/><circle cx="32" cy="12" r="2.6" fill="#fff"/></svg><span class="wt-logo-word" style="font-size:clamp(17px,4.6vw,22px);line-height:1;letter-spacing:-.04em;color:#14151a;white-space:nowrap;"><b style="font-weight:700;">WoW</b> <i style="font-style:normal;font-weight:300;">Train</i></span></a>
     <div class="nav-right">
-      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>ES</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/">English</a><a class="lang-option active" href="https://glosx.app/itinerarios/3-days-in-london/es/">Español</a></div></div>
+      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>ES</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/">English</a><a class="lang-option active" href="https://glosx.app/itinerarios/3-days-in-london/es/">Español</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/fr/">Français</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/it/">Italiano</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/de/">Deutsch</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-london/pt/">Português</a></div></div>
       <a href="/es/#discover" class="nav-back">← Descubre</a>
     </div>
   </nav>
@@ -284,10 +387,19 @@
     <span class="badge">Itinerario con IA</span>
     <h1>3 días en Londres</h1>
     <p class="meta">Descubre Londres en 3 días — Explora los iconos, museos y barrios de Londres en tres días a pie y en tren</p>
+    <p class="it-tldr">3 días en Londres en resumen: día 1 Historia y símbolos; día 2 Museos y cultura; día 3 Parques y vistas. Barrios recomendados para dormir: Westminster, Covent Garden, Kensington. WoW Train reúne 14 rutas de tren desde y hacia esta ciudad.</p>
     <img class="it-hero" src="https://images.pexels.com/photos/28701333/pexels-photo-28701333.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="3 días en Londres" width="940" height="650" loading="eager" />
-    <p class="it-credit">Photo: <a href="https://www.pexels.com/photo/busy-london-street-near-westminster-abbey-28701333/" rel="noopener nofollow" target="_blank">Sarah O'Shea</a> / Pexels</p>
+    <p class="it-credit">Foto: <a href="https://www.pexels.com/photo/busy-london-street-near-westminster-abbey-28701333/" rel="noopener nofollow" target="_blank">Sarah O'Shea</a> / Pexels</p>
 
-    <h2>Itinerario día a día</h2>
+    <h2>¿Cuál es la mejor ruta para ver Londres en 3 días?</h2>
+    <table class="it-table">
+      <thead><tr><th scope="col">Día</th><th scope="col">Zona principal</th><th scope="col">Atracción clave</th><th scope="col">Barrio recomendado para dormir</th></tr></thead>
+      <tbody>
+        <tr><td>Día 1</td><td>Historia y símbolos</td><td>Recorrido por la Torre de Londres</td><td>Westminster</td></tr>
+        <tr><td>Día 2</td><td>Museos y cultura</td><td>Visita al British Museum</td><td>Westminster / Covent Garden / Kensington</td></tr>
+        <tr><td>Día 3</td><td>Parques y vistas</td><td>Mirador en el Sky Garden</td><td>Westminster / Covent Garden / Kensington</td></tr>
+      </tbody>
+    </table>
     <div class="it-day">
       <h3><span>Día 1</span>Historia y símbolos</h3>
       <div class="it-row"><div class="it-when">Mañana</div><div><div class="it-act">Paseo por el Palacio de Westminster y Big Ben</div><div class="it-note">Sede del Parlamento y emblemático reloj</div></div></div>
@@ -307,13 +419,17 @@
       <div class="it-row"><div class="it-when">Noche</div><div><div class="it-act">Mirador en el Sky Garden</div><div class="it-note">Terraza con vistas panorámicas</div><a class="it-gyg" href="https://voxa-production-dc15.up.railway.app/affiliate/getyourguide?q=Sky%20Garden%20London&sub=itin-3-days-in-london" target="_blank" rel="noopener sponsored" onclick="itClick('itin_gyg')">Entradas en GetYourGuide</a></div></div>
     </div>
 
-    <h2>Dónde dormir</h2>
+    <h2>¿En qué barrio conviene dormir en Londres según este itinerario?</h2>
     <p>Tres zonas para alojarte, cada una con su carácter:</p>
     <div class="it-stays">
       <div class="it-stay"><div class="it-stay-b"><strong>Westminster</strong><p>Ideal para quien quiere estar cerca de los principales monumentos</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Westminster%2C%20London&sub=itin-3-days-in-london-westminster" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Westminster en Booking</a></div></div>
       <div class="it-stay"><div class="it-stay-b"><strong>Covent Garden</strong><p>Perfecto para los que buscan tiendas, teatro y ambiente animado</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Covent%20Garden%2C%20London&sub=itin-3-days-in-london-covent-garden" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Covent Garden en Booking</a></div></div>
       <div class="it-stay"><div class="it-stay-b"><strong>Kensington</strong><p>Adecuado para viajeros que prefieren un barrio elegante y museos</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Kensington%2C%20London&sub=itin-3-days-in-london-kensington" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Kensington en Booking</a></div></div>
     </div>
+
+    <h2>¿Cómo llegar a Londres en tren desde otras ciudades?</h2>
+    <p>Rutas de tren desde y hacia Londres en WoW Train:</p>
+    <ul class="it-routes"><li><a href="/rutas/boston-new-london/es/">Tren de Boston a New London</a></li><li><a href="/rutas/london-amsterdam/es/">Tren de Londres a Ámsterdam</a></li><li><a href="/rutas/london-brussels/es/">Tren de Londres a Bruselas</a></li><li><a href="/rutas/london-cambridge/es/">Tren de Londres a Cambridge</a></li><li><a href="/rutas/london-edinburgh/es/">Tren de Londres a Edimburgo</a></li><li><a href="/rutas/london-liverpool/es/">Tren de Londres a Liverpool</a></li><li><a href="/rutas/london-manchester/es/">Tren de Londres a Manchester</a></li><li><a href="/rutas/london-oxford/es/">Tren de Londres a Oxford</a></li></ul>
 
     <div class="it-cta">
       <strong>Arma tu propio plan con IA</strong>

@@ -5,9 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3 días en Los Ángeles: itinerario día a día, dónde dormir y entradas | WoW Train</title>
   <meta name="description" content="3 días en Los Ángeles: Descubre los contrastes de Los Ángeles: Hollywood, el glamour de Beverly Hills y la vibrante costa del Pacífico. Plan día a día con mañana, tarde y noche, dónde dormir y enlaces para entradas." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/" />
   <link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   <link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/" />
+  <link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
+  <link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
+  <link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
   <link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="3 días en Los Ángeles: itinerario día a día, dónde dormir y entradas | WoW Train" />
@@ -68,26 +72,116 @@
   "description": "Descubre los contrastes de Los Ángeles: Hollywood, el glamour de Beverly Hills y la vibrante costa del Pacífico.",
   "inLanguage": "es",
   "touristType": "Leisure",
+  "url": "https://glosx.app/itinerarios/3-days-in-los-angeles/es/",
+  "provider": {
+    "@type": "Organization",
+    "name": "WoW Train",
+    "url": "https://glosx.app/"
+  },
   "itinerary": {
     "@type": "ItemList",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Día 1: Hollywood y el entretenimiento",
-        "description": "Paseo de la Fama de Hollywood · Observatorio Griffith · Cena en el barrio de Hollywood"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 1: Hollywood y el entretenimiento",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Paseo de la Fama de Hollywood"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Observatorio Griffith"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Cena en el barrio de Hollywood"
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Día 2: Glamour y cultura",
-        "description": "Rodeo Drive y Beverly Hills · The Getty Center · Cena en West Hollywood"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 2: Glamour y cultura",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Rodeo Drive y Beverly Hills"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "The Getty Center"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Cena en West Hollywood"
+              }
+            }
+          ]
+        }
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Día 3: Costa y playas",
-        "description": "Muelle de Santa Monica · Venice Beach · Atardecer en la costa de Santa Monica"
+        "item": {
+          "@type": "ItemList",
+          "name": "Día 3: Costa y playas",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Muelle de Santa Monica"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Venice Beach"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "TouristAttraction",
+                "name": "Atardecer en la costa de Santa Monica"
+              }
+            }
+          ]
+        }
       }
     ]
   }
@@ -266,6 +360,14 @@
     .it-card-see:hover { color: var(--primary); }
     .it-card-main:focus-visible, .it-card-see:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
     @media (prefers-reduced-motion: reduce) { .it-card, .it-card-img img { transition: none; } .it-card:hover .it-card-img img { transform: none; } }
+    .it-tldr { font-size: 17px; line-height: 1.55; margin: 6px 0 14px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+    .it-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 8px 0 18px; font-size: 15px; display: block; overflow-x: auto; }
+    .it-table th, .it-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(20,21,26,0.08); vertical-align: top; }
+    .it-table th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(20,21,26,0.03); }
+    .it-table tbody tr:last-child td { border-bottom: 0; }
+    .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
+    .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
@@ -274,7 +376,7 @@
   <nav>
     <a href="/" class="nav-logo wt-logo" aria-label="WoW Train" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin-right:12px;flex-shrink:0;"><svg class="wt-logo-icon" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#C10016"/><polyline points="8,12 15,29 20,18 25,29 32,12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="12" r="2.6" fill="#fff"/><circle cx="20" cy="18" r="2.6" fill="#fff"/><circle cx="32" cy="12" r="2.6" fill="#fff"/></svg><span class="wt-logo-word" style="font-size:clamp(17px,4.6vw,22px);line-height:1;letter-spacing:-.04em;color:#14151a;white-space:nowrap;"><b style="font-weight:700;">WoW</b> <i style="font-style:normal;font-weight:300;">Train</i></span></a>
     <div class="nav-right">
-      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>ES</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-los-angeles/">English</a><a class="lang-option active" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/">Español</a></div></div>
+      <div class="lang-wrapper"><button type="button" class="lang-btn" aria-label="Language" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle('open');"><span>ES</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown"><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-los-angeles/">English</a><a class="lang-option active" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/">Español</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/">Français</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/">Italiano</a><a class="lang-option" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/">Deutsch</a></div></div>
       <a href="/es/#discover" class="nav-back">← Descubre</a>
     </div>
   </nav>
@@ -284,10 +386,19 @@
     <span class="badge">Itinerario con IA</span>
     <h1>3 días en Los Ángeles</h1>
     <p class="meta">Lo mejor de Los Ángeles en 3 días — Descubre los contrastes de Los Ángeles: Hollywood, el glamour de Beverly Hills y la vibrante costa del Pacífico.</p>
+    <p class="it-tldr">3 días en Los Ángeles en resumen: día 1 Hollywood y el entretenimiento; día 2 Glamour y cultura; día 3 Costa y playas. Barrios recomendados para dormir: Hollywood, Santa Monica, Downtown. WoW Train reúne 16 rutas de tren desde y hacia esta ciudad.</p>
     <img class="it-hero" src="https://images.pexels.com/photos/1688186/pexels-photo-1688186.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="3 días en Los Ángeles" width="940" height="650" loading="eager" />
-    <p class="it-credit">Photo: <a href="https://www.pexels.com/photo/red-car-on-the-road-1688186/" rel="noopener nofollow" target="_blank">Daniel Semenov</a> / Pexels</p>
+    <p class="it-credit">Foto: <a href="https://www.pexels.com/photo/red-car-on-the-road-1688186/" rel="noopener nofollow" target="_blank">Daniel Semenov</a> / Pexels</p>
 
-    <h2>Itinerario día a día</h2>
+    <h2>¿Cuál es la mejor ruta para ver Los Ángeles en 3 días?</h2>
+    <table class="it-table">
+      <thead><tr><th scope="col">Día</th><th scope="col">Zona principal</th><th scope="col">Atracción clave</th><th scope="col">Barrio recomendado para dormir</th></tr></thead>
+      <tbody>
+        <tr><td>Día 1</td><td>Hollywood y el entretenimiento</td><td>Paseo de la Fama de Hollywood</td><td>Hollywood</td></tr>
+        <tr><td>Día 2</td><td>Glamour y cultura</td><td>Rodeo Drive y Beverly Hills</td><td>Hollywood</td></tr>
+        <tr><td>Día 3</td><td>Costa y playas</td><td>Muelle de Santa Monica</td><td>Santa Monica</td></tr>
+      </tbody>
+    </table>
     <div class="it-day">
       <h3><span>Día 1</span>Hollywood y el entretenimiento</h3>
       <div class="it-row"><div class="it-when">Mañana</div><div><div class="it-act">Paseo de la Fama de Hollywood</div><div class="it-note">Camina entre estrellas de cine y visita el emblemático Teatro Chino.</div></div></div>
@@ -307,13 +418,17 @@
       <div class="it-row"><div class="it-when">Noche</div><div><div class="it-act">Atardecer en la costa de Santa Monica</div><div class="it-note">Despide el viaje con una cena frente al mar Pacífico.</div></div></div>
     </div>
 
-    <h2>Dónde dormir</h2>
+    <h2>¿En qué barrio conviene dormir en Los Ángeles según este itinerario?</h2>
     <p>Tres zonas para alojarte, cada una con su carácter:</p>
     <div class="it-stays">
       <div class="it-stay"><div class="it-stay-b"><strong>Hollywood</strong><p>Ideal para quienes visitan la ciudad por primera vez y quieren estar cerca de los iconos del cine.</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Hollywood%2C%20Los%20Angeles&sub=itin-3-days-in-los-angeles-hollywood" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Hollywood en Booking</a></div></div>
       <div class="it-stay"><div class="it-stay-b"><strong>Santa Monica</strong><p>Perfecto para los amantes de la playa y un estilo de vida más relajado junto al mar.</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Santa%20Monica%2C%20Los%20Angeles&sub=itin-3-days-in-los-angeles-santa-monica" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Santa Monica en Booking</a></div></div>
       <div class="it-stay"><div class="it-stay-b"><strong>Downtown</strong><p>Recomendado para viajeros de negocios y aficionados a la arquitectura y los museos urbanos.</p><a class="it-btn" href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?city=Downtown%20Los%20Angeles%2C%20Los%20Angeles&sub=itin-3-days-in-los-angeles-downtown-los-angeles" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">Hoteles en Downtown en Booking</a></div></div>
     </div>
+
+    <h2>¿Cómo llegar a Los Ángeles en tren desde otras ciudades?</h2>
+    <p>Rutas de tren desde y hacia Los Ángeles en WoW Train:</p>
+    <ul class="it-routes"><li><a href="/rutas/chicago-los-angeles/es/">Tren de Chicago a Los Ángeles</a></li><li><a href="/rutas/los-angeles-albuquerque/es/">Tren de Los Ángeles a Albuquerque</a></li><li><a href="/rutas/los-angeles-anaheim/es/">Tren de Los Ángeles a Anaheim</a></li><li><a href="/rutas/los-angeles-emeryville/es/">Tren de Los Ángeles a Emeryville</a></li><li><a href="/rutas/los-angeles-flagstaff/es/">Tren de Los Ángeles a Flagstaff</a></li><li><a href="/rutas/los-angeles-fullerton/es/">Tren de Los Ángeles a Fullerton</a></li><li><a href="/rutas/los-angeles-oakland/es/">Tren de Los Ángeles a Oakland</a></li><li><a href="/rutas/los-angeles-oceanside/es/">Tren de Los Ángeles a Oceanside</a></li></ul>
 
     <div class="it-cta">
       <strong>Arma tu propio plan con IA</strong>
