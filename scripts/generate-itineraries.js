@@ -36,7 +36,7 @@ const L = {
     hubTitle: 'City Itineraries: Day-by-Day Plans With Where to Stay | WoW Train',
     hubDesc: 'Ready-made city itineraries for Europe, Japan, China and the USA: day-by-day plans, the best areas to stay and ticket links. Or build your own with AI.',
     hubH1: 'City itineraries', hubLead: 'Day-by-day plans for the most visited cities, with where to sleep and where to book tickets. Pick one, or build your own with the AI planner.',
-    stays: 'areas to stay', days: 'days', cardGo: 'Build this plan', cardSee: 'Read the full itinerary'
+    stays: 'areas to stay', days: 'days', cardGo: 'Build this plan', cardSee: 'Read the full itinerary', regEu: 'Europe', regAsia: 'Japan and China', regUsa: 'United States'
   },
   es: {
     code: 'ES', back: '← Descubre', about: 'Acerca de', priv: 'Privacidad', terms: 'Términos', home: '/es/',
@@ -53,7 +53,7 @@ const L = {
     hubTitle: 'Itinerarios por ciudad: planes día a día y dónde dormir | WoW Train',
     hubDesc: 'Itinerarios listos para ciudades de Europa, Japón, China y EE. UU.: planes día a día, las mejores zonas para dormir y enlaces para entradas. O arma el tuyo con IA.',
     hubH1: 'Itinerarios por ciudad', hubLead: 'Planes día a día para las ciudades más visitadas, con dónde dormir y dónde reservar entradas. Elige uno o arma el tuyo con el planificador con IA.',
-    stays: 'zonas para dormir', days: 'días', cardGo: 'Armar este plan', cardSee: 'Leer el itinerario completo'
+    stays: 'zonas para dormir', days: 'días', cardGo: 'Armar este plan', cardSee: 'Leer el itinerario completo', regEu: 'Europa', regAsia: 'Japón y China', regUsa: 'Estados Unidos'
   }
 };
 const ESS_ICO = [
@@ -91,12 +91,21 @@ const extraCss = `<style>
     .it-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin: 16px 0; list-style: none; padding: 0; }
     .it-grid a { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: var(--text); font-weight: 700; }
     .it-grid a:hover { border-color: var(--primary); color: var(--primary); } .it-grid small { display: block; font-weight: 500; color: var(--muted); margin-top: 2px; }
-    .it-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; display: flex; flex-direction: column; overflow: hidden; }
-    .it-card:hover { border-color: var(--primary); }
-    .it-grid .it-card-main { border: 0; border-radius: 0; padding: 14px 16px 6px; flex: 1; background: transparent; }
-    .it-card-go { display: block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--primary); }
-    .it-grid .it-card-see { border: 0; border-top: 1px solid rgba(20,21,26,0.08); border-radius: 0; padding: 9px 16px; font-size: 13px; font-weight: 600; color: var(--muted); }
-    .it-grid .it-card-see:hover { color: var(--primary); }
+    .it-hub { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 14px 0 26px; }
+    .it-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; transition: border-color .15s ease, box-shadow .15s ease; }
+    .it-card:hover { border-color: rgba(193,0,22,.5); box-shadow: 0 10px 28px rgba(20,21,26,.10); }
+    .it-card-main { display: flex; flex-direction: column; flex: 1; text-decoration: none; color: var(--text); }
+    .it-card-img { display: block; aspect-ratio: 16/10; overflow: hidden; background: #efe6dc; }
+    .it-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+    .it-card:hover .it-card-img img { transform: scale(1.04); }
+    .it-card-body { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px 12px; }
+    .it-card-body strong { font-size: 18px; letter-spacing: -.01em; }
+    .it-card-body small { color: var(--muted); font-size: 14px; }
+    .it-card-go { margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--primary); }
+    .it-card-see { padding: 10px 16px; border-top: 1px solid rgba(20,21,26,0.08); font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; }
+    .it-card-see:hover { color: var(--primary); }
+    .it-card-main:focus-visible, .it-card-see:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
+    @media (prefers-reduced-motion: reduce) { .it-card, .it-card-img img { transition: none; } .it-card:hover .it-card-img img { transform: none; } }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>`;
@@ -269,11 +278,14 @@ ${stays}
   // índices
   for (const lg of ['en', 'es']) {
     const l = L[lg], url = urlOf('', lg), alt = { en: urlOf('', 'en'), es: urlOf('', 'es') };
-    const grid = items.map((x) => `<li class="it-card"><a class="it-card-main" href="${lg === 'es' ? '/es/' : '/'}?plan=${encodeURIComponent(x.q[lg])}" onclick="itClick('itin_hub_card')">${esc(cap(x.q[lg]))}<small>${x[lg].days.length} ${l.days} · ${(x[lg].stays || []).length} ${l.stays}</small><span class="it-card-go">${l.cardGo} →</span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`).join('');
+    const REG = (x) => { const c = (x.en.country_en || '').toLowerCase(); return /japan|china/.test(c) ? 'asia' : /united states|usa|america/.test(c) ? 'usa' : 'eu'; };
+    const small = (u) => u ? u.replace(/&h=\d+/, '').replace(/&w=\d+/, '') + '&fit=crop&w=640&h=420' : '';
+    const card = (x) => `<li class="it-card"><a class="it-card-main" href="${lg === 'es' ? '/es/' : '/'}?plan=${encodeURIComponent(x.q[lg])}" onclick="itClick('itin_hub_card')">${x.photo ? `<span class="it-card-img"><img src="${esc(small(x.photo.url))}" alt="" width="640" height="420" loading="lazy" decoding="async" /></span>` : ''}<span class="it-card-body"><strong>${esc(cap(x.q[lg]))}</strong><small>${x[lg].days.length} ${l.days} · ${(x[lg].stays || []).length} ${l.stays}</small><span class="it-card-go">${l.cardGo} →</span></span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`;
+    const grid = [['eu', l.regEu], ['asia', l.regAsia], ['usa', l.regUsa]].map(([k, name]) => { const g = items.filter((x) => REG(x) === k); return g.length ? `<h2>${name}</h2>\n    <ul class="it-hub">${g.map(card).join('')}</ul>` : ''; }).join('\n    ');
     const body = `    <p style="margin:0 0 6px;font-size:14px;"><a href="${l.home}">${l.crumbHome}</a> › ${l.crumb}</p>
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
-    <ul class="it-grid">${grid}</ul>
+    ${grid}
     <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${l.home}" onclick="itClick('itin_hub_build')">${l.build} →</a></div>`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: l.hubH1, description: l.hubDesc, inLanguage: lg, url },
