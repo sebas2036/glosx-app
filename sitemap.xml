@@ -101283,6 +101283,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101297,6 +101298,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101311,6 +101313,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101325,6 +101328,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101339,6 +101343,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101353,6 +101358,22 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101367,6 +101388,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/" />
   </url>
@@ -101381,6 +101403,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101394,6 +101417,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101407,6 +101431,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101420,6 +101445,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101433,6 +101459,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101446,6 +101473,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-rome/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-rome/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-rome/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-rome/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-rome/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-rome/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-rome/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-rome/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-rome/" />
   </url>
   <url>
@@ -101459,6 +101501,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101472,6 +101515,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101485,6 +101529,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101498,6 +101543,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101511,6 +101557,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101524,6 +101571,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-paris/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-paris/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-paris/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-paris/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-paris/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-paris/" />
   </url>
   <url>
@@ -101537,6 +101599,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101550,6 +101613,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101563,6 +101627,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101576,6 +101641,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101589,6 +101655,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101602,6 +101669,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-london/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-london/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-london/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-london/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-london/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-london/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-london/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-london/" />
   </url>
   <url>
@@ -101615,6 +101697,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101628,6 +101711,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101641,6 +101725,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101654,6 +101739,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101667,6 +101753,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101680,6 +101767,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-barcelona/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-barcelona/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-barcelona/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-barcelona/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-barcelona/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-barcelona/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-barcelona/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-barcelona/" />
   </url>
   <url>
@@ -101693,6 +101795,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101706,6 +101809,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101719,6 +101823,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101732,6 +101837,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101745,6 +101851,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101758,6 +101865,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-madrid/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-madrid/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-madrid/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-madrid/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-madrid/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-madrid/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-madrid/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-madrid/" />
   </url>
   <url>
@@ -101771,6 +101893,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101784,6 +101907,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101797,6 +101921,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101810,6 +101935,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101823,6 +101949,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101836,6 +101963,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-amsterdam/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-amsterdam/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-amsterdam/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-amsterdam/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-amsterdam/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-amsterdam/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-amsterdam/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-amsterdam/" />
   </url>
   <url>
@@ -101849,6 +101991,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101862,6 +102005,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101875,6 +102019,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101888,6 +102033,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101901,6 +102047,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101914,6 +102061,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-berlin/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-berlin/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-berlin/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-berlin/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-berlin/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-berlin/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-berlin/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-berlin/" />
   </url>
   <url>
@@ -101927,6 +102089,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -101940,6 +102103,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -101953,6 +102117,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -101966,6 +102131,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -101979,6 +102145,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -101992,6 +102159,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-prague/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-prague/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-prague/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-prague/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-prague/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-prague/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-prague/" />
   </url>
   <url>
@@ -102005,6 +102187,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102018,6 +102201,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102031,6 +102215,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102044,6 +102229,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102057,6 +102243,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102070,6 +102257,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-vienna/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-vienna/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-vienna/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-vienna/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-vienna/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-vienna/" />
   </url>
   <url>
@@ -102083,6 +102285,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102096,6 +102299,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102109,6 +102313,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102122,6 +102327,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102135,6 +102341,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102148,6 +102355,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-lisbon/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-lisbon/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-lisbon/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-lisbon/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-lisbon/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-lisbon/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-lisbon/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-lisbon/" />
   </url>
   <url>
@@ -102161,6 +102383,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102174,6 +102397,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102187,6 +102411,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102200,6 +102425,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102213,6 +102439,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102226,6 +102453,21 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-venice/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-venice/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-venice/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-venice/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-venice/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-venice/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-venice/pt/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/itinerarios/3-days-in-venice/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-venice/" />
   </url>
   <url>
@@ -102784,6 +103026,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
   </url>
   <url>
@@ -102796,6 +103039,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
   </url>
   <url>
@@ -102808,6 +103052,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
   </url>
   <url>
@@ -102820,6 +103065,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
   </url>
   <url>
@@ -102832,6 +103078,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-new-york/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-new-york/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-new-york/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-new-york/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-new-york/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-new-york/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-new-york/" />
   </url>
   <url>
@@ -102844,6 +103104,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   </url>
   <url>
@@ -102856,6 +103117,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   </url>
   <url>
@@ -102868,6 +103130,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   </url>
   <url>
@@ -102880,6 +103143,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   </url>
   <url>
@@ -102892,6 +103156,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-los-angeles/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-los-angeles/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-los-angeles/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-los-angeles/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-los-angeles/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-los-angeles/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-los-angeles/" />
   </url>
   <url>
@@ -102904,6 +103182,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
   </url>
   <url>
@@ -102916,6 +103195,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
   </url>
   <url>
@@ -102928,6 +103208,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
   </url>
   <url>
@@ -102940,6 +103221,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
   </url>
   <url>
@@ -102952,6 +103234,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-miami/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-miami/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-miami/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-miami/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-miami/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-miami/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-miami/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-miami/" />
   </url>
   <url>
@@ -102964,6 +103260,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
   </url>
   <url>
@@ -102976,6 +103273,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
   </url>
   <url>
@@ -102988,6 +103286,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
   </url>
   <url>
@@ -103000,6 +103299,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
   </url>
   <url>
@@ -103012,6 +103312,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-beijing/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-beijing/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-beijing/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-beijing/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-beijing/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-beijing/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-beijing/" />
   </url>
   <url>
@@ -103024,6 +103338,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
   </url>
   <url>
@@ -103036,6 +103351,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
   </url>
   <url>
@@ -103048,6 +103364,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
   </url>
   <url>
@@ -103060,6 +103377,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
   </url>
   <url>
@@ -103072,6 +103390,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/3-days-in-shanghai/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/3-days-in-shanghai/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/3-days-in-shanghai/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/3-days-in-shanghai/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/3-days-in-shanghai/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/3-days-in-shanghai/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/3-days-in-shanghai/" />
   </url>
   <url>
@@ -103084,6 +103416,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103097,6 +103430,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103110,6 +103444,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103123,6 +103458,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103136,6 +103472,21 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/weekend-in-paris/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/weekend-in-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/weekend-in-paris/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103149,6 +103500,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/weekend-in-paris/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/weekend-in-paris/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/weekend-in-paris/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/weekend-in-paris/pt/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/itinerarios/weekend-in-paris/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/weekend-in-paris/" />
   </url>
@@ -103162,6 +103514,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
   </url>
   <url>
@@ -103174,6 +103527,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
   </url>
   <url>
@@ -103186,6 +103540,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
   </url>
   <url>
@@ -103198,6 +103553,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
   </url>
   <url>
@@ -103210,6 +103566,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/2-days-in-vienna/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/2-days-in-vienna/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-vienna/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-vienna/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-vienna/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-vienna/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-vienna/" />
   </url>
   <url>
@@ -103222,6 +103592,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
   </url>
   <url>
@@ -103234,6 +103605,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
   </url>
   <url>
@@ -103246,6 +103618,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
   </url>
   <url>
@@ -103258,6 +103631,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
   </url>
   <url>
@@ -103270,6 +103644,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/4-days-in-tokyo/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/4-days-in-tokyo/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/4-days-in-tokyo/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/4-days-in-tokyo/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/4-days-in-tokyo/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/4-days-in-tokyo/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/4-days-in-tokyo/" />
   </url>
   <url>
@@ -103282,6 +103670,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
   <url>
@@ -103294,6 +103683,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
   <url>
@@ -103306,6 +103696,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
   <url>
@@ -103318,6 +103709,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
   <url>
@@ -103330,6 +103722,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/itinerarios/2-days-in-prague/pt/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/itinerarios/2-days-in-prague/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/itinerarios/2-days-in-prague/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/itinerarios/2-days-in-prague/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/itinerarios/2-days-in-prague/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/itinerarios/2-days-in-prague/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/itinerarios/2-days-in-prague/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/itinerarios/2-days-in-prague/" />
   </url>
 </urlset>

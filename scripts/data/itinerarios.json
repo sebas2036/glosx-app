@@ -16,7 +16,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "rome"
  },
@@ -37,7 +38,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "paris"
  },
@@ -58,7 +60,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "london"
  },
@@ -79,7 +82,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "barcelona"
  },
@@ -100,7 +104,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "madrid"
  },
@@ -121,7 +126,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "amsterdam"
  },
@@ -142,7 +148,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "berlin"
  },
@@ -163,7 +170,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "prague"
  },
@@ -184,7 +192,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "vienna"
  },
@@ -205,7 +214,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "lisbon"
  },
@@ -226,7 +236,8 @@
    "fr",
    "it",
    "de",
-   "pt"
+   "pt",
+   "ja"
   ],
   "city": "venice"
  },
@@ -393,7 +404,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "new-york"
  },
@@ -413,7 +425,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "los-angeles"
  },
@@ -433,7 +446,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "miami"
  },
@@ -453,7 +467,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "beijing"
  },
@@ -473,7 +488,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "shanghai"
  },
@@ -494,6 +510,7 @@
    "fr",
    "it",
    "de",
+   "pt",
    "zh"
   ],
   "city": "paris"
@@ -514,7 +531,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "vienna"
  },
@@ -534,7 +552,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "tokyo"
  },
@@ -554,7 +573,8 @@
    "es",
    "fr",
    "it",
-   "de"
+   "de",
+   "pt"
   ],
   "city": "prague"
  }
