@@ -1094,7 +1094,7 @@
     (function () {
       var IT_LAB = { es: 'Ver itinerarios populares', en: 'Browse popular itineraries', fr: 'Voir les itinéraires populaires', it: 'Vedi gli itinerari popolari', de: 'Beliebte Reisepläne ansehen', pt: 'Ver roteiros populares', ja: '人気の旅程を見る', zh: '查看热门行程' };
       var ex = box.querySelector('.plan-ex'); if (!ex || !ex.parentNode) return;
-      var a = document.createElement('a'); a.className = 'plan-more'; a.href = (lang() === 'es' ? '/itinerarios/es/' : '/itinerarios/');
+      var a = document.createElement('a'); a.className = 'plan-more'; a.href = (lang() === 'en' ? '/itinerarios/' : '/itinerarios/' + lang() + '/');
       a.textContent = (IT_LAB[lang()] || IT_LAB.en) + ' \u2192';
       ex.parentNode.insertBefore(a, ex.nextSibling);
     })();
@@ -1216,6 +1216,7 @@
     }
     window.glosxPlanRun = api;
     function render(p) {
+      applyPlanRegion(p.country_en);
       out.innerHTML = '';
       var head = el('div', 'plan-head'); head.appendChild(el('h3', 'plan-title', p.title)); if (p.summary) head.appendChild(el('p', 'plan-sum', p.summary)); out.appendChild(head);
       var acts = el('div', 'plan-actions'), bs = el('button', 'plan-act', '\u2605 ' + u.save), bc = el('button', 'plan-act', u.copy), fb = el('span', 'plan-fb'); bs.type = 'button'; bc.type = 'button'; fb.setAttribute('aria-live', 'polite');
@@ -1454,7 +1455,7 @@
       var note = document.querySelector('.search-panel[data-panel="ai"] .search-note, .search-note');
       if (!note || document.querySelector('.home-itin')) return !!document.querySelector('.home-itin');
       var l = LAB[lang()] || LAB.en;
-      var a = document.createElement('a'); a.className = 'home-itin'; a.href = (lang() === 'es' ? '/itinerarios/es/' : '/itinerarios/');
+      var a = document.createElement('a'); a.className = 'home-itin'; a.href = (lang() === 'en' ? '/itinerarios/' : '/itinerarios/' + lang() + '/');
       var b = document.createElement('strong'); b.textContent = l[0]; a.appendChild(b);
       a.appendChild(document.createTextNode(' \u00b7 ' + l[1] + ' \u2192'));
       a.addEventListener('click', function () { try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'home_itinerarios' }); } catch (e) {} });
@@ -1471,6 +1472,25 @@
     m.className = 'hotel-mosaic'; m.setAttribute('aria-hidden', 'true');
     m.innerHTML = '<img src="https://images.pexels.com/photos/2346090/pexels-photo-2346090.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/18328707/pexels-photo-18328707.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/2226091/pexels-photo-2226091.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/7034586/pexels-photo-7034586.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/3755590/pexels-photo-3755590.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/19966784/pexels-photo-19966784.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/34307858/pexels-photo-34307858.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async"><img src="https://images.pexels.com/photos/14464346/pexels-photo-14464346.jpeg?auto=compress&cs=tinysrgb&w=520" alt="" loading="lazy" decoding="async">';
     card.insertBefore(m, card.firstChild);
+  }
+  // Un plan de viaje cambia TODA la página a la región de su país (EE. UU. / Japón / China / resto = Europa) sin salir de Hoteles y planes
+  function planRegionOf(countryEn) {
+    var cty = String(countryEn || '').toLowerCase();
+    return /japan/.test(cty) ? 'japan' : /china/.test(cty) ? 'china' : /united states|usa|^us$|america/.test(cty) ? 'usa' : 'europe';
+  }
+  function applyPlanRegion(countryEn) {
+    if (!countryEn) return;
+    var target = planRegionOf(countryEn);
+    var usaOn = typeof window.glosxUsaActive === 'function' && window.glosxUsaActive();
+    var current = usaOn ? 'usa' : region;
+    if (target !== current) {
+      if (usaOn && typeof window.glosxUsaSet === 'function') window.glosxUsaSet(false);
+      if (target === 'usa') { if (typeof window.glosxUsaSet === 'function') window.glosxUsaSet(true); }
+      else setRegion(target);
+    }
+    // el chip activo sigue siendo Hoteles y planes mientras estés en ese modo
+    var hc = document.querySelector('.region-hotels');
+    if (hc && document.body.classList.contains('hotels-mode')) { hc.classList.add('on'); hc.setAttribute('aria-pressed', 'true'); }
   }
   function closeHotels() {
     document.body.classList.remove('hotels-mode');
