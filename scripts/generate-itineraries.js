@@ -260,11 +260,14 @@ const extraCss = `<style>
     .it-routes { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
     .it-routes a { display: inline-block; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 14px; font-weight: 600; color: #1d2030; text-decoration: none; }
     .it-routes a:hover { border-color: var(--primary); color: var(--primary); }
-    .it-reg a { color: inherit; text-decoration: none; display: inline-flex; align-items: baseline; gap: 10px; }
-    .it-reg a span { color: var(--primary); font-size: .8em; transition: transform .15s ease; }
-    .it-reg a:hover { color: var(--primary); } .it-reg a:hover span { transform: translateX(4px); }
-    .it-reg a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; border-radius: 6px; }
-    @media (prefers-reduced-motion: reduce) { .it-reg a span { transition: none; } .it-reg a:hover span { transform: none; } }
+    html { scroll-behavior: smooth; }
+    .it-reg { scroll-margin-top: 96px; }
+    .it-regnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+    .it-regnav a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-size: 15px; font-weight: 600; color: #1d2030; text-decoration: none; transition: border-color .15s ease, color .15s ease; }
+    .it-regnav a small { font-size: 12px; font-weight: 700; color: var(--muted); background: rgba(20,21,26,0.06); border-radius: 999px; padding: 1px 8px; }
+    .it-regnav a:hover { border-color: var(--primary); color: var(--primary); }
+    .it-regnav a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .it-regnav a { transition: none; } }
     .it-top-cta { margin: 4px 0 14px; }
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
@@ -492,11 +495,14 @@ ${trainsHtml}
     const l = L[lg], url = urlOf('', lg), list = items.filter((x) => x.plans[lg]);
     const small = (u) => u ? u.replace(/&h=\d+/, '').replace(/&w=\d+/, '') + '&fit=crop&w=640&h=420' : '';
     const card = (x) => `<li class="it-card"><a class="it-card-main" href="${homeOf(lg)}?plan=${encodeURIComponent(x.q[lg])}" onclick="itLang('${lg}');itClick('itin_hub_card')">${x.photo ? `<span class="it-card-img"><img src="${esc(small(x.photo.url))}" alt="" width="640" height="420" loading="lazy" decoding="async" /></span>` : ''}<span class="it-card-body"><strong>${esc(cap(x.q[lg]))}</strong><small>${l.meta(x.plans[lg].days.length, (x.plans[lg].stays || []).length)}</small><span class="it-card-go">${l.cardGo} →</span></span></a><a class="it-card-see" href="${urlOf(x.slug, lg)}">${l.cardSee}</a></li>`;
-    const grid = [['eu', l.regEu], ['jp', REGN[lg].jp], ['cn', REGN[lg].cn], ['us', l.regUsa]].map(([k, name]) => { const g = list.filter((x) => regOf(x) === k); return g.length ? `<h2 class="it-reg"><a href="${homeOf(lg)}${REG_HASH[k]}" onclick="itLang('${lg}');itClick('itin_region_${k}')">${name} <span aria-hidden="true">→</span></a></h2>\n    <ul class="it-hub">${g.map(card).join('')}</ul>` : ''; }).join('\n    ');
+    const REGIONS = [['eu', l.regEu], ['us', l.regUsa], ['jp', REGN[lg].jp], ['cn', REGN[lg].cn]].map(([k, name]) => ({ k, name, g: list.filter((x) => regOf(x) === k) })).filter((r) => r.g.length);
+    const regNav = `<div class="it-regnav" role="navigation" aria-label="${esc(l.hubH1)}">${REGIONS.map((r) => `<a href="#reg-${r.k}" onclick="itClick('itin_regnav_${r.k}')">${r.name}<small>${r.g.length}</small></a>`).join('')}</div>`;
+    const grid = REGIONS.map((r) => `<h2 class="it-reg" id="reg-${r.k}">${r.name}</h2>\n    <ul class="it-hub">${r.g.map(card).join('')}</ul>`).join('\n    ');
     const body = `    <p style="margin:0 0 6px;font-size:14px;"><a href="${homeOf(lg)}">${l.crumbHome}</a> › ${l.crumb}</p>
     <h1>${l.hubH1}</h1>
     <p class="lead">${l.hubLead}</p>
     <p class="it-top-cta"><a class="it-btn it-btn-red" href="${homeOf(lg)}#hoteles" onclick="itLang('${lg}');itClick('itin_hub_build_top')">${l.build} →</a></p>
+    ${regNav}
     ${grid}
     <div class="it-cta"><strong>${l.build}</strong><p>${l.buildTxt}</p><a class="it-btn it-btn-red" href="${homeOf(lg)}#hoteles" onclick="itLang('${lg}');itClick('itin_hub_build')">${l.build} →</a></div>`;
     const jsonld = [
