@@ -1404,3 +1404,8 @@ html body.home-v2.hotels-mode[data-region] .hero-title-card::before {
   .plan-mini-ad { grid-column: 1 / -1; }
   .plan-go { grid-column: 1 / -1; }
 }
+
+/* Mensaje amable ante preguntas que no son un viaje (5-dic-2026) */
+.plan-hint { margin: 18px 0 0; padding: 16px 18px; border-radius: 16px; background: #f2f1ed; }
+.plan-hint p { margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: #14151a; }
+.plan-hint-ex { display: flex; flex-wrap: wrap; gap: 8px; }
