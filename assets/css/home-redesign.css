@@ -1523,3 +1523,6 @@ body.home-v2 .region-switch a.region-itin:hover::after { opacity: 1; }
 @media (max-width: 760px) {
   body.home-v2 .region-switch a.region-itin { flex: 1 1 100%; justify-content: center; padding: 12px 14px; border: 1.5px solid rgba(20,21,26,.12); border-radius: 999px; background: #fff; color: #3d4152; }
 }
+
+.plan-ex[hidden] { display: none !important; }
+.plan-fb { flex: 1 1 100%; font-size: 14px; line-height: 1.4; }

@@ -1160,8 +1160,23 @@
       return CLUE_RE.test(n) || CLUE_CJK.test(q);
 
     }
+    // las ideas (chips) se ocultan al mostrar un plan, para que la tarjeta no sea tan larga; vuelven al fallar, al pedir ayuda o al tocar el campo
+    function chips(show) { var e = box.querySelector('.plan-ex'); if (e) e.hidden = !show; }
+    inp.addEventListener('focus', function () { chips(true); });
+    // campana: en navegadores sin avisos web (iPhone en Safari sin instalar, navegadores dentro de apps) se explica cómo activarlos
+    var RMD_NO = {
+      es: ['En iPhone: toca Compartir, elige «Añadir a pantalla de inicio» y abre WoW Train desde ahí para activar los avisos.', 'Tu navegador no admite avisos. Ábrelo en Chrome o Safari para activarlos.'],
+      en: ['On iPhone: tap Share, choose "Add to Home Screen" and open WoW Train from there to turn on reminders.', 'Your browser does not support reminders. Open this page in Chrome or Safari to turn them on.'],
+      fr: ['Sur iPhone : touchez Partager, choisissez « Sur l’écran d’accueil » et ouvrez WoW Train depuis là pour activer les rappels.', 'Votre navigateur ne prend pas en charge les rappels. Ouvrez la page dans Chrome ou Safari pour les activer.'],
+      it: ['Su iPhone: tocca Condividi, scegli «Aggiungi a Home» e apri WoW Train da lì per attivare i promemoria.', 'Il tuo browser non supporta i promemoria. Apri la pagina in Chrome o Safari per attivarli.'],
+      de: ['Auf dem iPhone: Teilen tippen, „Zum Home-Bildschirm“ wählen und WoW Train von dort öffnen, um Erinnerungen zu aktivieren.', 'Dein Browser unterstützt keine Erinnerungen. Öffne die Seite in Chrome oder Safari, um sie zu aktivieren.'],
+      pt: ['No iPhone: toque em Compartilhar, escolha «Adicionar à Tela de Início» e abra a WoW Train por lá para ativar os lembretes.', 'Seu navegador não oferece lembretes. Abra a página no Chrome ou no Safari para ativá-los.'],
+      ja: ['iPhoneの場合：共有ボタンから「ホーム画面に追加」を選び、そこからWoW Trainを開くとリマインダーを有効にできます。', 'お使いのブラウザはリマインダーに対応していません。ChromeまたはSafariで開いてください。'],
+      zh: ['在 iPhone 上：点按“分享”，选择“添加到主屏幕”，再从主屏幕打开 WoW Train，即可开启提醒。', '你的浏览器不支持提醒。请在 Chrome 或 Safari 中打开此页面。']
+    };
+    function isIOS() { return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); }
     function showHint() {
-      out.innerHTML = '';
+      chips(true); out.innerHTML = '';
       var box2 = el('div', 'plan-hint'); box2.appendChild(el('p', null, u.hint.replace(/\s*(Por ejemplo|For example|Par exemple|Ad esempio|Zum Beispiel|Por exemplo|例如|例)\s*[:：]?\s*$/i, '').replace(/[：:]\s*$/, '.')));
       out.appendChild(box2); // los ejemplos ya están justo arriba: no se repiten aquí
     }
@@ -1216,6 +1231,7 @@
     }
     window.glosxPlanRun = api;
     function render(p) {
+      chips(false);
       applyPlanRegion(p.country_en);
       out.innerHTML = '';
       var head = el('div', 'plan-head'); head.appendChild(el('h3', 'plan-title', p.title)); if (p.summary) head.appendChild(el('p', 'plan-sum', p.summary)); out.appendChild(head);
@@ -1223,14 +1239,16 @@
       bs.addEventListener('click', function () { savePlan(); fb.textContent = u.saved; track('plan_save', { city: p.city_en }); setTimeout(function () { fb.textContent = ''; }, 2500); });
       bc.addEventListener('click', function () { copyLink(function () { fb.textContent = u.copied; setTimeout(function () { fb.textContent = ''; }, 2500); }); track('plan_copy', { city: p.city_en }); });
       acts.appendChild(bs); acts.appendChild(bc);
-      if (pushSupported()) {
-        var br = el('button', 'plan-act', '\uD83D\uDD14 ' + u.remind); br.type = 'button';
-        br.addEventListener('click', function () {
-          track('plan_remind_click', { city: p.city_en });
-          enablePush(planUrl(), p.city_en, function (state) { fb.textContent = state === 'ok' ? u.remindOk : u.remindNo; setTimeout(function () { fb.textContent = ''; }, 4000); if (state === 'ok') track('plan_remind_on', { city: p.city_en }); });
-        });
-        acts.appendChild(br);
-      }
+      var br = el('button', 'plan-act', '\uD83D\uDD14 ' + u.remind); br.type = 'button';
+      br.addEventListener('click', function () {
+        track('plan_remind_click', { city: p.city_en, supported: pushSupported() ? 1 : 0 });
+        if (!pushSupported()) {
+          var m = RMD_NO[lang()] || RMD_NO.en; fb.style.color = '#3d4152'; fb.textContent = isIOS() ? m[0] : m[1];
+          setTimeout(function () { fb.textContent = ''; }, 9000); return;
+        }
+        enablePush(planUrl(), p.city_en, function (state) { fb.style.color = ''; fb.textContent = state === 'ok' ? u.remindOk : u.remindNo; setTimeout(function () { fb.textContent = ''; }, 4000); if (state === 'ok') track('plan_remind_on', { city: p.city_en }); });
+      });
+      acts.appendChild(br);
       acts.appendChild(fb); out.appendChild(acts);
       var grid = el('div', 'plan-grid'), col = el('div', 'plan-days'), side = el('aside', 'plan-side');
       var dayTabs = el('div', 'plan-tabs'); dayTabs.setAttribute('role', 'tablist'); col.appendChild(dayTabs); var dg = tabGroup(dayTabs);
@@ -1346,9 +1364,9 @@
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
         .then(function (x) {
           if (x.j && x.j.valid && x.j.days) { render(x.j); var hd = out.querySelector('.plan-head'); if (hd) { hd.style.scrollMarginTop = '100px'; setTimeout(function () { try { hd.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }, 60); } return; }
-          out.innerHTML = ''; out.appendChild(el('p', 'plan-err', x.s === 429 ? u.rate : (x.j && x.j.error && x.j.error.length > 6 ? x.j.error : u.err)));
+          chips(true); out.innerHTML = ''; out.appendChild(el('p', 'plan-err', x.s === 429 ? u.rate : (x.j && x.j.error && x.j.error.length > 6 ? x.j.error : u.err)));
         })
-        .catch(function () { out.innerHTML = ''; out.appendChild(el('p', 'plan-err', u.err)); })
+        .catch(function () { chips(true); out.innerHTML = ''; out.appendChild(el('p', 'plan-err', u.err)); })
         .then(function () { go.disabled = false; box.classList.remove('busy'); });
     }
     paintSaved();
