@@ -1434,3 +1434,41 @@ html body.home-v2.hotels-mode[data-region] .hero-title-card::before {
 .plan-tab:hover { border-color: #C10016; }
 .plan-tab[aria-selected="true"] { background: #C10016; border-color: #C10016; color: #fff; }
 .plan-tab:focus-visible { outline: 3px solid #14151a; outline-offset: 2px; }
+
+/* ---- buscador de hoteles: pulido (campos, foco, chips, oferta) ---- */
+body.home-v2 .hotels-bar { gap: 12px; }
+body.home-v2 .hotels-field {
+  background: #fff; border: 1.5px solid #dfe2ea; border-radius: 14px; padding: 11px 20px;
+  box-shadow: 0 1px 2px rgba(20,21,26,.05); transition: border-color .15s ease, box-shadow .15s ease;
+}
+body.home-v2 .hotels-field:hover { border-color: #c9cddb; }
+body.home-v2 .hotels-field:focus-within { background: #fff; border-color: #C10016; box-shadow: 0 0 0 3px rgba(193,0,22,.12); }
+body.home-v2 .hotels-lab { font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #6b6f7d; }
+body.home-v2 .hotels-input { font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
+body.home-v2 .hotels-date input { font-variant-numeric: tabular-nums; font-size: 17px; }
+body.home-v2 .hotels-input, body.home-v2 .hotels-date input { caret-color: #C10016; }
+body.home-v2 .hotels-input::selection, body.home-v2 .hotels-date input::selection { background: rgba(193,0,22,.18); }
+body.home-v2 .hotels-list { border-radius: 14px; box-shadow: 0 2px 6px rgba(20,21,26,.06), 0 18px 40px rgba(20,21,26,.14); }
+body.home-v2 .hotels-opt:hover, body.home-v2 .hotels-opt:focus-visible { background: #f6f1ee; outline: none; }
+
+body.home-v2 .hotels-promo {
+  background: #fbf6f2; border: 1px solid #eadfd6; border-radius: 14px; padding: 11px 16px; margin: 14px 0 4px;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+body.home-v2 .hotels-promo:hover { background: #fff; border-color: #d9c7b8; }
+body.home-v2 .hotels-promo-tag { background: #0057b8; }
+body.home-v2 .hotels-promo-go { color: #0057b8; }
+body.home-v2 .hotels-promo:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+
+body.home-v2 .hotels-pop { margin-top: 20px; }
+body.home-v2 .hotels-pop-lab { font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #6b6f7d; margin-bottom: 10px; }
+body.home-v2 .hotels-city, body.home-v2 .hotels-all {
+  background: #fff; border: 1.5px solid #e3e5ec; color: #1d2030; font-size: 15px; font-weight: 500;
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease;
+}
+body.home-v2 .hotels-city:hover, body.home-v2 .hotels-all:hover { background: #fff; border-color: #C10016; color: #C10016; }
+body.home-v2 .hotels-city:focus-visible, body.home-v2 .hotels-all:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+body.home-v2 .hotels-all { border-style: dashed; border-color: #c9cddb; }
+@media (prefers-reduced-motion: reduce) {
+  body.home-v2 .hotels-field, body.home-v2 .hotels-promo, body.home-v2 .hotels-city, body.home-v2 .hotels-all { transition: none; }
+}

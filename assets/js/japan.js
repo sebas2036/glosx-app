@@ -902,7 +902,7 @@
       var hit = usList.filter(function (x) { return x.keys.some(function (k) { return hnorm(k) === hnorm(v); }); })[0] || usMatches()[0];
       var q = hit ? hit.q : v, d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
       var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-      window.open(base + '/booking-hotel?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : ''), '_blank');
+      window.open(base + '/booking-hotel?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-usa-booking'), '_blank');
       try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking', city: q, region: 'usa' }); } catch (e) {}
     }
     function pick(c) { chosen = c; inp.value = hname(lang(), c); list.classList.remove('open'); }
@@ -946,11 +946,12 @@
       var d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
       if (kind === 'bk') {
         var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-        window.open(base + '/booking-hotel?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : ''), '_blank');
+        window.open(base + '/booking-hotel?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-booking'), '_blank');
         try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking', city: city }); } catch (e) {}
         return;
       }
-      if (typeof window.goKlookHotelCity === 'function') window.goKlookHotelCity(city, d1, d2);
+      var kb = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
+      window.open(kb + '/klook-hotel?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-klook'), '_blank', 'noopener');
       try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_klook', city: city }); } catch (e) {}
     }
     inp.addEventListener('focus', paintList);
