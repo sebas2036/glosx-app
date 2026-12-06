@@ -1440,6 +1440,17 @@
     if (!t) return;
     try {
       var v = function (sel) { var n = document.querySelector(sel); return n ? n.value : ''; };
+      // La dirección puede traer un ?plan= viejo (otro plan ya cambiado en pantalla): setLang lo copia a la otra página y ganaría.
+      // Se deja en la dirección el plan que se está viendo, o ninguno si no hay plan armado.
+      var sp2 = new URLSearchParams(location.search);
+      ['plan', 'ci', 'co', 'ad'].forEach(function (k) { sp2.delete(k); });
+      if (document.querySelector('.plan-head') && v('.plan-input')) {
+        sp2.set('plan', v('.plan-input'));
+        if (v('.plan-ci') && v('.plan-co')) { sp2.set('ci', v('.plan-ci')); sp2.set('co', v('.plan-co')); }
+        if (v('.plan-ad')) sp2.set('ad', v('.plan-ad'));
+      }
+      var qs2 = sp2.toString();
+      history.replaceState(null, '', location.pathname + (qs2 ? '?' + qs2 : '') + location.hash);
       var tab = document.querySelector('.search-tab.on'), hp = document.querySelector('.hotels-panel');
       sessionStorage.setItem('glosx_keep', JSON.stringify({
         t: Date.now(), from: lang(), y: Math.round(window.scrollY || 0),
