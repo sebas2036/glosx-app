@@ -1350,7 +1350,20 @@
         a.addEventListener('click', function () { track('plan_essential_' + k, { city: p.city_en }); });
         essRow.appendChild(a);
       });
-      ess.appendChild(essRow); col.appendChild(ess);   // en el espacio libre bajo el itinerario (columna izquierda)
+      ess.appendChild(essRow);
+      // Pantalla ancha: en el espacio libre bajo el itinerario (columna izquierda).
+      // Celular (una sola columna): al final de la tarjeta, después de Dónde dormir. Se reubica si cambia el ancho.
+      var essMQ = window.matchMedia ? window.matchMedia('(max-width: 860px)') : null;
+      (essMQ && essMQ.matches ? side : col).appendChild(ess);
+      if (essMQ && !window.__planEssMQ) {
+        window.__planEssMQ = true;
+        var essMove = function () {
+          var e = document.querySelector('.plan-grid .plan-ess'); if (!e) return;
+          var g = e.closest('.plan-grid'), t = g && g.querySelector(essMQ.matches ? '.plan-side' : '.plan-days');
+          if (t && e.parentNode !== t) t.appendChild(e);
+        };
+        if (essMQ.addEventListener) essMQ.addEventListener('change', essMove); else if (essMQ.addListener) essMQ.addListener(essMove);
+      }
       grid.appendChild(col); grid.appendChild(side); out.appendChild(grid);
       var aiNote = el('p', 'plan-ai', u.ai + ' ' + u.photos + ' '); var pxl = el('a', null, 'Pexels'); pxl.href = 'https://www.pexels.com'; pxl.target = '_blank'; pxl.rel = 'noopener'; aiNote.appendChild(pxl); out.appendChild(aiNote);
     }
