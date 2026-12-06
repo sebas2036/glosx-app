@@ -1,0 +1,994 @@
+{
+ "en": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Routes"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Explore"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Scenic Trains"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Travel Essentials"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "AI Planner"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "About"
+   },
+   {
+    "i18n": "",
+    "t": "Itineraries"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Privacy Policy"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Cookie Policy"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Terms of Use"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Legal Notice"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Support"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Switzerland"
+   },
+   {
+    "i18n": "",
+    "t": "France"
+   },
+   {
+    "i18n": "",
+    "t": "Germany"
+   },
+   {
+    "i18n": "",
+    "t": "Italy"
+   },
+   {
+    "i18n": "",
+    "t": "Spain"
+   },
+   {
+    "i18n": "",
+    "t": "Austria"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Norway"
+   },
+   {
+    "i18n": "",
+    "t": "Sweden"
+   },
+   {
+    "i18n": "",
+    "t": "Finland"
+   },
+   {
+    "i18n": "",
+    "t": "Japan"
+   },
+   {
+    "i18n": "",
+    "t": "China"
+   },
+   {
+    "i18n": "",
+    "t": "United States"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Contact"
+  },
+  "aria": "Trains by country",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — All rights reserved."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train is an independent travel platform. Bookings are processed through certified partners under their own terms; we are not a party to those transactions. We may receive a commission from qualifying purchases at no extra cost to you."
+  }
+ },
+ "es": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Rutas"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Explorar"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Trenes panorámicos"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Esenciales de viaje"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "Planificador IA"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "Sobre nosotros"
+   },
+   {
+    "i18n": "",
+    "t": "Itinerarios"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Política de privacidad"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Política de cookies"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Términos de uso"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Aviso legal"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Soporte"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Suiza"
+   },
+   {
+    "i18n": "",
+    "t": "Francia"
+   },
+   {
+    "i18n": "",
+    "t": "Alemania"
+   },
+   {
+    "i18n": "",
+    "t": "Italia"
+   },
+   {
+    "i18n": "",
+    "t": "España"
+   },
+   {
+    "i18n": "",
+    "t": "Austria"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Noruega"
+   },
+   {
+    "i18n": "",
+    "t": "Suecia"
+   },
+   {
+    "i18n": "",
+    "t": "Finlandia"
+   },
+   {
+    "i18n": "",
+    "t": "Japón"
+   },
+   {
+    "i18n": "",
+    "t": "China"
+   },
+   {
+    "i18n": "",
+    "t": "Estados Unidos"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Contacto"
+  },
+  "aria": "Trenes por país",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — Todos los derechos reservados."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train es una plataforma de viajes independiente. Las reservas se procesan bajo los términos del socio correspondiente (como Omio y Klook); no somos parte de esa transacción. Podemos recibir una comisión por compras cualificadas sin costo adicional para usted."
+  }
+ },
+ "fr": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Trajets"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Explorer"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Trains panoramiques"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Essentiels du voyage"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "Planificateur IA"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "À propos"
+   },
+   {
+    "i18n": "",
+    "t": "Itinéraires"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Politique de confidentialité"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Politique des cookies"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Conditions d'utilisation"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Mentions légales"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Support"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Suisse"
+   },
+   {
+    "i18n": "",
+    "t": "France"
+   },
+   {
+    "i18n": "",
+    "t": "Allemagne"
+   },
+   {
+    "i18n": "",
+    "t": "Italie"
+   },
+   {
+    "i18n": "",
+    "t": "Espagne"
+   },
+   {
+    "i18n": "",
+    "t": "Autriche"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Norvège"
+   },
+   {
+    "i18n": "",
+    "t": "Suède"
+   },
+   {
+    "i18n": "",
+    "t": "Finlande"
+   },
+   {
+    "i18n": "",
+    "t": "Japon"
+   },
+   {
+    "i18n": "",
+    "t": "Chine"
+   },
+   {
+    "i18n": "",
+    "t": "États-Unis"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Contact"
+  },
+  "aria": "Trains par pays",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — Tous droits réservés."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train est une plateforme de voyage indépendante. Les réservations sont traitées selon les conditions du partenaire concerné ; nous ne sommes pas partie à cette transaction. Nous pouvons percevoir une commission sur les achats qualifiés sans frais supplémentaires pour vous."
+  }
+ },
+ "it": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Tratte"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Esplora"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Treni panoramici"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Essenziali di viaggio"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "Pianificatore IA"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "Chi siamo"
+   },
+   {
+    "i18n": "",
+    "t": "Itinerari"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Informativa privacy"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Politica dei cookie"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Termini d'uso"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Note legali"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Supporto"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Svizzera"
+   },
+   {
+    "i18n": "",
+    "t": "Francia"
+   },
+   {
+    "i18n": "",
+    "t": "Germania"
+   },
+   {
+    "i18n": "",
+    "t": "Italia"
+   },
+   {
+    "i18n": "",
+    "t": "Spagna"
+   },
+   {
+    "i18n": "",
+    "t": "Austria"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Norvegia"
+   },
+   {
+    "i18n": "",
+    "t": "Svezia"
+   },
+   {
+    "i18n": "",
+    "t": "Finlandia"
+   },
+   {
+    "i18n": "",
+    "t": "Giappone"
+   },
+   {
+    "i18n": "",
+    "t": "Cina"
+   },
+   {
+    "i18n": "",
+    "t": "Stati Uniti"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Contatto"
+  },
+  "aria": "Treni per paese",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — Tutti i diritti riservati."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train è una piattaforma di viaggio indipendente. Le prenotazioni vengono elaborate secondo i termini del partner corrispondente; non siamo parte di tale transazione. Potremmo ricevere una commissione sugli acquisti qualificati senza costi aggiuntivi per te."
+  }
+ },
+ "de": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Routen"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Entdecken"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Panoramazüge"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Reiseessentials"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "KI-Planer"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "Über uns"
+   },
+   {
+    "i18n": "",
+    "t": "Reisepläne"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Datenschutz"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Cookie-Richtlinie"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Nutzungsbedingungen"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Impressum"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Support"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Schweiz"
+   },
+   {
+    "i18n": "",
+    "t": "Frankreich"
+   },
+   {
+    "i18n": "",
+    "t": "Deutschland"
+   },
+   {
+    "i18n": "",
+    "t": "Italien"
+   },
+   {
+    "i18n": "",
+    "t": "Spanien"
+   },
+   {
+    "i18n": "",
+    "t": "Österreich"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Norwegen"
+   },
+   {
+    "i18n": "",
+    "t": "Schweden"
+   },
+   {
+    "i18n": "",
+    "t": "Finnland"
+   },
+   {
+    "i18n": "",
+    "t": "Japan"
+   },
+   {
+    "i18n": "",
+    "t": "China"
+   },
+   {
+    "i18n": "",
+    "t": "USA"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Kontakt"
+  },
+  "aria": "Züge nach Land",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — Alle Rechte vorbehalten."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train ist eine unabhängige Reiseplattform. Buchungen werden gemäß den Bedingungen des jeweiligen Partners abgewickelt; wir sind nicht Teil dieser Transaktion. Wir können eine Provision aus qualifizierenden Käufen ohne zusätzliche Kosten für Sie erhalten."
+  }
+ },
+ "pt": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "Rotas"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "Explorar"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "Comboios panorâmicos"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "Essenciais de viagem"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "Planejador IA"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "Blog"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "Sobre nós"
+   },
+   {
+    "i18n": "",
+    "t": "Roteiros"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "Política de privacidade"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Política de cookies"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "Termos de utilização"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "Aviso legal"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "Suporte"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "Suíça"
+   },
+   {
+    "i18n": "",
+    "t": "França"
+   },
+   {
+    "i18n": "",
+    "t": "Alemanha"
+   },
+   {
+    "i18n": "",
+    "t": "Itália"
+   },
+   {
+    "i18n": "",
+    "t": "Espanha"
+   },
+   {
+    "i18n": "",
+    "t": "Áustria"
+   },
+   {
+    "i18n": "",
+    "t": "Benelux"
+   },
+   {
+    "i18n": "",
+    "t": "Noruega"
+   },
+   {
+    "i18n": "",
+    "t": "Suécia"
+   },
+   {
+    "i18n": "",
+    "t": "Finlândia"
+   },
+   {
+    "i18n": "",
+    "t": "Japão"
+   },
+   {
+    "i18n": "",
+    "t": "China"
+   },
+   {
+    "i18n": "",
+    "t": "Estados Unidos"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "Contacto"
+  },
+  "aria": "Comboios por país",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — Todos os direitos reservados."
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train é uma plataforma de viagens independente. As reservas são processadas segundo os termos do parceiro correspondente; não somos parte dessa transação. Podemos receber uma comissão por compras qualificadas sem custo adicional para si."
+  }
+ },
+ "ja": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "路線"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "探す"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "展望列車"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "旅の必需品"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "AIプランナー"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "ブログ"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "このサイトについて"
+   },
+   {
+    "i18n": "",
+    "t": "旅程"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "プライバシー"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "クッキー"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "利用規約"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "法的表示"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "サポート"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "スイス"
+   },
+   {
+    "i18n": "",
+    "t": "フランス"
+   },
+   {
+    "i18n": "",
+    "t": "ドイツ"
+   },
+   {
+    "i18n": "",
+    "t": "イタリア"
+   },
+   {
+    "i18n": "",
+    "t": "スペイン"
+   },
+   {
+    "i18n": "",
+    "t": "オーストリア"
+   },
+   {
+    "i18n": "",
+    "t": "ベネルクス"
+   },
+   {
+    "i18n": "",
+    "t": "ノルウェー"
+   },
+   {
+    "i18n": "",
+    "t": "スウェーデン"
+   },
+   {
+    "i18n": "",
+    "t": "フィンランド"
+   },
+   {
+    "i18n": "",
+    "t": "日本"
+   },
+   {
+    "i18n": "",
+    "t": "中国"
+   },
+   {
+    "i18n": "",
+    "t": "アメリカ"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "連絡先"
+  },
+  "aria": "国別の列車",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — 無断転載を禁じます。"
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Trainは独立した旅行サイトです。予約はKlookなどの認定パートナーの条件で処理され、その取引の当事者ではありません。対象の購入から報酬を受け取ることがありますが、あなたへの追加料金はありません。"
+  }
+ },
+ "zh": {
+  "social": "<!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class=\"glx-social\" role=\"group\" aria-label=\"glosx.app\"><a href=\"https://www.instagram.com/glosxapp/\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Instagram\" title=\"Instagram\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/></svg></a><a href=\"https://www.threads.com/@glosxapp\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Threads\" title=\"Threads\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4\"/><path d=\"M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1\"/></svg></a><a href=\"https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab\" target=\"_blank\" rel=\"noopener me\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21\"/></svg></a></div><!-- /glx-social -->",
+  "row1": [
+   {
+    "i18n": "nav_routes",
+    "t": "线路"
+   },
+   {
+    "i18n": "nav_explore",
+    "t": "探索"
+   },
+   {
+    "i18n": "nav_scenic",
+    "t": "观光列车"
+   },
+   {
+    "i18n": "nav_essentials",
+    "t": "旅行必备"
+   },
+   {
+    "i18n": "nav_ai",
+    "t": "AI 规划"
+   },
+   {
+    "i18n": "footer_blog",
+    "t": "博客"
+   },
+   {
+    "i18n": "footer_about",
+    "t": "关于我们"
+   },
+   {
+    "i18n": "",
+    "t": "行程"
+   },
+   {
+    "i18n": "footer_privacy",
+    "t": "隐私政策"
+   },
+   {
+    "i18n": "footer_cookies",
+    "t": "Cookie 政策"
+   },
+   {
+    "i18n": "footer_terms",
+    "t": "使用条款"
+   },
+   {
+    "i18n": "footer_imprint",
+    "t": "法律声明"
+   },
+   {
+    "i18n": "footer_support",
+    "t": "帮助"
+   }
+  ],
+  "row2": [
+   {
+    "i18n": "",
+    "t": "瑞士"
+   },
+   {
+    "i18n": "",
+    "t": "法国"
+   },
+   {
+    "i18n": "",
+    "t": "德国"
+   },
+   {
+    "i18n": "",
+    "t": "意大利"
+   },
+   {
+    "i18n": "",
+    "t": "西班牙"
+   },
+   {
+    "i18n": "",
+    "t": "奥地利"
+   },
+   {
+    "i18n": "",
+    "t": "比荷卢"
+   },
+   {
+    "i18n": "",
+    "t": "挪威"
+   },
+   {
+    "i18n": "",
+    "t": "瑞典"
+   },
+   {
+    "i18n": "",
+    "t": "芬兰"
+   },
+   {
+    "i18n": "",
+    "t": "日本"
+   },
+   {
+    "i18n": "",
+    "t": "中国"
+   },
+   {
+    "i18n": "",
+    "t": "美国"
+   }
+  ],
+  "contact": {
+   "i18n": "footer_contact",
+   "t": "联系我们"
+  },
+  "aria": "按国家查看列车",
+  "copy": {
+   "attrs": "data-i18n=\"footer_copy\"",
+   "t": "© 2026 GLOSX — 保留所有权利。"
+  },
+  "disc": {
+   "attrs": "class=\"disclaimer\" data-i18n=\"footer_disclaimer\"",
+   "t": "WoW Train 是独立的旅行平台。预订由 Omio、Klook 等认证合作伙伴按其条款处理，我们不是交易的一方。符合条件的购买可能为我们带来佣金，你不需要多付任何费用。"
+  }
+ }
+}
