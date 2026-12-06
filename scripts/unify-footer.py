@@ -2,8 +2,8 @@
 """
 Pie de página ÚNICO de glosx (6-dic-2026).
 
-Regla: el pie es igual en todo el sitio y en los 8 idiomas. Cada palabra lleva al MISMO lugar que en español
-(HREFS de abajo); lo único que cambia entre idiomas es el texto traducido (scripts/data/footer-labels.json).
+Regla: el pie es igual en todo el sitio y en los 8 idiomas. Cada palabra lleva a la MISMA página que en español, pero en el
+idioma de quien navega (hreflang); si esa página aún no existe en ese idioma, cae al inglés. El texto sale de scripts/data/footer-labels.json.
 Si cambias un destino, cámbialo aquí y vuelve a correr el script: se reescribe en TODAS las páginas.
 
 Uso (desde la raíz del repo):  python3 scripts/unify-footer.py          # aplica
@@ -18,12 +18,43 @@ os.chdir(ROOT)
 PRUEBA = '--prueba' in sys.argv
 LABELS = json.load(open('scripts/data/footer-labels.json', encoding='utf-8'))
 
-# Destinos: los del español (es/index.html). Los anclas de la portada van absolutas para que funcionen desde cualquier página.
+# Destinos: son los del español (es/index.html); cada uno se resuelve al idioma de la página con sus etiquetas hreflang.
+# Si un destino aún no existe en un idioma, cae a la versión en inglés (y de ahí a la página base) hasta que se cree.
+# Los anclas de la portada van absolutas para que funcionen desde cualquier página.
 HREFS1 = ['/es/rutas/', '/es/explore/', '/es/#scenic', '/es/#partners', '/es/ai-planner/', '/es/blog.html', '/es/about.html',
           '/itinerarios/es/', '/privacy.html', '/cookies.html', '/terms.html', '/imprint.html', '/es/support.html']
 HREFS2 = ['/es/trenes-suiza/', '/france-trains/', '/germany-trains/', '/italy-trains/', '/horarios-trenes-espana/', '/es/trenes-austria/',
           '/benelux-trains/', '/es/trenes-noruega/', '/es/trenes-suecia/', '/es/trenes-finlandia/', '/es/blog-japan-train-guide.html',
           '/es/china-trains/', '/es/usa-trains/']
+
+
+def _alternates(href):
+    """Lee los hreflang de la página de referencia (en español) y devuelve {idioma: ruta}."""
+    base, _, anc = href.partition('#')
+    f = base.lstrip('/')
+    if f == '' or f.endswith('/'): f += 'index.html'
+    alts = {}
+    if os.path.exists(f):
+        s = open(f, encoding='utf-8', errors='ignore').read()
+        for m in re.finditer(r'<link[^>]+hreflang="([^"]+)"[^>]*>', s):
+            hr = re.search(r'href="([^"]+)"', m.group(0))
+            if hr: alts[m.group(1).split('-')[0].lower()] = re.sub(r'^https://glosx\.app', '', hr.group(1))
+    alts.setdefault('es', base)
+    if base.startswith('/es/') or base.startswith('/itinerarios/es/') or not alts.get('en'):
+        alts.setdefault('en', base)
+    return {l: (u + ('#' + anc if anc else '')) for l, u in alts.items()}
+
+
+ALT = {h: _alternates(h) for h in HREFS1 + HREFS2}
+
+
+def hrefs(lg, lista):
+    out = []
+    for h in lista:
+        a = ALT[h]
+        out.append(a.get(lg) or a.get('en') or h)
+    return out
+
 CONTACT = 'mailto:contact@glosx.app'
 
 CSS = ('<style id="glx-footer-css">footer{border-top:1px solid var(--border,#e4e4e7);padding:60px 24px 40px;text-align:center}'
@@ -41,8 +72,8 @@ def a(href, lab):
 
 def footer(lg):
     L = LABELS[lg]
-    r1 = '\n'.join(a(h, l) for h, l in zip(HREFS1, L['row1']))
-    r2 = '\n'.join(a(h, l) for h, l in zip(HREFS2, L['row2'])) + '\n' + a(CONTACT, L['contact'])
+    r1 = '\n'.join(a(h, l) for h, l in zip(hrefs(lg, HREFS1), L['row1']))
+    r2 = '\n'.join(a(h, l) for h, l in zip(hrefs(lg, HREFS2), L['row2'])) + '\n' + a(CONTACT, L['contact'])
     cp = L['copy']; dc = L['disc']
     return (f'<footer>\n    {CSS}\n    {L["social"]}\n    <div class="footer-links">\n{r1}\n    </div>\n'
             f'    <div class="footer-links" aria-label="{L["aria"]}">\n{r2}\n    </div>\n'
