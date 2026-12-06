@@ -1427,6 +1427,8 @@
     var sp; try { sp = new URLSearchParams(location.search); } catch (e) { return; }
     var q = sp.get('plan'); if (!q) return;
     q = localizePlanQ(q);
+    // la dirección también queda en el idioma de la página (si no, al compartirla o cambiar de idioma arrastra el texto del idioma anterior)
+    if (q !== sp.get('plan')) { try { sp.set('plan', q); history.replaceState(null, '', location.pathname + '?' + sp.toString() + location.hash); } catch (e) {} }
     var tries = 0;
     var t = setInterval(function () {
       tries++;
