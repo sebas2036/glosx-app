@@ -97,7 +97,7 @@
     berlin: 'DE', munich: 'DE', frankfurt: 'DE', cologne: 'DE', dortmund: 'DE', koblenz: 'DE', hamburg: 'DE',
     basel: 'CH', bern: 'CH', geneva: 'CH', interlaken: 'CH', lucerne: 'CH', montreux: 'CH', stmoritz: 'CH', zurich: 'CH', zermatt: 'CH',
     london: 'GB', vienna: 'AT', graz: 'AT', innsbruck: 'AT', salzburg: 'AT', prague: 'CZ', brno: 'CZ', budapest: 'HU', ljubljana: 'SI',
-    lisbon: 'PT', oslo: 'NO', stockholm: 'SE', malmo: 'SE', copenhagen: 'DK'
+    lisbon: 'PT', porto: 'PT', oslo: 'NO', stockholm: 'SE', malmo: 'SE', copenhagen: 'DK'
   };
   var COUNTRY = {
     en: { ES: 'Spain', FR: 'France', IT: 'Italy', DE: 'Germany', CH: 'Switzerland', GB: 'United Kingdom', AT: 'Austria', NL: 'Netherlands', BE: 'Belgium', CZ: 'Czechia', HU: 'Hungary', SI: 'Slovenia', PT: 'Portugal', NO: 'Norway', SE: 'Sweden', DK: 'Denmark', XX: 'Other' },

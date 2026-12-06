@@ -2951,6 +2951,21 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/brno-vienna/" />
   </url>
   <url>
+    <loc>https://glosx.app/rutas/brussels-antwerp/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/brussels-antwerp/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/brussels-antwerp/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/brussels-antwerp/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/brussels-antwerp/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/brussels-antwerp/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/brussels-antwerp/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/brussels-antwerp/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/brussels-antwerp/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/brussels-antwerp/" />
+  </url>
+  <url>
     <loc>https://glosx.app/rutas/brussels-bruges/es/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -2964,6 +2979,21 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/brussels-bruges/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/brussels-bruges/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/brussels-bruges/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/brussels-ghent/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/brussels-ghent/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/brussels-ghent/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/brussels-ghent/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/brussels-ghent/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/brussels-ghent/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/brussels-ghent/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/brussels-ghent/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/brussels-ghent/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/brussels-ghent/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/brussels-paris/es/</loc>
@@ -2994,6 +3024,21 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/budapest-ljubljana/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/budapest-ljubljana/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/budapest-ljubljana/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/budapest-zagreb/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/budapest-zagreb/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/budapest-zagreb/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/budapest-zagreb/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/budapest-zagreb/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/budapest-zagreb/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/budapest-zagreb/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/budapest-zagreb/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/budapest-zagreb/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/budapest-zagreb/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/buffalo-niagara-falls/es/</loc>
@@ -3669,6 +3714,36 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/cologne-brussels/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/cologne-brussels/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/cologne-brussels/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/copenhagen-aarhus/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/copenhagen-aarhus/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/copenhagen-aarhus/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/copenhagen-aarhus/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/copenhagen-aarhus/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/copenhagen-aarhus/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/copenhagen-aarhus/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/copenhagen-aarhus/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/copenhagen-aarhus/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/copenhagen-aarhus/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/copenhagen-odense/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/copenhagen-odense/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/copenhagen-odense/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/copenhagen-odense/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/copenhagen-odense/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/copenhagen-odense/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/copenhagen-odense/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/copenhagen-odense/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/copenhagen-odense/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/copenhagen-odense/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/copenhagen-prague/es/</loc>
@@ -5801,6 +5876,21 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/lisbon-faro/" />
   </url>
   <url>
+    <loc>https://glosx.app/rutas/lisbon-madrid/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/lisbon-madrid/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/lisbon-madrid/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/lisbon-madrid/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/lisbon-madrid/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/lisbon-madrid/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/lisbon-madrid/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/lisbon-madrid/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/lisbon-madrid/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/lisbon-madrid/" />
+  </url>
+  <url>
     <loc>https://glosx.app/rutas/lisbon-porto/es/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -5829,6 +5919,21 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/ljubljana-graz/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/ljubljana-graz/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/ljubljana-graz/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/ljubljana-maribor/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/ljubljana-maribor/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/ljubljana-maribor/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/ljubljana-maribor/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/ljubljana-maribor/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/ljubljana-maribor/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/ljubljana-maribor/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/ljubljana-maribor/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/ljubljana-maribor/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/ljubljana-maribor/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/ljubljana-munich/es/</loc>
@@ -9834,6 +9939,21 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/philadelphia-wilmington/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/philadelphia-wilmington/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/philadelphia-wilmington/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/porto-vigo/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/porto-vigo/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/porto-vigo/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/porto-vigo/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/porto-vigo/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/porto-vigo/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/porto-vigo/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/porto-vigo/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/porto-vigo/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/porto-vigo/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/prague-brno/es/</loc>

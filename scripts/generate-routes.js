@@ -870,6 +870,70 @@ const routes = [
       it: 'Gli orari ufficiali svedesi (Trafiklab, GTFS Sverige 2, CC0) della settimana del 12 gennaio 2027 indicano 83 treni diretti da Malmö C a København H in un giorno feriale: l\'Øresundståg attraversa il ponte dell\'Øresund dalle 04:35 fino a dopo le 03:00, con il viaggio più veloce in 35 min e quello tipico in circa 38 min. È un treno internazionale tra Svezia e Danimarca, quindi porta passaporto o carta d\'identità. Gli orari cambiano in base alla data: controlla la tua prima di partire.',
     }
   },
+  { slug: 'ljubljana-maribor', from: 'Ljubljana', to: 'Maribor', country: 'Slovenia', duration: '1h 52m', operator: 'Slovenske železnice (SŽ)', price: '', badge: 'Route guide · Slovenia',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 11 train options from Ljubljana to Maribor, 4 of them direct. The direct trains average about 2 h 13 min and the fastest option takes 1 h 52 min; Omio gives the distance as 104 km. Timetables change by date, so check yours before booking.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 11 opciones de tren de Liubliana a Maribor, 4 de ellas directas. Los trenes directos tardan de media unas 2 h 13 min y la opción más rápida, 1 h 52 min; Omio indica una distancia de 104 km. Los horarios cambian según la fecha, así que confirma la tuya antes de reservar.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 11 options de train de Ljubljana à Maribor, dont 4 directes. Les trains directs mettent en moyenne 2 h 13 environ et l\'option la plus rapide 1 h 52 ; Omio indique une distance de 104 km. Les horaires changent selon la date : vérifiez la vôtre avant de réserver.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 11 opzioni di treno da Lubiana a Maribor, 4 delle quali dirette. I treni diretti impiegano in media circa 2 h 13 min e l\'opzione più veloce 1 h 52 min; Omio indica una distanza di 104 km. Gli orari cambiano in base alla data: controlla la tua prima di prenotare.',
+    }
+  },
+  { slug: 'brussels-antwerp', from: 'Brussels', to: 'Antwerp', country: 'Belgium', duration: '33 min', operator: 'SNCB Intercity', price: '', badge: 'Route guide · Belgium',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 98 trains from Brussels to Antwerp, 96 of them direct, with the direct Intercity trains taking about 33 min; Omio gives the distance as 41 km. With trains this frequent you rarely need to plan far ahead, but check your date before travelling.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 98 trenes de Bruselas a Amberes, 96 de ellos directos, y los Intercity directos tardaban unos 33 min; Omio indica una distancia de 41 km. Con tantos trenes no suele hacer falta planificar con mucha antelación, pero confirma tu fecha antes de viajar.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 98 trains de Bruxelles à Anvers, dont 96 directs, les Intercity directs mettant environ 33 min ; Omio indique une distance de 41 km. Avec autant de trains, il est rarement nécessaire de s\'organiser longtemps à l\'avance, mais vérifiez votre date avant de partir.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 98 treni da Bruxelles ad Anversa, 96 dei quali diretti, con gli Intercity diretti che impiegano circa 33 min; Omio indica una distanza di 41 km. Con treni così frequenti di rado serve pianificare con molto anticipo, ma controlla la tua data prima di partire.',
+    }
+  },
+  { slug: 'brussels-ghent', from: 'Brussels', to: 'Ghent', country: 'Belgium', duration: '28 min', operator: 'SNCB Intercity', price: '', badge: 'Route guide · Belgium',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 339 direct train services from Brussels to Ghent, with the fastest and the average journey both at about 28 min; Omio gives the distance as 50 km. Trains run all day, so you can usually just pick the next one, but check your date before travelling.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 339 servicios de tren directos de Bruselas a Gante, y tanto el más rápido como el habitual tardaban unos 28 min; Omio indica una distancia de 50 km. Hay trenes todo el día, así que normalmente basta con tomar el siguiente, pero confirma tu fecha antes de viajar.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 339 trains directs de Bruxelles à Gand, le plus rapide comme le trajet habituel mettant environ 28 min ; Omio indique une distance de 50 km. Les trains circulent toute la journée, on peut donc souvent prendre le suivant, mais vérifiez votre date avant de partir.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 339 treni diretti da Bruxelles a Gand, con il viaggio più veloce e quello tipico entrambi di circa 28 min; Omio indica una distanza di 50 km. I treni circolano tutto il giorno, quindi di solito basta prendere il successivo, ma controlla la tua data prima di partire.',
+    }
+  },
+  { slug: 'copenhagen-aarhus', from: 'Copenhagen', to: 'Aarhus', country: 'Denmark', duration: '2h 38m', operator: 'DSB', price: '', badge: 'Route guide · Denmark',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 52 train options from Copenhagen to Aarhus, 20 of them direct. The direct DSB trains average about 2 h 44 min and the fastest option takes 2 h 38 min; Omio gives the distance as 156 km. Timetables change by date, so check yours before booking.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 52 opciones de tren de Copenhague a Aarhus, 20 de ellas directas. Los trenes directos de DSB tardan de media unas 2 h 44 min y la opción más rápida, 2 h 38 min; Omio indica una distancia de 156 km. Los horarios cambian según la fecha, así que confirma la tuya antes de reservar.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 52 options de train de Copenhague à Aarhus, dont 20 directes. Les trains directs DSB mettent en moyenne 2 h 44 environ et l\'option la plus rapide 2 h 38 ; Omio indique une distance de 156 km. Les horaires changent selon la date : vérifiez la vôtre avant de réserver.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 52 opzioni di treno da Copenaghen ad Aarhus, 20 delle quali dirette. I treni diretti DSB impiegano in media circa 2 h 44 min e l\'opzione più veloce 2 h 38 min; Omio indica una distanza di 156 km. Gli orari cambiano in base alla data: controlla la tua prima di prenotare.',
+    }
+  },
+  { slug: 'copenhagen-odense', from: 'Copenhagen', to: 'Odense', country: 'Denmark', duration: '1h 11m', operator: 'DSB', price: '', badge: 'Route guide · Denmark',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 51 train options from Copenhagen to Odense, 46 of them direct, with the direct DSB trains taking about 1 h 11 min; Omio gives the distance as 140 km. The line crosses the Great Belt between Zealand and Funen. Timetables change by date, so check yours before booking.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 51 opciones de tren de Copenhague a Odense, 46 de ellas directas, y los trenes directos de DSB tardaban unas 1 h 11 min; Omio indica una distancia de 140 km. La línea cruza el Gran Belt entre Selandia y Fionia. Los horarios cambian según la fecha, así que confirma la tuya antes de reservar.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 51 options de train de Copenhague à Odense, dont 46 directes, les trains directs DSB mettant environ 1 h 11 ; Omio indique une distance de 140 km. La ligne traverse le Grand Belt entre le Seeland et la Fionie. Les horaires changent selon la date : vérifiez la vôtre avant de réserver.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 51 opzioni di treno da Copenaghen a Odense, 46 delle quali dirette, con i treni diretti DSB che impiegano circa 1 h 11 min; Omio indica una distanza di 140 km. La linea attraversa il Grande Belt tra Selandia e Fionia. Gli orari cambiano in base alla data: controlla la tua prima di prenotare.',
+    }
+  },
+  { slug: 'porto-vigo', from: 'Porto', to: 'Vigo', country: 'Portugal-Spain', duration: '3h 30m', operator: 'Celta (CP / Renfe)', price: '', badge: 'Route guide · Portugal · Spain',
+    localInsight: {
+      en: 'For Monday 7 December 2026, Omio listed 2 direct trains from Porto to Vigo, taking about 3 h 30 to 3 h 32 min; Omio gives the distance as 150 km. With so few trains a day, it is worth booking ahead and checking your date. It is a cross-border trip between Portugal and Spain, so carry your passport or ID card.',
+      es: 'Para el lunes 7 de diciembre de 2026, Omio mostraba 2 trenes directos de Oporto a Vigo, con un viaje de unas 3 h 30 a 3 h 32 min; Omio indica una distancia de 150 km. Con tan pocos trenes al día conviene reservar con tiempo y confirmar tu fecha. Es un viaje internacional entre Portugal y España, así que lleva tu pasaporte o documento de identidad.',
+      fr: 'Pour le lundi 7 décembre 2026, Omio affichait 2 trains directs de Porto à Vigo, d\'environ 3 h 30 à 3 h 32 ; Omio indique une distance de 150 km. Avec si peu de trains par jour, mieux vaut réserver à l\'avance et vérifier votre date. C\'est un trajet international entre le Portugal et l\'Espagne : prenez votre passeport ou votre carte d\'identité.',
+      it: 'Per lunedì 7 dicembre 2026, Omio mostrava 2 treni diretti da Porto a Vigo, con un viaggio di circa 3 h 30 - 3 h 32 min; Omio indica una distanza di 150 km. Con così pochi treni al giorno conviene prenotare in anticipo e controllare la tua data. È un viaggio internazionale tra Portogallo e Spagna, quindi porta passaporto o carta d\'identità.',
+    }
+  },
+  { slug: 'lisbon-madrid', from: 'Lisbon', to: 'Madrid', country: 'Portugal-Spain', duration: '13h 42m', operator: 'Renfe ALVIA', price: '', badge: 'Route guide · Portugal · Spain',
+    localInsight: {
+      en: 'There is no direct train from Lisbon to Madrid. For Monday 7 December 2026, Omio listed a single rail option of about 13 h 42 min with at least two changes, including a Renfe ALVIA leg; Omio gives the distance as 502 km. Check the connections and your date carefully before booking.',
+      es: 'No hay tren directo de Lisboa a Madrid. Para el lunes 7 de diciembre de 2026, Omio mostraba una sola opción en tren de unas 13 h 42 min con al menos dos transbordos, uno de ellos en un ALVIA de Renfe; Omio indica una distancia de 502 km. Revisa bien las conexiones y tu fecha antes de reservar.',
+      fr: 'Il n\'y a pas de train direct de Lisbonne à Madrid. Pour le lundi 7 décembre 2026, Omio affichait une seule option en train d\'environ 13 h 42 avec au moins deux correspondances, dont un tronçon en ALVIA de la Renfe ; Omio indique une distance de 502 km. Vérifiez bien les correspondances et votre date avant de réserver.',
+      it: 'Non esiste un treno diretto da Lisbona a Madrid. Per lunedì 7 dicembre 2026, Omio mostrava una sola opzione in treno di circa 13 h 42 min con almeno due cambi, tra cui una tratta su un ALVIA di Renfe; Omio indica una distanza di 502 km. Controlla bene le coincidenze e la tua data prima di prenotare.',
+    }
+  },
+  { slug: 'budapest-zagreb', from: 'Budapest', to: 'Zagreb', country: 'Hungary-Croatia', duration: '8h 23m', operator: 'EuroNight', price: '', badge: 'Route guide · Hungary · Croatia',
+    localInsight: {
+      en: 'Getting from Budapest to Zagreb by train usually means at least one change. For Monday 7 December 2026, Omio listed one option of about 8 h 23 min, including a EuroNight leg; Omio gives the distance as 299 km. Check the connections and your date carefully before booking, and carry your passport or ID card for the border.',
+      es: 'Ir en tren de Budapest a Zagreb suele exigir al menos un transbordo. Para el lunes 7 de diciembre de 2026, Omio mostraba una opción de unas 8 h 23 min, con un tramo en EuroNight; Omio indica una distancia de 299 km. Revisa bien las conexiones y tu fecha antes de reservar, y lleva tu pasaporte o documento de identidad para la frontera.',
+      fr: 'Aller de Budapest à Zagreb en train demande en général au moins une correspondance. Pour le lundi 7 décembre 2026, Omio affichait une option d\'environ 8 h 23, avec un tronçon en EuroNight ; Omio indique une distance de 299 km. Vérifiez bien les correspondances et votre date avant de réserver, et prenez votre passeport ou votre carte d\'identité pour la frontière.',
+      it: 'Andare in treno da Budapest a Zagabria richiede di solito almeno un cambio. Per lunedì 7 dicembre 2026, Omio mostrava un\'opzione di circa 8 h 23 min, con una tratta su un EuroNight; Omio indica una distanza di 299 km. Controlla bene le coincidenze e la tua data prima di prenotare, e porta passaporto o carta d\'identità per la frontiera.',
+    }
+  },
   { slug: 'oslo-gothenburg', from: 'Oslo', to: 'Gothenburg', country: 'Norway-Sweden', duration: '3h 26m', operator: 'Vy', price: '€18', badge: 'Route guide · Norway-Sweden',
     localInsight: {
       en: 'Omio lists Vy as the main operator on this 255 km route: about 4 trains a day, all of them direct. The fastest journey takes 3 h 26 min and the average is around 3 h 35 min. Omio\'s fare data points to booking about 42 days ahead for the lowest prices. Figures from Omio, October 2026; schedules and fares change by date.',
@@ -987,6 +1051,12 @@ const routes = [
 // Hoteles reales curados por ciudad de destino (mismos criterios que CURATED_HOTELS
 // en assets/js/main.js: hoteles reales existentes, no genericos/ficticios).
 const REAL_HOTELS = {
+  'vigo': { name: "Hotel Bahía de Vigo", loc: "Vigo, Spain", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Vigo_-_Hotel_Bah%C3%ADa_de_Vigo.jpg/1280px-Vigo_-_Hotel_Bah%C3%ADa_de_Vigo.jpg" },
+  'odense': { name: "First Hotel Grand Odense", loc: "Odense, Denmark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/First_Hotel_Grand_Odense.jpg/1280px-First_Hotel_Grand_Odense.jpg" },
+  'aarhus': { name: "Hotel Royal Aarhus", loc: "Aarhus, Denmark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Hotel_Royal_Aarhus%2C_landscape.jpg/1280px-Hotel_Royal_Aarhus%2C_landscape.jpg" },
+  'ghent': { name: "Ghent Marriott Hotel", loc: "Ghent, Belgium", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gent_%E2%80%93_Ostflandern_-_Marriott_Hotel_-_panoramio.jpg/1280px-Gent_%E2%80%93_Ostflandern_-_Marriott_Hotel_-_panoramio.jpg" },
+  'antwerp': { name: "Hilton Antwerp Old Town", loc: "Antwerp, Belgium", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Hilton_Antwerp_Old_Town.jpg/1280px-Hilton_Antwerp_Old_Town.jpg" },
+  'zagreb': { name: "Esplanade Zagreb Hotel", loc: "Zagreb, Croatia", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Zagreb_Hotel_Esplanade_Mihanovi%C4%87a_1.jpg/1280px-Zagreb_Hotel_Esplanade_Mihanovi%C4%87a_1.jpg" },
   'copenhagen': { name: "Hotel d'Angleterre", loc: "Copenhagen, Denmark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hotel_D%27Angleterre_Copenhagen_1.jpg/1280px-Hotel_D%27Angleterre_Copenhagen_1.jpg" },
   'malmö': { name: "Hotel Kramer", loc: "Malm\u00f6, Sweden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Hotell_Kramer%2C_Malm%C3%B6.jpg/1280px-Hotell_Kramer%2C_Malm%C3%B6.jpg" },
   'gothenburg': { name: "Hotel Eggers", loc: "Gothenburg, Sweden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Hotel_Eggers%2C_Gothenburg.jpg/1280px-Hotel_Eggers%2C_Gothenburg.jpg" },
@@ -1058,6 +1128,13 @@ const REAL_HOTELS = {
 
 // Foto hero real por ciudad de destino (Pexels), evita la misma foto generica en las 174 paginas.
 const HERO_PHOTOS = {
+  'zagreb': 'https://images.pexels.com/photos/27401067/pexels-photo-27401067.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'vigo': 'https://images.pexels.com/photos/31308859/pexels-photo-31308859.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'odense': 'https://images.pexels.com/photos/772177/pexels-photo-772177.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'aarhus': 'https://images.pexels.com/photos/39047217/pexels-photo-39047217.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'ghent': 'https://images.pexels.com/photos/14983024/pexels-photo-14983024.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'antwerp': 'https://images.pexels.com/photos/34855097/pexels-photo-34855097.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'maribor': 'https://images.pexels.com/photos/37239623/pexels-photo-37239623.jpeg?auto=compress&cs=tinysrgb&w=1600',
   'copenhagen': 'https://images.pexels.com/photos/19328987/pexels-photo-19328987.jpeg?auto=compress&cs=tinysrgb&w=1600',
   'malmö': 'https://images.pexels.com/photos/30194745/pexels-photo-30194745.jpeg?auto=compress&cs=tinysrgb&w=1600',
   colmar: 'https://glosx.app/assets/img/hero/colmar.jpg',
@@ -1154,6 +1231,13 @@ const CITY_JA = (function () {
   map.Porto = 'ポルト';
   map.Oslo = 'オスロ';
   map.Bergen = 'ベルゲン';
+  if (!map['Maribor']) map['Maribor'] = 'マリボル';
+  if (!map['Antwerp']) map['Antwerp'] = 'アントワープ';
+  if (!map['Ghent']) map['Ghent'] = 'ヘント';
+  if (!map['Aarhus']) map['Aarhus'] = 'オーフス';
+  if (!map['Odense']) map['Odense'] = 'オーデンセ';
+  if (!map['Vigo']) map['Vigo'] = 'ビーゴ';
+  if (!map['Zagreb']) map['Zagreb'] = 'ザグレブ';
   if (!map['Gothenburg']) map['Gothenburg'] = 'ヨーテボリ';
   if (!map['Malmö']) map['Malmö'] = 'マルメ';
   if (!map['Koblenz']) map['Koblenz'] = 'コブレンツ';
@@ -1173,11 +1257,11 @@ const CITY_JA = (function () {
 })();
 // Nombres de ciudad localizados (es/fr/it) solo para las rutas nuevas del 16-oct-2026; el resto de
 // rutas conserva por ahora los nombres en inglés, así que no se traduce fuera de estas.
-const NEW_ROUTE_SLUGS = new Set(['stockholm-gothenburg', 'stockholm-malmo', 'malmo-copenhagen', 'lisbon-faro', 'oslo-trondheim', 'oslo-gothenburg', 'ljubljana-vienna', 'ljubljana-graz', 'ljubljana-salzburg', 'ljubljana-munich', 'alicante-madrid', 'madrid-segovia', 'barcelona-seville', 'madrid-toledo', 'santiago-madrid', 'madrid-cordoba', 'madrid-granada', 'malaga-barcelona', 'seville-cordoba', 'madrid-salamanca', 'zurich-munich', 'koblenz-mainz', 'strasbourg-colmar']);
+const NEW_ROUTE_SLUGS = new Set(['ljubljana-maribor', 'brussels-antwerp', 'brussels-ghent', 'copenhagen-aarhus', 'copenhagen-odense', 'porto-vigo', 'lisbon-madrid', 'budapest-zagreb', 'stockholm-gothenburg', 'stockholm-malmo', 'malmo-copenhagen', 'lisbon-faro', 'oslo-trondheim', 'oslo-gothenburg', 'ljubljana-vienna', 'ljubljana-graz', 'ljubljana-salzburg', 'ljubljana-munich', 'alicante-madrid', 'madrid-segovia', 'barcelona-seville', 'madrid-toledo', 'santiago-madrid', 'madrid-cordoba', 'madrid-granada', 'malaga-barcelona', 'seville-cordoba', 'madrid-salamanca', 'zurich-munich', 'koblenz-mainz', 'strasbourg-colmar']);
 const CITY_LOCAL = {
-  es: { Stockholm: 'Estocolmo', Copenhagen: 'Copenhague', Strasbourg: 'Estrasburgo', Seville: 'Sevilla', Cordoba: 'Córdoba', Malaga: 'Málaga', Lisbon: 'Lisboa', Gothenburg: 'Gotemburgo', Ljubljana: 'Liubliana', Vienna: 'Viena', Salzburg: 'Salzburgo', Munich: 'Múnich', Zurich: 'Zúrich', Koblenz: 'Coblenza', Mainz: 'Maguncia' },
-  fr: { Copenhagen: 'Copenhague', Koblenz: 'Coblence', Mainz: 'Mayence', Seville: 'Séville', Cordoba: 'Cordoue', Barcelona: 'Barcelone', Segovia: 'Ségovie', Toledo: 'Tolède', Granada: 'Grenade', Salamanca: 'Salamanque', 'Santiago de Compostela': 'Saint-Jacques-de-Compostelle', Lisbon: 'Lisbonne', Gothenburg: 'Göteborg', Vienna: 'Vienne', Salzburg: 'Salzbourg' },
-  it: { Stockholm: 'Stoccolma', Copenhagen: 'Copenaghen', Strasbourg: 'Strasburgo', Koblenz: 'Coblenza', Mainz: 'Magonza', Seville: 'Siviglia', Cordoba: 'Cordova', Barcelona: 'Barcellona', 'Santiago de Compostela': 'Santiago di Compostela', Lisbon: 'Lisbona', Gothenburg: 'Göteborg', Ljubljana: 'Lubiana', Salzburg: 'Salisburgo', Munich: 'Monaco di Baviera', Zurich: 'Zurigo' }
+  es: { Brussels: 'Bruselas', Antwerp: 'Amberes', Ghent: 'Gante', Porto: 'Oporto', Stockholm: 'Estocolmo', Copenhagen: 'Copenhague', Strasbourg: 'Estrasburgo', Seville: 'Sevilla', Cordoba: 'Córdoba', Malaga: 'Málaga', Lisbon: 'Lisboa', Gothenburg: 'Gotemburgo', Ljubljana: 'Liubliana', Vienna: 'Viena', Salzburg: 'Salzburgo', Munich: 'Múnich', Zurich: 'Zúrich', Koblenz: 'Coblenza', Mainz: 'Maguncia' },
+  fr: { Brussels: 'Bruxelles', Antwerp: 'Anvers', Ghent: 'Gand', Lisbon: 'Lisbonne', Copenhagen: 'Copenhague', Koblenz: 'Coblence', Mainz: 'Mayence', Seville: 'Séville', Cordoba: 'Cordoue', Barcelona: 'Barcelone', Segovia: 'Ségovie', Toledo: 'Tolède', Granada: 'Grenade', Salamanca: 'Salamanque', 'Santiago de Compostela': 'Saint-Jacques-de-Compostelle', Lisbon: 'Lisbonne', Gothenburg: 'Göteborg', Vienna: 'Vienne', Salzburg: 'Salzbourg' },
+  it: { Brussels: 'Bruxelles', Antwerp: 'Anversa', Ghent: 'Gand', Zagreb: 'Zagabria', Stockholm: 'Stoccolma', Copenhagen: 'Copenaghen', Strasbourg: 'Strasburgo', Koblenz: 'Coblenza', Mainz: 'Magonza', Seville: 'Siviglia', Cordoba: 'Cordova', Barcelona: 'Barcellona', 'Santiago de Compostela': 'Santiago di Compostela', Lisbon: 'Lisbona', Gothenburg: 'Göteborg', Ljubljana: 'Lubiana', Salzburg: 'Salisburgo', Munich: 'Monaco di Baviera', Zurich: 'Zurigo' }
 };
 function cityLabel(name, lang, slug) {
   if (lang === 'ja') return CITY_JA[name] || name;
