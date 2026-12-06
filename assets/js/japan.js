@@ -1412,6 +1412,13 @@
       var best = null, bl = 0;
       PLAN_CITIES.forEach(function (r) { r.forEach(function (nm) { var n = plNorm(nm); if (n.length > bl && nq.indexOf(n) !== -1) { best = r; bl = n.length; } }); });
       if (best && nq.length <= bl + 14) { var m = nq.match(/\d+/); return PL_TPL[lang()](m ? m[0] : 3, best[li]); }
+      // ciudad que no está en las listas ("3 días en Lourdes"): se reconoce la frase "N días en X" de cualquier idioma y se rearma con el mismo nombre
+      var RE = [/^(\d+)\s*d[ií]as?\s+en\s+(.+)$/i, /^(\d+)\s*days?\s+in\s+(.+)$/i, /^(\d+)\s*jours?\s+(?:à|a)\s+(.+)$/i, /^(\d+)\s*giorni\s+(?:a|ad|in)\s+(.+)$/i,
+        /^(\d+)\s*tage?\s+in\s+(.+)$/i, /^(\d+)\s*dias?\s+em\s+(.+)$/i];
+      var CN = [/^(.+?)で\s*(\d+)\s*日間?$/, /^(.+?)\s*(\d+)\s*天$/], k, mm, city, nd;
+      for (k = 0; k < RE.length; k++) { mm = q.trim().match(RE[k]); if (mm) { nd = mm[1]; city = mm[2]; break; } }
+      if (!mm) for (k = 0; k < CN.length; k++) { mm = q.trim().match(CN[k]); if (mm) { city = mm[1]; nd = mm[2]; break; } }
+      if (mm && city && city.length <= 40) { city = city.charAt(0).toUpperCase() + city.slice(1); return PL_TPL[lang()](nd, city); }
     } catch (e) {}
     return q;
   }
