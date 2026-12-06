@@ -1,0 +1,25 @@
+# Hub de la Chine en français (traduit de la page en anglais).
+CHINA = dict(
+  h1='Trains en Chine', title='Trains en Chine : trajets à grande vitesse et durées · glosx.app',
+  desc='Comment voyager en train en Chine : trains à grande vitesse G et D, billets liés au passeport et gares principales, avec {n} trajets, leurs durées les plus rapides et un guide pour chacun.',
+  sub='Comment fonctionne le réseau chinois à grande vitesse, comment réserver et à quoi s&rsquo;attendre en gare, avec {n} trajets et leurs durées les plus rapides, chacun avec son propre guide.',
+  h_network='Comment fonctionne le train en Chine', h_routes='Trajets en train populaires en Chine',
+  network=[
+    'Le chemin de fer national chinois est exploité par <strong>China Railway</strong>, et son réseau à grande vitesse est le plus vaste du monde. La plupart des trajets entre grandes villes empruntent les trains <strong>G</strong> et <strong>D</strong>, rapides, fréquents et circulant sur des voies dédiées.',
+    'Les billets sont valables pour un <strong>train et une place précis</strong> et sont émis au nom du voyageur. Votre <strong>passeport</strong> est nécessaire pour réserver et pour embarquer, et la gare le compare à votre billet.',
+    'Prévoyez 30 à 45 minutes avant le départ pour le contrôle de sécurité et la vérification du billet et de la pièce d&rsquo;identité. Sur les longs trajets, et pendant le Nouvel An chinois et la Golden Week d&rsquo;octobre, les trains les plus rapides se remplissent en premier : réservez à l&rsquo;avance.'],
+  types=[('Trains G', 'Les trains à grande vitesse les plus rapides (gaotie), sur les grandes lignes longue distance entre des villes comme Pékin, Shanghai et Canton.'),
+         ('Trains D', 'Trains à grande vitesse (dongche) un peu plus lents que les G, qui desservent aussi des trajets plus courts et régionaux.'),
+         ('Trains C', 'Trains interurbains pour de courts trajets entre villes voisines, comme les corridors Pékin&ndash;Tianjin et Shanghai&ndash;Suzhou.'),
+         ('Trains Z, T et K', 'Trains classiques plus lents et trains de nuit avec couchettes, sur les lignes sans grande vitesse ou lorsque vous voulez voyager la nuit.')],
+  stations='Les grandes villes chinoises ont souvent <strong>plusieurs gares</strong> : vérifiez le nom sur votre billet. Exemples : <strong>Beijing West</strong> et <strong>Beijing South</strong>, <strong>Shanghai Hongqiao</strong>, <strong>Guangzhou South</strong>, <strong>Shenzhen North</strong>, <strong>Chengdu East</strong> et <strong>Xi&rsquo;an North</strong>. Les trains pour Hong Kong utilisent la gare de <strong>West Kowloon</strong>, où s&rsquo;appliquent les contrôles aux frontières.',
+  th_time='Trajet le plus rapide', th_stations='Gares principales',
+  faq=[('Faut-il un passeport pour prendre le train en Chine ?', 'Oui. Les billets sont émis au nom du voyageur et vérifiés avec votre passeport en gare : emportez-le pour réserver et pour embarquer.'),
+       ('Faut-il réserver à l&rsquo;avance les trains à grande vitesse chinois ?', 'C&rsquo;est conseillé. Les billets sont valables pour un train et une place précis, et les trains les plus rapides des lignes très fréquentées se remplissent en premier, surtout autour du Nouvel An chinois et de la Golden Week d&rsquo;octobre.'),
+       ('Combien de temps à l&rsquo;avance faut-il arriver dans une gare chinoise ?', 'Prévoyez 30 à 45 minutes avant le départ pour le contrôle de sécurité et la vérification du billet et de la pièce d&rsquo;identité. Les grandes gares sont vastes : prévoyez du temps en plus pour trouver votre quai.'),
+       ('Quelle gare mon train utilisera-t-il ?', 'Cela dépend du trajet. Des villes comme Pékin, Shanghai et Canton ont plusieurs gares : vérifiez le nom de la gare sur votre billet. Chaque guide de trajet indique les gares principales de ce voyage.')],
+  more=[('blog-china-train-guide.html', 'Guide du train en Chine'), ('blog-china-day-trips-by-train.html', 'Excursions d&rsquo;une journée en train en Chine'), ('blog-china-scenic-train-rides.html', 'Trajets en train panoramiques en Chine')],
+  all_guides='Tous les guides d&rsquo;itinéraires : Europe, Japon et Chine',
+  h_data='Jeu de données ouvert et citation',
+  data='Les résumés d&rsquo;horaires et les gares principales de {n} corridors ferroviaires à grande vitesse en Chine (trains G, D et C, 2026) sont publiés sous forme de jeu de données CSV ouvert sur Zenodo : <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI : 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+)

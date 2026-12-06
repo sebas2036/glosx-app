@@ -1,0 +1,25 @@
+# China-Hub auf Deutsch (übersetzt von der englischen Seite).
+CHINA = dict(
+  h1='Zugreisen in China', title='Züge in China: Hochgeschwindigkeitsstrecken und Fahrzeiten · glosx.app',
+  desc='So reist man mit dem Zug in China: Hochgeschwindigkeitszüge G und D, Tickets mit Reisepass und die wichtigsten Bahnhöfe, dazu {n} Strecken mit den schnellsten Fahrzeiten und je einem Ratgeber.',
+  sub='Wie das chinesische Hochgeschwindigkeitsnetz funktioniert, wie man bucht und was einen am Bahnhof erwartet, dazu {n} Strecken mit den schnellsten Fahrzeiten, jede mit eigenem Ratgeber.',
+  h_network='So funktioniert das Bahnfahren in China', h_routes='Beliebte Zugstrecken in China',
+  network=[
+    'Die chinesische Staatsbahn wird von <strong>China Railway</strong> betrieben, und ihr Hochgeschwindigkeitsnetz ist das größte der Welt. Die meisten Fahrten zwischen großen Städten laufen über <strong>G</strong>- und <strong>D</strong>-Züge, die schnell und häufig auf eigenen Gleisen fahren.',
+    'Tickets gelten für einen <strong>bestimmten Zug und Sitzplatz</strong> und werden auf den Namen des Fahrgasts ausgestellt. Zum Buchen und Einsteigen brauchst du deinen <strong>Reisepass</strong>, den der Bahnhof mit dem Ticket abgleicht.',
+    'Plane 30 bis 45 Minuten vor der Abfahrt für die Sicherheitskontrolle und die Ticket- und Ausweiskontrolle ein. Auf langen Strecken und während des chinesischen Neujahrsfests und der Golden Week im Oktober sind die schnellsten Züge zuerst ausverkauft, also buche rechtzeitig.'],
+  types=[('G-Züge', 'Die schnellsten Hochgeschwindigkeitszüge (Gaotie) auf den großen Fernstrecken zwischen Städten wie Peking, Shanghai und Guangzhou.'),
+         ('D-Züge', 'Hochgeschwindigkeitszüge (Dongche), etwas langsamer als G-Züge, die auch kürzere und regionale Strecken bedienen.'),
+         ('C-Züge', 'Intercity-Züge für kurze Fahrten zwischen nahen Städten, etwa auf den Korridoren Peking&ndash;Tianjin und Shanghai&ndash;Suzhou.'),
+         ('Z-, T- und K-Züge', 'Langsamere klassische Züge und Nachtzüge mit Schlafplätzen, auf Strecken ohne Hochgeschwindigkeitslinie oder wenn du über Nacht reisen möchtest.')],
+  stations='Große chinesische Städte haben meist <strong>mehrere Bahnhöfe</strong>, achte also auf den Namen auf deinem Ticket. Beispiele: <strong>Beijing West</strong> und <strong>Beijing South</strong>, <strong>Shanghai Hongqiao</strong>, <strong>Guangzhou South</strong>, <strong>Shenzhen North</strong>, <strong>Chengdu East</strong> und <strong>Xi&rsquo;an North</strong>. Züge nach Hongkong fahren vom Bahnhof <strong>West Kowloon</strong>, wo Grenzkontrollen gelten.',
+  th_time='Schnellste Fahrt', th_stations='Wichtigste Bahnhöfe',
+  faq=[('Brauche ich meinen Reisepass, um in China Zug zu fahren?', 'Ja. Tickets werden auf den Namen des Fahrgasts ausgestellt und am Bahnhof mit dem Reisepass abgeglichen, also nimm ihn zum Buchen und zum Einsteigen mit.'),
+       ('Muss ich chinesische Hochgeschwindigkeitszüge im Voraus buchen?', 'Es ist empfehlenswert. Tickets gelten für einen bestimmten Zug und Sitzplatz, und die schnellsten Züge auf stark befahrenen Strecken sind zuerst ausverkauft, vor allem rund um das chinesische Neujahrsfest und die Golden Week im Oktober.'),
+       ('Wie früh sollte ich an einem chinesischen Bahnhof sein?', 'Plane 30 bis 45 Minuten vor der Abfahrt für die Sicherheitskontrolle und die Ticket- und Ausweiskontrolle ein. Große Bahnhöfe sind weitläufig, also rechne zusätzliche Zeit ein, um deinen Bahnsteig zu finden.'),
+       ('Welchen Bahnhof nutzt mein Zug?', 'Das hängt von der Strecke ab. Städte wie Peking, Shanghai und Guangzhou haben mehrere Bahnhöfe, achte also auf den Bahnhofsnamen auf deinem Ticket. Jeder Streckenratgeber nennt die wichtigsten Bahnhöfe der jeweiligen Fahrt.')],
+  more=[('blog-china-train-guide.html', 'Zugratgeber für China'), ('blog-china-day-trips-by-train.html', 'Tagesausflüge mit dem Zug in China'), ('blog-china-scenic-train-rides.html', 'Landschaftlich schöne Zugfahrten in China')],
+  all_guides='Alle Streckenratgeber: Europa, Japan und China',
+  h_data='Offener Datensatz und Zitierung',
+  data='Fahrplanübersichten und wichtigste Bahnhöfe für {n} Hochgeschwindigkeitskorridore in China (G-, D- und C-Züge, 2026) sind als offener CSV-Datensatz auf Zenodo veröffentlicht: <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI: 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+)

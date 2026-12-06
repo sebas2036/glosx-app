@@ -1,0 +1,25 @@
+# Hub da China em português (traduzido da página em inglês).
+CHINA = dict(
+  h1='Comboios na China', title='Comboios na China: rotas de alta velocidade e horários · glosx.app',
+  desc='Como viajar de comboio na China: comboios de alta velocidade G e D, bilhetes ligados ao passaporte e estações principais, com {n} rotas, os tempos de viagem mais rápidos e um guia para cada uma.',
+  sub='Como funciona a rede chinesa de alta velocidade, como reservar e o que esperar na estação, com {n} rotas e os tempos de viagem mais rápidos, cada uma com o seu guia.',
+  h_network='Como funciona o comboio na China', h_routes='Rotas de comboio populares na China',
+  network=[
+    'A ferrovia nacional chinesa é gerida pela <strong>China Railway</strong> e a sua rede de alta velocidade é a maior do mundo. A maioria das viagens entre grandes cidades usa comboios <strong>G</strong> e <strong>D</strong>, rápidos, frequentes e em linhas dedicadas.',
+    'Os bilhetes são para um <strong>comboio e lugar específicos</strong> e são emitidos em nome do passageiro. Precisa do <strong>passaporte</strong> para reservar e para embarcar, e a estação confere-o com o bilhete.',
+    'Conte com 30 a 45 minutos antes da partida para o controlo de segurança e a verificação do bilhete e do documento de identificação. Em rotas longas, e durante o Ano Novo Chinês e a Golden Week de outubro, os comboios mais rápidos esgotam primeiro: reserve com antecedência.'],
+  types=[('Comboios G', 'Os comboios de alta velocidade mais rápidos (gaotie), nas principais linhas de longa distância entre cidades como Pequim, Xangai e Cantão.'),
+         ('Comboios D', 'Comboios de alta velocidade (dongche) ligeiramente mais lentos do que os G, que também servem rotas mais curtas e regionais.'),
+         ('Comboios C', 'Comboios intercidades para viagens curtas entre cidades próximas, como os corredores Pequim&ndash;Tianjin e Xangai&ndash;Suzhou.'),
+         ('Comboios Z, T e K', 'Comboios convencionais mais lentos e comboios noturnos com camas, em rotas sem linha de alta velocidade ou quando quer viajar de noite.')],
+  stations='As grandes cidades chinesas costumam ter <strong>várias estações</strong>, por isso confirme o nome no bilhete. Exemplos: <strong>Beijing West</strong> e <strong>Beijing South</strong>, <strong>Shanghai Hongqiao</strong>, <strong>Guangzhou South</strong>, <strong>Shenzhen North</strong>, <strong>Chengdu East</strong> e <strong>Xi&rsquo;an North</strong>. Os comboios para Hong Kong usam a estação de <strong>West Kowloon</strong>, onde se aplicam controlos de fronteira.',
+  th_time='Viagem mais rápida', th_stations='Estações principais',
+  faq=[('Preciso do passaporte para andar de comboio na China?', 'Sim. Os bilhetes são emitidos em nome do passageiro e conferidos com o passaporte na estação, por isso leve-o para reservar e para embarcar.'),
+       ('Preciso de reservar com antecedência os comboios de alta velocidade chineses?', 'É boa ideia. Os bilhetes são para um comboio e lugar específicos, e os comboios mais rápidos nas rotas muito procuradas esgotam primeiro, sobretudo no Ano Novo Chinês e na Golden Week de outubro.'),
+       ('Com que antecedência devo chegar a uma estação chinesa?', 'Conte com 30 a 45 minutos antes da partida para o controlo de segurança e a verificação do bilhete e do documento de identificação. As grandes estações são extensas, por isso reserve tempo extra para encontrar a plataforma.'),
+       ('Que estação vai usar o meu comboio?', 'Depende da rota. Cidades como Pequim, Xangai e Cantão têm várias estações, por isso confirme o nome da estação no bilhete. Cada guia de rota indica as estações principais dessa viagem.')],
+  more=[('blog-china-train-guide.html', 'Guia de comboios na China'), ('blog-china-day-trips-by-train.html', 'Excursões de um dia de comboio na China'), ('blog-china-scenic-train-rides.html', 'Viagens de comboio panorâmicas na China')],
+  all_guides='Todos os guias de rotas: Europa, Japão e China',
+  h_data='Conjunto de dados aberto e citação',
+  data='Os resumos de horários e as estações principais de {n} corredores ferroviários de alta velocidade na China (comboios G, D e C, 2026) estão publicados como conjunto de dados CSV aberto no Zenodo: <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI: 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+)

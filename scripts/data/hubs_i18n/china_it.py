@@ -1,0 +1,25 @@
+# Hub della Cina in italiano (tradotto dalla pagina in inglese).
+CHINA = dict(
+  h1='Treni in Cina', title='Treni in Cina: tratte ad alta velocità e orari · glosx.app',
+  desc='Come viaggiare in treno in Cina: treni ad alta velocità G e D, biglietti legati al passaporto e stazioni principali, con {n} tratte, i tempi di viaggio più rapidi e una guida per ciascuna.',
+  sub='Come funziona la rete ferroviaria ad alta velocità cinese, come prenotare e cosa aspettarsi in stazione, con {n} tratte e i tempi di viaggio più rapidi, ciascuna con la propria guida.',
+  h_network='Come funziona il treno in Cina', h_routes='Tratte in treno più popolari in Cina',
+  network=[
+    'La ferrovia nazionale cinese è gestita da <strong>China Railway</strong> e la sua rete ad alta velocità è la più grande del mondo. La maggior parte dei viaggi tra le grandi città usa i treni <strong>G</strong> e <strong>D</strong>, veloci, frequenti e su binari dedicati.',
+    'I biglietti sono validi per un <strong>treno e un posto precisi</strong> e sono emessi a nome del passeggero. Serve il <strong>passaporto</strong> per prenotare e per salire a bordo, e la stazione lo confronta con il biglietto.',
+    'Calcola da 30 a 45 minuti prima della partenza per il controllo di sicurezza e la verifica di biglietto e documento. Sulle tratte lunghe, e durante il Capodanno cinese e la Golden Week di ottobre, i treni più veloci si esauriscono per primi: prenota in anticipo.'],
+  types=[('Treni G', 'I treni ad alta velocità più rapidi (gaotie), sulle principali linee a lunga percorrenza tra grandi città come Pechino, Shanghai e Canton.'),
+         ('Treni D', 'Treni ad alta velocità (dongche) leggermente più lenti dei G, che servono anche tratte più brevi e regionali.'),
+         ('Treni C', 'Treni interurbani per brevi spostamenti tra città vicine, come i corridoi Pechino&ndash;Tianjin e Shanghai&ndash;Suzhou.'),
+         ('Treni Z, T e K', 'Treni convenzionali più lenti e treni notturni con cuccette, sulle tratte senza linea ad alta velocità o quando vuoi viaggiare di notte.')],
+  stations='Le grandi città cinesi hanno di solito <strong>più stazioni</strong>, quindi controlla il nome sul biglietto. Esempi: <strong>Beijing West</strong> e <strong>Beijing South</strong>, <strong>Shanghai Hongqiao</strong>, <strong>Guangzhou South</strong>, <strong>Shenzhen North</strong>, <strong>Chengdu East</strong> e <strong>Xi&rsquo;an North</strong>. I treni per Hong Kong usano la stazione di <strong>West Kowloon</strong>, dove si applicano i controlli di frontiera.',
+  th_time='Viaggio più rapido', th_stations='Stazioni principali',
+  faq=[('Serve il passaporto per prendere il treno in Cina?', 'Sì. I biglietti sono emessi a nome del passeggero e controllati con il passaporto in stazione, quindi portalo per prenotare e per salire a bordo.'),
+       ('Devo prenotare in anticipo i treni ad alta velocità cinesi?', 'È consigliabile. I biglietti sono validi per un treno e un posto precisi e i treni più veloci sulle tratte affollate si esauriscono per primi, soprattutto attorno al Capodanno cinese e alla Golden Week di ottobre.'),
+       ('Quanto prima devo arrivare in una stazione cinese?', 'Calcola da 30 a 45 minuti prima della partenza per il controllo di sicurezza e la verifica di biglietto e documento. Le grandi stazioni sono ampie, quindi lascia tempo in più per trovare il binario.'),
+       ('Quale stazione userà il mio treno?', 'Dipende dalla tratta. Città come Pechino, Shanghai e Canton hanno più stazioni, quindi controlla il nome della stazione sul biglietto. Ogni guida di tratta indica le stazioni principali di quel viaggio.')],
+  more=[('blog-china-train-guide.html', 'Guida ai treni in Cina'), ('blog-china-day-trips-by-train.html', 'Gite di un giorno in treno in Cina'), ('blog-china-scenic-train-rides.html', 'Viaggi in treno panoramici in Cina')],
+  all_guides='Tutte le guide alle tratte: Europa, Giappone e Cina',
+  h_data='Dataset aperto e citazione',
+  data='I riepiloghi degli orari e le stazioni principali di {n} corridoi ferroviari ad alta velocità in Cina (treni G, D e C, 2026) sono pubblicati come dataset CSV aperto su Zenodo: <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI: 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+)

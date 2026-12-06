@@ -1,0 +1,83 @@
+# Pages légales en français. Traduction des versions anglaises.
+BACK = '← Retour'
+
+DOCS = {
+ 'privacy': dict(
+  title='Politique de confidentialité',
+  desc='Lisez la politique de confidentialité de WoW Train : comment nous traitons vos données lorsque vous planifiez un voyage en train en Europe avec notre planificateur IA et nos partenaires d&rsquo;affiliation.'.replace('&rsquo;', '’'),
+  badge='Mentions légales', h1='Politique de confidentialité', updated='Dernière mise à jour : septembre 2026',
+  sections=[
+   (None, ['WoW Train (glosx.app) est développé par GLOSX (Sebastián Jasinsky). Cette politique explique quelles données nous collectons, comment nous les utilisons et quels sont vos droits. En bref : nous n’exigeons aucun compte, nous ne traitons aucun paiement et nous ne vendons jamais vos données.']),
+   ('1. Mesure d’audience et suivi', ['Nous utilisons Google Analytics (GA4) pour comprendre la fréquentation du site : pages consultées, localisation approximative par pays, type d’appareil et source de la visite. Nous utilisons aussi le suivi des conversions de Google Ads et de Meta (Facebook/Instagram) pour mesurer l’efficacité de notre publicité. Rien de tout cela ne vous identifie personnellement : ce sont des données d’usage agrégées.']),
+   ('2. Cookies', ['Le site utilise des cookies de Google Analytics, de Google Ads et de Meta pour les finalités de mesure d’audience et de publicité décrites ci-dessus. Consultez notre <a href="/fr/cookies.html">Politique de cookies</a> pour savoir ce qui est stocké et comment le refuser.']),
+   ('3. Paiements et réservations', ['WoW Train ne traite jamais de paiements. Chaque réservation (trains via Omio et Klook, et autres services de voyage via nos partenaires) est finalisée sur la plateforme officielle et sécurisée de ce partenaire. WoW Train ne reçoit, ne traite et ne conserve jamais de données de carte bancaire.']),
+   ('4. Liens d’affiliation', ['WoW Train participe à des programmes d’affiliation (dont Omio, Klook, Kiwitaxi, Yesim, Tiqets, Radical Storage et EconomyBookings). Un clic sur un lien de réservation peut déposer un cookie de suivi pour que le partenaire nous attribue la réservation : c’est ainsi que nous percevons une petite commission, sans frais supplémentaires pour vous. WoW Train ne reçoit aucune donnée personnelle ni de paiement dans ce cadre ; elles restent chez le partenaire, soumises à sa propre politique de confidentialité.']),
+   ('5. Plans enregistrés et notifications facultatives', [
+      'Lorsque vous touchez « Enregistrer mon plan », votre plan (le texte saisi, les dates et le nombre de voyageurs) est stocké uniquement dans votre propre navigateur ; nous ne le recevons pas. Le bouton « Copier le lien » crée un lien qui contient le texte de votre plan et vos dates : toute personne qui l’ouvre voit ce plan.',
+      'Si vous touchez « Me rappeler ce plan » et autorisez les notifications dans votre navigateur, nous utilisons OneSignal (OneSignal, Inc.) pour vous envoyer un rappel au sujet de ce plan. OneSignal reçoit un identifiant de l’abonnement push de votre navigateur, le lien vers votre plan et des données techniques comme le type de navigateur et la langue. Nous ne collectons ni votre nom, ni votre adresse e-mail, ni aucun autre élément d’identification. Le script OneSignal n’est chargé qu’après que vous avez touché ce bouton. Vous pouvez arrêter les notifications à tout moment dans les paramètres du site de votre navigateur (icône de cadenas, Notifications). La base légale est votre consentement.',
+      'Le texte que vous saisissez dans nos planificateurs de voyage est envoyé à des fournisseurs d’IA (Google Gemini, Groq et OpenRouter) afin qu’ils construisent l’itinéraire. Merci de ne pas y inclure de données personnelles.']),
+   ('6. Données d’horaires de trains', ['Les informations sur les itinéraires et les horaires affichées sur le site proviennent de données d’horaires publiques et de sources ferroviaires officielles. Cette activité de navigation n’est pas liée à votre identité.']),
+   ('7. Protection des mineurs', ['Le site ne collecte sciemment aucune donnée concernant des enfants de moins de 13 ans et ne propose aucune fonctionnalité destinée aux enfants.']),
+   ('8. Modifications de cette politique', ['Nous pouvons mettre à jour cette politique. Les modifications seront publiées à cette même adresse avec une date mise à jour. Continuer à utiliser le site après les modifications vaut acceptation.']),
+   ('9. Contact', [('card', 'Pour toute question sur la confidentialité ou toute demande concernant vos données, écrivez-nous à :<br />\n        <a href="mailto:contact@glosx.app">contact@glosx.app</a>')]),
+  ]),
+ 'cookies': dict(
+  title='Politique de cookies',
+  desc='Quels cookies WoW Train (glosx.app) utilise, à quoi ils servent, combien de temps ils durent et comment les gérer ou les désactiver depuis votre navigateur.',
+  badge='Politique de cookies', h1='Politique de cookies', updated='Dernière mise à jour : 5 juin 2026',
+  sections=[
+   ('1. Que sont les cookies ?', ['Les cookies sont de petits fichiers texte placés sur votre appareil lorsque vous visitez un site web. Ils aident le site à bien fonctionner, mémorisent vos préférences et permettent de comprendre comment les visiteurs utilisent le service.']),
+   ('2. Comment nous utilisons les cookies', ['WoW Train (glosx.app) utilise un ensemble minimal de cookies et de technologies similaires pour améliorer votre expérience. Nous ne vendons pas vos données à des tiers.']),
+   ('3. Types de cookies utilisés', [('table', ['Type', 'Finalité', 'Durée'], [
+        ('Essentiels', 'Nécessaires au fonctionnement de base du site (langue préférée, historique de recherche).', 'Session / 30 jours'),
+        ('Mesure d’audience', 'Google Analytics : statistiques d’usage anonymes pour améliorer le site.', 'Jusqu’à 24 mois'),
+        ('Publicité', 'Google Ads et Meta (Facebook/Instagram) : mesurent l’efficacité de nos annonces.', 'Jusqu’à 90 jours'),
+        ('Suivi d’affiliation', 'Identifient quel partenaire a recommandé une vente (Omio, Klook et autres partenaires de réservation). Aucune donnée personnelle n’est partagée.', 'Jusqu’à 30 jours')])]),
+   ('4. Services tiers', ['Nous intégrons des scripts des fournisseurs suivants, qui peuvent déposer leurs propres cookies :',
+      ('ul', ['<strong>Google Analytics</strong> : mesure de la fréquentation du site (adresse IP anonymisée).',
+              '<strong>Google Ads</strong> et <strong>Meta</strong> : suivi des conversions de notre publicité.',
+              '<strong>Omio, Klook et autres partenaires de réservation</strong> : suivi des clics d’affiliation.']),
+      'Ces services agissent en tant que responsables de traitement indépendants, selon leurs propres politiques de confidentialité.']),
+   ('5. Gérer les cookies', ['Vous pouvez contrôler ou supprimer les cookies dans les paramètres de votre navigateur. La plupart des navigateurs permettent de :',
+      ('ul', ['Voir, accepter ou refuser les cookies site par site', 'Supprimer tous les cookies stockés sur votre appareil', 'Bloquer entièrement les cookies tiers']),
+      'Désactiver les cookies essentiels peut empêcher certaines parties du site de fonctionner. Désactiver les cookies de mesure d’audience ou d’affiliation n’affecte pas votre capacité à utiliser le service.']),
+   ('6. RGPD et vos droits', ['Si vous vous trouvez dans l’Espace économique européen (EEE), vous avez le droit d’accéder aux données personnelles que nous détenons, de les corriger ou de les supprimer, comme décrit dans notre <a href="/fr/privacy.html">Politique de confidentialité</a>.']),
+   ('7. Modifications de cette politique', ['Nous pouvons mettre à jour cette Politique de cookies de temps à autre. La date de « Dernière mise à jour » en haut de page correspond à la révision la plus récente.']),
+   ('8. Contact', ['Des questions sur les cookies ? Écrivez à <a href="mailto:contact@glosx.app">contact@glosx.app</a>.']),
+  ]),
+ 'terms': dict(
+  title='Conditions d’utilisation',
+  desc='Conditions d’utilisation de WoW Train et de glosx.app : le service proposé, le fonctionnement des réservations auprès de partenaires, la mention d’affiliation et les limites de notre responsabilité.',
+  badge='Mentions légales', h1='Conditions d’utilisation', updated='Dernière mise à jour : juin 2026',
+  sections=[
+   (None, ['En accédant à <strong style="color:var(--text)">WoW Train</strong> (l’« Application ») et au site <strong style="color:var(--text)">glosx.app</strong> (le « Site »), ou en les utilisant, vous acceptez les présentes Conditions d’utilisation. Si vous n’êtes pas d’accord, veuillez ne pas utiliser nos services.']),
+   ('1. À propos de GLOSX', ['WoW Train est développé et exploité par GLOSX (Sebastian Jasinsky), un projet indépendant de technologie du voyage. L’Application et le Site proposent les horaires des trains européens en temps réel, la recherche de trajets et des services de voyage sélectionnés.']),
+   ('2. Description du service', ['Nous rassemblons des données d’horaires publiques et des informations en temps réel issues des API officielles des compagnies ferroviaires. Nous n’exploitons aucun service ferroviaire et ne vendons pas de billets directement. Toutes les réservations sont traitées par des partenaires tiers vérifiés (comme Omio, Klook, Kiwitaxi, Yesim).']),
+   ('3. Mention d’affiliation', ['WoW Train participe à des programmes d’affiliation. Lorsque vous effectuez un achat via les liens de notre Application ou de notre Site, nous pouvons percevoir une commission du partenaire, sans frais supplémentaires pour vous. Cette commission contribue à maintenir gratuite notre plateforme.']),
+   ('4. Exactitude des informations', ['Bien que nous nous efforcions de fournir des horaires, des retards et des informations de quai exacts et à jour, ces données sont fournies « en l’état », sans garantie d’aucune sorte. Vérifiez toujours les informations essentielles de votre voyage auprès de la compagnie ferroviaire officielle avant de partir.']),
+   ('5. Réservations auprès de tiers', ['Toute transaction (achat de billets, réservation d’hôtel, transfert, activation d’eSIM) est régie par les conditions générales de la plateforme partenaire qui traite le paiement. GLOSX n’est pas partie à ces transactions et n’est pas responsable du service du partenaire.']),
+   ('6. Utilisation acceptable', ['Vous acceptez d’utiliser nos services uniquement pour la planification de voyages personnels. Vous ne pouvez pas procéder à de la rétro-ingénierie, du scraping ni à l’extraction systématique de données de l’Application ou du Site. Les requêtes automatisées, les robots et les autres formes d’abus peuvent entraîner une restriction d’accès.']),
+   ('7. Propriété intellectuelle', ['Le nom WoW Train, la marque GLOSX, le logo, le design et le contenu original sont la propriété de Sebastian Jasinsky. Les données d’horaires publiques (GTFS) sont fournies sous les licences des compagnies ferroviaires concernées.']),
+   ('8. Limitation de responsabilité', ['Dans toute la mesure permise par la loi, GLOSX ne saurait être tenue responsable de dommages directs, indirects, accessoires ou consécutifs résultant de l’utilisation de l’Application ou du Site, y compris, sans s’y limiter, les trains manqués, les informations d’horaires erronées ou les problèmes liés aux réservations des partenaires.']),
+   ('9. Modifications des présentes conditions', ['Nous pouvons mettre à jour ces Conditions de temps à autre. La date de « Dernière mise à jour » en haut de page reflète les modifications les plus récentes. Continuer à utiliser nos services après une modification vaut acceptation des nouvelles Conditions.']),
+   ('10. Droit applicable', ['Les présentes Conditions sont régies par le droit argentin. Tout litige sera porté devant les tribunaux compétents d’Argentine, sauf lorsque s’appliquent les dispositions impératives de protection des consommateurs de votre pays de résidence.']),
+   ('11. Contact', ['Pour toute question sur ces Conditions, écrivez-nous à <a href="mailto:contact@glosx.app" style="color: var(--primary2)">contact@glosx.app</a>.']),
+  ]),
+ 'imprint': dict(
+  title='Mentions légales',
+  desc='Mentions légales (Impressum) de WoW Train et glosx.app : qui exploite le site, nature du service, responsabilité du contenu, marques et contact.',
+  badge='Mentions légales / Impressum', h1='Mentions légales', updated='Dernière mise à jour : 5 juin 2026',
+  sections=[
+   ('Exploitant du site', [('info', [('Service', 'WoW Train (glosx.app)'), ('Exploitant', 'GLOSX — Sebastián Jasinsky, développeur indépendant'),
+        ('Localisation', 'Mendoza, Argentine'), ('E-mail de contact', '<a href="mailto:contact@glosx.app">contact@glosx.app</a>'),
+        ('Site web', '<a href="https://glosx.app">https://glosx.app</a>')])]),
+   ('Nature du service', ['WoW Train est une plateforme indépendante d’information et de comparaison de voyages. Elle n’est affiliée à aucune compagnie ferroviaire (Renfe, SNCF, DB, SBB, Trenitalia, etc.) ni à aucun prestataire de réservation, n’en dépend pas et n’est pas soutenue par eux.',
+      'Toutes les réservations et tous les paiements sont traités par des partenaires tiers (Omio, Klook, Kiwitaxi, Yesim, Tiqets, Radical Storage, EKTA). WoW Train ne gère ni informations de carte bancaire ni transactions financières.']),
+   ('Responsabilité du contenu', ['L’exploitant est responsable du contenu de ce site conformément à la législation applicable. Les horaires, itinéraires et prix sont fournis par des API publiques et des flux de données de partenaires et peuvent changer sans préavis. Nous faisons tout notre possible pour que ces informations soient exactes, mais nous ne pouvons garantir qu’elles soient complètes ni à jour.']),
+   ('Liens externes', ['Ce site contient des liens vers des sites externes de tiers. Nous n’avons aucune influence sur le contenu de ces sites et déclinons toute responsabilité à leur égard. Les fournisseurs respectifs sont responsables du contenu des sites liés.']),
+   ('Marques', ['Toutes les marques, tous les logos et noms commerciaux (Renfe, SNCF, DB, SBB, Trenitalia, Glacier Express, Bernina Express, etc.) sont la propriété de leurs détenteurs respectifs. Leur utilisation sur ce site sert uniquement à l’identification et n’implique aucun soutien.']),
+   ('Droits d’auteur', ['Le contenu, le design, les logos et les images de ce site (à l’exception des marques de tiers et des photographies sous licence Creative Commons / Unsplash) sont © 2026 GLOSX. Toute reproduction sans autorisation écrite est interdite.']),
+   ('Règlement en ligne des litiges', ['La Commission européenne met à disposition une plateforme de règlement en ligne des litiges (RLL), accessible à l’adresse : <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr</a>. WoW Train n’est pas tenue de participer à des procédures de règlement extrajudiciaire des litiges, mais y est en principe disposée.']),
+   ('Contact', ['Pour toute demande juridique, réclamation ou requête concernant ces mentions, écrivez à <a href="mailto:contact@glosx.app">contact@glosx.app</a>.']),
+  ]),
+}

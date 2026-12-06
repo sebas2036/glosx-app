@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>德国火车：ICE 与区域列车线路 · glosx.app</title>
+  <meta name="description" content="德国火车出行指南：德国铁路（DB）、ICE、IC 和区域列车，以及 19 条热门线路的常规用时和各自的线路指南。" />
+  <link rel="canonical" href="https://glosx.app/zh/germany-trains/" />
+  <link rel="alternate" hreflang="en" href="https://glosx.app/germany-trains/" />
+  <link rel="alternate" hreflang="es" href="https://glosx.app/es/trenes-alemania/" />
+  <link rel="alternate" hreflang="fr" href="https://glosx.app/fr/trains-allemagne/" />
+  <link rel="alternate" hreflang="it" href="https://glosx.app/it/treni-germania/" />
+  <link rel="alternate" hreflang="de" href="https://glosx.app/de/zuege-deutschland/" />
+  <link rel="alternate" hreflang="pt" href="https://glosx.app/pt/comboios-alemanha/" />
+  <link rel="alternate" hreflang="ja" href="https://glosx.app/ja/germany-trains/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/zh/germany-trains/" />
+  <link rel="alternate" hreflang="x-default" href="https://glosx.app/germany-trains/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="德国火车：ICE 与区域列车线路 · glosx.app" />
+  <meta property="og:url" content="https://glosx.app/zh/germany-trains/" />
+  <meta property="og:image" content="https://glosx.app/og-image.jpg" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
+  <style>
+    :root { --bg:#fafaf8; --text:#14151a; --muted:#55565f; --primary2:#C10016; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:'Figtree',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.5; }
+    .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:1.5px solid var(--text); }
+    nav a { color:var(--text); text-decoration:none; font-weight:600; }
+    nav .back { color:var(--muted); font-size:14px; }
+    header { text-align:center; padding:56px 24px 24px; }
+    header h1 { font-size:34px; margin:0 0 12px; letter-spacing:-0.5px; }
+    header p { color:var(--muted); max-width:620px; margin:0 auto; }
+    .routes-index { max-width:1100px; margin:24px auto 60px; padding:0 24px; }
+    .routes-index h2 { font-size:14px; text-transform:uppercase; letter-spacing:1px; color:var(--primary2); margin-bottom:18px; text-align:center; font-weight:700; }
+    .routes-index-list { list-style:none; padding:0; margin:0; columns:3; column-gap:30px; font-size:14px; }
+    .routes-index-list li { break-inside:avoid; margin-bottom:10px; line-height:1.4; }
+    .routes-index-list a { color:var(--muted); text-decoration:none; }
+    .routes-index-list a:hover { color:var(--text); text-decoration:underline; }
+    .routes-index-list .ri-es { color:var(--primary2); font-size:11px; font-weight:700; margin-left:5px; letter-spacing:0.5px; }
+    footer { text-align:center; padding:28px; color:var(--muted); font-size:13px; border-top:1px solid rgba(20,21,26,0.14); }
+    footer a { color:var(--muted); }
+    @media (max-width:760px) { .routes-index-list { columns:2; } header h1 { font-size:26px; } }
+    @media (max-width:460px) { .routes-index-list { columns:1; } }
+            .hub { max-width:760px; margin:22px auto 0; display:grid; gap:16px; }
+    .hub-group h2 { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin:0 0 8px; font-weight:700; }
+    .hub-group h2 span { text-transform:none; letter-spacing:0; font-weight:400; }
+    .hub-chips { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+    .hub-chips a { display:inline-block; padding:7px 14px; border:1px solid rgba(20,21,26,.16); border-radius:999px; background:#fff; color:var(--text); text-decoration:none; font-size:14px; }
+    .hub-chips a:hover { border-color:#C10016; color:#C10016; }
+    .hub-chips small { color:var(--muted); font-size:12px; }
+    .hub-mosaic { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:6px; width:100%; max-width:none; margin:0; padding:6px; box-sizing:border-box; }
+    .hub-tile { position:relative; display:block; aspect-ratio:1/1; border-radius:12px; overflow:hidden; background:#e9e4dc; }
+    .hub-tile img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s ease; }
+    .hub-tile:hover img { transform:scale(1.06); }
+    .hub-tile span { position:absolute; left:0; right:0; bottom:0; padding:28px 14px 12px; font-size:clamp(13px,1.25vw,19px); font-weight:700; color:#fff; text-align:left; background:linear-gradient(transparent,rgba(0,0,0,.65)); }
+    .hub-blog { margin:4px auto 0; max-width:640px; font-size:14px; color:var(--muted); padding:10px 14px; border:1px solid rgba(20,21,26,.12); border-radius:12px; background:#fff; }
+    .hub-blog b { color:#C10016; }
+    @media (max-width:760px) { .hub-mosaic { grid-template-columns:repeat(3,minmax(0,1fr)); } .hub-tile:nth-child(n+7) { display:none; } }
+    @media (prefers-reduced-motion:reduce) { .hub-tile img { transition:none; } }
+  </style>
+  <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="德国火车：ICE 与区域列车线路 · glosx.app" />
+  <meta name="twitter:description" content="德国火车出行指南：德国铁路（DB）、ICE、IC 和区域列车，以及 19 条热门线路的常规用时和各自的线路指南。" />
+  <meta name="twitter:image" content="https://glosx.app/og-image.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "德国火车", "description": "德国火车出行指南：德国铁路（DB）、ICE、IC 和区域列车，以及 19 条热门线路的常规用时和各自的线路指南。", "url": "https://glosx.app/zh/germany-trains/", "inLanguage": "zh", "isPartOf": {"@type": "WebSite", "name": "WoW Train", "url": "https://glosx.app/"}, "dateModified": "2026-11-22", "mainEntity": {"@type": "ItemList", "numberOfItems": 19, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "慕尼黑到柏林的火车", "url": "https://glosx.app/rutas/munich-berlin/zh/"}, {"@type": "ListItem", "position": 2, "name": "柏林到汉堡的火车", "url": "https://glosx.app/rutas/berlin-hamburg/zh/"}, {"@type": "ListItem", "position": 3, "name": "法兰克福到慕尼黑的火车", "url": "https://glosx.app/rutas/frankfurt-munich/zh/"}, {"@type": "ListItem", "position": 4, "name": "法兰克福到柏林的火车", "url": "https://glosx.app/rutas/frankfurt-berlin/zh/"}, {"@type": "ListItem", "position": 5, "name": "多特蒙德到慕尼黑的火车", "url": "https://glosx.app/rutas/dortmund-munich/zh/"}, {"@type": "ListItem", "position": 6, "name": "科布伦茨到美因茨的火车", "url": "https://glosx.app/rutas/koblenz-mainz/zh/"}, {"@type": "ListItem", "position": 7, "name": "法兰克福到巴黎的火车", "url": "https://glosx.app/rutas/frankfurt-paris/zh/"}, {"@type": "ListItem", "position": 8, "name": "慕尼黑到威尼斯的火车", "url": "https://glosx.app/rutas/munich-venice/zh/"}, {"@type": "ListItem", "position": 9, "name": "科隆到布鲁塞尔的火车", "url": "https://glosx.app/rutas/cologne-brussels/zh/"}, {"@type": "ListItem", "position": 10, "name": "阿姆斯特丹到柏林的火车", "url": "https://glosx.app/rutas/amsterdam-berlin/zh/"}, {"@type": "ListItem", "position": 11, "name": "慕尼黑到维也纳的火车", "url": "https://glosx.app/rutas/munich-vienna/zh/"}, {"@type": "ListItem", "position": 12, "name": "柏林到布拉格的火车", "url": "https://glosx.app/rutas/berlin-prague/zh/"}, {"@type": "ListItem", "position": 13, "name": "慕尼黑到萨尔茨堡的火车", "url": "https://glosx.app/rutas/munich-salzburg/zh/"}, {"@type": "ListItem", "position": 14, "name": "巴黎到柏林的火车", "url": "https://glosx.app/rutas/paris-berlin/zh/"}, {"@type": "ListItem", "position": 15, "name": "慕尼黑到布拉格的火车", "url": "https://glosx.app/rutas/munich-prague/zh/"}, {"@type": "ListItem", "position": 16, "name": "慕尼黑到巴黎的火车", "url": "https://glosx.app/rutas/munich-paris/zh/"}, {"@type": "ListItem", "position": 17, "name": "阿姆斯特丹到科隆的火车", "url": "https://glosx.app/rutas/amsterdam-cologne/zh/"}, {"@type": "ListItem", "position": 18, "name": "苏黎世到慕尼黑的火车", "url": "https://glosx.app/rutas/zurich-munich/zh/"}, {"@type": "ListItem", "position": 19, "name": "卢布尔雅那到慕尼黑的火车", "url": "https://glosx.app/rutas/ljubljana-munich/zh/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://glosx.app/zh/"}, {"@type": "ListItem", "position": 2, "name": "线路", "item": "https://glosx.app/zh/rutas/"}, {"@type": "ListItem", "position": 3, "name": "德国火车", "item": "https://glosx.app/zh/germany-trains/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh", "mainEntity": [{"@type": "Question", "name": "乘坐德国火车需要预订座位吗？", "acceptedAnswer": {"@type": "Answer", "text": "乘车本身不需要，但 ICE 和 IC 可以选择预订座位，客流高峰时建议加订。Sparpreis 车票只在你订的那趟车上有效。"}}, {"@type": "Question", "name": "在德国城市之间怎么走最快？", "acceptedAnswer": {"@type": "Answer", "text": "乘 ICE。在主要线路上，法兰克福、科隆、柏林这样的大城市之间，坐 ICE 比开车更快。"}}, {"@type": "Question", "name": "在哪里可以买德国火车票？", "acceptedAnswer": {"@type": "Answer", "text": "可以在德国铁路的网站和应用、车站的售票机和窗口购买，也可以通过 Omio 等预订平台购买，这些平台同时出售其他国家的火车票。"}}]}</script>
+<style>
+.hx{max-width:1100px;margin:0 auto;padding:8px 24px 56px}.hx h2{font-size:20px;margin:34px 0 10px}.hx p,.hx li{line-height:1.6;font-size:15px}
+.hx .tw{overflow-x:auto;border:1px solid rgba(20,21,26,.14);border-radius:12px;background:#fff}.hx table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+.hx th,.hx td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(20,21,26,.08);white-space:nowrap}.hx th{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#6b6c75;background:#faf8f5;position:sticky;top:0}
+.hx td:nth-child(n+3){font-variant-numeric:tabular-nums}.hx tr:last-child td{border-bottom:0}.hx a{color:#C10016}.hx .cita{background:#faf8f5;border-radius:12px;padding:14px 16px;font-size:14px}
+.hx a.bk{display:inline-block;background:#C10016;color:#fff;font-weight:700;font-size:13px;padding:7px 12px;border-radius:999px;text-decoration:none}.hx a.bk:hover{background:#A8000F}
+.hx .gl{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.hx .gl a{display:inline-block;padding:8px 14px;border:1px solid rgba(20,21,26,.14);border-radius:999px;text-decoration:none;color:#14151a;font-size:14px}.hx .gl a:hover{border-color:#C10016}
+</style>
+</head>
+<body>
+  <nav>
+    <a href="/zh/">WoW Train</a>
+    <div class="nav-right"><a href="/zh/rutas/" style="font-weight:600;text-decoration:none;color:inherit">&larr; 全部线路</a></div>
+  </nav>
+  <header>
+    <h1>德国火车 <span style="color:#C10016">&middot; glosx.app</span></h1>
+    <p>德国铁路网的运作方式、主要列车类型，以及 19 条热门线路的常规用时，每条线路都有专属指南。</p>
+  </header>
+  <main class="hx">
+    <h2>德国铁路如何运作</h2>
+    <p><strong>德国铁路（DB）</strong>运营大部分长途列车和全国票务系统。区域列车由 DB Regio 和其他地区运营商运营，<strong>FlixTrain</strong> 则在少数长途线路上与之竞争。</p><p>城市之间的出行大多走<strong>ICE</strong> 高速铁路网（最快线路时速可达 300 公里）或 <strong>IC/EC</strong> 城际列车。区域列车（RE、RB）和城市轨道交通（S-Bahn）速度更慢，停靠站更多。</p><p>DB 出售<strong> Sparpreis</strong> 票价（更便宜，绑定指定车次）和 <strong>Flexpreis</strong> 票价（当天任意车次有效）。区域列车也可以使用每月的德国通票（Deutschland-Ticket）。</p>
+    <h2>列车类型</h2>
+    <ul><li><strong>ICE</strong>: 连接各大城市的长途高速列车。</li><li><strong>IC / EC</strong>: 走速度较慢的干线以及前往邻国的城际和欧洲城际列车。</li><li><strong>RE / RB</strong>: 区域快车和区域列车：速度较慢、停靠站多，是短途最便宜的选择。</li><li><strong>S-Bahn</strong>: 大都市圈内的市郊铁路（柏林、慕尼黑、法兰克福、汉堡、科隆）。</li></ul>
+    <h2>主要车站</h2>
+    <p>主要车站有<strong>柏林中央车站（Berlin Hbf）</strong>、<strong>慕尼黑中央车站（München Hbf）</strong>、<strong>法兰克福中央车站（Frankfurt (Main) Hbf）</strong>、<strong>科隆中央车站（Köln Hbf）</strong>和<strong>汉堡中央车站（Hamburg Hbf）</strong>（Hbf 是 Hauptbahnhof 的缩写，即中央车站）。法兰克福机场有独立的长途车站。</p>
+    <h2 id="routes">德国热门火车线路</h2>
+    <div class="tw"><table>
+      <thead><tr><th>区间</th><th>常规用时</th><th>运营方</th></tr></thead>
+      <tbody>
+<tr><td><a href="/rutas/munich-berlin/zh/">慕尼黑 &rarr; 柏林</a></td><td>4小时</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/berlin-hamburg/zh/">柏林 &rarr; 汉堡</a></td><td>1小时45分</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/frankfurt-munich/zh/">法兰克福 &rarr; 慕尼黑</a></td><td>3小时30分</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/frankfurt-berlin/zh/">法兰克福 &rarr; 柏林</a></td><td>4小时</td><td>ICE (DB)</td></tr>
+<tr><td><a href="/rutas/dortmund-munich/zh/">多特蒙德 &rarr; 慕尼黑</a></td><td>5小时30分</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/koblenz-mainz/zh/">科布伦茨 &rarr; 美因茨</a></td><td>50分钟</td><td>DB Intercity / regional</td></tr>
+<tr><td><a href="/rutas/frankfurt-paris/zh/">法兰克福 &rarr; 巴黎</a></td><td>4小时</td><td>TGV</td></tr>
+<tr><td><a href="/rutas/munich-venice/zh/">慕尼黑 &rarr; 威尼斯</a></td><td>6小时50分</td><td>ÖBB</td></tr>
+<tr><td><a href="/rutas/cologne-brussels/zh/">科隆 &rarr; 布鲁塞尔</a></td><td>1小时50分</td><td>ICE/Eurostar</td></tr>
+<tr><td><a href="/rutas/amsterdam-berlin/zh/">阿姆斯特丹 &rarr; 柏林</a></td><td>6小时30分</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/munich-vienna/zh/">慕尼黑 &rarr; 维也纳</a></td><td>4小时30分</td><td>Railjet</td></tr>
+<tr><td><a href="/rutas/berlin-prague/zh/">柏林 &rarr; 布拉格</a></td><td>4小时30分</td><td>DB ČD</td></tr>
+<tr><td><a href="/rutas/munich-salzburg/zh/">慕尼黑 &rarr; 萨尔茨堡</a></td><td>1小时30分</td><td>DB/ÖBB</td></tr>
+<tr><td><a href="/rutas/paris-berlin/zh/">巴黎 &rarr; 柏林</a></td><td>8小时</td><td>TGV</td></tr>
+<tr><td><a href="/rutas/munich-prague/zh/">慕尼黑 &rarr; 布拉格</a></td><td>5小时35分</td><td>DB ČD</td></tr>
+<tr><td><a href="/rutas/munich-paris/zh/">慕尼黑 &rarr; 巴黎</a></td><td>6小时</td><td>TGV/ICE</td></tr>
+<tr><td><a href="/rutas/amsterdam-cologne/zh/">阿姆斯特丹 &rarr; 科隆</a></td><td>2小时28分</td><td>DB ICE</td></tr>
+<tr><td><a href="/rutas/zurich-munich/zh/">苏黎世 &rarr; 慕尼黑</a></td><td>3小时45分</td><td>SBB / DB / ÖBB EuroCity</td></tr>
+<tr><td><a href="/rutas/ljubljana-munich/zh/">卢布尔雅那 &rarr; 慕尼黑</a></td><td>5小时35分</td><td>Deutsche Bahn</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:13px;color:#6b6c75;margin-top:8px">用时为最快直达列车的常规时间，会随时刻表变化，出行前请向运营方确认你的日期。每条线路都链接到完整指南，包含车站、替代方案和预订链接。</p>
+    <h2>常见问题</h2>
+    <h3>乘坐德国火车需要预订座位吗？</h3><p>乘车本身不需要，但 ICE 和 IC 可以选择预订座位，客流高峰时建议加订。Sparpreis 车票只在你订的那趟车上有效。</p><h3>在德国城市之间怎么走最快？</h3><p>乘 ICE。在主要线路上，法兰克福、科隆、柏林这样的大城市之间，坐 ICE 比开车更快。</p><h3>在哪里可以买德国火车票？</h3><p>可以在德国铁路的网站和应用、车站的售票机和窗口购买，也可以通过 Omio 等预订平台购买，这些平台同时出售其他国家的火车票。</p>
+    <h2>更多铁路指南</h2>
+    <ul class="gl"><li><a href="/zh/trains-from-germany-to-italy/">德国到意大利的火车</a></li><li><a href="/zh/swiss-trains/">瑞士火车</a></li><li><a href="/zh/austria-trains/">奥地利火车</a></li><li><a href="/zh/benelux-trains/">比利时和荷兰火车</a></li><li><a href="/zh/rutas/">全部线路指南</a></li></ul>
+  </main>
+  <footer>
+    <style id="glx-footer-css">footer{border-top:1px solid var(--border,#e4e4e7);padding:60px 24px 40px;text-align:center}footer .footer-links{display:flex;justify-content:center;gap:24px;margin:0 0 20px;flex-wrap:wrap}footer .footer-links a{color:var(--muted,#55565f);text-decoration:none;font-size:13px;margin:0;transition:color .2s}footer .footer-links a:hover{color:var(--primary2,#C10016)}footer p{font-size:12px;color:var(--muted,#55565f)}footer .disclaimer{margin:16px auto 0;font-size:11px;opacity:.7;max-width:600px;line-height:1.5}</style>
+    <!-- glx-social --><style>.glx-social{position:static;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}.glx-social a{position:static;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,21,26,.22);color:#14151a;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.glx-social a:hover,.glx-social a:focus-visible{border-color:#C10016;color:#C10016;transform:translateY(-1px)}@media (prefers-reduced-motion:reduce){.glx-social a{transition:none}.glx-social a:hover{transform:none}}</style><div class="glx-social" role="group" aria-label="glosx.app"><a href="https://www.instagram.com/glosxapp/" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a><a href="https://www.threads.com/@glosxapp" target="_blank" rel="noopener me" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.6 10.4c-.6-2.2-2.3-3.4-4.6-3.4-3 0-4.9 2.1-4.9 5.1 0 3.1 1.9 5.2 5 5.2 2.4 0 3.9-1.2 3.9-3 0-1.7-1.5-2.7-3.6-2.7-1.6 0-2.7.8-2.7 1.9 0 1 .9 1.7 2.1 1.7 1.7 0 2.8-1.3 2.8-3.4"/><path d="M19.2 8.4C18 5 15.4 3.2 12 3.2 6.9 3.2 3.6 6.8 3.6 12s3.3 8.8 8.4 8.8c3.8 0 6.6-2 7.3-5.1"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591018164060&amp;sk=reels_tab" target="_blank" rel="noopener me" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.9v3h2.6V21"/></svg></a></div><!-- /glx-social -->
+    <div class="footer-links">
+      <a href="/zh/rutas/" data-i18n="nav_routes">线路</a>
+      <a href="/zh/explore/" data-i18n="nav_explore">探索</a>
+      <a href="/zh/#scenic" data-i18n="nav_scenic">观光列车</a>
+      <a href="/zh/#partners" data-i18n="nav_essentials">旅行必备</a>
+      <a href="/zh/ai-planner/" data-i18n="nav_ai">AI 规划</a>
+      <a href="/zh/blog.html" data-i18n="footer_blog">博客</a>
+      <a href="/zh/about.html" data-i18n="footer_about">关于我们</a>
+      <a href="/itinerarios/zh/">行程</a>
+      <a href="/zh/privacy.html" data-i18n="footer_privacy">隐私政策</a>
+      <a href="/zh/cookies.html" data-i18n="footer_cookies">Cookie 政策</a>
+      <a href="/zh/terms.html" data-i18n="footer_terms">使用条款</a>
+      <a href="/zh/imprint.html" data-i18n="footer_imprint">法律声明</a>
+      <a href="/zh/support.html" data-i18n="footer_support">帮助</a>
+    </div>
+    <div class="footer-links" aria-label="按国家查看列车">
+      <a href="/zh/swiss-trains/">瑞士</a>
+      <a href="/zh/france-trains/">法国</a>
+      <a href="/zh/germany-trains/">德国</a>
+      <a href="/zh/italy-trains/">意大利</a>
+      <a href="/zh/horarios-trenes-espana/">西班牙</a>
+      <a href="/zh/austria-trains/">奥地利</a>
+      <a href="/zh/benelux-trains/">比荷卢</a>
+      <a href="/zh/norway-trains/">挪威</a>
+      <a href="/zh/sweden-trains/">瑞典</a>
+      <a href="/zh/finland-trains/">芬兰</a>
+      <a href="/zh/blog-japan-train-guide.html">日本</a>
+      <a href="/zh/china-trains/">中国</a>
+      <a href="/zh/usa-trains/">美国</a>
+      <a href="mailto:contact@glosx.app" data-i18n="footer_contact">联系我们</a>
+    </div>
+    <p data-i18n="footer_copy">© 2026 GLOSX — 保留所有权利。</p>
+    <p class="disclaimer" data-i18n="footer_disclaimer">WoW Train 是独立的旅行平台。预订由 Omio、Klook 等认证合作伙伴按其条款处理，我们不是交易的一方。符合条件的购买可能为我们带来佣金，你不需要多付任何费用。</p>
+  </footer>
+  <script src="/assets/js/route-embed.js?v=13" defer></script>
+</body>
+</html>

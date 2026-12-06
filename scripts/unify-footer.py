@@ -89,7 +89,7 @@ def lang_of(s):
 
 
 def main():
-    files = [x for x in subprocess.check_output(['git', 'ls-files', '*.html'], text=True).split('\n')
+    files = [x for x in subprocess.check_output(['git', 'ls-files', '-co', '--exclude-standard', '*.html'], text=True).split('\n')
              if x and not x.startswith(('scripts/', '_backups/', 'docs/', 'node_modules/'))]
     cache = {lg: footer(lg) for lg in LABELS}
     cambiadas = sin_pie = sin_idioma = ya = 0; sin_idioma_ej = []
