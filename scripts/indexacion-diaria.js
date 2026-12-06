@@ -182,6 +182,14 @@ function notificar(titulo, texto) {
 (function main() {
   let error = null;
   if (!SOLO_ESTADO) {
+    // Esperar a tener red (al despertar la Mac la conexión tarda; el 6-dic-2026 falló todo por ECONNREFUSED):
+    // hasta 10 intentos cada 30 s contra la API de Google antes de enviar.
+    for (let i = 0; i < 10; i++) {
+      const c = spawnSync('curl', ['-s', '-o', '/dev/null', '-m', '10', 'https://indexing.googleapis.com/'], { timeout: 15000 });
+      if (c.status === 0) break;
+      if (i === 0) log('Sin conexión todavía; espero hasta 5 min antes de enviar.');
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 30000);
+    }
     try { execFileSync('git', ['-C', ROOT, 'pull', '-q'], { stdio: 'ignore', timeout: 120000 }); }
     catch (e) { log('Aviso: no se pudo hacer git pull; sigo con lo que hay en disco.'); }
   }
