@@ -12,7 +12,9 @@ const ROOT = path.join(__dirname, '..');
 // Archivo completo (incluye lo derivado de SNCF, ODbL) fuera del repo; si no existe, el público del repo.
 const FULL = path.join(require('os').homedir(), 'proyectos/glosx-horarios-datos/horarios-rutas-completo.json');
 const DATA = JSON.parse(fs.readFileSync(fs.existsSync(FULL) ? FULL : path.join(ROOT, 'assets/data/horarios-rutas.json'), 'utf8'));
-const PRIORITY = ['eurostar', 'db', 'renfe_ld', 'sncf', 'sbb'];
+const PRIORITY = ['eurostar', 'db', 'renfe_ld', 'sncf', 'sbb', 'trafiklab'];
+// Uso parcial: node scripts/inject-horarios-faq.js slug1 slug2 (solo esas rutas; sin argumentos, todas)
+const ONLY = new Set(process.argv.slice(2));
 const jsrc = fs.readFileSync(path.join(ROOT, 'assets/js/japan.js'), 'utf8');
 const NAMES = JSON.parse(jsrc.match(/var HOTEL_NAMES = (\{.*?\});\n  function hname/s)[1]);
 const nm = (lang, c) => (NAMES[lang] && NAMES[lang][c]) || c;
@@ -37,6 +39,9 @@ const SRC = {
     credit: { en: 'Renfe open timetable (CC BY 4.0)', es: 'horario abierto de Renfe (CC BY 4.0)', fr: 'horaire ouvert de Renfe (CC BY 4.0)', it: 'orario aperto di Renfe (CC BY 4.0)', ja: 'Renfeのオープン時刻表（CC BY 4.0）' } },
   eurostar: { of: { fr: "d'Eurostar", it: 'di Eurostar' }, op: { en: 'Eurostar', es: 'Eurostar', fr: 'Eurostar', it: 'Eurostar', ja: 'ユーロスター' }, train: { en: 'Eurostar train', es: 'tren de Eurostar', fr: 'train Eurostar', it: 'treno Eurostar', ja: 'ユーロスターの列車' },
     credit: { en: 'Eurostar International Ltd open timetable (Licence Ouverte 2.0)', es: 'horario abierto de Eurostar International Ltd (Licence Ouverte 2.0)', fr: 'horaire ouvert d\'Eurostar International Ltd (Licence Ouverte 2.0)', it: 'orario aperto di Eurostar International Ltd (Licence Ouverte 2.0)', ja: 'Eurostar International Ltdのオープン時刻表（Licence Ouverte 2.0）' } },
+  trafiklab: { of: { fr: 'des trains de voyageurs suédois (Trafiklab)', it: 'dei treni passeggeri svedesi (Trafiklab)' }, op: { en: 'Swedish passenger train', es: 'trenes de pasajeros de Suecia', fr: 'trains de voyageurs suédois', it: 'treni passeggeri svedesi', ja: 'スウェーデンの旅客列車' }, train: { en: 'train', es: 'tren', fr: 'train', it: 'treno', ja: '列車' },
+    date: { en: '24 October 2026 (reference week of 12 to 17 January 2027)', es: '24 de octubre de 2026 (semana de referencia del 12 al 17 de enero de 2027)', fr: '24 octobre 2026 (semaine de référence du 12 au 17 janvier 2027)', it: '24 ottobre 2026 (settimana di riferimento dal 12 al 17 gennaio 2027)', ja: '2026年10月24日（2027年1月12日〜17日の週）' },
+    credit: { en: 'Trafiklab / Samtrafiken open timetable (GTFS Sverige 2, CC0)', es: 'horario abierto de Trafiklab / Samtrafiken (GTFS Sverige 2, CC0)', fr: 'horaire ouvert de Trafiklab / Samtrafiken (GTFS Sverige 2, CC0)', it: 'orario aperto di Trafiklab / Samtrafiken (GTFS Sverige 2, CC0)', ja: 'Trafiklab / Samtrafikenのオープン時刻表（GTFS Sverige 2、CC0）' } },
   db: { of: { fr: 'des grandes lignes de la Deutsche Bahn', it: 'della lunga percorrenza di Deutsche Bahn' }, op: { en: 'Deutsche Bahn long-distance', es: 'larga distancia de Deutsche Bahn', fr: 'grandes lignes de la Deutsche Bahn', it: 'lunga percorrenza di Deutsche Bahn', ja: 'ドイツ鉄道の長距離' }, train: { en: 'Deutsche Bahn long-distance train', es: 'tren de larga distancia de Deutsche Bahn', fr: 'train grandes lignes de la Deutsche Bahn', it: 'treno a lunga percorrenza di Deutsche Bahn', ja: 'ドイツ鉄道の長距離列車' },
     credit: { en: 'DELFI e.V. / GTFS.de open timetable data (CC BY 4.0)', es: 'datos abiertos de horarios de DELFI e.V. / GTFS.de (CC BY 4.0)', fr: 'données horaires ouvertes de DELFI e.V. / GTFS.de (CC BY 4.0)', it: 'dati orari aperti di DELFI e.V. / GTFS.de (CC BY 4.0)', ja: 'DELFI e.V. / GTFS.deのオープン時刻表データ（CC BY 4.0）' } }
 };
@@ -93,7 +98,7 @@ const T = {
 };
 const stat = { done: 0, had: 0 };
 for (const [slug, r] of Object.entries(DATA.routes)) {
-  const R = ROUTE[slug]; if (!R) continue;
+  const R = ROUTE[slug]; if (!R || (ONLY.size && !ONLY.has(slug))) continue;
   const src = PRIORITY.find((x) => r.sources.includes(x));
   const dirA = r.dirs[`${R.from}>${R.to}`], dirB = r.dirs[`${R.to}>${R.from}`];
   if (!dirA || !dirB) continue;
@@ -104,7 +109,7 @@ for (const [slug, r] of Object.entries(DATA.routes)) {
     let html = fs.readFileSync(file, 'utf8');
     const a = nm(lang, R.from), b = nm(lang, R.to);
     const o = {
-      a, b, train: SRC[src].train[lang], trainRest: SRC[src].train[lang].replace(/^(tren|train|treno) /, ''), op: SRC[src].op[lang], of: (SRC[src].of || {})[lang] || SRC[src].op[lang], credit: SRC[src].credit[lang], date: DATE[lang],
+      a, b, train: SRC[src].train[lang], trainRest: SRC[src].train[lang].replace(/^(tren|train|treno) /, ''), op: SRC[src].op[lang], of: (SRC[src].of || {})[lang] || SRC[src].op[lang], credit: SRC[src].credit[lang], date: (SRC[src].date || DATE)[lang],
       wf: tm(lang, one(dirA, 'weekday').first), wl: tm(lang, one(dirA, 'weekday').last), rf: tm(lang, one(dirB, 'weekday').first), rl: tm(lang, one(dirB, 'weekday').last),
       wn: one(dirA, 'weekday').n, sn: one(dirA, 'saturday').n, un: one(dirA, 'sunday').n, rwn: one(dirB, 'weekday').n, rsn: one(dirB, 'saturday').n, run: one(dirB, 'sunday').n
     };
@@ -113,7 +118,7 @@ for (const [slug, r] of Object.entries(DATA.routes)) {
     html = html.replace(/\n      <div class="faq-item" data-more="2">[\s\S]*?<\/div>/g, '');
     html = html.replace(/<script type="application\/ld\+json">(.*?)<\/script>/s, (all, body) => {
       try { const d = JSON.parse(body); const fp = d['@graph'].find((n) => n['@type'] === 'FAQPage'); if (!fp) return all;
-        fp.mainEntity = fp.mainEntity.filter((q) => !(q.acceptedAnswer && q.acceptedAnswer.text.includes(DATE[lang])));
+        fp.mainEntity = fp.mainEntity.filter((q) => !(q.acceptedAnswer && q.acceptedAnswer.text.includes((SRC[src].date || DATE)[lang])));
         return '<script type="application/ld+json">' + JSON.stringify(d) + '</script>'; } catch (e) { return all; }
     });
     const items = [{ q: t.q1(a, b), a: t.a1(o) }, { q: t.q2(a, b), a: t.a2(o) }, { q: t.q3(a, b), a: t.a3(o) }];

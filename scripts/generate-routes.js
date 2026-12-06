@@ -846,6 +846,30 @@ const routes = [
       it: 'Omio indica SJ Nord come operatore principale su questa tratta di 392 km: circa 5 treni al giorno, tutti diretti. Il viaggio più veloce dura 5 h 57 min e la durata media è di circa 6 h 59 min. I dati tariffari di Omio suggeriscono di prenotare circa 77 giorni prima per ottenere i prezzi più bassi. Dati Omio di ottobre 2026; orari e tariffe cambiano in base alla data.',
     }
   },
+  { slug: 'stockholm-gothenburg', from: 'Stockholm', to: 'Gothenburg', country: 'Sweden', duration: '3h 25m', operator: 'SJ', price: '', badge: 'Route guide · Sweden',
+    localInsight: {
+      en: 'Official Swedish timetable data (Trafiklab, GTFS Sverige 2, CC0) for the week of 12 January 2027 shows 24 direct SJ trains from Stockholm C to Göteborg C on a weekday, the first at 05:10 and the last at 21:22. The fastest takes 3 h 25 min and the typical journey about 3 h 35 min; Omio gives the distance as 397 km. Timetables change by date, so check yours before booking.',
+      es: 'Los horarios oficiales de Suecia (Trafiklab, GTFS Sverige 2, CC0) de la semana del 12 de enero de 2027 muestran 24 trenes directos de SJ de Stockholm C a Göteborg C un día laborable: el primero a las 05:10 y el último a las 21:22. El más rápido tarda 3 h 25 min y el trayecto habitual unas 3 h 35 min; Omio indica una distancia de 397 km. Los horarios cambian según la fecha, así que confirma la tuya antes de reservar.',
+      fr: 'Les horaires officiels suédois (Trafiklab, GTFS Sverige 2, CC0) de la semaine du 12 janvier 2027 indiquent 24 trains directs SJ de Stockholm C à Göteborg C un jour de semaine, le premier à 05:10 et le dernier à 21:22. Le plus rapide met 3 h 25 et le trajet habituel environ 3 h 35 ; Omio indique une distance de 397 km. Les horaires changent selon la date : vérifiez la vôtre avant de réserver.',
+      it: 'Gli orari ufficiali svedesi (Trafiklab, GTFS Sverige 2, CC0) della settimana del 12 gennaio 2027 indicano 24 treni diretti SJ da Stockholm C a Göteborg C in un giorno feriale, il primo alle 05:10 e l\'ultimo alle 21:22. Il più veloce impiega 3 h 25 min e il viaggio tipico circa 3 h 35 min; Omio indica una distanza di 397 km. Gli orari cambiano in base alla data: controlla la tua prima di prenotare.',
+    }
+  },
+  { slug: 'stockholm-malmo', from: 'Stockholm', to: 'Malmö', country: 'Sweden', duration: '4h 27m', operator: 'SJ', price: '', badge: 'Route guide · Sweden',
+    localInsight: {
+      en: 'Official Swedish timetable data (Trafiklab, GTFS Sverige 2, CC0) for the week of 12 January 2027 shows 16 direct SJ trains from Stockholm C to Malmö C on a weekday, the first at 05:21 and the last at 23:16. The fastest takes 4 h 27 min and the typical journey about 4 h 32 min; Omio gives the distance as 513 km. Timetables change by date, so check yours before booking.',
+      es: 'Los horarios oficiales de Suecia (Trafiklab, GTFS Sverige 2, CC0) de la semana del 12 de enero de 2027 muestran 16 trenes directos de SJ de Stockholm C a Malmö C un día laborable: el primero a las 05:21 y el último a las 23:16. El más rápido tarda 4 h 27 min y el trayecto habitual unas 4 h 32 min; Omio indica una distancia de 513 km. Los horarios cambian según la fecha, así que confirma la tuya antes de reservar.',
+      fr: 'Les horaires officiels suédois (Trafiklab, GTFS Sverige 2, CC0) de la semaine du 12 janvier 2027 indiquent 16 trains directs SJ de Stockholm C à Malmö C un jour de semaine, le premier à 05:21 et le dernier à 23:16. Le plus rapide met 4 h 27 et le trajet habituel environ 4 h 32 ; Omio indique une distance de 513 km. Les horaires changent selon la date : vérifiez la vôtre avant de réserver.',
+      it: 'Gli orari ufficiali svedesi (Trafiklab, GTFS Sverige 2, CC0) della settimana del 12 gennaio 2027 indicano 16 treni diretti SJ da Stockholm C a Malmö C in un giorno feriale, il primo alle 05:21 e l\'ultimo alle 23:16. Il più veloce impiega 4 h 27 min e il viaggio tipico circa 4 h 32 min; Omio indica una distanza di 513 km. Gli orari cambiano in base alla data: controlla la tua prima di prenotare.',
+    }
+  },
+  { slug: 'malmo-copenhagen', from: 'Malmö', to: 'Copenhagen', country: 'Sweden-Denmark', duration: '35 min', operator: 'Øresundståg', price: '', badge: 'Route guide · Sweden · Denmark',
+    localInsight: {
+      en: 'Official Swedish timetable data (Trafiklab, GTFS Sverige 2, CC0) for the week of 12 January 2027 shows 83 direct trains from Malmö C to København H on a weekday: the Øresundståg runs across the Øresund Bridge from 04:35 until after 03:00, with the fastest trip at 35 min and the typical one about 38 min. It is a cross-border service between Sweden and Denmark, so carry your passport or ID card. Timetables change by date, so check yours before travelling.',
+      es: 'Los horarios oficiales de Suecia (Trafiklab, GTFS Sverige 2, CC0) de la semana del 12 de enero de 2027 muestran 83 trenes directos de Malmö C a København H un día laborable: el Øresundståg cruza el puente de Øresund desde las 04:35 hasta pasadas las 03:00, con el viaje más rápido en 35 min y el habitual en unos 38 min. Es un tren internacional entre Suecia y Dinamarca, así que lleva tu pasaporte o documento de identidad. Los horarios cambian según la fecha, así que confirma la tuya antes de viajar.',
+      fr: 'Les horaires officiels suédois (Trafiklab, GTFS Sverige 2, CC0) de la semaine du 12 janvier 2027 indiquent 83 trains directs de Malmö C à København H un jour de semaine : l\'Øresundståg traverse le pont de l\'Øresund de 04:35 jusqu\'après 03:00, le trajet le plus rapide en 35 min et le trajet habituel en 38 min environ. C\'est un train international entre la Suède et le Danemark : prenez votre passeport ou votre carte d\'identité. Les horaires changent selon la date : vérifiez la vôtre avant de partir.',
+      it: 'Gli orari ufficiali svedesi (Trafiklab, GTFS Sverige 2, CC0) della settimana del 12 gennaio 2027 indicano 83 treni diretti da Malmö C a København H in un giorno feriale: l\'Øresundståg attraversa il ponte dell\'Øresund dalle 04:35 fino a dopo le 03:00, con il viaggio più veloce in 35 min e quello tipico in circa 38 min. È un treno internazionale tra Svezia e Danimarca, quindi porta passaporto o carta d\'identità. Gli orari cambiano in base alla data: controlla la tua prima di partire.',
+    }
+  },
   { slug: 'oslo-gothenburg', from: 'Oslo', to: 'Gothenburg', country: 'Norway-Sweden', duration: '3h 26m', operator: 'Vy', price: '€18', badge: 'Route guide · Norway-Sweden',
     localInsight: {
       en: 'Omio lists Vy as the main operator on this 255 km route: about 4 trains a day, all of them direct. The fastest journey takes 3 h 26 min and the average is around 3 h 35 min. Omio\'s fare data points to booking about 42 days ahead for the lowest prices. Figures from Omio, October 2026; schedules and fares change by date.',
@@ -963,6 +987,9 @@ const routes = [
 // Hoteles reales curados por ciudad de destino (mismos criterios que CURATED_HOTELS
 // en assets/js/main.js: hoteles reales existentes, no genericos/ficticios).
 const REAL_HOTELS = {
+  'copenhagen': { name: "Hotel d'Angleterre", loc: "Copenhagen, Denmark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hotel_D%27Angleterre_Copenhagen_1.jpg/1280px-Hotel_D%27Angleterre_Copenhagen_1.jpg" },
+  'malmö': { name: "Hotel Kramer", loc: "Malm\u00f6, Sweden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Hotell_Kramer%2C_Malm%C3%B6.jpg/1280px-Hotell_Kramer%2C_Malm%C3%B6.jpg" },
+  'gothenburg': { name: "Hotel Eggers", loc: "Gothenburg, Sweden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Hotel_Eggers%2C_Gothenburg.jpg/1280px-Hotel_Eggers%2C_Gothenburg.jpg" },
   colmar: { name: "Hostellerie Le Mar\u00e9chal", loc: "Colmar, France", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Hostellerie_le_Mar%C3%A9chal_%28Colmar%29.jpg/1280px-Hostellerie_le_Mar%C3%A9chal_%28Colmar%29.jpg" },
   mainz: { name: "Hyatt Regency Mainz", loc: "Mainz, Germany", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Mainz._das_%E2%80%9EFort_Malakoff%E2%80%9C_und_das_Hyatt_Regency_Hotel.jpg/1280px-Mainz._das_%E2%80%9EFort_Malakoff%E2%80%9C_und_das_Hyatt_Regency_Hotel.jpg" },
   amsterdam: { name: "De L'Europe Amsterdam", loc: "Amsterdam, Netherlands", image: "https://www.deleurope.com/wp-content/uploads/2024/02/homepage-hero-1.webp" },
@@ -1031,6 +1058,8 @@ const REAL_HOTELS = {
 
 // Foto hero real por ciudad de destino (Pexels), evita la misma foto generica en las 174 paginas.
 const HERO_PHOTOS = {
+  'copenhagen': 'https://images.pexels.com/photos/19328987/pexels-photo-19328987.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  'malmö': 'https://images.pexels.com/photos/30194745/pexels-photo-30194745.jpeg?auto=compress&cs=tinysrgb&w=1600',
   colmar: 'https://glosx.app/assets/img/hero/colmar.jpg',
   mainz: 'https://images.pexels.com/photos/33991980/pexels-photo-33991980.jpeg?auto=compress&cs=tinysrgb&w=1600',
   geneva: 'https://glosx.app/assets/img/hero/zurich.jpg',
@@ -1125,6 +1154,8 @@ const CITY_JA = (function () {
   map.Porto = 'ポルト';
   map.Oslo = 'オスロ';
   map.Bergen = 'ベルゲン';
+  if (!map['Gothenburg']) map['Gothenburg'] = 'ヨーテボリ';
+  if (!map['Malmö']) map['Malmö'] = 'マルメ';
   if (!map['Koblenz']) map['Koblenz'] = 'コブレンツ';
   if (!map['Mainz']) map['Mainz'] = 'マインツ';
   if (!map['Segovia']) map['Segovia'] = 'セゴビア';
@@ -1142,11 +1173,11 @@ const CITY_JA = (function () {
 })();
 // Nombres de ciudad localizados (es/fr/it) solo para las rutas nuevas del 16-oct-2026; el resto de
 // rutas conserva por ahora los nombres en inglés, así que no se traduce fuera de estas.
-const NEW_ROUTE_SLUGS = new Set(['lisbon-faro', 'oslo-trondheim', 'oslo-gothenburg', 'ljubljana-vienna', 'ljubljana-graz', 'ljubljana-salzburg', 'ljubljana-munich', 'alicante-madrid', 'madrid-segovia', 'barcelona-seville', 'madrid-toledo', 'santiago-madrid', 'madrid-cordoba', 'madrid-granada', 'malaga-barcelona', 'seville-cordoba', 'madrid-salamanca', 'zurich-munich', 'koblenz-mainz', 'strasbourg-colmar']);
+const NEW_ROUTE_SLUGS = new Set(['stockholm-gothenburg', 'stockholm-malmo', 'malmo-copenhagen', 'lisbon-faro', 'oslo-trondheim', 'oslo-gothenburg', 'ljubljana-vienna', 'ljubljana-graz', 'ljubljana-salzburg', 'ljubljana-munich', 'alicante-madrid', 'madrid-segovia', 'barcelona-seville', 'madrid-toledo', 'santiago-madrid', 'madrid-cordoba', 'madrid-granada', 'malaga-barcelona', 'seville-cordoba', 'madrid-salamanca', 'zurich-munich', 'koblenz-mainz', 'strasbourg-colmar']);
 const CITY_LOCAL = {
-  es: { Strasbourg: 'Estrasburgo', Seville: 'Sevilla', Cordoba: 'Córdoba', Malaga: 'Málaga', Lisbon: 'Lisboa', Gothenburg: 'Gotemburgo', Ljubljana: 'Liubliana', Vienna: 'Viena', Salzburg: 'Salzburgo', Munich: 'Múnich', Zurich: 'Zúrich', Koblenz: 'Coblenza', Mainz: 'Maguncia' },
-  fr: { Koblenz: 'Coblence', Mainz: 'Mayence', Seville: 'Séville', Cordoba: 'Cordoue', Barcelona: 'Barcelone', Segovia: 'Ségovie', Toledo: 'Tolède', Granada: 'Grenade', Salamanca: 'Salamanque', 'Santiago de Compostela': 'Saint-Jacques-de-Compostelle', Lisbon: 'Lisbonne', Gothenburg: 'Göteborg', Vienna: 'Vienne', Salzburg: 'Salzbourg' },
-  it: { Strasbourg: 'Strasburgo', Koblenz: 'Coblenza', Mainz: 'Magonza', Seville: 'Siviglia', Cordoba: 'Cordova', Barcelona: 'Barcellona', 'Santiago de Compostela': 'Santiago di Compostela', Lisbon: 'Lisbona', Gothenburg: 'Göteborg', Ljubljana: 'Lubiana', Salzburg: 'Salisburgo', Munich: 'Monaco di Baviera', Zurich: 'Zurigo' }
+  es: { Stockholm: 'Estocolmo', Copenhagen: 'Copenhague', Strasbourg: 'Estrasburgo', Seville: 'Sevilla', Cordoba: 'Córdoba', Malaga: 'Málaga', Lisbon: 'Lisboa', Gothenburg: 'Gotemburgo', Ljubljana: 'Liubliana', Vienna: 'Viena', Salzburg: 'Salzburgo', Munich: 'Múnich', Zurich: 'Zúrich', Koblenz: 'Coblenza', Mainz: 'Maguncia' },
+  fr: { Copenhagen: 'Copenhague', Koblenz: 'Coblence', Mainz: 'Mayence', Seville: 'Séville', Cordoba: 'Cordoue', Barcelona: 'Barcelone', Segovia: 'Ségovie', Toledo: 'Tolède', Granada: 'Grenade', Salamanca: 'Salamanque', 'Santiago de Compostela': 'Saint-Jacques-de-Compostelle', Lisbon: 'Lisbonne', Gothenburg: 'Göteborg', Vienna: 'Vienne', Salzburg: 'Salzbourg' },
+  it: { Stockholm: 'Stoccolma', Copenhagen: 'Copenaghen', Strasbourg: 'Strasburgo', Koblenz: 'Coblenza', Mainz: 'Magonza', Seville: 'Siviglia', Cordoba: 'Cordova', Barcelona: 'Barcellona', 'Santiago de Compostela': 'Santiago di Compostela', Lisbon: 'Lisbona', Gothenburg: 'Göteborg', Ljubljana: 'Lubiana', Salzburg: 'Salisburgo', Munich: 'Monaco di Baviera', Zurich: 'Zurigo' }
 };
 function cityLabel(name, lang, slug) {
   if (lang === 'ja') return CITY_JA[name] || name;

@@ -6445,6 +6445,21 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/malaga-barcelona/" />
   </url>
   <url>
+    <loc>https://glosx.app/rutas/malmo-copenhagen/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/malmo-copenhagen/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/malmo-copenhagen/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/malmo-copenhagen/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/malmo-copenhagen/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/malmo-copenhagen/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/malmo-copenhagen/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/malmo-copenhagen/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/malmo-copenhagen/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/malmo-copenhagen/" />
+  </url>
+  <url>
     <loc>https://glosx.app/rutas/marseille-miramas/pt/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -11408,6 +11423,36 @@
       <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/stmoritz-zermatt/ja/" />
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/stmoritz-zermatt/zh/" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/stmoritz-zermatt/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/stockholm-gothenburg/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/stockholm-gothenburg/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/stockholm-gothenburg/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/stockholm-gothenburg/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/stockholm-gothenburg/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/stockholm-gothenburg/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/stockholm-gothenburg/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/stockholm-gothenburg/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/stockholm-gothenburg/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/stockholm-gothenburg/" />
+  </url>
+  <url>
+    <loc>https://glosx.app/rutas/stockholm-malmo/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://glosx.app/rutas/stockholm-malmo/" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://glosx.app/rutas/stockholm-malmo/es/" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://glosx.app/rutas/stockholm-malmo/fr/" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://glosx.app/rutas/stockholm-malmo/de/" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://glosx.app/rutas/stockholm-malmo/it/" />
+      <xhtml:link rel="alternate" hreflang="pt" href="https://glosx.app/rutas/stockholm-malmo/pt/" />
+      <xhtml:link rel="alternate" hreflang="ja" href="https://glosx.app/rutas/stockholm-malmo/ja/" />
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://glosx.app/rutas/stockholm-malmo/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://glosx.app/rutas/stockholm-malmo/" />
   </url>
   <url>
     <loc>https://glosx.app/rutas/stockholm-oslo/pt/</loc>
