@@ -50,9 +50,13 @@ function grupos() {
   const cn = new Set(fs.readFileSync(path.join(ROOT, 'scripts/china-urls-lote7.txt'), 'utf8').split(/\s+/).filter(Boolean));
   const slug = u => (u.match(/\/rutas\/([^/]+)\//) || [])[1];
   const ingles = u => !/\/(es|fr|de|it|pt|ja|zh)\/$/.test(u) && !/glosx\.app\/(es|fr|de|it|pt|ja|zh)\//.test(u);
-  const G = { itin: [], usa: [], china: [], resto: [] };
+  // URLs prioritarias (páginas nuevas sueltas): scripts/data/prioridad-indexacion.txt, una por línea
+  const fp = path.join(ROOT, 'scripts/data/prioridad-indexacion.txt');
+  const prio = new Set(fs.existsSync(fp) ? fs.readFileSync(fp, 'utf8').split(/\s+/).filter(Boolean) : []);
+  const G = { prio: [], itin: [], usa: [], china: [], resto: [] };
   for (const u of todas) {
-    if (/\/itinerarios\//.test(u)) G.itin.push(u);
+    if (prio.has(u)) G.prio.push(u);
+    else if (/\/itinerarios\//.test(u)) G.itin.push(u);
     else if ((slug(u) && us.has(slug(u))) || /\/usa-trains\/$/.test(u)) G.usa.push(u);
     else if (cn.has(u)) G.china.push(u);
     else G.resto.push(u);
@@ -61,11 +65,11 @@ function grupos() {
   for (const k of Object.keys(G)) G[k].sort((a, b) => (ingles(b) - ingles(a)));
   return G;
 }
-const NOMBRES = { itin: 'Itinerarios (nuevos)', usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };
+const NOMBRES = { prio: 'Prioritarias (páginas nuevas)', itin: 'Itinerarios (nuevos)', usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };
 
 function pendientes(G, canal) {
   const out = [];
-  for (const k of ['itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u]) out.push(u);
+  for (const k of ['prio', 'itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u]) out.push(u);
   return out;
 }
 
@@ -120,7 +124,7 @@ function panel(G) {
     const t = G[k].length, g = G[k].filter(u => reg.google[u]).length, n = G[k].filter(u => reg.indexnow[u]).length;
     return { k, t, g, n, rg: t - g, rn: t - n };
   };
-  const filas = ['itin', 'usa', 'china', 'resto'].map(fila);
+  const filas = ['prio', 'itin', 'usa', 'china', 'resto'].map(fila);
   const tot = filas.reduce((a, f) => ({ t: a.t + f.t, g: a.g + f.g, n: a.n + f.n }), { t: 0, g: 0, n: 0 });
   let color = 'verde', motivo = 'La última corrida salió bien.';
   if (!ult || horas > 30) { color = 'rojo'; motivo = ult ? `No corrió en las últimas ${Math.round(horas)} horas.` : 'Todavía no corrió nunca.'; }

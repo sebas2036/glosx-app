@@ -34,4 +34,4 @@ x = re.sub(r'[ \t]*<url>\s*<loc>([^<]+)</loc>[\s\S]*?</url>\n?', lambda m: '' if
 x = x.replace('</urlset>', '\n'.join(blocks.values()) + '\n</urlset>')
 open(sp, 'w', encoding='utf8').write(x)
 print(len(blocks), 'URLs en el sitemap')
-open(os.path.join(ROOT, 'scripts/.i18n-hubs-urls.txt'), 'w').write('\n'.join(blocks) + '\n')
+open(os.path.join(ROOT, 'scripts/data/prioridad-indexacion.txt'), 'w').write('\n'.join(blocks) + '\n')
