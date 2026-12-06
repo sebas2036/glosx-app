@@ -32,7 +32,7 @@ SLUG = {
 
 def url(slug_key, lang):
     s = SLUG[slug_key][lang]
-    if s == 'horarios-trenes-espana': return '/horarios-trenes-espana/'   # la guía de España en español vive en la raíz
+    if s == 'horarios-trenes-espana' and lang == 'es': return '/horarios-trenes-espana/'   # la guía de España en español vive en la raíz
     return f'/{s}/' if lang == 'en' else f'/{lang}/{s}/'
 
 
