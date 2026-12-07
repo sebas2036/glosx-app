@@ -198,6 +198,10 @@
   // Tarjetas de la IA (un solo tramo): "Cómo llegar a la estación" como tarjeta completa (con mapa), igual que en las demás,
   // usando el nombre exacto de la estación que trae la IA, en lugar de la pastilla chica.
   function useStationCard(seg, box) {
+    // 7-dic-2026: en celulares lentos finishCards() (a los 2,2 s) ya había puesto el bloque arriba y después fill() agregaba
+    // otro al final. Si ya existe, no se crea otro: se mueve al final de la tarjeta (dentro de box).
+    var ya = seg.querySelector('.pi-station');
+    if (ya) { if (box && ya.parentNode !== box) box.appendChild(ya); seg.setAttribute('data-gp', '1'); return true; }
     var st = seg.querySelector('.ai-segment-stations');
     var first = st && st.firstChild, station = first && first.nodeType === 3 ? first.textContent.trim() : '';
     if (!station) return false;
@@ -210,7 +214,7 @@
     return true;
   }
   function addStationPanel(seg) {
-    if (seg.getAttribute('data-gp')) return;
+    if (seg.getAttribute('data-gp') || seg.querySelector('.pi-station')) return;
     seg.setAttribute('data-gp', '1');
     var rt = seg.querySelector('.ai-segment-route'), city = rt ? (rt.textContent.split('→')[0] || '').trim() : '';
     if (!city) return;
@@ -276,7 +280,7 @@
     var dep0 = seg.querySelector('.ai-segment-route');
     var depCity = dep0 ? (dep0.textContent.split('→')[0] || '').trim() : '';
     if (isAi) { if (!useStationCard(seg, box)) seg.setAttribute('data-gp', '1'); }
-    else if (depCity) { seg.setAttribute('data-gp', '1'); box.appendChild(stationPanel(depCity, 'planner_simple')); }
+    else if (depCity) { seg.setAttribute('data-gp', '1'); var ya2 = seg.querySelector('.pi-station'); box.appendChild(ya2 || stationPanel(depCity, 'planner_simple')); }
     var res = seg.closest('.ai-results');
     if (!multi && res && !res.querySelector('.pi-exp')) {   // una sola vez por resultado, con la ciudad de destino
       var rte = seg.querySelector('.ai-segment-route'), dn = rte ? (rte.textContent.split('→')[1] || '').trim() : '';
