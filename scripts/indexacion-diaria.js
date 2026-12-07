@@ -199,7 +199,15 @@ function notificar(titulo, texto) {
   const corrida = { cuando: new Date().toISOString(), google: 0, indexnow: 0, bing: 0, avisos: [], error: null };
   try {
     const pg = pendientes(G, 'google').slice(0, GOOGLE_DIA);
-    const g = enviarGoogle(pg);
+    // 7-dic-2026: al despertar la Mac la red puede fallar unos minutos (ECONNREFUSED / fetch failed) aunque el chequeo inicial pase.
+    // Si Google no envió nada por un error de conexión, esperar 1 min y reintentar (hasta 3 veces).
+    const deRed = (e) => /ECONNREFUSED|ENOTFOUND|ETIMEDOUT|ENETUNREACH|EAI_AGAIN|fetch failed|socket hang up/i.test(e || '');
+    let g = enviarGoogle(pg);
+    for (let k = 0; k < 3 && !g.ok && deRed(g.error); k++) {
+      log('Google sin conexión (' + g.error + '); reintento en 1 min.');
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 60000);
+      g = enviarGoogle(pg);
+    }
     corrida.google = g.ok;
     if (g.error) corrida.avisos.push('Google: ' + g.error);
     else if (g.fail) corrida.avisos.push(`Google: ${g.fail} con error${g.cuota ? ' (cupo diario agotado)' : ''}`);
@@ -207,7 +215,8 @@ function notificar(titulo, texto) {
     guardar();
 
     const pn = pendientes(G, 'indexnow').slice(0, INDEXNOW_DIA);
-    const n = enviarIndexNow(pn);
+    let n = enviarIndexNow(pn);
+    for (let k = 0; k < 2 && !n.ok && pn.length; k++) { Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 60000); n = enviarIndexNow(pn); }
     corrida.indexnow = n.ok;
     if (n.error) corrida.avisos.push('IndexNow: ' + n.error);
     log(`IndexNow: ${n.ok} de ${pn.length}.`);
