@@ -96,7 +96,7 @@ for p in sorted(glob.glob('itinerarios/*/index.html') + glob.glob('itinerarios/*
         tr.append(f'<tr><td><a href="{href}">{txt}</a></td><td><strong>{dur(mt, lg)}</strong></td><td>{cell("bus")}</td><td>{cell("flight")}</td><td>{price(pp["train"], lg) if pp.get("train") else "—"}</td></tr>')
     faster = sum(1 for r in rows if r[3]['m'].get('bus') and r[0] < r[3]['m']['bus'])
     withbus = sum(1 for r in rows if r[3]['m'].get('bus'))
-    table = (f'<p>{t["lead"].format(c=c)}</p>\n    <div style="overflow-x:auto"><table class="it-table">\n      <thead><tr>' + ''.join(f'<th scope="col">{x}</th>' for x in t['th']) +
+    table = (f'<style>.it-trn td+td,.it-trn th+th{{white-space:nowrap}}.it-trn td:first-child{{min-width:9em}}</style><p>{t["lead"].format(c=c)}</p>\n    <div style="overflow-x:auto"><table class="it-table it-trn">\n      <thead><tr>' + ''.join(f'<th scope="col">{x}</th>' for x in t['th']) +
              '</tr></thead>\n      <tbody>\n        ' + '\n        '.join(tr) + '\n      </tbody>\n    </table></div>\n'
              + (f'    <p>{t["faster"].format(n=faster, k=withbus)}</p>\n' if withbus else '')
              + f'    <p style="font-size:13px;color:#6b6c75">{t["note"]}</p>')
