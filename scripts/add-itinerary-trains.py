@@ -74,7 +74,10 @@ n_ok = 0
 os.chdir(ROOT)
 for p in sorted(glob.glob('itinerarios/*/index.html') + glob.glob('itinerarios/*/*/index.html')):
     s = open(p, encoding='utf8').read()
-    s = re.sub(r'\n?<!--it-trains-->.*?<!--/it-trains-->', '', s, flags=re.S)
+    def back(mm):  # segunda pasada: vuelve a la lista original a partir de las filas de la tabla
+        li = ''.join(f'<li><a href="{h}">{x}</a></li>' for h, x in re.findall(r'<tr><td><a href="([^"]+)">([^<]+)</a></td>', mm.group(0)))
+        return f'\n    <p>-</p>\n    <ul class="it-routes">{li}</ul>'
+    s = re.sub(r'\n?\s*<!--it-trains-->.*?<!--/it-trains-->', back, s, flags=re.S)
     s = re.sub(r'\n?<script type="application/ld\+json" id="it-trains-faq">.*?</script>', '', s, flags=re.S)
     m = re.search(r'<h2>([^<]+)</h2>\s*<p>[^<]*</p>\s*<ul class="it-routes">(.*?)</ul>', s, flags=re.S)
     if not m: continue
