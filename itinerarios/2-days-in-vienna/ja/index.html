@@ -350,6 +350,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "WoW Trainでウィーンから最も速い電車の路線は？", "acceptedAnswer": {"@type": "Answer", "text": "ウィーンからクレムスへの列車：電車で約1時間。"}}, {"@type": "Question", "name": "ウィーンから電車でどんな日帰り旅行ができますか？", "acceptedAnswer": {"@type": "Answer", "text": "電車で2時間以内：ウィーンからクレムスへの列車 (1時間)、ブルノからウィーンへの列車 (1時間30分)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -400,8 +401,25 @@
     </div>
 
     <h2>他の都市からウィーンへ電車で行くには？</h2>
-    <p>WoW Trainで見るウィーン発着の列車ルート：</p>
-    <ul class="it-routes"><li><a href="/rutas/brno-vienna/ja/">ブルノからウィーンへの列車</a></li><li><a href="/rutas/graz-vienna/ja/">グラーツからウィーンへの列車</a></li><li><a href="/rutas/innsbruck-vienna/ja/">インスブルックからウィーンへの列車</a></li><li><a href="/rutas/ljubljana-vienna/ja/">リュブリャナからウィーンへの列車</a></li><li><a href="/rutas/munich-vienna/ja/">ミュンヘンからウィーンへの列車</a></li><li><a href="/rutas/prague-vienna/ja/">プラハからウィーンへの列車</a></li><li><a href="/rutas/vienna-budapest/ja/">ウィーンからブダペストへの列車</a></li><li><a href="/rutas/vienna-krems/ja/">ウィーンからクレムスへの列車</a></li></ul>
+    <!--it-trains--><p>WoW Trainで掲載しているウィーン発着の路線（所要時間順）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">路線</th><th scope="col">電車</th><th scope="col">バス</th><th scope="col">飛行機</th><th scope="col">電車の料金</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/vienna-krems/ja/">ウィーンからクレムスへの列車</a></td><td><strong>1時間</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/brno-vienna/ja/">ブルノからウィーンへの列車</a></td><td><strong>1時間30分</strong></td><td>1時間40分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/vienna-budapest/ja/">ウィーンからブダペストへの列車</a></td><td><strong>2時間20分</strong></td><td>2時間20分</td><td>45分</td><td>—</td></tr>
+        <tr><td><a href="/rutas/graz-vienna/ja/">グラーツからウィーンへの列車</a></td><td><strong>2時間26分</strong></td><td>1時間50分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-vienna/ja/">プラハからウィーンへの列車</a></td><td><strong>4時間12分</strong></td><td>3時間40分</td><td>50分</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-vienna/ja/">ミュンヘンからウィーンへの列車</a></td><td><strong>4時間15分</strong></td><td>5時間5分</td><td>1時間5分</td><td>≈ €29</td></tr>
+        <tr><td><a href="/rutas/innsbruck-vienna/ja/">インスブルックからウィーンへの列車</a></td><td><strong>4時間41分</strong></td><td>5時間10分</td><td>1時間</td><td>—</td></tr>
+        <tr><td><a href="/rutas/ljubljana-vienna/ja/">リュブリャナからウィーンへの列車</a></td><td><strong>5時間25分</strong></td><td>4時間25分</td><td>3時間</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>7路線のうち3路線は、バスより電車の方が速いです。</p>
+    <p style="font-size:13px;color:#6b6c75">所要時間と料金はOmioのデータに基づく目安です。最終的な料金は日付、運行会社、予約時期によって変わります。</p>
+    <h2>ウィーンから電車で行ける日帰り旅行</h2>
+    <p>ウィーンから電車で2時間以内の行き先。日帰りで往復できます：</p>
+    <ul class="it-routes"><li><a href="/rutas/vienna-krems/ja/">ウィーンからクレムスへの列車</a> — 1時間</li><li><a href="/rutas/brno-vienna/ja/">ブルノからウィーンへの列車</a> — 1時間30分</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>AIで自分の旅程を作る</strong>

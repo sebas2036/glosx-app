@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh", "mainEntity": [{"@type": "Question", "name": "在 WoW Train 上，从北京出发最快的火车线路是哪条？", "acceptedAnswer": {"@type": "Answer", "text": "北京 → 承德：乘火车约49分钟。"}}, {"@type": "Question", "name": "从北京乘火车可以去哪些地方一日游？", "acceptedAnswer": {"@type": "Answer", "text": "乘火车 2 小时以内：北京 → 承德 (49分钟)、北京 → 大同 (1小时45分钟)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,24 @@
     </div>
 
     <h2>如何从其他城市乘火车前往北京？</h2>
-    <p>WoW Train 上往返北京的火车路线：</p>
-    <ul class="it-routes"><li><a href="/rutas/beijing-changsha/zh/">北京 → 长沙</a></li><li><a href="/rutas/beijing-chengde/zh/">北京 → 承德</a></li><li><a href="/rutas/beijing-chengdu/zh/">北京 → 成都</a></li><li><a href="/rutas/beijing-chongqing/zh/">北京 → 重庆</a></li><li><a href="/rutas/beijing-dalian/zh/">北京 → 大连</a></li><li><a href="/rutas/beijing-datong/zh/">北京 → 大同</a></li><li><a href="/rutas/beijing-fuzhou/zh/">北京 → 福州</a></li><li><a href="/rutas/beijing-guangzhou/zh/">北京 → 广州</a></li></ul>
+    <!--it-trains--><p>WoW Train 收录的往返北京的火车线路（按时长排序）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">线路</th><th scope="col">火车</th><th scope="col">巴士</th><th scope="col">飞机</th><th scope="col">火车票价起</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/beijing-chengde/zh/">北京 → 承德</a></td><td><strong>49分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-datong/zh/">北京 → 大同</a></td><td><strong>1小时45分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-dalian/zh/">北京 → 大连</a></td><td><strong>3小时36分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-changsha/zh/">北京 → 长沙</a></td><td><strong>5小时10分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-chongqing/zh/">北京 → 重庆</a></td><td><strong>7小时</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-guangzhou/zh/">北京 → 广州</a></td><td><strong>7小时17分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-chengdu/zh/">北京 → 成都</a></td><td><strong>7小时28分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-fuzhou/zh/">北京 → 福州</a></td><td><strong>7小时51分钟</strong></td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:13px;color:#6b6c75">时长和价格为参考值，依据 Omio 的数据。最终价格取决于日期、运营商和购票时间。</p>
+    <h2>从北京乘火车一日游</h2>
+    <p>从北京乘火车 2 小时以内可到达的目的地，可当天往返：</p>
+    <ul class="it-routes"><li><a href="/rutas/beijing-chengde/zh/">北京 → 承德</a> — 49分钟</li><li><a href="/rutas/beijing-datong/zh/">北京 → 大同</a> — 1小时45分钟</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>用 AI 制定你自己的行程</strong>

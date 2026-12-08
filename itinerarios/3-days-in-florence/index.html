@@ -316,6 +316,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Florence on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Florence to Pisa by Train: about 46 min by train."}}, {"@type": "Question", "name": "Which day trips by train can you do from Florence?", "acceptedAnswer": {"@type": "Answer", "text": "Under 2 hours by train: Florence to Pisa by Train (46 min), Florence to Siena by Train (1 h 27 min), Rome to Florence by Train (1 h 27 min), Milan to Florence by Train (1 h 45 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -359,8 +360,22 @@
     </div>
 
     <h2>How do you get to Florence by train from other cities?</h2>
-    <p>Train routes to and from Florence on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/florence-pisa/">Florence to Pisa by Train</a></li><li><a href="/rutas/florence-siena/">Florence to Siena by Train</a></li><li><a href="/rutas/florence-venice/">Florence to Venice by Train</a></li><li><a href="/rutas/milan-florence/">Milan to Florence by Train</a></li><li><a href="/rutas/rome-florence/">Rome to Florence by Train</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Florence on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/florence-pisa/">Florence to Pisa by Train</a></td><td><strong>46 min</strong></td><td>20 min</td><td>—</td><td>≈ €10</td></tr>
+        <tr><td><a href="/rutas/florence-siena/">Florence to Siena by Train</a></td><td><strong>1 h 27 min</strong></td><td>30 min</td><td>—</td><td>≈ €11</td></tr>
+        <tr><td><a href="/rutas/rome-florence/">Rome to Florence by Train</a></td><td><strong>1 h 27 min</strong></td><td>2 h 30 min</td><td>55 min</td><td>≈ €13</td></tr>
+        <tr><td><a href="/rutas/milan-florence/">Milan to Florence by Train</a></td><td><strong>1 h 45 min</strong></td><td>3 h 00 min</td><td>—</td><td>≈ €17</td></tr>
+        <tr><td><a href="/rutas/florence-venice/">Florence to Venice by Train</a></td><td><strong>2 h 01 min</strong></td><td>2 h 20 min</td><td>2 h 55 min</td><td>≈ €20</td></tr>
+      </tbody>
+    </table></div>
+    <p>3 of these 5 routes are faster by train than by bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p>
+    <h2>Day trips by train from Florence</h2>
+    <p>Destinations under 2 hours by train from Florence, so you can go and come back the same day:</p>
+    <ul class="it-routes"><li><a href="/rutas/florence-pisa/">Florence to Pisa by Train</a> — 46 min</li><li><a href="/rutas/florence-siena/">Florence to Siena by Train</a> — 1 h 27 min</li><li><a href="/rutas/rome-florence/">Rome to Florence by Train</a> — 1 h 27 min</li><li><a href="/rutas/milan-florence/">Milan to Florence by Train</a> — 1 h 45 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

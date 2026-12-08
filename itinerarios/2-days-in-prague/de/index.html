@@ -350,6 +350,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Welche ist die schnellste Zugstrecke ab Prag auf WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Prag → Brünn: etwa 2 h 36 min mit dem Zug."}}]}</script>
 </head>
 <body>
   <nav>
@@ -400,8 +401,21 @@
     </div>
 
     <h2>Wie kommt man von anderen Städten mit dem Zug nach Prag?</h2>
-    <p>Zugverbindungen von und nach Prag bei WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/berlin-prague/de/">Berlin → Prag</a></li><li><a href="/rutas/copenhagen-prague/de/">Kopenhagen → Prag</a></li><li><a href="/rutas/munich-prague/de/">München → Prag</a></li><li><a href="/rutas/prague-brno/de/">Prag → Brünn</a></li><li><a href="/rutas/prague-budapest/de/">Prag → Budapest</a></li><li><a href="/rutas/prague-vienna/de/">Prag → Wien</a></li><li><a href="/rutas/vienna-prague/de/">Wien → Prag</a></li></ul>
+    <!--it-trains--><p>Zugstrecken von und nach Prag auf WoW Train, nach Fahrzeit sortiert:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Strecke</th><th scope="col">Zug</th><th scope="col">Bus</th><th scope="col">Flug</th><th scope="col">Zug ab</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/prague-brno/de/">Prag → Brünn</a></td><td><strong>2 h 36 min</strong></td><td>2 h 00 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/berlin-prague/de/">Berlin → Prag</a></td><td><strong>3 h 47 min</strong></td><td>4 h 00 min</td><td>2 h 40 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-vienna/de/">Prag → Wien</a></td><td><strong>4 h 12 min</strong></td><td>3 h 40 min</td><td>50 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/vienna-prague/de/">Wien → Prag</a></td><td><strong>4 h 13 min</strong></td><td>3 h 40 min</td><td>50 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-prague/de/">München → Prag</a></td><td><strong>5 h 37 min</strong></td><td>3 h 30 min</td><td>50 min</td><td>≈ 38 €</td></tr>
+        <tr><td><a href="/rutas/prague-budapest/de/">Prag → Budapest</a></td><td><strong>6 h 51 min</strong></td><td>6 h 00 min</td><td>1 h 10 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/copenhagen-prague/de/">Kopenhagen → Prag</a></td><td><strong>10 h 53 min</strong></td><td>13 h 55 min</td><td>1 h 20 min</td><td>≈ 95 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Auf 2 dieser 7 Strecken ist der Zug schneller als der Bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Fahrzeiten und Preise sind Richtwerte nach Daten von Omio. Der Endpreis hängt von Datum, Anbieter und Buchungszeitpunkt ab.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Eigenen Plan mit KI erstellen</strong>

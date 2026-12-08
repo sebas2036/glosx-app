@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Qual é a rota de trem mais rápida saindo de Veneza no WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Florença → Veneza: cerca de 2 h 01 min de trem."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,19 @@
     </div>
 
     <h2>Como chegar a Veneza de trem a partir de outras cidades?</h2>
-    <p>Rotas de trem de e para Veneza na WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/florence-venice/pt/">Florença → Veneza</a></li><li><a href="/rutas/munich-venice/pt/">Munique → Veneza</a></li><li><a href="/rutas/paris-venice/pt/">Paris → Veneza</a></li><li><a href="/rutas/rome-venice/pt/">Roma → Veneza</a></li><li><a href="/rutas/venice-milan/pt/">Veneza → Milão</a></li></ul>
+    <!--it-trains--><p>Rotas de trem de e para Veneza no WoW Train, ordenadas por duração:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Rota</th><th scope="col">Trem</th><th scope="col">Ônibus</th><th scope="col">Avião</th><th scope="col">Trem desde</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/florence-venice/pt/">Florença → Veneza</a></td><td><strong>2 h 01 min</strong></td><td>2 h 20 min</td><td>2 h 55 min</td><td>≈ 20 €</td></tr>
+        <tr><td><a href="/rutas/venice-milan/pt/">Veneza → Milão</a></td><td><strong>2 h 06 min</strong></td><td>2 h 30 min</td><td>—</td><td>≈ 15 €</td></tr>
+        <tr><td><a href="/rutas/rome-venice/pt/">Roma → Veneza</a></td><td><strong>3 h 31 min</strong></td><td>5 h 20 min</td><td>1 h 05 min</td><td>≈ 28 €</td></tr>
+        <tr><td><a href="/rutas/munich-venice/pt/">Munique → Veneza</a></td><td><strong>6 h 49 min</strong></td><td>6 h 50 min</td><td>1 h 00 min</td><td>≈ 44 €</td></tr>
+        <tr><td><a href="/rutas/paris-venice/pt/">Paris → Veneza</a></td><td><strong>10 h 33 min</strong></td><td>17 h 10 min</td><td>1 h 35 min</td><td>≈ 133 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Em 5 destas 5 rotas o trem é mais rápido que o ônibus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durações e preços aproximados segundo dados da Omio. O preço final depende da data, da operadora e da antecedência.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Monte seu próprio roteiro com IA</strong>

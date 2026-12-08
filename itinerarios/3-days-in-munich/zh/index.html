@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh", "mainEntity": [{"@type": "Question", "name": "在 WoW Train 上，从慕尼黑出发最快的火车线路是哪条？", "acceptedAnswer": {"@type": "Answer", "text": "慕尼黑 → 萨尔茨堡：乘火车约1小时38分钟。"}}, {"@type": "Question", "name": "从慕尼黑乘火车可以去哪些地方一日游？", "acceptedAnswer": {"@type": "Answer", "text": "乘火车 2 小时以内：慕尼黑 → 萨尔茨堡 (1小时38分钟)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>如何从其他城市乘火车前往慕尼黑？</h2>
-    <p>WoW Train 上往返慕尼黑的火车路线：</p>
-    <ul class="it-routes"><li><a href="/rutas/dortmund-munich/zh/">多特蒙德 → 慕尼黑</a></li><li><a href="/rutas/frankfurt-munich/zh/">法兰克福 → 慕尼黑</a></li><li><a href="/rutas/ljubljana-munich/zh/">卢布尔雅那 → 慕尼黑</a></li><li><a href="/rutas/munich-berlin/zh/">慕尼黑 → 柏林</a></li><li><a href="/rutas/munich-paris/zh/">慕尼黑 → 巴黎</a></li><li><a href="/rutas/munich-prague/zh/">慕尼黑 → 布拉格</a></li><li><a href="/rutas/munich-salzburg/zh/">慕尼黑 → 萨尔茨堡</a></li><li><a href="/rutas/munich-venice/zh/">慕尼黑 → 威尼斯</a></li></ul>
+    <!--it-trains--><p>WoW Train 收录的往返慕尼黑的火车线路（按时长排序）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">线路</th><th scope="col">火车</th><th scope="col">巴士</th><th scope="col">飞机</th><th scope="col">火车票价起</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/munich-salzburg/zh/">慕尼黑 → 萨尔茨堡</a></td><td><strong>1小时38分钟</strong></td><td>1小时20分钟</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/frankfurt-munich/zh/">法兰克福 → 慕尼黑</a></td><td><strong>3小时15分钟</strong></td><td>4小时40分钟</td><td>55分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-berlin/zh/">慕尼黑 → 柏林</a></td><td><strong>4小时3分钟</strong></td><td>5小时40分钟</td><td>1小时5分钟</td><td>≈ €52</td></tr>
+        <tr><td><a href="/rutas/munich-paris/zh/">慕尼黑 → 巴黎</a></td><td><strong>5小时22分钟</strong></td><td>11小时50分钟</td><td>1小时35分钟</td><td>≈ €99</td></tr>
+        <tr><td><a href="/rutas/munich-prague/zh/">慕尼黑 → 布拉格</a></td><td><strong>5小时37分钟</strong></td><td>3小时30分钟</td><td>50分钟</td><td>≈ €38</td></tr>
+        <tr><td><a href="/rutas/dortmund-munich/zh/">多特蒙德 → 慕尼黑</a></td><td><strong>5小时38分钟</strong></td><td>8小时45分钟</td><td>1小时5分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/ljubljana-munich/zh/">卢布尔雅那 → 慕尼黑</a></td><td><strong>6小时</strong></td><td>5小时30分钟</td><td>1小时</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-venice/zh/">慕尼黑 → 威尼斯</a></td><td><strong>6小时49分钟</strong></td><td>6小时50分钟</td><td>1小时</td><td>≈ €44</td></tr>
+      </tbody>
+    </table></div>
+    <p>在这8条线路中，有5条乘火车比巴士更快。</p>
+    <p style="font-size:13px;color:#6b6c75">时长和价格为参考值，依据 Omio 的数据。最终价格取决于日期、运营商和购票时间。</p>
+    <h2>从慕尼黑乘火车一日游</h2>
+    <p>从慕尼黑乘火车 2 小时以内可到达的目的地，可当天往返：</p>
+    <ul class="it-routes"><li><a href="/rutas/munich-salzburg/zh/">慕尼黑 → 萨尔茨堡</a> — 1小时38分钟</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>用 AI 制定你自己的行程</strong>

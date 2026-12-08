@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "WoW Trainでマドリードから最も速い電車の路線は？", "acceptedAnswer": {"@type": "Answer", "text": "マドリードからセゴビアへの列車：電車で約27分。"}}, {"@type": "Question", "name": "マドリードから電車でどんな日帰り旅行ができますか？", "acceptedAnswer": {"@type": "Answer", "text": "電車で2時間以内：マドリードからセゴビアへの列車 (27分)、マドリードからサラマンカへの列車 (1時間40分)、マドリードからコルドバへの列車 (1時間50分)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>他の都市からマドリードへ電車で行くには？</h2>
-    <p>WoW Trainで見るマドリード発着の列車ルート：</p>
-    <ul class="it-routes"><li><a href="/rutas/alicante-madrid/ja/">アリカンテからマドリードへの列車</a></li><li><a href="/rutas/madrid-barcelona/ja/">マドリードからバルセロナへの列車</a></li><li><a href="/rutas/madrid-cordoba/ja/">マドリードからコルドバへの列車</a></li><li><a href="/rutas/madrid-granada/ja/">マドリードからグラナダへの列車</a></li><li><a href="/rutas/madrid-malaga/ja/">マドリードからマラガへの列車</a></li><li><a href="/rutas/madrid-salamanca/ja/">マドリードからサラマンカへの列車</a></li><li><a href="/rutas/madrid-segovia/ja/">マドリードからセゴビアへの列車</a></li><li><a href="/rutas/madrid-seville/ja/">マドリードからセビリアへの列車</a></li></ul>
+    <!--it-trains--><p>WoW Trainで掲載しているマドリード発着の路線（所要時間順）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">路線</th><th scope="col">電車</th><th scope="col">バス</th><th scope="col">飛行機</th><th scope="col">電車の料金</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/madrid-segovia/ja/">マドリードからセゴビアへの列車</a></td><td><strong>27分</strong></td><td>1時間23分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-salamanca/ja/">マドリードからサラマンカへの列車</a></td><td><strong>1時間40分</strong></td><td>2時間53分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-cordoba/ja/">マドリードからコルドバへの列車</a></td><td><strong>1時間50分</strong></td><td>5時間35分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/alicante-madrid/ja/">アリカンテからマドリードへの列車</a></td><td><strong>2時間30分</strong></td><td>4時間40分</td><td>1時間5分</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-seville/ja/">マドリードからセビリアへの列車</a></td><td><strong>2時間38分</strong></td><td>4時間50分</td><td>1時間10分</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-malaga/ja/">マドリードからマラガへの列車</a></td><td><strong>2時間47分</strong></td><td>4時間50分</td><td>1時間15分</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-barcelona/ja/">マドリードからバルセロナへの列車</a></td><td><strong>3時間2分</strong></td><td>5時間40分</td><td>1時間15分</td><td>≈ €27</td></tr>
+        <tr><td><a href="/rutas/madrid-granada/ja/">マドリードからグラナダへの列車</a></td><td><strong>3時間34分</strong></td><td>5時間3分</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>8路線のうち8路線は、バスより電車の方が速いです。</p>
+    <p style="font-size:13px;color:#6b6c75">所要時間と料金はOmioのデータに基づく目安です。最終的な料金は日付、運行会社、予約時期によって変わります。</p>
+    <h2>マドリードから電車で行ける日帰り旅行</h2>
+    <p>マドリードから電車で2時間以内の行き先。日帰りで往復できます：</p>
+    <ul class="it-routes"><li><a href="/rutas/madrid-segovia/ja/">マドリードからセゴビアへの列車</a> — 27分</li><li><a href="/rutas/madrid-salamanca/ja/">マドリードからサラマンカへの列車</a> — 1時間40分</li><li><a href="/rutas/madrid-cordoba/ja/">マドリードからコルドバへの列車</a> — 1時間50分</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>AIで自分の旅程を作る</strong>

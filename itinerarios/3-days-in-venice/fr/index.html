@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quel est le trajet en train le plus rapide depuis Venise sur WoW Train ?", "acceptedAnswer": {"@type": "Answer", "text": "Train de Florence à Venise : environ 2 h 01 min en train."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,19 @@
     </div>
 
     <h2>Comment rejoindre Venise en train depuis d’autres villes ?</h2>
-    <p>Itinéraires en train depuis et vers Venise sur WoW Train :</p>
-    <ul class="it-routes"><li><a href="/rutas/florence-venice/fr/">Train de Florence à Venise</a></li><li><a href="/rutas/munich-venice/fr/">Train de Munich à Venise</a></li><li><a href="/rutas/paris-venice/fr/">Train de Paris à Venise</a></li><li><a href="/rutas/rome-venice/fr/">Train de Rome à Venise</a></li><li><a href="/rutas/venice-milan/fr/">Train de Venise à Milan</a></li></ul>
+    <!--it-trains--><p>Trajets en train depuis et vers Venise sur WoW Train, classés par durée :</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Trajet</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Avion</th><th scope="col">Train dès</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/florence-venice/fr/">Train de Florence à Venise</a></td><td><strong>2 h 01 min</strong></td><td>2 h 20 min</td><td>2 h 55 min</td><td>≈ 20 €</td></tr>
+        <tr><td><a href="/rutas/venice-milan/fr/">Train de Venise à Milan</a></td><td><strong>2 h 06 min</strong></td><td>2 h 30 min</td><td>—</td><td>≈ 15 €</td></tr>
+        <tr><td><a href="/rutas/rome-venice/fr/">Train de Rome à Venise</a></td><td><strong>3 h 31 min</strong></td><td>5 h 20 min</td><td>1 h 05 min</td><td>≈ 28 €</td></tr>
+        <tr><td><a href="/rutas/munich-venice/fr/">Train de Munich à Venise</a></td><td><strong>6 h 49 min</strong></td><td>6 h 50 min</td><td>1 h 00 min</td><td>≈ 44 €</td></tr>
+        <tr><td><a href="/rutas/paris-venice/fr/">Train de Paris à Venise</a></td><td><strong>10 h 33 min</strong></td><td>17 h 10 min</td><td>1 h 35 min</td><td>≈ 133 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Sur 5 de ces 5 trajets, le train est plus rapide que le bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durées et prix indicatifs selon les données d’Omio. Le prix final dépend de la date, de l’opérateur et de l’anticipation.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Créez votre propre programme avec l’IA</strong>

@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "WoW Trainでロンドンから最も速い電車の路線は？", "acceptedAnswer": {"@type": "Answer", "text": "ロンドンからケンブリッジへの列車：電車で約45分。"}}, {"@type": "Question", "name": "ロンドンから電車でどんな日帰り旅行ができますか？", "acceptedAnswer": {"@type": "Answer", "text": "電車で2時間以内：ロンドンからケンブリッジへの列車 (45分)、ロンドンからオックスフォードへの列車 (45分)、ボストンからニューロンドンへの鉄道 (1時間32分)、ロンドンからブリュッセルへの列車 (1時間57分)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>他の都市からロンドンへ電車で行くには？</h2>
-    <p>WoW Trainで見るロンドン発着の列車ルート：</p>
-    <ul class="it-routes"><li><a href="/rutas/boston-new-london/ja/">ボストンからニューロンドンへの鉄道</a></li><li><a href="/rutas/london-amsterdam/ja/">ロンドンからアムステルダムへの列車</a></li><li><a href="/rutas/london-brussels/ja/">ロンドンからブリュッセルへの列車</a></li><li><a href="/rutas/london-cambridge/ja/">ロンドンからケンブリッジへの列車</a></li><li><a href="/rutas/london-edinburgh/ja/">ロンドンからエディンバラへの列車</a></li><li><a href="/rutas/london-liverpool/ja/">ロンドンからリバプールへの列車</a></li><li><a href="/rutas/london-manchester/ja/">ロンドンからマンチェスターへの列車</a></li><li><a href="/rutas/london-oxford/ja/">ロンドンからオックスフォードへの列車</a></li></ul>
+    <!--it-trains--><p>WoW Trainで掲載しているロンドン発着の路線（所要時間順）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">路線</th><th scope="col">電車</th><th scope="col">バス</th><th scope="col">飛行機</th><th scope="col">電車の料金</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/london-cambridge/ja/">ロンドンからケンブリッジへの列車</a></td><td><strong>45分</strong></td><td>1時間20分</td><td>—</td><td>≈ €13</td></tr>
+        <tr><td><a href="/rutas/london-oxford/ja/">ロンドンからオックスフォードへの列車</a></td><td><strong>45分</strong></td><td>1時間44分</td><td>—</td><td>≈ €15</td></tr>
+        <tr><td><a href="/rutas/boston-new-london/ja/">ボストンからニューロンドンへの鉄道</a></td><td><strong>1時間32分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/london-brussels/ja/">ロンドンからブリュッセルへの列車</a></td><td><strong>1時間57分</strong></td><td>8時間20分</td><td>1時間5分</td><td>≈ €43</td></tr>
+        <tr><td><a href="/rutas/london-manchester/ja/">ロンドンからマンチェスターへの列車</a></td><td><strong>2時間6分</strong></td><td>3時間40分</td><td>55分</td><td>≈ €13</td></tr>
+        <tr><td><a href="/rutas/london-liverpool/ja/">ロンドンからリバプールへの列車</a></td><td><strong>2時間16分</strong></td><td>4時間55分</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/london-amsterdam/ja/">ロンドンからアムステルダムへの列車</a></td><td><strong>3時間59分</strong></td><td>11時間</td><td>1時間</td><td>≈ €83</td></tr>
+        <tr><td><a href="/rutas/london-edinburgh/ja/">ロンドンからエディンバラへの列車</a></td><td><strong>4時間6分</strong></td><td>7時間50分</td><td>1時間15分</td><td>≈ €43</td></tr>
+      </tbody>
+    </table></div>
+    <p>7路線のうち7路線は、バスより電車の方が速いです。</p>
+    <p style="font-size:13px;color:#6b6c75">所要時間と料金はOmioのデータに基づく目安です。最終的な料金は日付、運行会社、予約時期によって変わります。</p>
+    <h2>ロンドンから電車で行ける日帰り旅行</h2>
+    <p>ロンドンから電車で2時間以内の行き先。日帰りで往復できます：</p>
+    <ul class="it-routes"><li><a href="/rutas/london-cambridge/ja/">ロンドンからケンブリッジへの列車</a> — 45分</li><li><a href="/rutas/london-oxford/ja/">ロンドンからオックスフォードへの列車</a> — 45分</li><li><a href="/rutas/boston-new-london/ja/">ボストンからニューロンドンへの鉄道</a> — 1時間32分</li><li><a href="/rutas/london-brussels/ja/">ロンドンからブリュッセルへの列車</a> — 1時間57分</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>AIで自分の旅程を作る</strong>

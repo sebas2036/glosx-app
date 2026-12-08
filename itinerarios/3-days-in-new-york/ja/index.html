@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "WoW Trainでニューヨークから最も速い電車の路線は？", "acceptedAnswer": {"@type": "Answer", "text": "ニューヨークからブリッジポートへの鉄道：電車で約1時間12分。"}}, {"@type": "Question", "name": "ニューヨークから電車でどんな日帰り旅行ができますか？", "acceptedAnswer": {"@type": "Answer", "text": "電車で2時間以内：ニューヨークからブリッジポートへの鉄道 (1時間12分)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,24 @@
     </div>
 
     <h2>他の都市からニューヨークへ電車で行くには？</h2>
-    <p>WoW Trainで見るニューヨーク発着の列車ルート：</p>
-    <ul class="it-routes"><li><a href="/rutas/new-york-albany/ja/">ニューヨークからオールバニへの鉄道</a></li><li><a href="/rutas/new-york-alexandria/ja/">ニューヨークからアレクサンドリアへの鉄道</a></li><li><a href="/rutas/new-york-atlanta/ja/">ニューヨークからアトランタへの鉄道</a></li><li><a href="/rutas/new-york-baltimore/ja/">ニューヨークからボルチモアへの鉄道</a></li><li><a href="/rutas/new-york-boston/ja/">ニューヨークからボストンへの鉄道</a></li><li><a href="/rutas/new-york-bridgeport/ja/">ニューヨークからブリッジポートへの鉄道</a></li><li><a href="/rutas/new-york-buffalo/ja/">ニューヨークからバッファローへの鉄道</a></li><li><a href="/rutas/new-york-charleston/ja/">ニューヨークからチャールストンへの鉄道</a></li></ul>
+    <!--it-trains--><p>WoW Trainで掲載しているニューヨーク発着の路線（所要時間順）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">路線</th><th scope="col">電車</th><th scope="col">バス</th><th scope="col">飛行機</th><th scope="col">電車の料金</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/new-york-bridgeport/ja/">ニューヨークからブリッジポートへの鉄道</a></td><td><strong>1時間12分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-baltimore/ja/">ニューヨークからボルチモアへの鉄道</a></td><td><strong>2時間17分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-albany/ja/">ニューヨークからオールバニへの鉄道</a></td><td><strong>2時間20分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-boston/ja/">ニューヨークからボストンへの鉄道</a></td><td><strong>3時間41分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-alexandria/ja/">ニューヨークからアレクサンドリアへの鉄道</a></td><td><strong>4時間8分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-buffalo/ja/">ニューヨークからバッファローへの鉄道</a></td><td><strong>8時間</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-charleston/ja/">ニューヨークからチャールストンへの鉄道</a></td><td><strong>13時間27分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/new-york-atlanta/ja/">ニューヨークからアトランタへの鉄道</a></td><td><strong>18時間19分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:13px;color:#6b6c75">所要時間と料金はOmioのデータに基づく目安です。最終的な料金は日付、運行会社、予約時期によって変わります。</p>
+    <h2>ニューヨークから電車で行ける日帰り旅行</h2>
+    <p>ニューヨークから電車で2時間以内の行き先。日帰りで往復できます：</p>
+    <ul class="it-routes"><li><a href="/rutas/new-york-bridgeport/ja/">ニューヨークからブリッジポートへの鉄道</a> — 1時間12分</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>AIで自分の旅程を作る</strong>

@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Qual é a rota de trem mais rápida saindo de Zurique no WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Zurique → Lucerna: cerca de 41 min de trem."}}, {"@type": "Question", "name": "Quais bate-voltas de trem dá para fazer saindo de Zurique?", "acceptedAnswer": {"@type": "Answer", "text": "A menos de 2 horas de trem: Zurique → Lucerna (41 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,23 @@
     </div>
 
     <h2>Como chegar a Zurique de trem a partir de outras cidades?</h2>
-    <p>Rotas de trem de e para Zurique na WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/milan-zurich/pt/">Milão → Zurique</a></li><li><a href="/rutas/paris-zurich/pt/">Paris → Zurique</a></li><li><a href="/rutas/zurich-geneva/pt/">Zurique → Genebra</a></li><li><a href="/rutas/zurich-lucerne/pt/">Zurique → Lucerna</a></li><li><a href="/rutas/zurich-milan/pt/">Zurique → Milão</a></li><li><a href="/rutas/zurich-munich/pt/">Zurique → Munique</a></li></ul>
+    <!--it-trains--><p>Rotas de trem de e para Zurique no WoW Train, ordenadas por duração:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Rota</th><th scope="col">Trem</th><th scope="col">Ônibus</th><th scope="col">Avião</th><th scope="col">Trem desde</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/zurich-lucerne/pt/">Zurique → Lucerna</a></td><td><strong>41 min</strong></td><td>40 min</td><td>—</td><td>≈ 19 €</td></tr>
+        <tr><td><a href="/rutas/zurich-geneva/pt/">Zurique → Genebra</a></td><td><strong>2 h 51 min</strong></td><td>3 h 10 min</td><td>50 min</td><td>≈ 58 €</td></tr>
+        <tr><td><a href="/rutas/milan-zurich/pt/">Milão → Zurique</a></td><td><strong>3 h 17 min</strong></td><td>3 h 00 min</td><td>55 min</td><td>≈ 57 €</td></tr>
+        <tr><td><a href="/rutas/zurich-milan/pt/">Zurique → Milão</a></td><td><strong>3 h 17 min</strong></td><td>3 h 00 min</td><td>55 min</td><td>≈ 55 €</td></tr>
+        <tr><td><a href="/rutas/zurich-munich/pt/">Zurique → Munique</a></td><td><strong>3 h 45 min</strong></td><td>3 h 20 min</td><td>55 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/paris-zurich/pt/">Paris → Zurique</a></td><td><strong>4 h 26 min</strong></td><td>9 h 50 min</td><td>1 h 05 min</td><td>≈ 79 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Em 2 destas 6 rotas o trem é mais rápido que o ônibus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durações e preços aproximados segundo dados da Omio. O preço final depende da data, da operadora e da antecedência.</p>
+    <h2>Bate-voltas de trem saindo de Zurique</h2>
+    <p>Destinos a menos de 2 horas de trem de Zurique, para ir e voltar no mesmo dia:</p>
+    <ul class="it-routes"><li><a href="/rutas/zurich-lucerne/pt/">Zurique → Lucerna</a> — 41 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Monte seu próprio roteiro com IA</strong>

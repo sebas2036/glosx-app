@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "WoW Trainで大阪から最も速い電車の路線は？", "acceptedAnswer": {"@type": "Answer", "text": "大阪 → 姫路：電車で約28分。"}}, {"@type": "Question", "name": "大阪から電車でどんな日帰り旅行ができますか？", "acceptedAnswer": {"@type": "Answer", "text": "電車で2時間以内：大阪 → 姫路 (28分)、関西空港 → 大阪 (50分)、大阪 → 福山 (1時間1分)、大阪 → 広島 (1時間20分)、大阪 → 浜松 (1時間21分)、大阪 → 福知山 (1時間38分)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,24 @@
     </div>
 
     <h2>他の都市から大阪へ電車で行くには？</h2>
-    <p>WoW Trainで見る大阪発着の列車ルート：</p>
-    <ul class="it-routes"><li><a href="/rutas/kansai-airport-osaka/ja/">関西空港 → 大阪</a></li><li><a href="/rutas/osaka-fukuchiyama/ja/">大阪 → 福知山</a></li><li><a href="/rutas/osaka-fukuoka/ja/">大阪 → 福岡</a></li><li><a href="/rutas/osaka-fukuyama/ja/">大阪 → 福山</a></li><li><a href="/rutas/osaka-hamamatsu/ja/">大阪 → 浜松</a></li><li><a href="/rutas/osaka-himeji/ja/">大阪 → 姫路</a></li><li><a href="/rutas/osaka-hiroshima/ja/">大阪 → 広島</a></li><li><a href="/rutas/osaka-kagoshima/ja/">大阪 → 鹿児島</a></li></ul>
+    <!--it-trains--><p>WoW Trainで掲載している大阪発着の路線（所要時間順）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">路線</th><th scope="col">電車</th><th scope="col">バス</th><th scope="col">飛行機</th><th scope="col">電車の料金</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/osaka-himeji/ja/">大阪 → 姫路</a></td><td><strong>28分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/kansai-airport-osaka/ja/">関西空港 → 大阪</a></td><td><strong>50分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-fukuyama/ja/">大阪 → 福山</a></td><td><strong>1時間1分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-hiroshima/ja/">大阪 → 広島</a></td><td><strong>1時間20分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-hamamatsu/ja/">大阪 → 浜松</a></td><td><strong>1時間21分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-fukuchiyama/ja/">大阪 → 福知山</a></td><td><strong>1時間38分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-fukuoka/ja/">大阪 → 福岡</a></td><td><strong>2時間24分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/osaka-kagoshima/ja/">大阪 → 鹿児島</a></td><td><strong>3時間50分</strong></td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:13px;color:#6b6c75">所要時間と料金はOmioのデータに基づく目安です。最終的な料金は日付、運行会社、予約時期によって変わります。</p>
+    <h2>大阪から電車で行ける日帰り旅行</h2>
+    <p>大阪から電車で2時間以内の行き先。日帰りで往復できます：</p>
+    <ul class="it-routes"><li><a href="/rutas/osaka-himeji/ja/">大阪 → 姫路</a> — 28分</li><li><a href="/rutas/kansai-airport-osaka/ja/">関西空港 → 大阪</a> — 50分</li><li><a href="/rutas/osaka-fukuyama/ja/">大阪 → 福山</a> — 1時間1分</li><li><a href="/rutas/osaka-hiroshima/ja/">大阪 → 広島</a> — 1時間20分</li><li><a href="/rutas/osaka-hamamatsu/ja/">大阪 → 浜松</a> — 1時間21分</li><li><a href="/rutas/osaka-fukuchiyama/ja/">大阪 → 福知山</a> — 1時間38分</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>AIで自分の旅程を作る</strong>

@@ -350,6 +350,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh", "mainEntity": [{"@type": "Question", "name": "在 WoW Train 上，从布拉格出发最快的火车线路是哪条？", "acceptedAnswer": {"@type": "Answer", "text": "布拉格 → 布尔诺：乘火车约2小时36分钟。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -400,8 +401,21 @@
     </div>
 
     <h2>如何从其他城市乘火车前往布拉格？</h2>
-    <p>WoW Train 上往返布拉格的火车路线：</p>
-    <ul class="it-routes"><li><a href="/rutas/berlin-prague/zh/">柏林 → 布拉格</a></li><li><a href="/rutas/copenhagen-prague/zh/">哥本哈根 → 布拉格</a></li><li><a href="/rutas/munich-prague/zh/">慕尼黑 → 布拉格</a></li><li><a href="/rutas/prague-brno/zh/">布拉格 → 布尔诺</a></li><li><a href="/rutas/prague-budapest/zh/">布拉格 → 布达佩斯</a></li><li><a href="/rutas/prague-vienna/zh/">布拉格 → 维也纳</a></li><li><a href="/rutas/vienna-prague/zh/">维也纳 → 布拉格</a></li></ul>
+    <!--it-trains--><p>WoW Train 收录的往返布拉格的火车线路（按时长排序）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">线路</th><th scope="col">火车</th><th scope="col">巴士</th><th scope="col">飞机</th><th scope="col">火车票价起</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/prague-brno/zh/">布拉格 → 布尔诺</a></td><td><strong>2小时36分钟</strong></td><td>2小时</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/berlin-prague/zh/">柏林 → 布拉格</a></td><td><strong>3小时47分钟</strong></td><td>4小时</td><td>2小时40分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-vienna/zh/">布拉格 → 维也纳</a></td><td><strong>4小时12分钟</strong></td><td>3小时40分钟</td><td>50分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/vienna-prague/zh/">维也纳 → 布拉格</a></td><td><strong>4小时13分钟</strong></td><td>3小时40分钟</td><td>50分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-prague/zh/">慕尼黑 → 布拉格</a></td><td><strong>5小时37分钟</strong></td><td>3小时30分钟</td><td>50分钟</td><td>≈ €38</td></tr>
+        <tr><td><a href="/rutas/prague-budapest/zh/">布拉格 → 布达佩斯</a></td><td><strong>6小时51分钟</strong></td><td>6小时</td><td>1小时10分钟</td><td>—</td></tr>
+        <tr><td><a href="/rutas/copenhagen-prague/zh/">哥本哈根 → 布拉格</a></td><td><strong>10小时53分钟</strong></td><td>13小时55分钟</td><td>1小时20分钟</td><td>≈ €95</td></tr>
+      </tbody>
+    </table></div>
+    <p>在这7条线路中，有2条乘火车比巴士更快。</p>
+    <p style="font-size:13px;color:#6b6c75">时长和价格为参考值，依据 Omio 的数据。最终价格取决于日期、运营商和购票时间。</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>用 AI 制定你自己的行程</strong>

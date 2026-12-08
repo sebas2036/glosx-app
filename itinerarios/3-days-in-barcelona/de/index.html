@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Welche ist die schnellste Zugstrecke ab Barcelona auf WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona → Girona: etwa 39 min mit dem Zug."}}, {"@type": "Question", "name": "Welche Tagesausflüge mit dem Zug kann man ab Barcelona machen?", "acceptedAnswer": {"@type": "Answer", "text": "Unter 2 Stunden mit dem Zug: Barcelona → Girona (39 min), Saragossa → Barcelona (1 h 38 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>Wie kommt man von anderen Städten mit dem Zug nach Barcelona?</h2>
-    <p>Zugverbindungen von und nach Barcelona bei WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/barcelona-girona/de/">Barcelona → Girona</a></li><li><a href="/rutas/barcelona-lyon/de/">Barcelona → Lyon</a></li><li><a href="/rutas/barcelona-seville/de/">Barcelona → Sevilla</a></li><li><a href="/rutas/barcelona-valencia/de/">Barcelona → Valencia</a></li><li><a href="/rutas/madrid-barcelona/de/">Madrid → Barcelona</a></li><li><a href="/rutas/malaga-barcelona/de/">Málaga → Barcelona</a></li><li><a href="/rutas/paris-barcelona/de/">Paris → Barcelona</a></li><li><a href="/rutas/zaragoza-barcelona/de/">Saragossa → Barcelona</a></li></ul>
+    <!--it-trains--><p>Zugstrecken von und nach Barcelona auf WoW Train, nach Fahrzeit sortiert:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Strecke</th><th scope="col">Zug</th><th scope="col">Bus</th><th scope="col">Flug</th><th scope="col">Zug ab</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/barcelona-girona/de/">Barcelona → Girona</a></td><td><strong>39 min</strong></td><td>40 min</td><td>—</td><td>≈ 8 €</td></tr>
+        <tr><td><a href="/rutas/zaragoza-barcelona/de/">Saragossa → Barcelona</a></td><td><strong>1 h 38 min</strong></td><td>2 h 50 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/barcelona-valencia/de/">Barcelona → Valencia</a></td><td><strong>2 h 54 min</strong></td><td>3 h 30 min</td><td>3 h 00 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-barcelona/de/">Madrid → Barcelona</a></td><td><strong>3 h 02 min</strong></td><td>5 h 40 min</td><td>1 h 15 min</td><td>≈ 27 €</td></tr>
+        <tr><td><a href="/rutas/barcelona-lyon/de/">Barcelona → Lyon</a></td><td><strong>5 h 06 min</strong></td><td>7 h 15 min</td><td>1 h 25 min</td><td>≈ 78 €</td></tr>
+        <tr><td><a href="/rutas/barcelona-seville/de/">Barcelona → Sevilla</a></td><td><strong>6 h 22 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/malaga-barcelona/de/">Málaga → Barcelona</a></td><td><strong>6 h 50 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/paris-barcelona/de/">Paris → Barcelona</a></td><td><strong>6 h 50 min</strong></td><td>10 h 20 min</td><td>1 h 40 min</td><td>≈ 91 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Auf 6 dieser 6 Strecken ist der Zug schneller als der Bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Fahrzeiten und Preise sind Richtwerte nach Daten von Omio. Der Endpreis hängt von Datum, Anbieter und Buchungszeitpunkt ab.</p>
+    <h2>Tagesausflüge mit dem Zug ab Barcelona</h2>
+    <p>Ziele unter 2 Stunden Zugfahrt ab Barcelona, für Hin- und Rückfahrt am selben Tag:</p>
+    <ul class="it-routes"><li><a href="/rutas/barcelona-girona/de/">Barcelona → Girona</a> — 39 min</li><li><a href="/rutas/zaragoza-barcelona/de/">Saragossa → Barcelona</a> — 1 h 38 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Eigenen Plan mit KI erstellen</strong>

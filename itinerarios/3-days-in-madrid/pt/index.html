@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Qual é a rota de trem mais rápida saindo de Madri no WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Madrid → Segóvia: cerca de 27 min de trem."}}, {"@type": "Question", "name": "Quais bate-voltas de trem dá para fazer saindo de Madri?", "acceptedAnswer": {"@type": "Answer", "text": "A menos de 2 horas de trem: Madrid → Segóvia (27 min), Madrid → Salamanca (1 h 40 min), Madrid → Córdova (1 h 50 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>Como chegar a Madri de trem a partir de outras cidades?</h2>
-    <p>Rotas de trem de e para Madri na WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/alicante-madrid/pt/">Alicante → Madrid</a></li><li><a href="/rutas/madrid-barcelona/pt/">Madrid → Barcelona</a></li><li><a href="/rutas/madrid-cordoba/pt/">Madrid → Córdova</a></li><li><a href="/rutas/madrid-granada/pt/">Madrid → Granada</a></li><li><a href="/rutas/madrid-malaga/pt/">Madrid → Málaga</a></li><li><a href="/rutas/madrid-salamanca/pt/">Madrid → Salamanca</a></li><li><a href="/rutas/madrid-segovia/pt/">Madrid → Segóvia</a></li><li><a href="/rutas/madrid-seville/pt/">Madrid → Sevilha</a></li></ul>
+    <!--it-trains--><p>Rotas de trem de e para Madri no WoW Train, ordenadas por duração:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Rota</th><th scope="col">Trem</th><th scope="col">Ônibus</th><th scope="col">Avião</th><th scope="col">Trem desde</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/madrid-segovia/pt/">Madrid → Segóvia</a></td><td><strong>27 min</strong></td><td>1 h 23 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-salamanca/pt/">Madrid → Salamanca</a></td><td><strong>1 h 40 min</strong></td><td>2 h 53 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-cordoba/pt/">Madrid → Córdova</a></td><td><strong>1 h 50 min</strong></td><td>5 h 35 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/alicante-madrid/pt/">Alicante → Madrid</a></td><td><strong>2 h 30 min</strong></td><td>4 h 40 min</td><td>1 h 05 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-seville/pt/">Madrid → Sevilha</a></td><td><strong>2 h 38 min</strong></td><td>4 h 50 min</td><td>1 h 10 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-malaga/pt/">Madrid → Málaga</a></td><td><strong>2 h 47 min</strong></td><td>4 h 50 min</td><td>1 h 15 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-barcelona/pt/">Madrid → Barcelona</a></td><td><strong>3 h 02 min</strong></td><td>5 h 40 min</td><td>1 h 15 min</td><td>≈ 27 €</td></tr>
+        <tr><td><a href="/rutas/madrid-granada/pt/">Madrid → Granada</a></td><td><strong>3 h 34 min</strong></td><td>5 h 03 min</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Em 8 destas 8 rotas o trem é mais rápido que o ônibus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durações e preços aproximados segundo dados da Omio. O preço final depende da data, da operadora e da antecedência.</p>
+    <h2>Bate-voltas de trem saindo de Madri</h2>
+    <p>Destinos a menos de 2 horas de trem de Madri, para ir e voltar no mesmo dia:</p>
+    <ul class="it-routes"><li><a href="/rutas/madrid-segovia/pt/">Madrid → Segóvia</a> — 27 min</li><li><a href="/rutas/madrid-salamanca/pt/">Madrid → Salamanca</a> — 1 h 40 min</li><li><a href="/rutas/madrid-cordoba/pt/">Madrid → Córdova</a> — 1 h 50 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Monte seu próprio roteiro com IA</strong>

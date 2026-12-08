@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Budapest on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Vienna to Budapest by Train: about 2 h 20 min by train."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,16 @@
     </div>
 
     <h2>How do you get to Budapest by train from other cities?</h2>
-    <p>Train routes to and from Budapest on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/budapest-ljubljana/">Budapest to Ljubljana by Train</a></li><li><a href="/rutas/prague-budapest/">Prague to Budapest by Train</a></li><li><a href="/rutas/vienna-budapest/">Vienna to Budapest by Train</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Budapest on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/vienna-budapest/">Vienna to Budapest by Train</a></td><td><strong>2 h 20 min</strong></td><td>2 h 20 min</td><td>45 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-budapest/">Prague to Budapest by Train</a></td><td><strong>6 h 51 min</strong></td><td>6 h 00 min</td><td>1 h 10 min</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>0 of these 2 routes are faster by train than by bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

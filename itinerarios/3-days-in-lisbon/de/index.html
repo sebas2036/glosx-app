@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Welche ist die schnellste Zugstrecke ab Lissabon auf WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Lissabon → Porto: etwa 2 h 39 min mit dem Zug."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,16 @@
     </div>
 
     <h2>Wie kommt man von anderen Städten mit dem Zug nach Lissabon?</h2>
-    <p>Zugverbindungen von und nach Lissabon bei WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/lisbon-faro/de/">Lissabon → Faro</a></li><li><a href="/rutas/lisbon-porto/de/">Lissabon → Porto</a></li></ul>
+    <!--it-trains--><p>Zugstrecken von und nach Lissabon auf WoW Train, nach Fahrzeit sortiert:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Strecke</th><th scope="col">Zug</th><th scope="col">Bus</th><th scope="col">Flug</th><th scope="col">Zug ab</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/lisbon-porto/de/">Lissabon → Porto</a></td><td><strong>2 h 39 min</strong></td><td>3 h 00 min</td><td>50 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/lisbon-faro/de/">Lissabon → Faro</a></td><td><strong>2 h 52 min</strong></td><td>3 h 15 min</td><td>50 min</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Auf 2 dieser 2 Strecken ist der Zug schneller als der Bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Fahrzeiten und Preise sind Richtwerte nach Daten von Omio. Der Endpreis hängt von Datum, Anbieter und Buchungszeitpunkt ab.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Eigenen Plan mit KI erstellen</strong>

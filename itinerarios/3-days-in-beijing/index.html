@@ -316,6 +316,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Beijing on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Beijing → Chengde: about 49 min by train."}}, {"@type": "Question", "name": "Which day trips by train can you do from Beijing?", "acceptedAnswer": {"@type": "Answer", "text": "Under 2 hours by train: Beijing → Chengde (49 min), Beijing → Datong (1 h 45 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -359,8 +360,24 @@
     </div>
 
     <h2>How do you get to Beijing by train from other cities?</h2>
-    <p>Train routes to and from Beijing on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/beijing-changsha/">Beijing → Changsha</a></li><li><a href="/rutas/beijing-chengde/">Beijing → Chengde</a></li><li><a href="/rutas/beijing-chengdu/">Beijing → Chengdu</a></li><li><a href="/rutas/beijing-chongqing/">Beijing → Chongqing</a></li><li><a href="/rutas/beijing-dalian/">Beijing → Dalian</a></li><li><a href="/rutas/beijing-datong/">Beijing → Datong</a></li><li><a href="/rutas/beijing-fuzhou/">Beijing → Fuzhou</a></li><li><a href="/rutas/beijing-guangzhou/">Beijing → Guangzhou</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Beijing on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/beijing-chengde/">Beijing → Chengde</a></td><td><strong>49 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-datong/">Beijing → Datong</a></td><td><strong>1 h 45 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-dalian/">Beijing → Dalian</a></td><td><strong>3 h 36 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-changsha/">Beijing → Changsha</a></td><td><strong>5 h 10 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-chongqing/">Beijing → Chongqing</a></td><td><strong>7 h 00 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-guangzhou/">Beijing → Guangzhou</a></td><td><strong>7 h 17 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-chengdu/">Beijing → Chengdu</a></td><td><strong>7 h 28 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/beijing-fuzhou/">Beijing → Fuzhou</a></td><td><strong>7 h 51 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p>
+    <h2>Day trips by train from Beijing</h2>
+    <p>Destinations under 2 hours by train from Beijing, so you can go and come back the same day:</p>
+    <ul class="it-routes"><li><a href="/rutas/beijing-chengde/">Beijing → Chengde</a> — 49 min</li><li><a href="/rutas/beijing-datong/">Beijing → Datong</a> — 1 h 45 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

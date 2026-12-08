@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Welche ist die schnellste Zugstrecke ab Wien auf WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Wien → Krems: etwa 1 h 00 min mit dem Zug."}}, {"@type": "Question", "name": "Welche Tagesausflüge mit dem Zug kann man ab Wien machen?", "acceptedAnswer": {"@type": "Answer", "text": "Unter 2 Stunden mit dem Zug: Wien → Krems (1 h 00 min), Brünn → Wien (1 h 30 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>Wie kommt man von anderen Städten mit dem Zug nach Wien?</h2>
-    <p>Zugverbindungen von und nach Wien bei WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/brno-vienna/de/">Brünn → Wien</a></li><li><a href="/rutas/graz-vienna/de/">Graz → Wien</a></li><li><a href="/rutas/innsbruck-vienna/de/">Innsbruck → Wien</a></li><li><a href="/rutas/ljubljana-vienna/de/">Ljubljana → Wien</a></li><li><a href="/rutas/munich-vienna/de/">München → Wien</a></li><li><a href="/rutas/prague-vienna/de/">Prag → Wien</a></li><li><a href="/rutas/vienna-budapest/de/">Wien → Budapest</a></li><li><a href="/rutas/vienna-krems/de/">Wien → Krems</a></li></ul>
+    <!--it-trains--><p>Zugstrecken von und nach Wien auf WoW Train, nach Fahrzeit sortiert:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Strecke</th><th scope="col">Zug</th><th scope="col">Bus</th><th scope="col">Flug</th><th scope="col">Zug ab</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/vienna-krems/de/">Wien → Krems</a></td><td><strong>1 h 00 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/brno-vienna/de/">Brünn → Wien</a></td><td><strong>1 h 30 min</strong></td><td>1 h 40 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/vienna-budapest/de/">Wien → Budapest</a></td><td><strong>2 h 20 min</strong></td><td>2 h 20 min</td><td>45 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/graz-vienna/de/">Graz → Wien</a></td><td><strong>2 h 26 min</strong></td><td>1 h 50 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-vienna/de/">Prag → Wien</a></td><td><strong>4 h 12 min</strong></td><td>3 h 40 min</td><td>50 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/munich-vienna/de/">München → Wien</a></td><td><strong>4 h 15 min</strong></td><td>5 h 05 min</td><td>1 h 05 min</td><td>≈ 29 €</td></tr>
+        <tr><td><a href="/rutas/innsbruck-vienna/de/">Innsbruck → Wien</a></td><td><strong>4 h 41 min</strong></td><td>5 h 10 min</td><td>1 h 00 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/ljubljana-vienna/de/">Ljubljana → Wien</a></td><td><strong>5 h 25 min</strong></td><td>4 h 25 min</td><td>3 h 00 min</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Auf 3 dieser 7 Strecken ist der Zug schneller als der Bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Fahrzeiten und Preise sind Richtwerte nach Daten von Omio. Der Endpreis hängt von Datum, Anbieter und Buchungszeitpunkt ab.</p>
+    <h2>Tagesausflüge mit dem Zug ab Wien</h2>
+    <p>Ziele unter 2 Stunden Zugfahrt ab Wien, für Hin- und Rückfahrt am selben Tag:</p>
+    <ul class="it-routes"><li><a href="/rutas/vienna-krems/de/">Wien → Krems</a> — 1 h 00 min</li><li><a href="/rutas/brno-vienna/de/">Brünn → Wien</a> — 1 h 30 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Eigenen Plan mit KI erstellen</strong>

@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh", "mainEntity": [{"@type": "Question", "name": "在 WoW Train 上，从阿姆斯特丹出发最快的火车线路是哪条？", "acceptedAnswer": {"@type": "Answer", "text": "阿姆斯特丹 → 布鲁塞尔：乘火车约1小时52分钟。"}}, {"@type": "Question", "name": "从阿姆斯特丹乘火车可以去哪些地方一日游？", "acceptedAnswer": {"@type": "Answer", "text": "乘火车 2 小时以内：阿姆斯特丹 → 布鲁塞尔 (1小时52分钟)。"}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,23 @@
     </div>
 
     <h2>如何从其他城市乘火车前往阿姆斯特丹？</h2>
-    <p>WoW Train 上往返阿姆斯特丹的火车路线：</p>
-    <ul class="it-routes"><li><a href="/rutas/amsterdam-berlin/zh/">阿姆斯特丹 → 柏林</a></li><li><a href="/rutas/amsterdam-bruges/zh/">阿姆斯特丹 → 布鲁日</a></li><li><a href="/rutas/amsterdam-brussels/zh/">阿姆斯特丹 → 布鲁塞尔</a></li><li><a href="/rutas/amsterdam-cologne/zh/">阿姆斯特丹 → 科隆</a></li><li><a href="/rutas/london-amsterdam/zh/">伦敦 → 阿姆斯特丹</a></li><li><a href="/rutas/paris-amsterdam/zh/">巴黎 → 阿姆斯特丹</a></li></ul>
+    <!--it-trains--><p>WoW Train 收录的往返阿姆斯特丹的火车线路（按时长排序）：</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">线路</th><th scope="col">火车</th><th scope="col">巴士</th><th scope="col">飞机</th><th scope="col">火车票价起</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/amsterdam-brussels/zh/">阿姆斯特丹 → 布鲁塞尔</a></td><td><strong>1小时52分钟</strong></td><td>3小时35分钟</td><td>40分钟</td><td>≈ €20</td></tr>
+        <tr><td><a href="/rutas/amsterdam-cologne/zh/">阿姆斯特丹 → 科隆</a></td><td><strong>2小时42分钟</strong></td><td>3小时40分钟</td><td>3小时50分钟</td><td>≈ €27</td></tr>
+        <tr><td><a href="/rutas/amsterdam-bruges/zh/">阿姆斯特丹 → 布鲁日</a></td><td><strong>2小时47分钟</strong></td><td>3小时55分钟</td><td>—</td><td>≈ €29</td></tr>
+        <tr><td><a href="/rutas/paris-amsterdam/zh/">巴黎 → 阿姆斯特丹</a></td><td><strong>3小时13分钟</strong></td><td>6小时35分钟</td><td>1小时10分钟</td><td>≈ €37</td></tr>
+        <tr><td><a href="/rutas/london-amsterdam/zh/">伦敦 → 阿姆斯特丹</a></td><td><strong>3小时59分钟</strong></td><td>11小时</td><td>1小时</td><td>≈ €83</td></tr>
+        <tr><td><a href="/rutas/amsterdam-berlin/zh/">阿姆斯特丹 → 柏林</a></td><td><strong>7小时2分钟</strong></td><td>8小时15分钟</td><td>1小时15分钟</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>在这6条线路中，有6条乘火车比巴士更快。</p>
+    <p style="font-size:13px;color:#6b6c75">时长和价格为参考值，依据 Omio 的数据。最终价格取决于日期、运营商和购票时间。</p>
+    <h2>从阿姆斯特丹乘火车一日游</h2>
+    <p>从阿姆斯特丹乘火车 2 小时以内可到达的目的地，可当天往返：</p>
+    <ul class="it-routes"><li><a href="/rutas/amsterdam-brussels/zh/">阿姆斯特丹 → 布鲁塞尔</a> — 1小时52分钟</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>用 AI 制定你自己的行程</strong>

@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Zurich on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Zurich to Lucerne by Train: about 41 min by train."}}, {"@type": "Question", "name": "Which day trips by train can you do from Zurich?", "acceptedAnswer": {"@type": "Answer", "text": "Under 2 hours by train: Zurich to Lucerne by Train (41 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,23 @@
     </div>
 
     <h2>How do you get to Zurich by train from other cities?</h2>
-    <p>Train routes to and from Zurich on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/milan-zurich/">Milan to Zurich by Train</a></li><li><a href="/rutas/paris-zurich/">Paris to Zurich by Train</a></li><li><a href="/rutas/zurich-geneva/">Zurich to Geneva by Train</a></li><li><a href="/rutas/zurich-lucerne/">Zurich to Lucerne by Train</a></li><li><a href="/rutas/zurich-milan/">Zurich to Milan by Train</a></li><li><a href="/rutas/zurich-munich/">Zurich to Munich by Train</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Zurich on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/zurich-lucerne/">Zurich to Lucerne by Train</a></td><td><strong>41 min</strong></td><td>40 min</td><td>—</td><td>≈ €19</td></tr>
+        <tr><td><a href="/rutas/zurich-geneva/">Zurich to Geneva by Train</a></td><td><strong>2 h 51 min</strong></td><td>3 h 10 min</td><td>50 min</td><td>≈ €58</td></tr>
+        <tr><td><a href="/rutas/milan-zurich/">Milan to Zurich by Train</a></td><td><strong>3 h 17 min</strong></td><td>3 h 00 min</td><td>55 min</td><td>≈ €57</td></tr>
+        <tr><td><a href="/rutas/zurich-milan/">Zurich to Milan by Train</a></td><td><strong>3 h 17 min</strong></td><td>3 h 00 min</td><td>55 min</td><td>≈ €55</td></tr>
+        <tr><td><a href="/rutas/zurich-munich/">Zurich to Munich by Train</a></td><td><strong>3 h 45 min</strong></td><td>3 h 20 min</td><td>55 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/paris-zurich/">Paris to Zurich by Train</a></td><td><strong>4 h 26 min</strong></td><td>9 h 50 min</td><td>1 h 05 min</td><td>≈ €79</td></tr>
+      </tbody>
+    </table></div>
+    <p>2 of these 6 routes are faster by train than by bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p>
+    <h2>Day trips by train from Zurich</h2>
+    <p>Destinations under 2 hours by train from Zurich, so you can go and come back the same day:</p>
+    <ul class="it-routes"><li><a href="/rutas/zurich-lucerne/">Zurich to Lucerne by Train</a> — 41 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

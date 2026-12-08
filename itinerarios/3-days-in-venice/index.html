@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Venice on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Florence to Venice by Train: about 2 h 01 min by train."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,19 @@
     </div>
 
     <h2>How do you get to Venice by train from other cities?</h2>
-    <p>Train routes to and from Venice on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/florence-venice/">Florence to Venice by Train</a></li><li><a href="/rutas/munich-venice/">Munich to Venice by Train</a></li><li><a href="/rutas/paris-venice/">Paris to Venice by Train</a></li><li><a href="/rutas/rome-venice/">Rome to Venice by Train</a></li><li><a href="/rutas/venice-milan/">Venice to Milan by Train</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Venice on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/florence-venice/">Florence to Venice by Train</a></td><td><strong>2 h 01 min</strong></td><td>2 h 20 min</td><td>2 h 55 min</td><td>≈ €20</td></tr>
+        <tr><td><a href="/rutas/venice-milan/">Venice to Milan by Train</a></td><td><strong>2 h 06 min</strong></td><td>2 h 30 min</td><td>—</td><td>≈ €15</td></tr>
+        <tr><td><a href="/rutas/rome-venice/">Rome to Venice by Train</a></td><td><strong>3 h 31 min</strong></td><td>5 h 20 min</td><td>1 h 05 min</td><td>≈ €28</td></tr>
+        <tr><td><a href="/rutas/munich-venice/">Munich to Venice by Train</a></td><td><strong>6 h 49 min</strong></td><td>6 h 50 min</td><td>1 h 00 min</td><td>≈ €44</td></tr>
+        <tr><td><a href="/rutas/paris-venice/">Paris to Venice by Train</a></td><td><strong>10 h 33 min</strong></td><td>17 h 10 min</td><td>1 h 35 min</td><td>≈ €133</td></tr>
+      </tbody>
+    </table></div>
+    <p>5 of these 5 routes are faster by train than by bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

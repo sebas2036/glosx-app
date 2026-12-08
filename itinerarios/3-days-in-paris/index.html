@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Which is the fastest train route from Paris on WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Brussels to Paris by Train: about 1 h 24 min by train."}}, {"@type": "Question", "name": "Which day trips by train can you do from Paris?", "acceptedAnswer": {"@type": "Answer", "text": "Under 2 hours by train: Brussels to Paris by Train (1 h 24 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>How do you get to Paris by train from other cities?</h2>
-    <p>Train routes to and from Paris on WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/basel-paris/">Basel to Paris by Train</a></li><li><a href="/rutas/bern-paris/">Bern to Paris by Train</a></li><li><a href="/rutas/brussels-paris/">Brussels to Paris by Train</a></li><li><a href="/rutas/frankfurt-paris/">Frankfurt to Paris by Train</a></li><li><a href="/rutas/geneva-paris/">Geneva to Paris by Train</a></li><li><a href="/rutas/london-paris/">London to Paris by Train</a></li><li><a href="/rutas/munich-paris/">Munich to Paris by Train</a></li><li><a href="/rutas/paris-amsterdam/">Paris to Amsterdam by Train</a></li></ul>
+    <!--it-trains--><p>Train routes to and from Paris on WoW Train, sorted by travel time:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Route</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Flight</th><th scope="col">Train from</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/brussels-paris/">Brussels to Paris by Train</a></td><td><strong>1 h 24 min</strong></td><td>2 h 30 min</td><td>1 h 00 min</td><td>≈ €26</td></tr>
+        <tr><td><a href="/rutas/london-paris/">London to Paris by Train</a></td><td><strong>2 h 23 min</strong></td><td>8 h 20 min</td><td>1 h 10 min</td><td>≈ €81</td></tr>
+        <tr><td><a href="/rutas/basel-paris/">Basel to Paris by Train</a></td><td><strong>3 h 04 min</strong></td><td>8 h 00 min</td><td>1 h 15 min</td><td>≈ €57</td></tr>
+        <tr><td><a href="/rutas/paris-amsterdam/">Paris to Amsterdam by Train</a></td><td><strong>3 h 13 min</strong></td><td>6 h 35 min</td><td>1 h 10 min</td><td>≈ €37</td></tr>
+        <tr><td><a href="/rutas/geneva-paris/">Geneva to Paris by Train</a></td><td><strong>3 h 14 min</strong></td><td>4 h 40 min</td><td>1 h 05 min</td><td>≈ €49</td></tr>
+        <tr><td><a href="/rutas/frankfurt-paris/">Frankfurt to Paris by Train</a></td><td><strong>3 h 43 min</strong></td><td>7 h 00 min</td><td>1 h 15 min</td><td>≈ €59</td></tr>
+        <tr><td><a href="/rutas/bern-paris/">Bern to Paris by Train</a></td><td><strong>4 h 30 min</strong></td><td>12 h 05 min</td><td>1 h 05 min</td><td>≈ €222</td></tr>
+        <tr><td><a href="/rutas/munich-paris/">Munich to Paris by Train</a></td><td><strong>5 h 22 min</strong></td><td>11 h 50 min</td><td>1 h 35 min</td><td>≈ €99</td></tr>
+      </tbody>
+    </table></div>
+    <p>8 of these 8 routes are faster by train than by bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Approximate times and prices based on Omio data. The final price depends on the date, the operator and how early you book.</p>
+    <h2>Day trips by train from Paris</h2>
+    <p>Destinations under 2 hours by train from Paris, so you can go and come back the same day:</p>
+    <ul class="it-routes"><li><a href="/rutas/brussels-paris/">Brussels to Paris by Train</a> — 1 h 24 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Build your own plan with AI</strong>

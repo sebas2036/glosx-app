@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt", "mainEntity": [{"@type": "Question", "name": "Qual é a rota de trem mais rápida saindo de Barcelona no WoW Train?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona → Girona: cerca de 39 min de trem."}}, {"@type": "Question", "name": "Quais bate-voltas de trem dá para fazer saindo de Barcelona?", "acceptedAnswer": {"@type": "Answer", "text": "A menos de 2 horas de trem: Barcelona → Girona (39 min), Saragoça → Barcelona (1 h 38 min)."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,25 @@
     </div>
 
     <h2>Como chegar a Barcelona de trem a partir de outras cidades?</h2>
-    <p>Rotas de trem de e para Barcelona na WoW Train:</p>
-    <ul class="it-routes"><li><a href="/rutas/barcelona-girona/pt/">Barcelona → Girona</a></li><li><a href="/rutas/barcelona-lyon/pt/">Barcelona → Lyon</a></li><li><a href="/rutas/barcelona-seville/pt/">Barcelona → Sevilha</a></li><li><a href="/rutas/barcelona-valencia/pt/">Barcelona → Valência</a></li><li><a href="/rutas/madrid-barcelona/pt/">Madrid → Barcelona</a></li><li><a href="/rutas/malaga-barcelona/pt/">Málaga → Barcelona</a></li><li><a href="/rutas/paris-barcelona/pt/">Paris → Barcelona</a></li><li><a href="/rutas/zaragoza-barcelona/pt/">Saragoça → Barcelona</a></li></ul>
+    <!--it-trains--><p>Rotas de trem de e para Barcelona no WoW Train, ordenadas por duração:</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Rota</th><th scope="col">Trem</th><th scope="col">Ônibus</th><th scope="col">Avião</th><th scope="col">Trem desde</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/barcelona-girona/pt/">Barcelona → Girona</a></td><td><strong>39 min</strong></td><td>40 min</td><td>—</td><td>≈ 8 €</td></tr>
+        <tr><td><a href="/rutas/zaragoza-barcelona/pt/">Saragoça → Barcelona</a></td><td><strong>1 h 38 min</strong></td><td>2 h 50 min</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/barcelona-valencia/pt/">Barcelona → Valência</a></td><td><strong>2 h 54 min</strong></td><td>3 h 30 min</td><td>3 h 00 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/madrid-barcelona/pt/">Madrid → Barcelona</a></td><td><strong>3 h 02 min</strong></td><td>5 h 40 min</td><td>1 h 15 min</td><td>≈ 27 €</td></tr>
+        <tr><td><a href="/rutas/barcelona-lyon/pt/">Barcelona → Lyon</a></td><td><strong>5 h 06 min</strong></td><td>7 h 15 min</td><td>1 h 25 min</td><td>≈ 78 €</td></tr>
+        <tr><td><a href="/rutas/barcelona-seville/pt/">Barcelona → Sevilha</a></td><td><strong>6 h 22 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/malaga-barcelona/pt/">Málaga → Barcelona</a></td><td><strong>6 h 50 min</strong></td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td><a href="/rutas/paris-barcelona/pt/">Paris → Barcelona</a></td><td><strong>6 h 50 min</strong></td><td>10 h 20 min</td><td>1 h 40 min</td><td>≈ 91 €</td></tr>
+      </tbody>
+    </table></div>
+    <p>Em 6 destas 6 rotas o trem é mais rápido que o ônibus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durações e preços aproximados segundo dados da Omio. O preço final depende da data, da operadora e da antecedência.</p>
+    <h2>Bate-voltas de trem saindo de Barcelona</h2>
+    <p>Destinos a menos de 2 horas de trem de Barcelona, para ir e voltar no mesmo dia:</p>
+    <ul class="it-routes"><li><a href="/rutas/barcelona-girona/pt/">Barcelona → Girona</a> — 39 min</li><li><a href="/rutas/zaragoza-barcelona/pt/">Saragoça → Barcelona</a> — 1 h 38 min</li></ul><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Monte seu próprio roteiro com IA</strong>

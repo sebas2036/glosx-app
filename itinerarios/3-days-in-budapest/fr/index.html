@@ -384,6 +384,7 @@
     .it-note-end { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .it-row { grid-template-columns: 1fr; gap: 2px; } }
   </style>
+<script type="application/ld+json" id="it-trains-faq">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Quel est le trajet en train le plus rapide depuis Budapest sur WoW Train ?", "acceptedAnswer": {"@type": "Answer", "text": "Train de Vienne à Budapest : environ 2 h 20 min en train."}}]}</script>
 </head>
 <body>
   <nav>
@@ -441,8 +442,16 @@
     </div>
 
     <h2>Comment rejoindre Budapest en train depuis d’autres villes ?</h2>
-    <p>Itinéraires en train depuis et vers Budapest sur WoW Train :</p>
-    <ul class="it-routes"><li><a href="/rutas/budapest-ljubljana/fr/">Train de Budapest à Ljubljana</a></li><li><a href="/rutas/prague-budapest/fr/">Train de Prague à Budapest</a></li><li><a href="/rutas/vienna-budapest/fr/">Train de Vienne à Budapest</a></li></ul>
+    <!--it-trains--><p>Trajets en train depuis et vers Budapest sur WoW Train, classés par durée :</p>
+    <div style="overflow-x:auto"><table class="it-table">
+      <thead><tr><th scope="col">Trajet</th><th scope="col">Train</th><th scope="col">Bus</th><th scope="col">Avion</th><th scope="col">Train dès</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/rutas/vienna-budapest/fr/">Train de Vienne à Budapest</a></td><td><strong>2 h 20 min</strong></td><td>2 h 20 min</td><td>45 min</td><td>—</td></tr>
+        <tr><td><a href="/rutas/prague-budapest/fr/">Train de Prague à Budapest</a></td><td><strong>6 h 51 min</strong></td><td>6 h 00 min</td><td>1 h 10 min</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Sur 0 de ces 2 trajets, le train est plus rapide que le bus.</p>
+    <p style="font-size:13px;color:#6b6c75">Durées et prix indicatifs selon les données d’Omio. Le prix final dépend de la date, de l’opérateur et de l’anticipation.</p><!--/it-trains-->
 
     <div class="it-cta">
       <strong>Créez votre propre programme avec l’IA</strong>
