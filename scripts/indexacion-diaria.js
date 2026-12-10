@@ -198,7 +198,15 @@ function notificar(titulo, texto) {
 
   const corrida = { cuando: new Date().toISOString(), google: 0, indexnow: 0, bing: 0, avisos: [], error: null };
   try {
-    const pg = pendientes(G, 'google').slice(0, GOOGLE_DIA);
+    // 10-dic-2026: el cupo de Google se renueva a medianoche de California, no a la de Argentina. El agente corre a las 9:00
+    // y además cada vez que se inicia la Mac (RunAtLoad): dos corridas el mismo "día de Google" agotaban el cupo.
+    // Ahora se descuenta lo ya enviado en ese día y, si no queda cupo, Google espera a la próxima corrida.
+    const diaGoogle = (iso) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
+    const hoyG = diaGoogle(corrida.cuando);
+    const usadoHoy = reg.corridas.filter(c => diaGoogle(c.cuando) === hoyG).reduce((a, c) => a + (c.google || 0), 0);
+    const cupo = Math.max(0, GOOGLE_DIA - usadoHoy);
+    if (!cupo) log(`Google: el cupo de hoy (${hoyG}, hora de California) ya se usó (${usadoHoy}); sigue en la próxima corrida.`);
+    const pg = pendientes(G, 'google').slice(0, cupo);
     // 7-dic-2026: al despertar la Mac la red puede fallar unos minutos (ECONNREFUSED / fetch failed) aunque el chequeo inicial pase.
     // Si Google no envió nada por un error de conexión, esperar 1 min y reintentar (hasta 3 veces).
     const deRed = (e) => /ECONNREFUSED|ENOTFOUND|ETIMEDOUT|ENETUNREACH|EAI_AGAIN|fetch failed|socket hang up/i.test(e || '');
