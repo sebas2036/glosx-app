@@ -1336,7 +1336,7 @@
       k.addEventListener('click', function () { window.open(hotelUrl(pPair[1], bigQ, 'plan-' + slug(p.city_en) + '-' + pPair[1]), '_blank', 'noopener'); track('plan_hotels_' + pPair[1], { city: p.city_en }); });
       bkb.setAttribute('data-brand', pPair[0]); k.setAttribute('data-brand', pPair[1]);
       btns.appendChild(bkb); btns.appendChild(k); side.appendChild(btns);
-      if (pPair[0] === 'tr') side.appendChild(el('p', 'plan-value', TRIP_VALUE[lang()] || TRIP_VALUE.en));
+      if (pPair[0] === 'tr') btns.appendChild(el('p', 'plan-value', TRIP_VALUE[lang()] || TRIP_VALUE.en));
       if (!dates().d1) side.appendChild(el('p', 'plan-tip', u.dates));
       var cName = hname(lang(), kc || p.city_en);
       var tr = el('button', 'plan-train', u.train.replace('{c}', cName)); tr.type = 'button';
