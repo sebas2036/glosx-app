@@ -825,6 +825,9 @@
     de: { kl: 'Auf Klook suchen', bk: 'Auf Booking suchen', tr: 'Auf Trip.com suchen' }, pt: { kl: 'Buscar no Klook', bk: 'Buscar no Booking', tr: 'Buscar no Trip.com' },
     ja: { kl: 'Klookで探す', bk: 'Bookingで探す', tr: 'Trip.comで探す' }, zh: { kl: '在 Klook 搜索', bk: '在 Booking 搜索', tr: '在 Trip.com 搜索' }
   };
+  // 11-dic-2026: línea de valor bajo el botón de Trip.com (solo datos que se ven en Trip.com: precios con impuestos y cancelación gratis en muchas opciones)
+  var TRIP_VALUE = { es: 'Precios con impuestos incluidos · muchas opciones con cancelación gratis', en: 'Prices include taxes · many options with free cancellation', fr: 'Prix taxes incluses · de nombreuses options avec annulation gratuite', it: 'Prezzi con tasse incluse · molte opzioni con cancellazione gratuita', de: 'Preise inkl. Steuern · viele Optionen mit kostenloser Stornierung', pt: 'Preços com impostos incluídos · muitas opções com cancelamento grátis', ja: '税込み価格・無料キャンセル可能な宿も多数', zh: '价格含税 · 多数可免费取消' };
+  var PAX_LAB = { es: 'Personas', en: 'Guests', fr: 'Voyageurs', it: 'Ospiti', de: 'Gäste', pt: 'Hóspedes', ja: '人数', zh: '人数' };
   // 11-dic-2026: dos botones según el destino (Europa y EE. UU.: Trip.com + Booking; China: Trip.com + Klook; Japón: Klook + Trip.com)
   var HOTEL_EP = { tr: 'trip-hotel', kl: 'klook-hotel', bk: 'booking-hotel' };
   // Oferta de Booking (comunicado de Travelpayouts, 5-oct-2026): al menos 15 % en alojamientos participantes; reservas hasta el 7-ene-2027
@@ -863,7 +866,7 @@
     panel = document.createElement('div');
     panel.className = 'search-panel hotels-panel';
     panel.setAttribute('data-panel', 'hotels');
-    panel.innerHTML = '<div class="hotels-bar"><label class="hotels-field"><span class="hotels-lab"></span><input type="text" class="hotels-input" autocomplete="off" /><div class="hotels-list" role="listbox"></div></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-ci-lab"></span><input type="date" class="hotels-ci" /></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-co-lab"></span><input type="date" class="hotels-co" /></label><button type="button" class="hotels-go hotels-go-kl"></button><button type="button" class="hotels-go hotels-go-bk"></button></div><a href="#" class="hotels-promo"><span class="hotels-promo-tag"></span><span class="hotels-promo-text"></span><span class="hotels-promo-go"></span></a><div class="hotels-pop"><span class="hotels-pop-lab"></span><div class="hotels-pop-row"></div></div>';
+    panel.innerHTML = '<div class="hotels-bar"><label class="hotels-field"><span class="hotels-lab"></span><input type="text" class="hotels-input" autocomplete="off" /><div class="hotels-list" role="listbox"></div></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-ci-lab"></span><input type="date" class="hotels-ci" /></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-co-lab"></span><input type="date" class="hotels-co" /></label><label class="hotels-field hotels-pax"><span class="hotels-lab hotels-pax-lab"></span><select class="hotels-pax-sel"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><button type="button" class="hotels-go hotels-go-kl"></button><button type="button" class="hotels-go hotels-go-bk"></button></div><p class="hotels-value" hidden></p><a href="#" class="hotels-promo"><span class="hotels-promo-tag"></span><span class="hotels-promo-text"></span><span class="hotels-promo-go"></span></a><div class="hotels-pop"><span class="hotels-pop-lab"></span><div class="hotels-pop-row"></div></div>';
     var lab = panel.querySelector('.hotels-lab'), inp = panel.querySelector('.hotels-input'), list = panel.querySelector('.hotels-list'),
         go = panel.querySelector('.hotels-go-kl'), bk = panel.querySelector('.hotels-go-bk'), popLab = panel.querySelector('.hotels-pop-lab'), row = panel.querySelector('.hotels-pop-row');
     lab.textContent = u.lab;
@@ -877,6 +880,10 @@
       co.min = plus(ci.value, 1);
       if (!co.value || co.value <= ci.value) co.value = plus(ci.value, 1);
     }); inp.placeholder = u.ph; var bt = HOTEL_BTN[lang()] || HOTEL_BTN.en; popLab.textContent = u.pop;
+    var paxSel = panel.querySelector('.hotels-pax-sel'), hval = panel.querySelector('.hotels-value');
+    panel.querySelector('.hotels-pax-lab').textContent = PAX_LAB[lang()] || PAX_LAB.en;
+    hval.textContent = TRIP_VALUE[lang()] || TRIP_VALUE.en;
+    function paxQ() { var n = parseInt(paxSel.value, 10); return '&adults=' + (n >= 1 && n <= 8 ? n : 2); }
     function zone(c) {
       var rg = document.body.getAttribute('data-region') || region;   // la pestaña activa (europe / japan / china / usa)
       if (rg === 'usa') return 'eu';
@@ -889,6 +896,7 @@
       var pr = pair();
       go.textContent = bt[pr[0]]; go.setAttribute('data-brand', pr[0]);
       bk.textContent = bt[pr[1]]; bk.setAttribute('data-brand', pr[1]);
+      hval.hidden = pr[0] !== 'tr';
     }
     new MutationObserver(paintBtns).observe(document.body, { attributes: true, attributeFilter: ['data-region'] });
     var promo = panel.querySelector('.hotels-promo'), pd = BK_DEAL[lang()] || BK_DEAL.en;
@@ -920,7 +928,7 @@
       var q = hit ? hit.q : v, d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
       var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
       var b = usBrand || 'tr';
-      window.open(base + '/' + HOTEL_EP[b] + '?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-usa-' + b), '_blank', 'noopener');
+      window.open(base + '/' + HOTEL_EP[b] + '?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + paxQ() + '&sub=' + encodeURIComponent('buscador-hoteles-usa-' + b), '_blank', 'noopener');
       try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_' + b, city: q, region: 'usa' }); } catch (e) {}
     }
     var usBrand = '';
@@ -966,7 +974,7 @@
       var d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
       chosen = city; brand = kind === 'bk' ? pair()[1] : pair()[0];
       var kb = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-      window.open(kb + '/' + HOTEL_EP[brand] + '?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-' + brand), '_blank', 'noopener');
+      window.open(kb + '/' + HOTEL_EP[brand] + '?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + paxQ() + '&sub=' + encodeURIComponent('buscador-hoteles-' + brand), '_blank', 'noopener');
       try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_' + brand, city: city }); } catch (e) {}
     }
     inp.addEventListener('focus', paintList);
@@ -1326,7 +1334,9 @@
       bkb.addEventListener('click', function () { window.open(hotelUrl(pPair[0], bigQ, 'plan-' + slug(p.city_en) + '-' + pPair[0]), '_blank', 'noopener'); track('plan_hotels_' + pPair[0], { city: p.city_en }); });
       var k = el('button', 'plan-kl', u[pPair[1]]); k.type = 'button';
       k.addEventListener('click', function () { window.open(hotelUrl(pPair[1], bigQ, 'plan-' + slug(p.city_en) + '-' + pPair[1]), '_blank', 'noopener'); track('plan_hotels_' + pPair[1], { city: p.city_en }); });
+      bkb.setAttribute('data-brand', pPair[0]); k.setAttribute('data-brand', pPair[1]);
       btns.appendChild(bkb); btns.appendChild(k); side.appendChild(btns);
+      if (pPair[0] === 'tr') side.appendChild(el('p', 'plan-value', TRIP_VALUE[lang()] || TRIP_VALUE.en));
       if (!dates().d1) side.appendChild(el('p', 'plan-tip', u.dates));
       var cName = hname(lang(), kc || p.city_en);
       var tr = el('button', 'plan-train', u.train.replace('{c}', cName)); tr.type = 'button';

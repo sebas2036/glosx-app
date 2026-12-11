@@ -1525,3 +1525,18 @@ body.home-v2 .region-switch a.region-itin:hover::after { opacity: 1; }
 
 .plan-ex[hidden] { display: none !important; }
 .plan-fb { flex: 1 1 100%; font-size: 14px; line-height: 1.4; }
+
+/* 11-dic-2026: el socio principal de hoteles vende — botón rojo lleno con el logo de la marca, línea de valor y casillero de personas */
+.plan-hotels > .plan-bk { background: #C10016; border-color: #C10016; color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; padding: 14px 12px; }
+.plan-hotels > .plan-bk:hover { background: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
+.plan-hotels > .plan-bk::before { content: ""; width: 22px; height: 22px; border-radius: 6px; background: #fff center / 16px 16px no-repeat; flex: 0 0 auto; }
+.plan-hotels > .plan-bk[data-brand="tr"]::before { background-image: url("/assets/img/fav/trip.com.png"); }
+.plan-hotels > .plan-bk[data-brand="kl"]::before { background-image: url("/assets/img/fav/klook.com.png"); }
+.plan-hotels > .plan-bk[data-brand="bk"]::before { background-image: url("/assets/img/fav/booking.com.png"); }
+.plan-hotels > .plan-kl { color: #3d4152; }
+.plan-hotels > .plan-kl:hover { color: #14151a; }
+.plan-value, .hotels-value { margin: 6px 0 0; font-size: 13px; line-height: 1.4; color: #3d4152; text-align: center; }
+.hotels-value { flex: 1 1 100%; margin: 4px 0 0; }
+.hotels-pax { flex: 0 0 120px; }
+.hotels-pax-sel { width: 100%; border: 0; background: transparent; font: inherit; font-size: 16px; font-weight: 600; color: #1d2030; padding: 0; appearance: auto; }
+@media (max-width: 760px) { .hotels-pax { flex: 1 1 100%; } }
