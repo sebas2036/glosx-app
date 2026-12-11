@@ -1560,3 +1560,4 @@ body.home-v2 .hotels-panel .hotels-value { width: 50%; margin: 6px 0 0; }
   body.home-v2 .hotels-panel .hotels-bar > .hotels-go-bk { grid-column: 1 / -1; }
   body.home-v2 .hotels-panel .hotels-value { width: 100%; }
 }
+body.home-v2 .hotels-panel .hotels-bar > * { min-width: 0 !important; }
