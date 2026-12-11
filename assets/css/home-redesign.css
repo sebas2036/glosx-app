@@ -1542,3 +1542,6 @@ body.home-v2 .region-switch a.region-itin:hover::after { opacity: 1; }
 @media (max-width: 760px) { .hotels-pax { flex: 1 1 100%; } }
 .plan-hotels > .plan-value { order: 2; grid-column: 1 / -1; margin: 0; }
 .plan-hotels > .plan-kl { order: 3; }
+/* buscador «Buscar solo hotel»: el botón principal (primero) en rojo lleno, igual que en el plan con IA */
+body.home-v2 .hotels-bar > .hotels-go-kl { background: #C10016; border-color: #C10016; color: #fff; }
+body.home-v2 .hotels-bar > .hotels-go-kl:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
