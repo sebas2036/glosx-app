@@ -820,11 +820,13 @@
     ja: { all: 'すべての都市', ci: 'チェックイン', co: 'チェックアウト', ph: '都市・エリア', lab: 'どこへ？', pop: '人気の目的地', go: 'ホテルを検索', none: '見つかりません。別の都市をお試しください' }
   };
   var HOTEL_BTN = {
-    en: { kl: 'Search on Klook', bk: 'Search on Booking' }, es: { kl: 'Buscar en Klook', bk: 'Buscar en Booking' },
-    fr: { kl: 'Chercher sur Klook', bk: 'Chercher sur Booking' }, it: { kl: 'Cerca su Klook', bk: 'Cerca su Booking' },
-    de: { kl: 'Auf Klook suchen', bk: 'Auf Booking suchen' }, pt: { kl: 'Buscar no Klook', bk: 'Buscar no Booking' },
-    ja: { kl: 'Klookで探す', bk: 'Bookingで探す' }
+    en: { kl: 'Search on Klook', bk: 'Search on Booking', tr: 'Search on Trip.com' }, es: { kl: 'Buscar en Klook', bk: 'Buscar en Booking', tr: 'Buscar en Trip.com' },
+    fr: { kl: 'Chercher sur Klook', bk: 'Chercher sur Booking', tr: 'Chercher sur Trip.com' }, it: { kl: 'Cerca su Klook', bk: 'Cerca su Booking', tr: 'Cerca su Trip.com' },
+    de: { kl: 'Auf Klook suchen', bk: 'Auf Booking suchen', tr: 'Auf Trip.com suchen' }, pt: { kl: 'Buscar no Klook', bk: 'Buscar no Booking', tr: 'Buscar no Trip.com' },
+    ja: { kl: 'Klookで探す', bk: 'Bookingで探す', tr: 'Trip.comで探す' }, zh: { kl: '在 Klook 搜索', bk: '在 Booking 搜索', tr: '在 Trip.com 搜索' }
   };
+  // 11-dic-2026: dos botones según el destino (Europa y EE. UU.: Trip.com + Booking; China: Trip.com + Klook; Japón: Klook + Trip.com)
+  var HOTEL_EP = { tr: 'trip-hotel', kl: 'klook-hotel', bk: 'booking-hotel' };
   // Oferta de Booking (comunicado de Travelpayouts, 5-oct-2026): al menos 15 % en alojamientos participantes; reservas hasta el 7-ene-2027
   var BK_DEAL_END = '2027-01-07';   // último día de la oferta de Booking: cambiar aquí (y el texto de BK_DEAL) en cada campaña
   var BK_DEAL = {
@@ -861,7 +863,7 @@
     panel = document.createElement('div');
     panel.className = 'search-panel hotels-panel';
     panel.setAttribute('data-panel', 'hotels');
-    panel.innerHTML = '<div class="hotels-bar"><label class="hotels-field"><span class="hotels-lab"></span><input type="text" class="hotels-input" autocomplete="off" /><div class="hotels-list" role="listbox"></div></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-ci-lab"></span><input type="date" class="hotels-ci" /></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-co-lab"></span><input type="date" class="hotels-co" /></label><button type="button" class="hotels-go hotels-go-kl"><span class="go-eu"></span><span class="go-jp"></span></button><button type="button" class="hotels-go hotels-go-bk"></button></div><a href="#" class="hotels-promo"><span class="hotels-promo-tag"></span><span class="hotels-promo-text"></span><span class="hotels-promo-go"></span></a><div class="hotels-pop"><span class="hotels-pop-lab"></span><div class="hotels-pop-row"></div></div>';
+    panel.innerHTML = '<div class="hotels-bar"><label class="hotels-field"><span class="hotels-lab"></span><input type="text" class="hotels-input" autocomplete="off" /><div class="hotels-list" role="listbox"></div></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-ci-lab"></span><input type="date" class="hotels-ci" /></label><label class="hotels-field hotels-date"><span class="hotels-lab hotels-co-lab"></span><input type="date" class="hotels-co" /></label><button type="button" class="hotels-go hotels-go-kl"></button><button type="button" class="hotels-go hotels-go-bk"></button></div><a href="#" class="hotels-promo"><span class="hotels-promo-tag"></span><span class="hotels-promo-text"></span><span class="hotels-promo-go"></span></a><div class="hotels-pop"><span class="hotels-pop-lab"></span><div class="hotels-pop-row"></div></div>';
     var lab = panel.querySelector('.hotels-lab'), inp = panel.querySelector('.hotels-input'), list = panel.querySelector('.hotels-list'),
         go = panel.querySelector('.hotels-go-kl'), bk = panel.querySelector('.hotels-go-bk'), popLab = panel.querySelector('.hotels-pop-lab'), row = panel.querySelector('.hotels-pop-row');
     lab.textContent = u.lab;
@@ -874,7 +876,19 @@
       if (!ci.value) return;
       co.min = plus(ci.value, 1);
       if (!co.value || co.value <= ci.value) co.value = plus(ci.value, 1);
-    }); inp.placeholder = u.ph; var bt = HOTEL_BTN[lang()] || HOTEL_BTN.en; go.querySelector('.go-eu').textContent = bt.kl; go.querySelector('.go-jp').textContent = u.go; bk.textContent = bt.bk; popLab.textContent = u.pop;
+    }); inp.placeholder = u.ph; var bt = HOTEL_BTN[lang()] || HOTEL_BTN.en; popLab.textContent = u.pop;
+    function zone(c) {
+      if (region === 'japan' || (c && HOTEL_POP_JP.indexOf(c) !== -1)) return 'jp';
+      if (region === 'china' || (c && HOTEL_POP_CN.indexOf(c) !== -1)) return 'cn';
+      return 'eu';
+    }
+    function pair() { var z = zone(chosen); return z === 'jp' ? ['kl', 'tr'] : z === 'cn' ? ['tr', 'kl'] : ['tr', 'bk']; }
+    function paintBtns() {
+      var pr = pair();
+      go.textContent = bt[pr[0]]; go.setAttribute('data-brand', pr[0]);
+      bk.textContent = bt[pr[1]]; bk.setAttribute('data-brand', pr[1]);
+    }
+    new MutationObserver(paintBtns).observe(document.body, { attributes: true, attributeFilter: ['data-region'] });
     var promo = panel.querySelector('.hotels-promo'), pd = BK_DEAL[lang()] || BK_DEAL.en;
     if (new Date() > new Date(BK_DEAL_END + 'T23:59:59')) promo.hidden = true;   // la oferta se oculta sola al pasar BK_DEAL_END
     promo.querySelector('.hotels-promo-tag').textContent = pd.tag; promo.querySelector('.hotels-promo-text').textContent = pd.t; promo.querySelector('.hotels-promo-go').textContent = pd.go + ' →';
@@ -903,10 +917,12 @@
       var hit = usList.filter(function (x) { return x.keys.some(function (k) { return hnorm(k) === hnorm(v); }); })[0] || usMatches()[0];
       var q = hit ? hit.q : v, d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
       var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-      window.open(base + '/booking-hotel?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-usa-booking'), '_blank');
-      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking', city: q, region: 'usa' }); } catch (e) {}
+      var b = usBrand || 'tr';
+      window.open(base + '/' + HOTEL_EP[b] + '?city=' + encodeURIComponent(q) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-usa-' + b), '_blank', 'noopener');
+      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_' + b, city: q, region: 'usa' }); } catch (e) {}
     }
-    function pick(c) { chosen = c; inp.value = hname(lang(), c); list.classList.remove('open'); }
+    var usBrand = '';
+    function pick(c) { chosen = c; inp.value = hname(lang(), c); list.classList.remove('open'); paintBtns(); }
     function matches() {
       var q = hnorm(inp.value);
       if (!q) return region === 'china' ? popCn : isJp() ? popJp : popEu;
@@ -939,26 +955,24 @@
       list.classList.add('open');
     }
     function submit(kind) {
-      if (isUs()) { usSubmit(); return; }
+      var brand = kind === 'bk' ? pair()[1] : pair()[0];
+      if (isUs()) { usBrand = brand; usSubmit(); return; }
       var m = matches();
       var exact = cities.filter(function (c) { return hnorm(c) === hnorm(inp.value) || hnorm(hname(lang(), c)) === hnorm(inp.value); })[0];
       var city = exact || m[0];
       if (!city || !inp.value.trim()) { inp.focus(); paintList(); return; }
       var d1 = ci.value && co.value && co.value > ci.value ? ci.value : '', d2 = d1 ? co.value : '';
-      if (kind === 'bk') {
-        var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-        window.open(base + '/booking-hotel?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-booking'), '_blank');
-        try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_booking', city: city }); } catch (e) {}
-        return;
-      }
+      chosen = city; brand = kind === 'bk' ? pair()[1] : pair()[0];
       var kb = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-      window.open(kb + '/klook-hotel?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-klook'), '_blank', 'noopener');
-      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_klook', city: city }); } catch (e) {}
+      window.open(kb + '/' + HOTEL_EP[brand] + '?city=' + encodeURIComponent(city) + (d1 ? '&checkin=' + encodeURIComponent(d1) + '&checkout=' + encodeURIComponent(d2) : '') + '&sub=' + encodeURIComponent('buscador-hoteles-' + brand), '_blank', 'noopener');
+      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'hotels_' + brand, city: city }); } catch (e) {}
     }
     inp.addEventListener('focus', paintList);
     inp.addEventListener('input', paintList);
+    inp.addEventListener('input', function () { chosen = cities.filter(function (c) { return hnorm(c) === hnorm(inp.value) || hnorm(hname(lang(), c)) === hnorm(inp.value); })[0] || ''; paintBtns(); });
     inp.addEventListener('blur', function () { setTimeout(function () { list.classList.remove('open'); }, 120); });
     inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && isUs()) { e.preventDefault(); var fu = list.querySelector('.hotels-opt'); if (list.classList.contains('open') && fu && hnorm(inp.value) !== hnorm(fu.textContent)) { inp.value = fu.textContent; list.classList.remove('open'); } else usSubmit(); return; } if (e.key === 'Enter') { e.preventDefault(); var first = list.querySelector('.hotels-opt'); if (list.classList.contains('open') && first && hnorm(inp.value) !== hnorm(first.textContent)) { var fc = cities.filter(function (c) { return hname(lang(), c) === first.textContent; })[0]; pick(fc || first.textContent); } else submit(); } });
+    paintBtns();
     go.addEventListener('click', function () { submit('kl'); });
     bk.addEventListener('click', function () { submit('bk'); });
     popEu.concat(popJp, popCn).forEach(function (c) {

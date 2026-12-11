@@ -518,7 +518,7 @@ body.home-v2[data-region="japan"].hotels-mode .search-tab:not(.on) { background:
 .hotels-go .go-jp { display: none; }
 body[data-region="japan"] .hotels-go .go-eu { display: none; }
 body[data-region="japan"] .hotels-go .go-jp { display: inline; }
-body[data-region="japan"] .hotels-go-bk { display: none; }
+/* 11-dic-2026: en Japón también hay dos botones (Klook + Trip.com) */
 .hotels-go-bk { background: #0057b8; padding: 0 26px; }
 @media (max-width: 900px) {
   .hotels-bar > .hotels-go-kl, .hotels-bar > .hotels-go-bk { flex: 1 1 calc(50% - 5px); padding: 14px 10px; font-size: 15px; }
@@ -554,8 +554,9 @@ body:not([data-region="japan"]) .hotels-bar > .hotels-go-kl, body:not([data-regi
   content: ""; flex: 0 0 auto; width: 26px; height: 26px; border-radius: 8px;
   background: #fff center / 18px 18px no-repeat;
 }
-.hotels-go-kl::before { background-image: url("/assets/img/fav/klook.com.png"); }
-.hotels-go-bk::before { background-image: url("/assets/img/fav/booking.com.png"); }
+.hotels-go-kl::before, .hotels-go[data-brand="kl"]::before { background-image: url("/assets/img/fav/klook.com.png"); }
+.hotels-go-bk::before, .hotels-go[data-brand="bk"]::before { background-image: url("/assets/img/fav/booking.com.png"); }
+.hotels-go[data-brand="tr"]::before { background-image: url("/assets/img/fav/trip.com.png"); }
 .exp-klook .exp-name { font-family: "Poppins", "Helvetica Neue", Arial, sans-serif; font-weight: 600; }
 
 /* Pestañas del buscador en 601–760 px (móviles grandes, plegables, horizontal): sin cortes; Europa/Japón/Hoteles en su fila y las cuatro pestañas repartidas */
