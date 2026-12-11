@@ -880,8 +880,8 @@
     function zone(c) {
       var rg = document.body.getAttribute('data-region') || region;   // la pestaña activa (europe / japan / china / usa)
       if (rg === 'usa') return 'eu';
+      if (region === 'china' || (c && HOTEL_POP_CN.indexOf(c) !== -1)) return 'cn';   // China usa data-region="japan" en la página
       if (rg === 'japan' || (c && HOTEL_POP_JP.indexOf(c) !== -1)) return 'jp';
-      if (rg === 'china' || (c && HOTEL_POP_CN.indexOf(c) !== -1)) return 'cn';
       return 'eu';
     }
     function pair() { var z = zone(chosen); return z === 'jp' ? ['kl', 'tr'] : z === 'cn' ? ['tr', 'kl'] : ['tr', 'bk']; }
