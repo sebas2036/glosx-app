@@ -878,6 +878,7 @@
       if (!co.value || co.value <= ci.value) co.value = plus(ci.value, 1);
     }); inp.placeholder = u.ph; var bt = HOTEL_BTN[lang()] || HOTEL_BTN.en; popLab.textContent = u.pop;
     function zone(c) {
+      if (typeof isUs === 'function' && isUs()) return 'eu';
       if (region === 'japan' || (c && HOTEL_POP_JP.indexOf(c) !== -1)) return 'jp';
       if (region === 'china' || (c && HOTEL_POP_CN.indexOf(c) !== -1)) return 'cn';
       return 'eu';
