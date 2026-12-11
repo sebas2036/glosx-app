@@ -1561,3 +1561,22 @@ body.home-v2 .hotels-panel .hotels-value { width: 50%; margin: 6px 0 0; }
   body.home-v2 .hotels-panel .hotels-value { width: 100%; }
 }
 body.home-v2 .hotels-panel .hotels-bar > * { min-width: 0 !important; }
+/* 11-dic-2026 (v2): grilla de 8 columnas iguales → los dos botones miden exactamente la mitad y nada se sale del cuadro.
+   Fila 1: destino 3 · entrada 2 · salida 2 · personas 1. Fila 2: botón principal 4 · secundario 4. */
+body.home-v2 .hotels-panel .hotels-bar { grid-template-columns: repeat(8, minmax(0, 1fr)) !important; width: 100%; box-sizing: border-box; }
+body.home-v2 .hotels-panel .hotels-bar > * { box-sizing: border-box; max-width: 100%; }
+body.home-v2 .hotels-panel .hotels-bar > .hotels-field:not(.hotels-date):not(.hotels-pax) { grid-column: span 3; }
+body.home-v2 .hotels-panel .hotels-bar > .hotels-date { grid-column: span 2; }
+body.home-v2 .hotels-panel .hotels-bar > .hotels-pax { grid-column: span 1; padding-left: 14px; padding-right: 10px; }
+body.home-v2 .hotels-panel .hotels-bar > .hotels-go-kl { grid-column: 1 / 5 !important; }
+body.home-v2 .hotels-panel .hotels-bar > .hotels-go-bk { grid-column: 5 / 9 !important; }
+body.home-v2 .hotels-panel .hotels-value { width: calc(50% - 6px); text-align: center; }
+@media (max-width: 760px) {
+  body.home-v2 .hotels-panel .hotels-bar { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  body.home-v2 .hotels-panel .hotels-bar > .hotels-field:not(.hotels-date):not(.hotels-pax),
+  body.home-v2 .hotels-panel .hotels-bar > .hotels-pax,
+  body.home-v2 .hotels-panel .hotels-bar > .hotels-go-kl,
+  body.home-v2 .hotels-panel .hotels-bar > .hotels-go-bk { grid-column: 1 / -1 !important; }
+  body.home-v2 .hotels-panel .hotels-bar > .hotels-date { grid-column: span 1; }
+  body.home-v2 .hotels-panel .hotels-value { width: 100%; }
+}
