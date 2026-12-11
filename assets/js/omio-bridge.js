@@ -113,7 +113,7 @@
     var go = JSON.stringify(String(url)).replace(/</g, '\\u003c');
     return '<!DOCTYPE html><html lang="' + l + '"><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width,initial-scale=1">' +
-      '<meta name="robots" content="noindex"><link rel="preconnect" href="https://omio.sjv.io"><link rel="preconnect" href="https://www.omio.com"><title>' + esc(tx.title) + '</title>' +
+      '<meta name="robots" content="noindex"><link rel="preconnect" href="https://tp.media"><link rel="preconnect" href="https://www.omio.com"><title>' + esc(tx.title) + '</title>' +
       '<style>' + PAGE_CSS + BG_CSS + CARD_CSS + '</style></head><body>' +
       '<div class="bg1"></div><div class="bg2"></div>' + cardHTML(r, tx) +
       '<script>try{window.opener=null}catch(e){}' +
