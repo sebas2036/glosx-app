@@ -24,8 +24,12 @@ for c in DATA:
         sub = '' if lg == 'en' else lg + '/'
         for k in [s] + c.get('alias', []):
             files += [(lg, f) for f in glob.glob(f'rutas/*-{k}/{sub}index.html') if f.split('/')[1] not in c.get('exclude', []) and not (c.get('excludeRe') and re.search(c['excludeRe'], f.split('/')[1]))]
-        f = f'itinerarios/3-days-in-{s}/{sub}index.html'
-        if os.path.exists(f): files.append((lg, f))
+        # todos los itinerarios de la ciudad (3-days-in, 2-days-in, weekend-in…); xi-an == xian
+        keys = {k.replace('-', '') for k in [s] + c.get('alias', [])}
+        for d in glob.glob('itinerarios/*-in-*/'):
+            if d.rstrip('/').split('-in-')[-1].replace('-', '') in keys:
+                f = f'{d}{sub}index.html'
+                if os.path.exists(f): files.append((lg, f))
     for lg, f in files:
         h = open(f, encoding='utf8').read()
         if '<!-- qh-bridge -->' in h: continue
