@@ -1630,3 +1630,6 @@ body.home-v2 .exp-pop-row .hotels-city.exp-city.on, .exp-pop-row .hotels-city.ex
 .exp-w-kl { margin-top: 22px; padding-top: 18px; border-top: 1px solid #eceef3; }
 .exp-klp { margin: 0 0 8px; font-size: 16px; font-weight: 700; color: #14151a; display: flex; align-items: center; gap: 8px; }
 .exp-klp::before { content: ""; width: 20px; height: 20px; border-radius: 5px; background: #fff url("/assets/img/fav/klook.com.png") center / 18px 18px no-repeat; }
+/* 12-dic-2026: botón principal con el color de GetYourGuide (más confianza que el rojo genérico) */
+.exp-btn-1[data-brand="gyg"] { background: #EB4B1F; border-color: #EB4B1F; color: #fff; }
+.exp-btn-1[data-brand="gyg"]:hover { background: #d23f15; border-color: #d23f15; box-shadow: 0 0 0 3px rgba(235,75,31,.18); }
