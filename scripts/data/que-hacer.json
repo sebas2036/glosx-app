@@ -168,5 +168,53 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "beijing",
+  "alias": [],
+  "name": {
+   "en": "Beijing",
+   "es": "Pekín",
+   "fr": "Pékin",
+   "it": "Pechino",
+   "de": "Peking",
+   "pt": "Pequim",
+   "ja": "北京",
+   "zh": "北京"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "xian",
+  "alias": [],
+  "name": {
+   "en": "Xi’an",
+   "es": "Xi’an",
+   "fr": "Xi’an",
+   "it": "Xi’an",
+   "de": "Xi’an",
+   "pt": "Xi’an",
+   "ja": "西安",
+   "zh": "西安"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]

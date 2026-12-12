@@ -381,6 +381,7 @@ ${body}
 CITIES.push(...require('./que-hacer-ciudades.js')(dur));
 CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapporo
 CITIES.push(...require('./que-hacer-ciudades-3.js')(dur));   // Hong Kong y Shanghái
+CITIES.push(...require('./que-hacer-ciudades-4.js')(dur));   // Pekín y Xi'an
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {

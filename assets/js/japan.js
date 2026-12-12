@@ -2427,13 +2427,13 @@
   };
   var EXP_CITIES = {
     jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 24323], ['Nara', 0], ['Hakone', 0]],
-    cn: [['Hong Kong', 2], ['Shanghai', 59], ['Beijing', 57], ['Xi’an', 0], ['Chengdu', 0], ['Guilin', 0]],
+    cn: [['Hong Kong', 2], ['Shanghai', 59], ['Beijing', 57], ['Xi’an', 60], ['Chengdu', 0], ['Guilin', 0]],
     eu: [['Paris', 0], ['Rome', 0], ['London', 0], ['Barcelona', 0], ['Amsterdam', 0], ['Madrid', 0], ['Venice', 0], ['Florence', 0], ['Prague', 0], ['Vienna', 0], ['Berlin', 0], ['Lisbon', 0]],
     us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
   };
   // páginas /que-hacer/<ciudad>/ ya publicadas y sus idiomas (generate-que-hacer.js)
   var EXP_ALL_LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
-  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS }, Hiroshima: { slug: 'hiroshima', langs: EXP_ALL_LANGS }, Sapporo: { slug: 'sapporo', langs: EXP_ALL_LANGS }, 'Hong Kong': { slug: 'hong-kong', langs: EXP_ALL_LANGS }, Shanghai: { slug: 'shanghai', langs: EXP_ALL_LANGS } };
+  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS }, Hiroshima: { slug: 'hiroshima', langs: EXP_ALL_LANGS }, Sapporo: { slug: 'sapporo', langs: EXP_ALL_LANGS }, 'Hong Kong': { slug: 'hong-kong', langs: EXP_ALL_LANGS }, Shanghai: { slug: 'shanghai', langs: EXP_ALL_LANGS }, Beijing: { slug: 'beijing', langs: EXP_ALL_LANGS }, 'Xi’an': { slug: 'xian', langs: EXP_ALL_LANGS } };
   var EXP_GUIDE_TXT = { en: 'Full guide: things to do in {c} →', ja: '{c}の観光ガイドを見る →', es: 'Guía completa: qué hacer en {c} →', fr: 'Guide complet : que faire à {c} →', it: 'Guida completa: cosa fare a {c} →', de: 'Kompletter Guide: was man in {c} macht →', pt: 'Guia completo: o que fazer em {c} →', zh: '完整指南：{c}玩什么 →' };
   var EXP_KLP = { en: 'Live prices on Klook', es: 'Precios en vivo en Klook', fr: 'Prix en direct sur Klook', it: 'Prezzi in tempo reale su Klook', de: 'Live-Preise bei Klook', pt: 'Preços ao vivo no Klook', ja: 'Klookの最新料金', zh: 'Klook 实时价格' };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
