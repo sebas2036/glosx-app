@@ -709,6 +709,8 @@ body.home-v2 nav:not(.scrolled) .nav-toggle svg { stroke: #fff; }
   body.home-v2 .search-tabs .region-switch { order: -1; flex: 0 0 100%; width: 100%; display: flex; margin: 0 0 10px; }
   body.home-v2 .search-tabs .region-switch .region-btn { flex: 1 1 0; text-align: center; padding: 9px 10px; }
   body.home-v2 .search-tabs .search-tab { flex: 1 1 0; min-width: 0; white-space: normal; text-align: center; line-height: 1.2; padding: 10px 6px; font-size: 12.5px; }
+  /* 12-dic-2026: las pestañas ocupan todo el ancho; la esquina superior derecha curva del panel dejaba un hueco bajo la última */
+  body.home-v2 .search-card { border-top-right-radius: 0; }
 }
 
 /* Rendimiento móvil: las secciones bajo el pliegue no se pintan (ni bajan sus fotos de fondo)
