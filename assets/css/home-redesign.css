@@ -1580,3 +1580,7 @@ body.home-v2 .hotels-panel .hotels-value { width: calc(50% - 6px); text-align: c
   body.home-v2 .hotels-panel .hotels-bar > .hotels-date { grid-column: span 1; }
   body.home-v2 .hotels-panel .hotels-value { width: 100%; }
 }
+/* 12-dic-2026: «Ver en Trip.com» del hotel recomendado, con el logo y el rojo del botón principal */
+.plan-zone-go[data-brand="tr"] { display: inline-flex; align-items: center; gap: 8px; background: #C10016; border-color: #C10016; color: #fff; }
+.plan-zone-go[data-brand="tr"]::before { content: ""; width: 18px; height: 18px; flex: none; border-radius: 5px; background: #fff url("/assets/img/fav/trip.com.png") center / 16px 16px no-repeat; }
+.plan-zone-go[data-brand="tr"]:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
