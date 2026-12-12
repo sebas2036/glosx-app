@@ -183,8 +183,10 @@ T.en.by = (n) => `to ${n} by train`; T.ja.by = (n) => `${n}まで電車で`;
   const DN = { 'osaka-kyoto': { es: 'Kioto', fr: 'Kyoto', it: 'Kyoto', de: 'Kyoto', pt: 'Kyoto', zh: '京都' }, 'osaka-kobe': { es: 'Kobe', fr: 'Kobe', it: 'Kobe', de: 'Kobe', pt: 'Kobe', zh: '神户' },
     'osaka-himeji': { es: 'Himeji', fr: 'Himeji', it: 'Himeji', de: 'Himeji', pt: 'Himeji', zh: '姬路' }, 'osaka-wakayama': { es: 'Wakayama', fr: 'Wakayama', it: 'Wakayama', de: 'Wakayama', pt: 'Wakayama', zh: '和歌山' } };
   o.day.forEach((d) => Object.assign(d[1], DN[d[0]]));
+  o.facts = [['osaka-kyoto', o.day[0][1]], ['osaka-kobe', o.day[1][1]], ['kansai-airport-osaka', null], ['tokyo-osaka', null]];
   o.factNames = { 'kansai-airport-osaka': { en: 'Kansai Airport', ja: '関西空港', es: 'el aeropuerto de Kansai', fr: 'l’aéroport du Kansai', it: 'l’aeroporto del Kansai', de: 'Flughafen Kansai', pt: 'o aeroporto de Kansai', zh: '关西机场' },
     'tokyo-osaka': { en: 'Tokyo', ja: '東京', es: 'Tokio', fr: 'Tokyo', it: 'Tokyo', de: 'Tokio', pt: 'Tóquio', zh: '东京' } };
+  o.facts[2][1] = o.factNames['kansai-airport-osaka']; o.facts[3][1] = o.factNames['tokyo-osaka'];
   const enjaFaq = o.faq;
   o.faq = (lg, m) => {
     const d = (k) => dur(m[k], lg);
@@ -254,9 +256,8 @@ function page(c, lg) {
   const m = {}; Object.keys(RD).forEach((k) => { if (RD[k] && RD[k].m && RD[k].m.train) m[k] = RD[k].m.train; });
   const routes = routesOf(c.slug);
   const rows = routes.map((r) => { const rel = `${r.d}/${lg === 'en' ? '' : lg + '/'}`; const tx = h1Of(rel); return tx ? `<tr><td><a href="/rutas/${rel}">${esc(tx)}</a></td><td><strong>${dur(r.t, lg)}</strong></td></tr>` : ''; }).filter(Boolean);
-  const fn = c.factNames || {};
-  const facts = [['osaka-kyoto', c.day[0][1]], ['osaka-kobe', c.day[1][1]], ['kansai-airport-osaka', fn['kansai-airport-osaka']], ['tokyo-osaka', fn['tokyo-osaka']]]
-    .filter(([k, n]) => m[k] && n).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${esc(t.by(n[lg] || n.en))}</span></li>`).join('');
+  // datos clave: [ruta de route-data.json, nombre del destino por idioma]
+  const facts = (c.facts || []).filter(([k, n]) => m[k] && n).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${esc(t.by(n[lg] || n.en))}</span></li>`).join('');
   const days = c.day.filter(([k]) => m[k] && m[k] <= 120).map(([k, n]) => `<li><a href="/rutas/${k}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('day')}')">${esc(n[lg])} — ${dur(m[k], lg)}</a></li>`).join('');
   const must = c.must.map((x) => `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
   const faq = c.faq(lg, m);
@@ -375,6 +376,9 @@ ${body}
 </html>
 `;
 }
+
+// 12-dic-2026: Tokio y Kioto (y las que sigan) viven en scripts/que-hacer-ciudades.js
+CITIES.push(...require('./que-hacer-ciudades.js')(dur));
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {

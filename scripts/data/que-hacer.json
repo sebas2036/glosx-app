@@ -21,5 +21,51 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "tokyo",
+  "name": {
+   "en": "Tokyo",
+   "es": "Tokio",
+   "fr": "Tokyo",
+   "it": "Tokyo",
+   "de": "Tokio",
+   "pt": "Tóquio",
+   "ja": "東京",
+   "zh": "东京"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "kyoto",
+  "name": {
+   "en": "Kyoto",
+   "es": "Kioto",
+   "fr": "Kyoto",
+   "it": "Kyoto",
+   "de": "Kyoto",
+   "pt": "Kyoto",
+   "ja": "京都",
+   "zh": "京都"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]
