@@ -1,6 +1,7 @@
 [
  {
   "slug": "osaka",
+  "alias": [],
   "name": {
    "en": "Osaka",
    "ja": "大阪",
@@ -24,6 +25,7 @@
  },
  {
   "slug": "tokyo",
+  "alias": [],
   "name": {
    "en": "Tokyo",
    "es": "Tokio",
@@ -47,6 +49,7 @@
  },
  {
   "slug": "kyoto",
+  "alias": [],
   "name": {
    "en": "Kyoto",
    "es": "Kioto",
@@ -70,6 +73,7 @@
  },
  {
   "slug": "hiroshima",
+  "alias": [],
   "name": {
    "en": "Hiroshima",
    "es": "Hiroshima",
@@ -93,6 +97,7 @@
  },
  {
   "slug": "sapporo",
+  "alias": [],
   "name": {
    "en": "Sapporo",
    "es": "Sapporo",
@@ -102,6 +107,56 @@
    "pt": "Sapporo",
    "ja": "札幌",
    "zh": "札幌"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "hong-kong",
+  "alias": [
+   "hongkong"
+  ],
+  "name": {
+   "en": "Hong Kong",
+   "es": "Hong Kong",
+   "fr": "Hong Kong",
+   "it": "Hong Kong",
+   "de": "Hongkong",
+   "pt": "Hong Kong",
+   "ja": "香港",
+   "zh": "香港"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "shanghai",
+  "alias": [],
+  "name": {
+   "en": "Shanghai",
+   "es": "Shanghái",
+   "fr": "Shanghai",
+   "it": "Shanghai",
+   "de": "Shanghai",
+   "pt": "Xangai",
+   "ja": "上海",
+   "zh": "上海"
   },
   "langs": [
    "en",

@@ -239,9 +239,9 @@ const extraCss = `<style>
     @media (max-width: 560px) { .qh-facts strong { font-size: 18px; } .qh-table { font-size: 14px; } }
   </style>`;
 
-function routesOf(slug) {
-  const dir = path.join(ROOT, 'rutas');
-  return fs.readdirSync(dir).filter((d) => (d.startsWith(slug + '-') || d.endsWith('-' + slug)) && RD[d] && RD[d].m && RD[d].m.train)
+function routesOf(c) {
+  const dir = path.join(ROOT, 'rutas'), keys = [c.slug, ...(c.alias || [])];   // alias: Hong Kong aparece como hong-kong y hongkong
+  return fs.readdirSync(dir).filter((d) => keys.some((k) => d.startsWith(k + '-') || d.endsWith('-' + k)) && RD[d] && RD[d].m && RD[d].m.train)
     .map((d) => ({ d, t: RD[d].m.train })).sort((a, b) => a.t - b.t);
 }
 function h1Of(rel) {
@@ -254,7 +254,7 @@ function h1Of(rel) {
 function page(c, lg) {
   const t = T[lg], cn = c.name[lg], url = urlOf(c.slug, lg), tag = (x) => `que-${c.slug}-${x}`;
   const m = {}; Object.keys(RD).forEach((k) => { if (RD[k] && RD[k].m && RD[k].m.train) m[k] = RD[k].m.train; });
-  const routes = routesOf(c.slug);
+  const routes = routesOf(c);
   const rows = routes.map((r) => { const rel = `${r.d}/${lg === 'en' ? '' : lg + '/'}`; const tx = h1Of(rel); return tx ? `<tr><td><a href="/rutas/${rel}">${esc(tx)}</a></td><td><strong>${dur(r.t, lg)}</strong></td></tr>` : ''; }).filter(Boolean);
   // datos clave: [ruta de route-data.json, nombre del destino por idioma]
   const facts = (c.facts || []).filter(([k, n]) => m[k] && n).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${esc(t.by(n[lg] || n.en))}</span></li>`).join('');
@@ -305,7 +305,7 @@ function page(c, lg) {
 
     ${rows.length ? `<h2>${esc(t.trains(cn))}</h2>\n    <p class="qh-lead">${esc(t.trLead(cn))}</p>\n    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">${t.th[0]}</th><th scope="col">${t.th[1]}</th></tr></thead><tbody>${rows.slice(0, 12).join('')}</tbody></table></div>` : ''}
 
-    <div class="qh-cta">${c.itin ? `<a href="/itinerarios/${c.itin}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('itin')}')">${esc(t.itin(cn))}</a>` : ''}<a href="${homeOf(lg)}#japan" onclick="itLang('${lg}');itClick('${tag('plan')}')">${t.plan}</a></div>
+    <div class="qh-cta">${c.itin ? `<a href="/itinerarios/${c.itin}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('itin')}')">${esc(t.itin(cn))}</a>` : ''}<a href="${homeOf(lg)}${c.hash || '#japan'}" onclick="itLang('${lg}');itClick('${tag('plan')}')">${t.plan}</a></div>
 
     <h2>${t.faq}</h2>
     <div class="qh-faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
@@ -380,6 +380,7 @@ ${body}
 // 12-dic-2026: Tokio y Kioto (y las que sigan) viven en scripts/que-hacer-ciudades.js
 CITIES.push(...require('./que-hacer-ciudades.js')(dur));
 CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapporo
+CITIES.push(...require('./que-hacer-ciudades-3.js')(dur));   // Hong Kong y Shanghái
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {
@@ -396,5 +397,5 @@ for (const c of CITIES) for (const lg of LANGS) {
 const sm = path.join(ROOT, 'sitemap.xml'); let s = fs.readFileSync(sm, 'utf8'); let add = 0;
 for (const u of urls) if (!s.includes(`<loc>${u}</loc>`)) { s = s.replace('</urlset>', `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>\n</urlset>`); add++; }
 fs.writeFileSync(sm, s);
-fs.writeFileSync(path.join(__dirname, 'data', 'que-hacer.json'), JSON.stringify(CITIES.map((c) => ({ slug: c.slug, name: c.name, langs: LANGS })), null, 1));
+fs.writeFileSync(path.join(__dirname, 'data', 'que-hacer.json'), JSON.stringify(CITIES.map((c) => ({ slug: c.slug, alias: c.alias || [], name: c.name, langs: LANGS })), null, 1));
 console.log(`que-hacer: ${urls.length} páginas · sitemap +${add}`);

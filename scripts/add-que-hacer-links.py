@@ -22,7 +22,8 @@ for c in DATA:
     files = []
     for lg in c['langs']:
         sub = '' if lg == 'en' else lg + '/'
-        files += [(lg, f) for f in glob.glob(f'rutas/*-{s}/{sub}index.html')]
+        for k in [s] + c.get('alias', []):
+            files += [(lg, f) for f in glob.glob(f'rutas/*-{k}/{sub}index.html')]
         f = f'itinerarios/3-days-in-{s}/{sub}index.html'
         if os.path.exists(f): files.append((lg, f))
     for lg, f in files:
