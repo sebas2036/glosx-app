@@ -2426,14 +2426,14 @@
     zh: { tab: '旅游团与体验', t: '旅游团与体验', s: '目的地的门票、旅游团和活动。选择城市，查看最热门的预订。', where: '目的地', ph: '城市', kl: '在 Klook 搜索', gyg: '在 GetYourGuide 搜索', pop: '热门目的地', top: '{c}最热门的预订', all: '在 {p} 查看{c}的全部', trust: ['来自 Klook 和 GetYourGuide 的实时价格和评价', '许多活动可免费取消', '在合作方官网付款'] }
   };
   var EXP_CITIES = {
-    jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 0], ['Nara', 0], ['Hakone', 0]],
+    jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 24323], ['Nara', 0], ['Hakone', 0]],
     cn: [['Hong Kong', 2], ['Shanghai', 0], ['Beijing', 0], ['Xi’an', 0], ['Chengdu', 0], ['Guilin', 0]],
     eu: [['Paris', 0], ['Rome', 0], ['London', 0], ['Barcelona', 0], ['Amsterdam', 0], ['Madrid', 0], ['Venice', 0], ['Florence', 0], ['Prague', 0], ['Vienna', 0], ['Berlin', 0], ['Lisbon', 0]],
     us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
   };
   // páginas /que-hacer/<ciudad>/ ya publicadas y sus idiomas (generate-que-hacer.js)
   var EXP_ALL_LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
-  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS } };
+  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS }, Hiroshima: { slug: 'hiroshima', langs: EXP_ALL_LANGS }, Sapporo: { slug: 'sapporo', langs: EXP_ALL_LANGS } };
   var EXP_GUIDE_TXT = { en: 'Full guide: things to do in {c} →', ja: '{c}の観光ガイドを見る →', es: 'Guía completa: qué hacer en {c} →', fr: 'Guide complet : que faire à {c} →', it: 'Guida completa: cosa fare a {c} →', de: 'Kompletter Guide: was man in {c} macht →', pt: 'Guia completo: o que fazer em {c} →', zh: '完整指南：{c}玩什么 →' };
   var EXP_KLP = { en: 'Live prices on Klook', es: 'Precios en vivo en Klook', fr: 'Prix en direct sur Klook', it: 'Prezzi in tempo reale su Klook', de: 'Live-Preise bei Klook', pt: 'Preços ao vivo no Klook', ja: 'Klookの最新料金', zh: 'Klook 实时价格' };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };

@@ -67,5 +67,51 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "hiroshima",
+  "name": {
+   "en": "Hiroshima",
+   "es": "Hiroshima",
+   "fr": "Hiroshima",
+   "it": "Hiroshima",
+   "de": "Hiroshima",
+   "pt": "Hiroshima",
+   "ja": "広島",
+   "zh": "广岛"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "sapporo",
+  "name": {
+   "en": "Sapporo",
+   "es": "Sapporo",
+   "fr": "Sapporo",
+   "it": "Sapporo",
+   "de": "Sapporo",
+   "pt": "Sapporo",
+   "ja": "札幌",
+   "zh": "札幌"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]

@@ -379,6 +379,7 @@ ${body}
 
 // 12-dic-2026: Tokio y Kioto (y las que sigan) viven en scripts/que-hacer-ciudades.js
 CITIES.push(...require('./que-hacer-ciudades.js')(dur));
+CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapporo
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {
