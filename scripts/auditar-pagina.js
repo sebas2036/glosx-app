@@ -9,7 +9,7 @@ function archivo(u) {
   if (p === '' || p.endsWith('/')) p += 'index.html';
   return path.join(ROOT, p);
 }
-// enlaces entrantes: se calcula una sola vez leyendo todas las páginas del sitio
+// enlaces entrantes (cortos /x/ y absolutos https://glosx.app/x/; 12-dic: antes solo contaba los cortos y daba huérfanas falsas): se calcula una sola vez leyendo todas las páginas del sitio
 let ENTRANTES = null;
 function entrantes() {
   if (ENTRANTES) return ENTRANTES;
@@ -21,7 +21,7 @@ function entrantes() {
     else if (e.name.endsWith('.html')) {
       const rel = '/' + path.relative(ROOT, p).replace(/index\.html$/, '');
       const s = fs.readFileSync(p, 'utf8'); const body = s.slice(s.indexOf('<body'));
-      for (const m of new Set([...body.matchAll(/href="(\/[^"#?]*)"/g)].map((x) => x[1]))) if (m !== rel) ENTRANTES.set(m, (ENTRANTES.get(m) || 0) + 1);
+      for (const m of new Set([...body.matchAll(/href="(?:https:\/\/glosx\.app)?(\/[^"#?]*)"/g)].map((x) => x[1]))) if (m !== rel) ENTRANTES.set(m, (ENTRANTES.get(m) || 0) + 1);
     }
   } };
   walk(ROOT);
