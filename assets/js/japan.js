@@ -2537,7 +2537,9 @@
       var tl = panel.querySelector('.exp-trust'); tl.innerHTML = '';
       u.trust.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; tl.appendChild(li); });
     }
-    function setZone(z, c) { zone = z; city = c; paint(); loadWidget(); }
+    // portada propia del modo Tours y experiencias (foto por región, home-redesign.css)
+    function heroMode() { if (visible()) { document.body.classList.add('exp-mode'); document.body.setAttribute('data-exp-zone', zone); } }
+    function setZone(z, c) { zone = z; city = c; paint(); loadWidget(); heroMode(); }
     // ciudad escrita: si es de otra región (p. ej. «kioto» con Europa elegida), el panel pasa a esa región y carga sus actividades
     function findCity(v) {
       var q = hnorm(v), lg = lang(), hit = null;
@@ -2567,7 +2569,7 @@
     new MutationObserver(function () { setTimeout(function () { paint(); if (visible()) loadWidget(); }, 80); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     new MutationObserver(function () {
       var z = expZone(); if (z === zone) return;
-      zone = z; city = EXP_FIRST[z]; paint(); if (visible()) loadWidget();
+      zone = z; city = EXP_FIRST[z]; paint(); if (visible()) loadWidget(); heroMode();
     }).observe(document.body, { attributes: true, attributeFilter: ['data-region', 'data-klook'] });
     function show() {
       if (document.body.classList.contains('hotels-mode')) {
@@ -2577,12 +2579,13 @@
       document.querySelectorAll('.search-tab').forEach(function (x) { var on = x === tab; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
       document.querySelectorAll('.search-panel').forEach(function (x) { x.classList.toggle('on', x === panel); });
       loadWidget();   // el widget se carga recién al abrir la pestaña: no pesa en la portada
+      heroMode();
     }
     tab.addEventListener('click', show);
     // al elegir otra pestaña, esta se apaga (el script de pestañas de la portada no la conoce)
     document.addEventListener('click', function (e) {
       var t = e.target.closest && e.target.closest('.search-tab');
-      if (t && t !== tab) { tab.classList.remove('on'); tab.setAttribute('aria-pressed', 'false'); panel.classList.remove('on'); }
+      if (t && t !== tab) { tab.classList.remove('on'); tab.setAttribute('aria-pressed', 'false'); panel.classList.remove('on'); document.body.classList.remove('exp-mode'); }
     });
   }
   buildExperiences();

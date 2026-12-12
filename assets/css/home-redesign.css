@@ -1633,3 +1633,51 @@ body.home-v2 .exp-pop-row .hotels-city.exp-city.on, .exp-pop-row .hotels-city.ex
 /* 12-dic-2026: botón principal con el color de GetYourGuide (más confianza que el rojo genérico) */
 .exp-btn-1[data-brand="gyg"] { background: #EB4B1F; border-color: #EB4B1F; color: #fff; }
 .exp-btn-1[data-brand="gyg"]:hover { background: #d23f15; border-color: #d23f15; box-shadow: 0 0 0 3px rgba(235,75,31,.18); }
+/* 12-dic-2026: modo Tours y experiencias: portada con foto por región (Pexels: EU Ömer Faruk Uyar, JP G N, CN Tom D'Arby, US Holger J. Bub) y título propio */
+html body.home-v2.exp-mode[data-exp-zone="eu"] .hero-title-card::before { opacity: 1 !important; background-image: linear-gradient(180deg, rgba(10,12,14,.5) 0%, rgba(10,12,14,.16) 55%, rgba(10,12,14,.34) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-eu-2000.webp?v=1') !important; }
+html body.home-v2.exp-mode[data-exp-zone="jp"] .hero-title-card::before { opacity: 1 !important; background-image: linear-gradient(180deg, rgba(10,12,14,.5) 0%, rgba(10,12,14,.16) 55%, rgba(10,12,14,.34) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-jp-2000.webp?v=1') !important; }
+html body.home-v2.exp-mode[data-exp-zone="cn"] .hero-title-card::before { opacity: 1 !important; background-image: linear-gradient(180deg, rgba(10,12,14,.5) 0%, rgba(10,12,14,.16) 55%, rgba(10,12,14,.34) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-cn-2000.webp?v=1') !important; }
+html body.home-v2.exp-mode[data-exp-zone="us"] .hero-title-card::before { opacity: 1 !important; background-image: linear-gradient(180deg, rgba(10,12,14,.5) 0%, rgba(10,12,14,.16) 55%, rgba(10,12,14,.34) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-us-2000.webp?v=1') !important; }
+@media (max-width: 760px) {
+  html body.home-v2.exp-mode[data-exp-zone="eu"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.5), rgba(10,12,14,.3)), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-eu-1000.webp?v=1') !important; background-size: cover, cover, cover !important; }
+  html body.home-v2.exp-mode[data-exp-zone="jp"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.5), rgba(10,12,14,.3)), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-jp-1000.webp?v=1') !important; background-size: cover, cover, cover !important; }
+  html body.home-v2.exp-mode[data-exp-zone="cn"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.5), rgba(10,12,14,.3)), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-cn-1000.webp?v=1') !important; background-size: cover, cover, cover !important; }
+  html body.home-v2.exp-mode[data-exp-zone="us"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.5), rgba(10,12,14,.3)), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-us-1000.webp?v=1') !important; background-size: cover, cover, cover !important; }
+}
+html body.home-v2.exp-mode .hotel-mosaic { display: none !important; }
+html body.home-v2.exp-mode .hero .hero-badge { font-size: 0 !important; }
+html body.home-v2.exp-mode .hero .hero-badge.jp-only { display: none !important; }
+html body.home-v2.exp-mode .hero .hero-badge.eu-only { display: inline-block !important; }
+html body.home-v2.exp-mode .hero .hero-badge::after { font-size: 12px; content: "Tours and experiences"; }
+html[lang="es"] body.home-v2.exp-mode .hero .hero-badge::after { content: "Tours y experiencias"; }
+html[lang="fr"] body.home-v2.exp-mode .hero .hero-badge::after { content: "Visites et expériences"; }
+html[lang="it"] body.home-v2.exp-mode .hero .hero-badge::after { content: "Tour ed esperienze"; }
+html[lang="de"] body.home-v2.exp-mode .hero .hero-badge::after { content: "Touren und Erlebnisse"; }
+html[lang="pt"] body.home-v2.exp-mode .hero .hero-badge::after { content: "Passeios e experiências"; }
+html[lang="ja"] body.home-v2.exp-mode .hero .hero-badge::after { content: "ツアーと体験"; }
+html[lang="zh"] body.home-v2.exp-mode .hero .hero-badge::after { content: "旅游团与体验"; }
+html body.home-v2.exp-mode .hero h1 > * { display: none !important; }
+html body.home-v2.exp-mode .hero h1::before { display: block; color: #fff; }
+html body.home-v2.exp-mode .hero h1::after { display: block; color: rgb(255,122,138); }
+html body.home-v2.exp-mode .hero h1::before { content: "Pick your destination."; }
+html body.home-v2.exp-mode .hero h1::after { content: "We find what to do."; }
+html[lang="es"] body.home-v2.exp-mode .hero h1::before { content: "Elige tu destino."; }
+html[lang="es"] body.home-v2.exp-mode .hero h1::after { content: "Nosotros encontramos qué hacer."; }
+html[lang="fr"] body.home-v2.exp-mode .hero h1::before { content: "Choisissez votre destination."; }
+html[lang="fr"] body.home-v2.exp-mode .hero h1::after { content: "Nous trouvons quoi faire."; }
+html[lang="it"] body.home-v2.exp-mode .hero h1::before { content: "Scegli la tua meta."; }
+html[lang="it"] body.home-v2.exp-mode .hero h1::after { content: "Noi troviamo cosa fare."; }
+html[lang="de"] body.home-v2.exp-mode .hero h1::before { content: "Wähle dein Ziel."; }
+html[lang="de"] body.home-v2.exp-mode .hero h1::after { content: "Wir finden, was du erleben kannst."; }
+html[lang="pt"] body.home-v2.exp-mode .hero h1::before { content: "Escolha seu destino."; }
+html[lang="pt"] body.home-v2.exp-mode .hero h1::after { content: "Nós encontramos o que fazer."; }
+html[lang="ja"] body.home-v2.exp-mode .hero h1::before { content: "行き先を選ぶだけ。"; }
+html[lang="ja"] body.home-v2.exp-mode .hero h1::after { content: "楽しみ方はこちらで探します。"; }
+html[lang="zh"] body.home-v2.exp-mode .hero h1::before { content: "选好目的地。"; }
+html[lang="zh"] body.home-v2.exp-mode .hero h1::after { content: "玩什么交给我们。"; }
+/* más oscurecido donde la foto es muy roja (torii) o muy cargada (Times Square), para que el título se lea */
+html body.home-v2.exp-mode[data-exp-zone="jp"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.66) 0%, rgba(10,12,14,.48) 55%, rgba(10,12,14,.52) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-jp-2000.webp?v=1') !important; }
+@media (max-width: 760px) { html body.home-v2.exp-mode[data-exp-zone="jp"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.66) 0%, rgba(10,12,14,.48) 55%, rgba(10,12,14,.52) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-jp-1000.webp?v=1') !important; } }
+html body.home-v2.exp-mode[data-exp-zone="us"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.6) 0%, rgba(10,12,14,.38) 55%, rgba(10,12,14,.45) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-us-2000.webp?v=1') !important; }
+@media (max-width: 760px) { html body.home-v2.exp-mode[data-exp-zone="us"] .hero-title-card::before { background-image: linear-gradient(180deg, rgba(10,12,14,.6) 0%, rgba(10,12,14,.38) 55%, rgba(10,12,14,.45) 100%), linear-gradient(transparent, transparent), url('/assets/img/hero/home-v3-exp-us-1000.webp?v=1') !important; } }
+html body.home-v2.exp-mode[data-exp-zone="jp"] .hero h1::after { color: #ffd1d7; }
