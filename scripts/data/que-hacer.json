@@ -546,5 +546,213 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "new-york",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "New York",
+   "es": "Nueva York",
+   "fr": "New York",
+   "it": "New York",
+   "de": "New York",
+   "pt": "Nova York",
+   "ja": "ニューヨーク",
+   "zh": "纽约"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "washington",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Washington D.C.",
+   "es": "Washington D. C.",
+   "fr": "Washington",
+   "it": "Washington",
+   "de": "Washington, D.C.",
+   "pt": "Washington",
+   "ja": "ワシントンD.C.",
+   "zh": "华盛顿"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "boston",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Boston",
+   "es": "Boston",
+   "fr": "Boston",
+   "it": "Boston",
+   "de": "Boston",
+   "pt": "Boston",
+   "ja": "ボストン",
+   "zh": "波士顿"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "philadelphia",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Philadelphia",
+   "es": "Filadelfia",
+   "fr": "Philadelphie",
+   "it": "Filadelfia",
+   "de": "Philadelphia",
+   "pt": "Filadélfia",
+   "ja": "フィラデルフィア",
+   "zh": "费城"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "chicago",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Chicago",
+   "es": "Chicago",
+   "fr": "Chicago",
+   "it": "Chicago",
+   "de": "Chicago",
+   "pt": "Chicago",
+   "ja": "シカゴ",
+   "zh": "芝加哥"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "los-angeles",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Los Angeles",
+   "es": "Los Ángeles",
+   "fr": "Los Angeles",
+   "it": "Los Angeles",
+   "de": "Los Angeles",
+   "pt": "Los Angeles",
+   "ja": "ロサンゼルス",
+   "zh": "洛杉矶"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "miami",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Miami",
+   "es": "Miami",
+   "fr": "Miami",
+   "it": "Miami",
+   "de": "Miami",
+   "pt": "Miami",
+   "ja": "マイアミ",
+   "zh": "迈阿密"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "orlando",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Orlando",
+   "es": "Orlando",
+   "fr": "Orlando",
+   "it": "Orlando",
+   "de": "Orlando",
+   "pt": "Orlando",
+   "ja": "オーランド",
+   "zh": "奥兰多"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]
