@@ -262,6 +262,8 @@ const extraCss = `<style>
     @media (max-width: 560px) { .qh-facts strong { font-size: 18px; } .qh-table { font-size: 14px; } }
   </style>`;
 
+// título honesto cuando la primera franja no es «lo más reservado» (categoría 3 de Klook = experiencias)
+const EXP_H = { en: (n) => `Experiences in ${n}`, es: (n) => `Experiencias en ${n}`, fr: (n) => `Expériences à ${n}`, it: (n) => `Esperienze a ${n}`, de: (n) => `Erlebnisse in ${n}`, pt: (n) => `Experiências em ${n}`, ja: (n) => `${n}の体験`, zh: (n) => `${n}的体验活动` };
 function routesOf(c) {
   const dir = path.join(ROOT, 'rutas'), keys = [c.slug, ...(c.alias || [])];   // alias: Hong Kong aparece como hong-kong y hongkong
   return fs.readdirSync(dir).filter((d) => keys.some((k) => d.startsWith(k + '-') || d.endsWith('-' + k)) && !(c.exclude || []).includes(d) && !(c.excludeRe && new RegExp(c.excludeRe).test(d)) && RD[d] && RD[d].m && RD[d].m.train)
@@ -294,9 +296,9 @@ function page(c, lg) {
   const sib = CITIES.filter((x) => x !== c && regionOf(x) === regionOf(c));
   const moreBlock = sib.length ? `<h2>${esc(t.moreC(HUB[lg].reg[regionOf(c)]))}</h2>\n    <ul class="qh-days">${sib.map((x) => `<li><a href="${urlOf(x.slug, lg).replace(SITE, '')}" onclick="itClick('${tag('more-' + x.slug)}')">${esc(x.name[lg])}</a></li>`).join('')}<li><a href="${hubOf(lg)}" onclick="itClick('${tag('hub')}')">${esc(HUB[lg].h1)} →</a></li></ul>` : '';
   const asiaOrder = `    <section class="qh-block">
-      <h2>${esc(t.top(cn))}</h2>
-      <p class="qh-lead">${t.topLead}</p>
-      <div class="qh-w">${klWidget(c, lg, 4, tag('top'))}</div>
+      <h2>${esc(c.klTop && c.klTop !== 4 ? EXP_H[lg](cn) : t.top(cn))}</h2>
+      ${c.klTop && c.klTop !== 4 ? '' : `<p class="qh-lead">${t.topLead}</p>`}
+      <div class="qh-w">${klWidget(c, lg, c.klTop || 4, tag('top'))}</div>
     </section>
 
     <section class="qh-block">
@@ -348,8 +350,7 @@ function page(c, lg) {
     <p class="qh-credit">${t.photo}: <a href="${esc(c.photo.page)}" target="_blank" rel="noopener">Pexels</a></p>
     <p class="qh-tldr">${esc(c.tldr[lg])}</p>
 
-    <h2>${t.facts}</h2>
-    <ul class="qh-facts">${facts}</ul>
+    ${facts ? `<h2>${t.facts}</h2>\n    <ul class="qh-facts">${facts}</ul>` : ''}
 
 ${gp ? gygFirst : asiaOrder}
 
@@ -490,7 +491,7 @@ CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapp
 CITIES.push(...require('./que-hacer-ciudades-3.js')(dur));   // Hong Kong y Shanghái
 CITIES.push(...require('./que-hacer-ciudades-4.js')(dur));   // Pekín y Xi'an
 CITIES.push(...require('./que-hacer-ciudades-5.js')(dur));   // París, Roma y Barcelona (GetYourGuide principal)
-for (const f of ['6', '7', '8', '9', '10']) { const fp = path.join(__dirname, `que-hacer-ciudades-${f}.js`); if (fs.existsSync(fp)) CITIES.push(...require(fp)(dur)); }   // resto de Europa y EE. UU.
+for (const f of ['6', '7', '8', '9', '10', '11']) { const fp = path.join(__dirname, `que-hacer-ciudades-${f}.js`); if (fs.existsSync(fp)) CITIES.push(...require(fp)(dur)); }   // resto de Europa y EE. UU.
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {

@@ -2426,14 +2426,14 @@
     zh: { tab: '旅游团与体验', t: '旅游团与体验', s: '目的地的门票、旅游团和活动。选择城市，查看最热门的预订。', where: '目的地', ph: '城市', kl: '在 Klook 搜索', gyg: '在 GetYourGuide 搜索', pop: '热门目的地', top: '{c}最热门的预订', all: '在 {p} 查看{c}的全部', trust: ['来自 Klook 和 GetYourGuide 的实时价格和评价', '许多活动可免费取消', '在合作方官网付款'] }
   };
   var EXP_CITIES = {
-    jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 24323], ['Nara', 0], ['Hakone', 0]],
+    jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 24323], ['Nara', 7062, 3], ['Hakone', 5832]],
     cn: [['Hong Kong', 2], ['Shanghai', 59], ['Beijing', 57], ['Xi’an', 60], ['Chengdu', 0], ['Guilin', 0]],
     eu: [['Paris', 0], ['Rome', 0], ['London', 0], ['Barcelona', 0], ['Amsterdam', 0], ['Madrid', 0], ['Venice', 0], ['Florence', 0], ['Prague', 0], ['Vienna', 0], ['Berlin', 0], ['Lisbon', 0]],
     us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
   };
   // páginas /que-hacer/<ciudad>/ ya publicadas y sus idiomas (generate-que-hacer.js)
   var EXP_ALL_LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
-  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS }, Hiroshima: { slug: 'hiroshima', langs: EXP_ALL_LANGS }, Sapporo: { slug: 'sapporo', langs: EXP_ALL_LANGS }, 'Hong Kong': { slug: 'hong-kong', langs: EXP_ALL_LANGS }, Shanghai: { slug: 'shanghai', langs: EXP_ALL_LANGS }, Beijing: { slug: 'beijing', langs: EXP_ALL_LANGS }, 'Xi’an': { slug: 'xian', langs: EXP_ALL_LANGS }, Paris: { slug: 'paris', langs: EXP_ALL_LANGS }, Rome: { slug: 'rome', langs: EXP_ALL_LANGS }, Barcelona: { slug: 'barcelona', langs: EXP_ALL_LANGS }, London: { slug: 'london', langs: EXP_ALL_LANGS }, Amsterdam: { slug: 'amsterdam', langs: EXP_ALL_LANGS }, Madrid: { slug: 'madrid', langs: EXP_ALL_LANGS }, Venice: { slug: 'venice', langs: EXP_ALL_LANGS }, Florence: { slug: 'florence', langs: EXP_ALL_LANGS }, Prague: { slug: 'prague', langs: EXP_ALL_LANGS }, Vienna: { slug: 'vienna', langs: EXP_ALL_LANGS }, Berlin: { slug: 'berlin', langs: EXP_ALL_LANGS }, Lisbon: { slug: 'lisbon', langs: EXP_ALL_LANGS }, 'New York': { slug: 'new-york', langs: EXP_ALL_LANGS }, 'Washington': { slug: 'washington', langs: EXP_ALL_LANGS }, 'Chicago': { slug: 'chicago', langs: EXP_ALL_LANGS }, 'Los Angeles': { slug: 'los-angeles', langs: EXP_ALL_LANGS }, 'Miami': { slug: 'miami', langs: EXP_ALL_LANGS }, 'Orlando': { slug: 'orlando', langs: EXP_ALL_LANGS } };
+  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: EXP_ALL_LANGS }, Tokyo: { slug: 'tokyo', langs: EXP_ALL_LANGS }, Kyoto: { slug: 'kyoto', langs: EXP_ALL_LANGS }, Hiroshima: { slug: 'hiroshima', langs: EXP_ALL_LANGS }, Sapporo: { slug: 'sapporo', langs: EXP_ALL_LANGS }, 'Hong Kong': { slug: 'hong-kong', langs: EXP_ALL_LANGS }, Shanghai: { slug: 'shanghai', langs: EXP_ALL_LANGS }, Beijing: { slug: 'beijing', langs: EXP_ALL_LANGS }, 'Xi’an': { slug: 'xian', langs: EXP_ALL_LANGS }, Paris: { slug: 'paris', langs: EXP_ALL_LANGS }, Rome: { slug: 'rome', langs: EXP_ALL_LANGS }, Barcelona: { slug: 'barcelona', langs: EXP_ALL_LANGS }, London: { slug: 'london', langs: EXP_ALL_LANGS }, Amsterdam: { slug: 'amsterdam', langs: EXP_ALL_LANGS }, Madrid: { slug: 'madrid', langs: EXP_ALL_LANGS }, Venice: { slug: 'venice', langs: EXP_ALL_LANGS }, Florence: { slug: 'florence', langs: EXP_ALL_LANGS }, Prague: { slug: 'prague', langs: EXP_ALL_LANGS }, Vienna: { slug: 'vienna', langs: EXP_ALL_LANGS }, Berlin: { slug: 'berlin', langs: EXP_ALL_LANGS }, Lisbon: { slug: 'lisbon', langs: EXP_ALL_LANGS }, Nara: { slug: 'nara', langs: EXP_ALL_LANGS }, Hakone: { slug: 'hakone', langs: EXP_ALL_LANGS }, 'New York': { slug: 'new-york', langs: EXP_ALL_LANGS }, 'Washington': { slug: 'washington', langs: EXP_ALL_LANGS }, 'Chicago': { slug: 'chicago', langs: EXP_ALL_LANGS }, 'Los Angeles': { slug: 'los-angeles', langs: EXP_ALL_LANGS }, 'Miami': { slug: 'miami', langs: EXP_ALL_LANGS }, 'Orlando': { slug: 'orlando', langs: EXP_ALL_LANGS } };
   var EXP_GUIDE_TXT = { en: 'Full guide: things to do in {c} →', ja: '{c}の観光ガイドを見る →', es: 'Guía completa: qué hacer en {c} →', fr: 'Guide complet : que faire à {c} →', it: 'Guida completa: cosa fare a {c} →', de: 'Kompletter Guide: was man in {c} macht →', pt: 'Guia completo: o que fazer em {c} →', zh: '完整指南：{c}玩什么 →' };
   var EXP_KLP = { en: 'Live prices on Klook', es: 'Precios en vivo en Klook', fr: 'Prix en direct sur Klook', it: 'Prezzi in tempo reale su Klook', de: 'Live-Preise bei Klook', pt: 'Preços ao vivo no Klook', ja: 'Klookの最新料金', zh: 'Klook 实时价格' };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
@@ -2478,6 +2478,7 @@
     var zone = expZone(), city = EXP_FIRST[zone], loaded = '', seq = 0;
     function U() { return EXP[lang()] || EXP.en; }
     function klId(c) { var z = EXP_CITIES[zone] || [], i; for (i = 0; i < z.length; i++) if (z[i][0] === c) return z[i][1]; return 0; }
+    function klCat(c) { var z = EXP_CITIES[zone] || [], i; for (i = 0; i < z.length; i++) if (z[i][0] === c) return z[i][2] || 4; return 4; }
     function brand(c) { return klId(c) ? 'kl' : 'gyg'; }   // Klook donde hay número de ciudad; si no, GetYourGuide
     function track(s, extra) { try { if (typeof gtag === 'function') gtag('event', 'ui_click', Object.assign({ source: s }, extra || {})); } catch (er) {} }
     function partnerUrl(b, c, sub) {
@@ -2499,7 +2500,7 @@
       if (id) {
         var k = document.createElement('div'); k.className = 'exp-w-kl';
         var kh = document.createElement('h5'); kh.className = 'exp-klp'; kh.textContent = EXP_KLP[lg] || EXP_KLP.en; k.appendChild(kh);
-        k.appendChild(scr('https://tpwidg.com/content?currency=' + (lg === 'ja' ? 'JPY' : 'USD') + '&trs=534570&shmarker=' + sm + '-kl&locale=' + (lg === 'ja' ? 'ja-JP' : lg === 'zh' ? 'zh-CN' : 'en-US') + '&city_id=' + id + '&category=4&amount=3&powered_by=true&campaign_id=137&promo_id=4497&n=' + seq));
+        k.appendChild(scr('https://tpwidg.com/content?currency=' + (lg === 'ja' ? 'JPY' : 'USD') + '&trs=534570&shmarker=' + sm + '-kl&locale=' + (lg === 'ja' ? 'ja-JP' : lg === 'zh' ? 'zh-CN' : 'en-US') + '&city_id=' + id + '&category=' + klCat(city) + '&amount=3&powered_by=true&campaign_id=137&promo_id=4497&n=' + seq));
         wbox.appendChild(k);
       }
     }

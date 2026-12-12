@@ -754,5 +754,57 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "nara",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Nara",
+   "es": "Nara",
+   "fr": "Nara",
+   "it": "Nara",
+   "de": "Nara",
+   "pt": "Nara",
+   "ja": "奈良",
+   "zh": "奈良"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "hakone",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Hakone",
+   "es": "Hakone",
+   "fr": "Hakone",
+   "it": "Hakone",
+   "de": "Hakone",
+   "pt": "Hakone",
+   "ja": "箱根",
+   "zh": "箱根"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]
