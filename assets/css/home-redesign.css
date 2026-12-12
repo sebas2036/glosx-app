@@ -1617,3 +1617,10 @@ body.home-v2 .hotels-panel .hotels-value { width: calc(50% - 6px); text-align: c
 }
 @media (prefers-reduced-motion: reduce) { .exp-btn, .exp-city { transition: none; } }
 body.home-v2 .exp-pop-row .hotels-city.exp-city.on, .exp-pop-row .hotels-city.exp-city.on { background: #14151a; border-color: #14151a; color: #fff; }
+/* 12-dic-2026: pestañas de región propias de Experiencias */
+.exp-regions { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 0 0 16px; background: #f2f3f7; border-radius: 14px; }
+.exp-reg { appearance: none; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; padding: 9px 18px; border: 0; border-radius: 10px; background: transparent; color: #3d4152; }
+.exp-reg:hover { color: #14151a; }
+.exp-reg.on { background: #fff; color: #C10016; box-shadow: 0 1px 4px rgba(20,21,26,.1); }
+.exp-reg:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+@media (max-width: 760px) { .exp-regions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; box-sizing: border-box; } .exp-reg { padding: 9px 4px; font-size: 14px; } }

@@ -2432,8 +2432,16 @@
     us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
   };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
+  var EXP_ZONES = ['eu', 'jp', 'cn', 'us'];
+  var EXP_REG = {
+    en: ['Europe', 'Japan', 'China', 'USA'], es: ['Europa', 'Japón', 'China', 'EE. UU.'], fr: ['Europe', 'Japon', 'Chine', 'États-Unis'], it: ['Europa', 'Giappone', 'Cina', 'Stati Uniti'],
+    de: ['Europa', 'Japan', 'China', 'USA'], pt: ['Europa', 'Japão', 'China', 'EUA'], ja: ['ヨーロッパ', '日本', '中国', 'アメリカ'], zh: ['欧洲', '日本', '中国', '美国']
+  };
   var GYG_LOC = { es: 'es-ES', en: 'en-US', fr: 'fr-FR', it: 'it-IT', de: 'de-DE', pt: 'pt-PT', ja: 'ja-JP', zh: 'zh-CN' };
-  var EXP_NAMES = { Okinawa: { ja: '沖縄', zh: '冲绳' }, 'Hong Kong': { ja: '香港', zh: '香港' }, 'Las Vegas': { ja: 'ラスベガス', zh: '拉斯维加斯' } };
+  var EXP_NAMES = { Okinawa: { ja: '沖縄', zh: '冲绳' }, 'Hong Kong': { ja: '香港', zh: '香港' }, 'Las Vegas': { ja: 'ラスベガス', zh: '拉斯维加斯' },
+    'New York': { es: 'Nueva York', pt: 'Nova York', it: 'New York', ja: 'ニューヨーク', zh: '纽约' }, 'Los Angeles': { es: 'Los Ángeles', ja: 'ロサンゼルス', zh: '洛杉矶' },
+    'San Francisco': { ja: 'サンフランシスコ', zh: '旧金山' }, Miami: { ja: 'マイアミ', zh: '迈阿密' }, Orlando: { ja: 'オーランド', zh: '奥兰多' },
+    Washington: { es: 'Washington D. C.', ja: 'ワシントンD.C.', zh: '华盛顿' }, Chicago: { ja: 'シカゴ', zh: '芝加哥' } };
   function expName(lg, c) { return (EXP_NAMES[c] && EXP_NAMES[c][lg]) || hname(lg, c); }
   function expSlug(x) { return String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24); }
   function expZone() {
@@ -2452,6 +2460,7 @@
     var panel = document.createElement('div');
     panel.className = 'search-panel exp-panel'; panel.setAttribute('data-panel', 'experiences');
     panel.innerHTML = '<div class="exp-head"><h3 class="exp-title"></h3><p class="exp-sub"></p></div>' +
+      '<div class="exp-regions" role="tablist"></div>' +
       '<form class="exp-bar" autocomplete="off"><label class="hotels-field exp-field"><span class="hotels-lab exp-lab"></span><input type="text" class="hotels-input exp-input" /></label>' +
       '<button type="button" class="exp-btn exp-btn-1"></button><button type="button" class="exp-btn exp-btn-2"></button></form>' +
       '<div class="exp-pop"><span class="hotels-pop-lab exp-pop-lab"></span><div class="exp-pop-row"></div></div>' +
@@ -2487,6 +2496,13 @@
       panel.querySelector('.exp-title').textContent = u.t; panel.querySelector('.exp-sub').textContent = u.s;
       panel.querySelector('.exp-lab').textContent = u.where; inp.placeholder = u.ph;
       panel.querySelector('.exp-pop-lab').textContent = u.pop;
+      var rg = panel.querySelector('.exp-regions'), rl = EXP_REG[lg] || EXP_REG.en; rg.innerHTML = '';
+      EXP_ZONES.forEach(function (z, i) {
+        var rb = document.createElement('button'); rb.type = 'button'; rb.className = 'exp-reg' + (z === zone ? ' on' : '');
+        rb.setAttribute('role', 'tab'); rb.setAttribute('aria-selected', z === zone ? 'true' : 'false'); rb.textContent = rl[i];
+        rb.addEventListener('click', function () { if (z === zone) return; setZone(z, EXP_FIRST[z]); track('exp_region_' + z); });
+        rg.appendChild(rb);
+      });
       // botón principal = socio de la región (Japón y China: Klook; Europa y EE. UU.: GetYourGuide)
       var p1 = zone === 'jp' || zone === 'cn' ? 'kl' : 'gyg';
       b1.setAttribute('data-brand', p1); b1.textContent = p1 === 'kl' ? u.kl : u.gyg;
@@ -2505,6 +2521,21 @@
       var tl = panel.querySelector('.exp-trust'); tl.innerHTML = '';
       u.trust.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; tl.appendChild(li); });
     }
+    function setZone(z, c) { zone = z; city = c; paint(); loadWidget(); }
+    // ciudad escrita: si es de otra región (p. ej. «kioto» con Europa elegida), el panel pasa a esa región y carga sus actividades
+    function findCity(v) {
+      var q = hnorm(v), lg = lang(), hit = null;
+      if (q.length < 3) return null;
+      EXP_ZONES.forEach(function (z) { (EXP_CITIES[z] || []).forEach(function (x) { if (!hit && (hnorm(x[0]) === q || hnorm(expName(lg, x[0])) === q)) hit = [z, x[0]]; }); });
+      if (!hit) HOTEL_POP_JP.forEach(function (c) { if (!hit && (hnorm(c) === q || hnorm(expName(lg, c)) === q)) hit = ['jp', null]; });
+      if (!hit) HOTEL_POP_CN.forEach(function (c) { if (!hit && (hnorm(c) === q || hnorm(expName(lg, c)) === q)) hit = ['cn', null]; });
+      return hit;
+    }
+    inp.addEventListener('input', function () {
+      var h = findCity(inp.value); if (!h) return;
+      if (h[1] && (h[0] !== zone || h[1] !== city)) { var keep = inp.value; setZone(h[0], h[1]); inp.value = keep; }
+      else if (!h[1] && h[0] !== zone) { var keep2 = inp.value; zone = h[0]; paint(); inp.value = keep2; }
+    });
     function search(which) {
       var q = inp.value.trim() || city, b = which === 1 ? b1.getAttribute('data-brand') : b2.getAttribute('data-brand');
       window.open(partnerUrl(b, q, 'exp-search-' + expSlug(q)), '_blank', 'noopener');
