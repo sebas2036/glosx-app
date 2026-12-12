@@ -132,10 +132,10 @@ Object.assign(T, {
     itin: (c) => `Vedi l’itinerario di 3 giorni a ${c}`, plan: 'Pianifica il viaggio con l’IA', faq: 'Domande frequenti', all: (c, p) => `Vedi tutto a ${c} su ${p} →`,
     by: (n) => `per ${n} in treno`,
     note: 'Prezzi e disponibilità sono stabiliti da Klook e GetYourGuide e possono cambiare. WoW Train riceve una commissione se prenoti, senza costi aggiuntivi per te.' },
-  de: { code: 'DE', back: '← Entdecken', crumbHome: 'Start', crumb: 'Unternehmungen', photo: 'Foto',
-    h1: (c) => `Was man in ${c} unternehmen kann: Tickets, Touren und Aktivitäten`,
-    title: (c) => `${c}: Unternehmungen ${new Date().getFullYear()}, Tickets & Tagesausflüge`,
-    desc: (c, p) => `Was man in ${c} unternehmen kann: meistgebuchte Tickets und Touren mit Live-Preisen, Highlights und Tagesausflüge mit dem Zug. Buchbar bei ${p}.`, moreC: (r) => `Weitere Städte: ${r}`,
+  de: { code: 'DE', back: '← Entdecken', crumbHome: 'Start', crumb: 'Sehenswürdigkeiten', photo: 'Foto',
+    h1: (c) => `${c}: Sehenswürdigkeiten, Tickets und Touren`,
+    title: (c) => `${c}: Sehenswürdigkeiten ${new Date().getFullYear()}, Tickets & Tagesausflüge`,
+    desc: (c, p) => `Sehenswürdigkeiten in ${c}: meistgebuchte Tickets und Touren mit Live-Preisen, Highlights und Tagesausflüge mit dem Zug. Buchbar bei ${p}.`, moreC: (r) => `Weitere Städte: ${r}`,
     top: (c) => `Meistgebucht in ${c}`, topLead: 'Live-Preise und Bewertungen von Klook, von Klook aktualisiert.', tickets: 'Tickets für Sehenswürdigkeiten', tours: 'Touren und Food-Touren',
     more: (c) => `Weitere Aktivitäten in ${c} bei GetYourGuide`, moreLead: 'Fotos, Dauer und Bewertungen von GetYourGuide. Den Preis siehst du bei GetYourGuide.',
     must: (c) => `Highlights in ${c}`, see: 'Tickets bei Klook ansehen', facts: 'Eckdaten', day: (c) => `Tagesausflüge mit dem Zug ab ${c}`, dayLead: (c) => `Ziele unter 2 Stunden Zugfahrt ab ${c}, mit dem schnellsten Zug:`,
@@ -154,9 +154,9 @@ Object.assign(T, {
     itin: (c) => `Ver o roteiro de 3 dias em ${c}`, plan: 'Planeje a viagem com IA', faq: 'Perguntas frequentes', all: (c, p) => `Ver tudo em ${c} no ${p} →`,
     by: (n) => `até ${n} de trem`,
     note: 'Os preços e a disponibilidade são definidos pelo Klook e pelo GetYourGuide e podem mudar. A WoW Train recebe uma comissão se você reservar, sem custo extra.' },
-  zh: { code: 'ZH', back: '← 探索', crumbHome: '首页', crumb: '玩什么', photo: '图片',
-    h1: (c) => `${c}玩什么：门票、旅游团和活动`,
-    title: (c) => `${c}玩什么（${new Date().getFullYear()}）：门票、旅游团和一日游`,
+  zh: { code: 'ZH', back: '← 探索', crumbHome: '首页', crumb: '景点攻略', photo: '图片',
+    h1: (c) => `${c}景点与旅游攻略：门票、旅游团和活动`,
+    title: (c) => `${c}景点与旅游攻略（${new Date().getFullYear()}）：门票、旅游团和一日游`,
     desc: (c, p) => `${c}玩什么：热门门票和旅游团（实时价格）、必去景点及火车一日游。可在 ${p} 预订。`, moreC: (r) => `${r}的其他城市`,
     top: (c) => `${c}最热门的预订`, topLead: '来自 Klook 的实时价格和评价，由 Klook 自动更新。', tickets: '景点门票', tours: '旅游团和美食团',
     more: (c) => `在 GetYourGuide 查看${c}的更多活动`, moreLead: 'GetYourGuide 的图片、时长和评价。价格显示在 GetYourGuide。',
@@ -457,10 +457,10 @@ const HUB = {
   es: { title: (n) => `Qué hacer por ciudad: entradas, tours y excursiones en tren`, desc: (n) => `Guías de ${n} ciudades de Japón, China, Europa y EE. UU.: las entradas y tours más reservados, imperdibles y excursiones de un día en tren.`, h1: 'Qué hacer por ciudad', lead: 'Elige una ciudad para ver las entradas y tours más reservados, sus imperdibles y las excursiones de un día que puedes hacer en tren.', reg: { jp: 'Japón', cn: 'China', eu: 'Europa', us: 'EE. UU.' } },
   fr: { title: (n) => `Que faire par ville : billets, visites et excursions en train`, desc: (n) => `Guides de ${n} villes au Japon, en Chine, en Europe et aux États-Unis : billets et visites les plus réservés, incontournables et excursions d’une journée en train.`, h1: 'Que faire par ville', lead: 'Choisissez une ville pour voir les billets et visites les plus réservés, ses incontournables et les excursions d’une journée en train.', reg: { jp: 'Japon', cn: 'Chine', eu: 'Europe', us: 'États-Unis' } },
   it: { title: (n) => `Cosa fare per città: biglietti, tour e gite in treno`, desc: (n) => `Guide a ${n} città in Giappone, Cina, Europa e USA: biglietti e tour più prenotati, imperdibili e gite di un giorno in treno.`, h1: 'Cosa fare per città', lead: 'Scegli una città per vedere biglietti e tour più prenotati, gli imperdibili e le gite di un giorno in treno.', reg: { jp: 'Giappone', cn: 'Cina', eu: 'Europa', us: 'Stati Uniti' } },
-  de: { title: (n) => `Unternehmungen nach Stadt: Tickets, Touren, Tagesausflüge`, desc: (n) => `Guides zu ${n} Städten in Japan, China, Europa und den USA: meistgebuchte Tickets und Touren, Highlights und Tagesausflüge mit dem Zug.`, h1: 'Unternehmungen nach Stadt', lead: 'Wähle eine Stadt und sieh die meistgebuchten Tickets und Touren, die Highlights und die Tagesausflüge mit dem Zug.', reg: { jp: 'Japan', cn: 'China', eu: 'Europa', us: 'USA' } },
+  de: { title: (n) => `Sehenswürdigkeiten nach Stadt: Tickets, Touren, Tagesausflüge`, desc: (n) => `Guides zu ${n} Städten in Japan, China, Europa und den USA: meistgebuchte Tickets und Touren, Highlights und Tagesausflüge mit dem Zug.`, h1: 'Sehenswürdigkeiten nach Stadt', lead: 'Wähle eine Stadt und sieh die meistgebuchten Tickets und Touren, die Highlights und die Tagesausflüge mit dem Zug.', reg: { jp: 'Japan', cn: 'China', eu: 'Europa', us: 'USA' } },
   pt: { title: (n) => `O que fazer por cidade: ingressos, passeios e bate-voltas`, desc: (n) => `Guias de ${n} cidades no Japão, China, Europa e EUA: ingressos e passeios mais reservados, imperdíveis e bate-voltas de trem.`, h1: 'O que fazer por cidade', lead: 'Escolha uma cidade para ver os ingressos e passeios mais reservados, os imperdíveis e os bate-voltas que dá para fazer de trem.', reg: { jp: 'Japão', cn: 'China', eu: 'Europa', us: 'EUA' } },
   ja: { title: (n) => `都市別の観光：チケット、ツアー、電車での日帰り旅`, desc: (n) => `日本、中国、ヨーロッパ、アメリカの${n}都市ガイド。人気のチケットとツアー、必見スポット、電車で行ける日帰り旅。`, h1: '都市別の観光・アクティビティ', lead: '都市を選ぶと、人気のチケットやツアー、必見スポット、電車で行ける日帰り旅がわかります。', reg: { jp: '日本', cn: '中国', eu: 'ヨーロッパ', us: 'アメリカ' } },
-  zh: { title: (n) => `各城市玩什么：门票、旅游团和火车一日游`, desc: (n) => `日本、中国、欧洲和美国 ${n} 座城市指南：热门门票和旅游团、必去景点及火车一日游。`, h1: '各城市玩什么', lead: '选择一座城市，查看热门门票和旅游团、必去景点，以及可乘火车前往的一日游。', reg: { jp: '日本', cn: '中国', eu: '欧洲', us: '美国' } }
+  zh: { title: (n) => `各城市景点与旅游攻略：门票、旅游团和火车一日游`, desc: (n) => `日本、中国、欧洲和美国 ${n} 座城市指南：热门门票和旅游团、必去景点及火车一日游。`, h1: '各城市景点与旅游攻略', lead: '选择一座城市，查看热门门票和旅游团、必去景点，以及可乘火车前往的一日游。', reg: { jp: '日本', cn: '中国', eu: '欧洲', us: '美国' } }
 };
 const regionOf = (c) => (c.hash === undefined ? 'jp' : c.hash === '#china' ? 'cn' : c.hash === '#usa' ? 'us' : 'eu');
 const firstSentence = (x) => { const m = String(x).match(/^.*?[。.](?=\s|$)/); return m ? m[0] : x; };
