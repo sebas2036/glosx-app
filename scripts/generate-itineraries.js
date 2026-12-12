@@ -32,7 +32,7 @@ const L = {
     code: 'EN', back: '← Discover', about: 'About', priv: 'Privacy', terms: 'Terms',
     when: { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening' }, day: 'Day',
     badge: 'AI-built itinerary', itin: 'Day-by-day itinerary', stay: 'Where to stay', stayLead: 'Three areas to base yourself, each with a different feel:',
-    hotels: 'Hotels in {a} on Booking', tickets: 'Tickets on GetYourGuide', build: 'Build your own plan with AI',
+    hotels: 'Hotels in {a} on {p}', tickets: 'Tickets on GetYourGuide', build: 'Build your own plan with AI',
     buildTxt: 'Different city, dates or pace? Tell the planner what you want and get a plan like this in seconds.',
     train: 'Plan the train to {c}',
     ess: 'Travel essentials', essItems: ['Airport transfer', 'Data eSIM', 'Attraction tickets', 'Luggage storage'],
@@ -49,7 +49,7 @@ const L = {
     code: 'ES', back: '← Descubre', about: 'Acerca de', priv: 'Privacidad', terms: 'Términos',
     when: { morning: 'Mañana', afternoon: 'Tarde', evening: 'Noche' }, day: 'Día',
     badge: 'Itinerario con IA', itin: 'Itinerario día a día', stay: 'Dónde dormir', stayLead: 'Tres zonas para alojarte, cada una con su carácter:',
-    hotels: 'Hoteles en {a} en Booking', tickets: 'Entradas en GetYourGuide', build: 'Arma tu propio plan con IA',
+    hotels: 'Hoteles en {a} en {p}', tickets: 'Entradas en GetYourGuide', build: 'Arma tu propio plan con IA',
     buildTxt: '¿Otra ciudad, otras fechas u otro ritmo? Cuéntale al planificador lo que quieres y obtén un plan como este en segundos.',
     train: 'Planificar el tren a {c}',
     ess: 'Esenciales para tu viaje', essItems: ['Traslado desde el aeropuerto', 'eSIM de datos', 'Entradas a atracciones', 'Guardar equipaje'],
@@ -66,7 +66,7 @@ const L = {
     code: 'FR', back: '← Découvrir', about: 'À propos', priv: 'Confidentialité', terms: 'Conditions',
     when: { morning: 'Matin', afternoon: 'Après-midi', evening: 'Soir' }, day: 'Jour',
     badge: 'Itinéraire par IA', itin: 'Itinéraire jour par jour', stay: 'Où dormir', stayLead: 'Trois quartiers où poser vos valises, chacun avec son caractère :',
-    hotels: 'Hôtels à {a} sur Booking', tickets: 'Billets sur GetYourGuide', build: 'Créez votre propre programme avec l’IA',
+    hotels: 'Hôtels à {a} sur {p}', tickets: 'Billets sur GetYourGuide', build: 'Créez votre propre programme avec l’IA',
     buildTxt: 'Une autre ville, d’autres dates ou un autre rythme ? Dites au planificateur ce que vous voulez et obtenez un programme comme celui-ci en quelques secondes.',
     train: 'Planifier le train vers {c}',
     ess: 'Essentiels du voyage', essItems: ['Transfert depuis l’aéroport', 'eSIM de données', 'Billets d’attractions', 'Consigne à bagages'],
@@ -83,7 +83,7 @@ const L = {
     code: 'IT', back: '← Scopri', about: 'Chi siamo', priv: 'Privacy', terms: 'Termini',
     when: { morning: 'Mattina', afternoon: 'Pomeriggio', evening: 'Sera' }, day: 'Giorno',
     badge: 'Itinerario con IA', itin: 'Itinerario giorno per giorno', stay: 'Dove dormire', stayLead: 'Tre zone dove alloggiare, ognuna con il suo carattere:',
-    hotels: 'Hotel a {a} su Booking', tickets: 'Biglietti su GetYourGuide', build: 'Crea il tuo piano con l’IA',
+    hotels: 'Hotel a {a} su {p}', tickets: 'Biglietti su GetYourGuide', build: 'Crea il tuo piano con l’IA',
     buildTxt: 'Un’altra città, altre date o un altro ritmo? Dillo al planner e ottieni un piano come questo in pochi secondi.',
     train: 'Pianifica il treno per {c}',
     ess: 'Essenziali di viaggio', essItems: ['Transfer dall’aeroporto', 'eSIM dati', 'Biglietti per le attrazioni', 'Deposito bagagli'],
@@ -100,7 +100,7 @@ const L = {
     code: 'DE', back: '← Entdecken', about: 'Über uns', priv: 'Datenschutz', terms: 'Bedingungen',
     when: { morning: 'Morgens', afternoon: 'Nachmittags', evening: 'Abends' }, day: 'Tag',
     badge: 'KI-Reiseplan', itin: 'Reiseplan Tag für Tag', stay: 'Wo übernachten', stayLead: 'Drei Gegenden für Ihre Unterkunft, jede mit eigenem Charakter:',
-    hotels: 'Hotels in {a} bei Booking', tickets: 'Tickets bei GetYourGuide', build: 'Eigenen Plan mit KI erstellen',
+    hotels: 'Hotels in {a} bei {p}', tickets: 'Tickets bei GetYourGuide', build: 'Eigenen Plan mit KI erstellen',
     buildTxt: 'Andere Stadt, andere Daten oder anderes Tempo? Sag dem Planer, was du willst, und erhalte in Sekunden einen Plan wie diesen.',
     train: 'Zug nach {c} planen',
     ess: 'Reise-Essentials', essItems: ['Flughafentransfer', 'Daten-eSIM', 'Eintrittskarten', 'Gepäckaufbewahrung'],
@@ -117,7 +117,7 @@ const L = {
     code: 'PT', back: '← Descobrir', about: 'Sobre', priv: 'Privacidade', terms: 'Termos',
     when: { morning: 'Manhã', afternoon: 'Tarde', evening: 'Noite' }, day: 'Dia',
     badge: 'Roteiro com IA', itin: 'Roteiro dia a dia', stay: 'Onde ficar', stayLead: 'Três áreas para se hospedar, cada uma com seu jeito:',
-    hotels: 'Hotéis em {a} no Booking', tickets: 'Ingressos no GetYourGuide', build: 'Monte seu próprio roteiro com IA',
+    hotels: 'Hotéis em {a} no {p}', tickets: 'Ingressos no GetYourGuide', build: 'Monte seu próprio roteiro com IA',
     buildTxt: 'Outra cidade, outras datas ou outro ritmo? Conte ao planejador o que você quer e receba um roteiro como este em segundos.',
     train: 'Planejar o trem para {c}',
     ess: 'Essenciais da viagem', essItems: ['Transfer do aeroporto', 'eSIM de dados', 'Ingressos para atrações', 'Guarda-volumes'],
@@ -134,7 +134,7 @@ const L = {
     code: 'JA', back: '← 探す', about: '会社概要', priv: 'プライバシー', terms: '利用規約',
     when: { morning: '午前', afternoon: '午後', evening: '夜' }, day: '',
     badge: 'AIが作る旅程', itin: '日別の旅程', stay: '泊まるエリア', stayLead: '拠点にしたい3つのエリア。それぞれ雰囲気が違います。',
-    hotels: '{a}のホテルをBookingで探す', tickets: 'GetYourGuideでチケット', build: 'AIで自分の旅程を作る',
+    hotels: '{a}のホテルを{p}で探す', tickets: 'GetYourGuideでチケット', build: 'AIで自分の旅程を作る',
     buildTxt: '別の都市、日程、ペースで？ プランナーに希望を伝えれば、数秒でこのようなプランができます。',
     train: '{c}への列車を調べる',
     ess: '旅の必需品', essItems: ['空港送迎', 'データeSIM', '観光施設のチケット', '荷物預かり'],
@@ -151,7 +151,7 @@ const L = {
     code: 'ZH', back: '← 发现', about: '关于', priv: '隐私', terms: '条款',
     when: { morning: '上午', afternoon: '下午', evening: '晚上' }, day: '',
     badge: 'AI 行程', itin: '每日行程', stay: '住在哪里', stayLead: '三个适合落脚的区域，各有特色：',
-    hotels: '在 Booking 查看{a}的酒店', tickets: '在 GetYourGuide 买票', build: '用 AI 制定你自己的行程',
+    hotels: '在 {p} 查看{a}的酒店', tickets: '在 GetYourGuide 买票', build: '用 AI 制定你自己的行程',
     buildTxt: '想换城市、日期或节奏？告诉规划器你的想法，几秒钟就能得到这样的行程。',
     train: '规划前往{c}的火车',
     ess: '旅行必备', essItems: ['机场接送', '流量eSIM', '景点门票', '行李寄存'],
@@ -381,7 +381,8 @@ function routesFor(planSlug, lg) {
   const X = citySlugOf(planSlug); if (!X) return [];
   const out = [];
   for (const d of RUTAS) {
-    if (!(d.startsWith(X + '-') || d.endsWith('-' + X))) continue;
+    const Xs = [X, X.replace(/-/g, '')];   // xi-an (slug del plan) = xian (slug de las rutas)
+    if (!Xs.some((x) => d.startsWith(x + '-') || d.endsWith('-' + x))) continue;
     const rel = `${d}/${lg === 'en' ? '' : lg + '/'}`;
     const f = path.join(RUTAS_DIR, rel, 'index.html');
     if (!fs.existsSync(f)) continue;
@@ -419,8 +420,10 @@ async function build() {
         return `    <div class="it-day">\n      <h3><span>${dayText(lg, d.n)}</span>${esc(d.theme)}</h3>\n${rows}\n    </div>`;
       }).join('\n');
       const stays = (plan.stays || []).map((s) => {
-        const bk = `${AFF}/booking-hotel?city=${encodeURIComponent(s.area_en + ', ' + city)}&sub=${encodeURIComponent('itin-' + it.slug + '-' + slugify(s.area_en))}`;
-        return `      <div class="it-stay"><div class="it-stay-b"><strong>${esc(s.area)}</strong><p>${esc(s.why)}</p><a class="it-btn" href="${bk}" target="_blank" rel="noopener sponsored" onclick="itClick('itin_booking')">${l.hotels.replace('{a}', esc(s.area))}</a></div></div>`;
+        // 11-dic-2026: hoteles por región (Japón = Klook; Europa, EE. UU. y China = Trip.com), igual que el resto del sitio
+        const jpH = /japan/i.test(plan.country_en || '');
+        const bk = `${AFF}/${jpH ? 'klook-hotel' : 'trip-hotel'}?city=${encodeURIComponent(s.area_en + ', ' + city)}&sub=${encodeURIComponent('itin-' + it.slug + '-' + slugify(s.area_en))}`;
+        return `      <div class="it-stay"><div class="it-stay-b"><strong>${esc(s.area)}</strong><p>${esc(s.why)}</p><a class="it-btn" href="${bk}" target="_blank" rel="noopener sponsored" onclick="itClick('${jpH ? 'itin_kl' : 'itin_tr'}')">${l.hotels.replace('{a}', esc(s.area)).replace('{p}', jpH ? 'Klook' : 'Trip.com')}</a></div></div>`;
       }).join('\n');
       const ess = l.essItems.map((t, i) => `<a href="${AFF}/${ESS_KEYS[i]}" target="_blank" rel="noopener sponsored" onclick="itClick('itin_${ESS_KEYS[i]}')"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ESS_ICO[i]}</svg>${t}</a>`).join('');
       const others = items.filter((x) => x.slug !== it.slug && x.plans[lg]).slice(0, 8).map((x) => `<li><a href="${urlOf(x.slug, lg)}">${esc(cap(x.q[lg]))}</a></li>`).join('');

@@ -60,7 +60,7 @@ for (const f of walk(ROOT)) {
   const rm = path.relative(ROOT, f).split(path.sep);
   if (rm[0] === 'rutas' && rm.length >= 3 && !s.includes('<!-- itin-bridge -->')) {
     const pair = rm[1];
-    const city = Object.keys(byCity).filter((c) => pair.endsWith('-' + c)).sort((a, b) => b.length - a.length)[0];
+    const city = Object.keys(byCity).filter((c) => pair.endsWith('-' + c) || pair.endsWith('-' + c.replace(/-/g, ''))).sort((a, b) => b.length - a.length)[0];
     if (city) {
       const slug = byCity[city], d = DATA[slug];
       if (d.langs.includes(lg)) {

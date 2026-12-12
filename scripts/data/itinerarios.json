@@ -528,6 +528,75 @@
   ],
   "city": "shanghai"
  },
+ "3-days-in-hiroshima": {
+  "q": {
+   "es": "3 días en Hiroshima",
+   "en": "3 days in Hiroshima",
+   "fr": "3 jours à Hiroshima",
+   "it": "3 giorni a Hiroshima",
+   "de": "3 Tage in Hiroshima",
+   "pt": "3 dias em Hiroshima",
+   "ja": "広島で3日間",
+   "zh": "广岛3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ],
+  "city": "hiroshima"
+ },
+ "3-days-in-sapporo": {
+  "q": {
+   "es": "3 días en Sapporo",
+   "en": "3 days in Sapporo",
+   "fr": "3 jours à Sapporo",
+   "it": "3 giorni a Sapporo",
+   "de": "3 Tage in Sapporo",
+   "pt": "3 dias em Sapporo",
+   "ja": "札幌で3日間",
+   "zh": "札幌3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ],
+  "city": "sapporo"
+ },
+ "3-days-in-xi-an": {
+  "q": {
+   "es": "3 días en Xi'an",
+   "en": "3 days in Xi'an",
+   "fr": "3 jours à Xi'an",
+   "it": "3 giorni a Xi'an",
+   "de": "3 Tage in Xi'an",
+   "pt": "3 dias em Xi'an",
+   "ja": "西安で3日間",
+   "zh": "西安3天"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ],
+  "city": "xi-an"
+ },
  "weekend-in-paris": {
   "q": {
    "es": "Fin de semana en París",
