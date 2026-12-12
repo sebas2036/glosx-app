@@ -228,6 +228,13 @@ T.en.by = (n) => `to ${n} by train`; T.ja.by = (n) => `${n}まで電車で`;
 const KL_LOC = { ja: 'ja-JP', zh: 'zh-CN' }, GYG_LOC = { es: 'es-ES', en: 'en-US', fr: 'fr-FR', it: 'it-IT', de: 'de-DE', pt: 'pt-PT', ja: 'ja-JP', zh: 'zh-CN' };
 const klWidget = (c, lg, cat, tag) => `<script async src="https://tpwidg.com/content?currency=${lg === 'ja' ? 'JPY' : (c.cur || 'USD')}&amp;trs=534570&amp;shmarker=734304.${tag}&amp;locale=${KL_LOC[lg] || 'en-US'}&amp;city_id=${c.kl}&amp;category=${cat}&amp;amount=3&amp;powered_by=true&amp;campaign_id=137&amp;promo_id=4497" charset="utf-8"></script>`;
 const gygWidget = (c, lg, tag) => `<script async src="https://tpwidg.com/content?trs=534570&amp;shmarker=734304.${tag}&amp;place=${encodeURIComponent(c.gyg)}&amp;items=8&amp;locale=${GYG_LOC[lg]}&amp;powered_by=true&amp;campaign_id=108&amp;promo_id=4039" charset="utf-8"></script>`;
+// 12-dic-2026: en celular la grilla de GetYourGuide (iframe de ellos, 1 tarjeta por fila) ocupaba ~2.900 px.
+// En pantallas < 600 px se cargan 4 actividades y se ven 2; el botón abre el resto. En computadora, igual que antes (8).
+const GYG_MORE = { en: 'Show more activities', es: 'Ver más actividades', fr: 'Voir plus d’activités', it: 'Mostra altre attività', de: 'Mehr Aktivitäten anzeigen', pt: 'Ver mais atividades', ja: 'もっと見る', zh: '查看更多活动' };
+const gygBlock = (c, lg, tag) => {
+  const src = `https://tpwidg.com/content?trs=534570&shmarker=734304.${tag}&place=${encodeURIComponent(c.gyg)}&items=ITEMS&locale=${GYG_LOC[lg]}&powered_by=true&campaign_id=108&promo_id=4039`;
+  return `<div class="qh-w qh-gyg"><script>(function(u){var n=document.createElement('script');n.async=true;n.charset='utf-8';n.src=u.replace('ITEMS',window.innerWidth<600?4:8);document.currentScript.parentNode.appendChild(n);})(${JSON.stringify(src)});</script><noscript>${gygWidget(c, lg, tag)}</noscript></div><button type="button" class="qh-more" onclick="this.previousElementSibling.classList.add('open');this.remove();itClick('${tag}-more')">${GYG_MORE[lg]}</button>`;
+};
 const klUrl = (q, lg) => `${AFF}/klook-experiences?city=${encodeURIComponent(q)}&amp;lang=${lg}`;
 
 const extraCss = `<style>
@@ -260,6 +267,13 @@ const extraCss = `<style>
     .qh-faq summary { font-weight: 700; cursor: pointer; } .qh-faq p { margin: 8px 0 0; color: var(--muted); }
     .qh-note { font-size: 12.5px; color: var(--muted); margin: 18px 0 8px; }
     @media (max-width: 560px) { .qh-facts strong { font-size: 18px; } .qh-table { font-size: 14px; } }
+    .qh-more { display: none; }
+    @media (max-width: 599px) {
+      .qh-gyg { max-height: 760px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+      .qh-gyg.open { max-height: none; -webkit-mask-image: none; mask-image: none; }
+      .qh-more { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin: 4px 0 6px; border: 1.5px solid #EB4B1F; border-radius: 12px; background: #fff; color: #EB4B1F; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+      .qh-more:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    }
   </style>`;
 
 // título honesto cuando la primera franja no es «lo más reservado» (categoría 3 de Klook = experiencias)
@@ -320,7 +334,7 @@ function page(c, lg) {
     <section class="qh-block">
       <h2>${esc(t.more(cn))}</h2>
       <p class="qh-lead">${t.moreLead}</p>
-      <div class="qh-w">${gygWidget(c, lg, tag('gyg'))}</div>
+      ${gygBlock(c, lg, tag('gyg'))}
       <a class="qh-all" href="${AFF}/getyourguide?q=${encodeURIComponent(c.gyg)}&amp;sub=${tag('all-gyg')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-gyg')}')">${esc(t.all(cn, 'GetYourGuide'))}</a>
     </section>
 
@@ -328,7 +342,7 @@ function page(c, lg) {
   const gygFirst = `    <section class="qh-block">
       <h2>${esc(t.top(cn))}</h2>
       <p class="qh-lead">${t.moreLead}</p>
-      <div class="qh-w">${gygWidget(c, lg, tag('gyg'))}</div>
+      ${gygBlock(c, lg, tag('gyg'))}
       <a class="qh-all" href="${AFF}/getyourguide?q=${encodeURIComponent(c.gyg)}&amp;sub=${tag('all-gyg')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-gyg')}')">${esc(t.all(cn, 'GetYourGuide'))}</a>
     </section>
 
