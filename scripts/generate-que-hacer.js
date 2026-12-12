@@ -451,7 +451,7 @@ const hubCss = `<style>
     .qh-regnav small { color: var(--muted); font-weight: 500; }
     .qh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; list-style: none; padding: 0; margin: 12px 0 26px; }
     .qh-card { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
-    .qh-card:hover, .qh-card:focus-visible { border-color: var(--primary); transform: translateY(-2px); }
+    .qh-card:hover, .qh-card:focus-visible { border-color: var(--primary); transform: translateY(-2px); text-decoration: none; } .qh-card:hover * { text-decoration: none; }
     .qh-card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #eee; }
     .qh-card span { display: block; padding: 12px 14px 14px; }
     .qh-card strong { display: block; font-size: 18px; margin-bottom: 4px; }
