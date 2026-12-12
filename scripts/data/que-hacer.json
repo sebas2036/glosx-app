@@ -216,5 +216,77 @@
    "ja",
    "zh"
   ]
+ },
+ {
+  "slug": "paris",
+  "alias": [],
+  "name": {
+   "en": "Paris",
+   "es": "París",
+   "fr": "Paris",
+   "it": "Parigi",
+   "de": "Paris",
+   "pt": "Paris",
+   "ja": "パリ",
+   "zh": "巴黎"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "rome",
+  "alias": [],
+  "name": {
+   "en": "Rome",
+   "es": "Roma",
+   "fr": "Rome",
+   "it": "Roma",
+   "de": "Rom",
+   "pt": "Roma",
+   "ja": "ローマ",
+   "zh": "罗马"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "barcelona",
+  "alias": [],
+  "name": {
+   "en": "Barcelona",
+   "es": "Barcelona",
+   "fr": "Barcelone",
+   "it": "Barcellona",
+   "de": "Barcelona",
+   "pt": "Barcelona",
+   "ja": "バルセロナ",
+   "zh": "巴塞罗那"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
  }
 ]

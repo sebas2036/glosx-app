@@ -152,6 +152,14 @@ Object.assign(T, {
     by: (n) => `乘火车到${n}`,
     note: '价格和名额由 Klook 和 GetYourGuide 设定，可能变动。通过本站预订，WoW Train 会获得佣金，你无需额外付费。' }
 });
+T.en.seeG = 'See tickets on GetYourGuide'; T.en.klp = 'Live prices on Klook';
+T.es.seeG = 'Ver entradas en GetYourGuide'; T.es.klp = 'Precios en vivo en Klook';
+T.fr.seeG = 'Voir les billets sur GetYourGuide'; T.fr.klp = 'Prix en direct sur Klook';
+T.it.seeG = 'Vedi i biglietti su GetYourGuide'; T.it.klp = 'Prezzi in tempo reale su Klook';
+T.de.seeG = 'Tickets bei GetYourGuide ansehen'; T.de.klp = 'Live-Preise bei Klook';
+T.pt.seeG = 'Ver ingressos no GetYourGuide'; T.pt.klp = 'Preços ao vivo no Klook';
+T.ja.seeG = 'GetYourGuideでチケットを見る'; T.ja.klp = 'Klookの最新料金';
+T.zh.seeG = '在 GetYourGuide 查看门票'; T.zh.klp = 'Klook 实时价格';
 T.en.by = (n) => `to ${n} by train`; T.ja.by = (n) => `${n}まで電車で`;
 {
   const o = CITIES[0];
@@ -204,7 +212,7 @@ T.en.by = (n) => `to ${n} by train`; T.ja.by = (n) => `${n}まで電車で`;
 
 
 const KL_LOC = { ja: 'ja-JP', zh: 'zh-CN' }, GYG_LOC = { es: 'es-ES', en: 'en-US', fr: 'fr-FR', it: 'it-IT', de: 'de-DE', pt: 'pt-PT', ja: 'ja-JP', zh: 'zh-CN' };
-const klWidget = (c, lg, cat, tag) => `<script async src="https://tpwidg.com/content?currency=${lg === 'ja' ? 'JPY' : 'USD'}&amp;trs=534570&amp;shmarker=734304.${tag}&amp;locale=${KL_LOC[lg] || 'en-US'}&amp;city_id=${c.kl}&amp;category=${cat}&amp;amount=3&amp;powered_by=true&amp;campaign_id=137&amp;promo_id=4497" charset="utf-8"></script>`;
+const klWidget = (c, lg, cat, tag) => `<script async src="https://tpwidg.com/content?currency=${lg === 'ja' ? 'JPY' : (c.cur || 'USD')}&amp;trs=534570&amp;shmarker=734304.${tag}&amp;locale=${KL_LOC[lg] || 'en-US'}&amp;city_id=${c.kl}&amp;category=${cat}&amp;amount=3&amp;powered_by=true&amp;campaign_id=137&amp;promo_id=4497" charset="utf-8"></script>`;
 const gygWidget = (c, lg, tag) => `<script async src="https://tpwidg.com/content?trs=534570&amp;shmarker=734304.${tag}&amp;place=${encodeURIComponent(c.gyg)}&amp;items=8&amp;locale=${GYG_LOC[lg]}&amp;powered_by=true&amp;campaign_id=108&amp;promo_id=4039" charset="utf-8"></script>`;
 const klUrl = (q, lg) => `${AFF}/klook-experiences?city=${encodeURIComponent(q)}&amp;lang=${lg}`;
 
@@ -223,7 +231,8 @@ const extraCss = `<style>
     .qh-must strong { font-size: 18px; } .qh-must p { margin: 0; color: var(--muted); font-size: 15px; flex: 1; }
     .qh-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: 8px; border-radius: 12px; background: #C10016; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
     .qh-btn::before { content: ""; width: 20px; height: 20px; border-radius: 5px; background: #fff url("/assets/img/fav/klook.com.png") center / 16px 16px no-repeat; }
-    .qh-btn:hover { background: #a30013; } .qh-btn:focus-visible, .qh-all:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    .qh-btn:hover { background: #a30013; }
+    .qh-btn-gyg { background: #EB4B1F; } .qh-btn-gyg:hover { background: #d23f15; } .qh-btn-gyg::before { background-image: url("/assets/img/fav/getyourguide.com.png"); } .qh-btn:focus-visible, .qh-all:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
     .qh-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 8px 0 18px; font-size: 15px; }
     .qh-table th, .qh-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(20,21,26,0.08); }
     .qh-table th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(20,21,26,0.03); }
@@ -259,20 +268,14 @@ function page(c, lg) {
   // datos clave: [ruta de route-data.json, nombre del destino por idioma]
   const facts = (c.facts || []).filter(([k, n]) => m[k] && n).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${esc(t.by(n[lg] || n.en))}</span></li>`).join('');
   const days = c.day.filter(([k]) => m[k] && m[k] <= 120).map(([k, n]) => `<li><a href="/rutas/${k}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('day')}')">${esc(n[lg])} — ${dur(m[k], lg)}</a></li>`).join('');
-  const must = c.must.map((x) => `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
+  const gp = c.primary === 'gyg';   // Europa y EE. UU.: GetYourGuide es el socio principal
+  const must = c.must.map((x) => gp
+    ? `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn qh-btn-gyg" href="${AFF}/getyourguide?q=${encodeURIComponent(x.q || (x.n.en + ' ' + c.gyg))}&amp;sub=${tag('must-' + x.k)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.seeG}</a></li>`
+    : `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
   const faq = c.faq(lg, m);
   const alt = {}; LANGS.forEach((x) => { alt[x] = urlOf(c.slug, x); });
   const title = t.title(cn), desc = t.desc(cn), h1 = t.h1(cn);
-  const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › ${t.crumb}</p>
-    <h1>${esc(h1)}</h1>
-    <img class="qh-hero" src="${esc(c.photo.url)}" alt="${esc(c.photo.alt[lg])}" width="940" height="650" loading="eager" />
-    <p class="qh-credit">${t.photo}: <a href="${esc(c.photo.page)}" target="_blank" rel="noopener">Pexels</a></p>
-    <p class="qh-tldr">${esc(c.tldr[lg])}</p>
-
-    <h2>${t.facts}</h2>
-    <ul class="qh-facts">${facts}</ul>
-
-    <section class="qh-block">
+  const asiaOrder = `    <section class="qh-block">
       <h2>${esc(t.top(cn))}</h2>
       <p class="qh-lead">${t.topLead}</p>
       <div class="qh-w">${klWidget(c, lg, 4, tag('top'))}</div>
@@ -301,11 +304,42 @@ function page(c, lg) {
       <a class="qh-all" href="${AFF}/getyourguide?q=${encodeURIComponent(c.gyg)}&amp;sub=${tag('all-gyg')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-gyg')}')">${esc(t.all(cn, 'GetYourGuide'))}</a>
     </section>
 
+`;
+  const gygFirst = `    <section class="qh-block">
+      <h2>${esc(t.top(cn))}</h2>
+      <p class="qh-lead">${t.moreLead}</p>
+      <div class="qh-w">${gygWidget(c, lg, tag('gyg'))}</div>
+      <a class="qh-all" href="${AFF}/getyourguide?q=${encodeURIComponent(c.gyg)}&amp;sub=${tag('all-gyg')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-gyg')}')">${esc(t.all(cn, 'GetYourGuide'))}</a>
+    </section>
+
+    <h2>${esc(t.must(cn))}</h2>
+    <ul class="qh-must">
+      ${must}
+    </ul>
+
+    ${c.kl ? `<section class="qh-block">
+      <h2>${t.klp}</h2>
+      <p class="qh-lead">${t.topLead}</p>
+      <div class="qh-w">${klWidget(c, lg, 4, tag('klook'))}</div>
+      <a class="qh-all" href="${klUrl(c.slug, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
+    </section>` : ''}
+`;
+  const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › ${t.crumb}</p>
+    <h1>${esc(h1)}</h1>
+    <img class="qh-hero" src="${esc(c.photo.url)}" alt="${esc(c.photo.alt[lg])}" width="940" height="650" loading="eager" />
+    <p class="qh-credit">${t.photo}: <a href="${esc(c.photo.page)}" target="_blank" rel="noopener">Pexels</a></p>
+    <p class="qh-tldr">${esc(c.tldr[lg])}</p>
+
+    <h2>${t.facts}</h2>
+    <ul class="qh-facts">${facts}</ul>
+
+${gp ? gygFirst : asiaOrder}
+
     ${days ? `<h2>${esc(t.day(cn))}</h2>\n    <p class="qh-lead">${esc(t.dayLead(cn))}</p>\n    <ul class="qh-days">${days}</ul>` : ''}
 
     ${rows.length ? `<h2>${esc(t.trains(cn))}</h2>\n    <p class="qh-lead">${esc(t.trLead(cn))}</p>\n    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">${t.th[0]}</th><th scope="col">${t.th[1]}</th></tr></thead><tbody>${rows.slice(0, 12).join('')}</tbody></table></div>` : ''}
 
-    <div class="qh-cta">${c.itin ? `<a href="/itinerarios/${c.itin}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('itin')}')">${esc(t.itin(cn))}</a>` : ''}<a href="${homeOf(lg)}${c.hash || '#japan'}" onclick="itLang('${lg}');itClick('${tag('plan')}')">${t.plan}</a></div>
+    <div class="qh-cta">${c.itin ? `<a href="/itinerarios/${c.itin}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('itin')}')">${esc(t.itin(cn))}</a>` : ''}<a href="${homeOf(lg)}${c.hash !== undefined ? c.hash : '#japan'}" onclick="itLang('${lg}');itClick('${tag('plan')}')">${t.plan}</a></div>
 
     <h2>${t.faq}</h2>
     <div class="qh-faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
@@ -382,6 +416,7 @@ CITIES.push(...require('./que-hacer-ciudades.js')(dur));
 CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapporo
 CITIES.push(...require('./que-hacer-ciudades-3.js')(dur));   // Hong Kong y Shanghái
 CITIES.push(...require('./que-hacer-ciudades-4.js')(dur));   // Pekín y Xi'an
+CITIES.push(...require('./que-hacer-ciudades-5.js')(dur));   // París, Roma y Barcelona (GetYourGuide principal)
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {
