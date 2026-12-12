@@ -183,10 +183,29 @@
     setTimeout(function () { location.assign(url); }, reduce ? 150 : HOLD_MS);
   }
 
+  // ---- 12-dic-2026: etiqueta de página (sub) para saber en Travelpayouts qué página vende ----
+  // El Referer llega sin ruta (solo glosx.app), así que la página viaja en el propio enlace: ?sub=tr-ja-tokyo-kyoto.
+  // tr = tren Japón, cn = tren China, ht = hotel Klook. Sin datos del visitante: solo la página.
+  function pageTag() {
+    var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/^\/+|\/+$/g, '');
+    var m = p.match(/^rutas\/([^/]+)(?:\/([a-z]{2}))?$/);
+    if (m) return (m[2] || 'en') + '-' + m[1];   // idioma primero: sobrevive al recorte de 40 caracteres
+    m = p.match(/^(?:([a-z]{2})\/?)?$/);
+    if (m) return 'home-' + (m[1] || 'en');
+    return p.replace(/\//g, '-');
+  }
+  function withSub(u) {
+    if (typeof u !== 'string' || /[?&]sub=/.test(u)) return u;
+    var kind = u.indexOf(MARK_CN) > -1 ? 'cn' : (u.indexOf('/affiliate/klook-hotel') > -1 ? 'ht' : 'tr');
+    var tag = (kind + '-' + pageTag()).toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+    return u + (u.indexOf('?') > -1 ? '&' : '?') + 'sub=' + tag;
+  }
+
   var nativeOpen = window.open;
 
   // Abre la pestaña de transición dentro del gesto del usuario (sin bloqueo de ventanas emergentes).
   function openWithTransition(url) {
+    url = withSub(url);
     var r = routeOf(url);
     if (!r) return nativeOpen.call(window, url, '_blank');
     var l = lang(), tx = T[l];
@@ -217,6 +236,15 @@
 
   // Enlaces <a href=".../affiliate/klook-train...">: se controla la apertura para animarla.
   // Con tecla modificadora o clic central se deja el comportamiento normal del navegador.
+  // Botones de hotel de Klook: no llevan transición, solo la etiqueta (también con clic central o en pestaña nueva).
+  function tagHotel(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="/affiliate/klook-hotel"]') : null;
+    if (a) a.setAttribute('href', withSub(a.getAttribute('href')));
+  }
+  document.addEventListener('mousedown', tagHotel, true);
+  document.addEventListener('touchstart', tagHotel, { capture: true, passive: true });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter') tagHotel(e); }, true);
+
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
