@@ -1558,6 +1558,15 @@ body.home-v2 .region-switch a.region-itin:hover::after { opacity: 1; }
 /* buscador «Buscar solo hotel»: el botón principal (primero) en rojo lleno, igual que en el plan con IA */
 body.home-v2 .hotels-bar > .hotels-go-kl { background: #C10016; border-color: #C10016; color: #fff; }
 body.home-v2 .hotels-bar > .hotels-go-kl:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
+/* 12-dic-2026: cada botón con el color oficial de su plataforma (leídos de sus sitios): Trip.com #2C61FE, Klook #FF5B00, ambos con texto blanco */
+body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="tr"] { background: #2C61FE; border-color: #2C61FE; color: #fff; }
+body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="tr"]:hover { background: #1F4FE0; border-color: #1F4FE0; box-shadow: 0 0 0 3px rgba(44,97,254,.18); }
+body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="kl"] { background: #FF5B00; border-color: #FF5B00; color: #fff; }
+body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="kl"]:hover { background: #E65200; border-color: #E65200; box-shadow: 0 0 0 3px rgba(255,91,0,.18); }
+.plan-hotels > .plan-bk[data-brand="tr"] { border-color: #2C61FE; color: #2C61FE; }
+.plan-hotels > .plan-bk[data-brand="tr"]:hover { box-shadow: 0 0 0 3px rgba(44,97,254,.14); }
+.plan-hotels > .plan-bk[data-brand="kl"] { border-color: #FF5B00; color: #C2410C; }
+.plan-hotels > .plan-bk[data-brand="kl"]:hover { box-shadow: 0 0 0 3px rgba(255,91,0,.14); }
 /* 11-dic-2026: «Buscar solo hotel» con la misma grilla en todas las regiones (antes China/Japón quedaban en una sola fila
    y el campo de destino se aplastaba). Fila 1: destino · entrada · salida · personas. Fila 2: botón principal y secundario. */
 body.home-v2 .hotels-panel .hotels-bar { display: grid !important; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .8fr); gap: 12px; align-items: stretch; }
@@ -1594,9 +1603,9 @@ body.home-v2 .hotels-panel .hotels-value { width: calc(50% - 6px); text-align: c
   body.home-v2 .hotels-panel .hotels-value { width: 100%; }
 }
 /* 12-dic-2026: «Ver en Trip.com» del hotel recomendado, con el logo y el rojo del botón principal */
-.plan-zone-go[data-brand="tr"] { display: inline-flex; align-items: center; gap: 8px; background: #C10016; border-color: #C10016; color: #fff; }
+.plan-zone-go[data-brand="tr"] { display: inline-flex; align-items: center; gap: 8px; background: #2C61FE; border-color: #2C61FE; color: #fff; }
 .plan-zone-go[data-brand="tr"]::before { content: ""; width: 18px; height: 18px; flex: none; border-radius: 5px; background: #fff url("/assets/img/fav/trip.com.png") center / 16px 16px no-repeat; }
-.plan-zone-go[data-brand="tr"]:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
+.plan-zone-go[data-brand="tr"]:hover { background: #1F4FE0; border-color: #1F4FE0; box-shadow: 0 0 0 3px rgba(44,97,254,.18); }
 /* 12-dic-2026: pestaña Experiencias estilo Klook / GetYourGuide (buscador + destinos + widget en vivo) */
 .exp-panel .exp-head { margin: 0 0 16px; }
 .exp-panel .exp-bar { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: stretch; margin: 0 0 18px; }
