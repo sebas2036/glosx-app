@@ -32,8 +32,8 @@ const dur = (m, lg) => { const h = Math.floor(m / 60), mi = m % 60; if (lg === '
 const T = {
   en: { code: 'EN', back: '← Discover', crumbHome: 'Home', crumb: 'Things to do', photo: 'Photo',
     h1: (c) => `Things to do in ${c}: tickets, tours and activities`,
-    title: (c) => `Things to do in ${c} (${new Date().getFullYear()}): tickets, tours and day trips by train`,
-    desc: (c) => `What to do in ${c}: the most booked tickets and tours with live prices and reviews, must-see places, day trips by train and how to get there. Book on Klook or GetYourGuide.`,
+    title: (c) => `Things to Do in ${c} (${new Date().getFullYear()}): Tickets, Tours & Day Trips`,
+    desc: (c, p) => `What to do in ${c}: the most-booked tickets and tours with live prices, must-sees and day trips by train. Book on ${p}.`, moreC: (r) => `More cities in ${r}`,
     top: (c) => `Most booked in ${c}`, topLead: 'Live prices and reviews from Klook, updated by Klook itself.', tickets: 'Attraction tickets', tours: 'Tours and food tours',
     more: (c) => `More activities in ${c} on GetYourGuide`, moreLead: 'Photos, duration and reviews from GetYourGuide. The price appears on GetYourGuide.',
     must: (c) => `Must-see places in ${c}`, see: 'See tickets on Klook', facts: 'Key facts', day: (c) => `Day trips by train from ${c}`, dayLead: (c) => `Places under 2 hours by train from ${c}, with the fastest train time:`,
@@ -42,8 +42,8 @@ const T = {
     note: 'Prices and availability are set by Klook and GetYourGuide and may change. WoW Train earns a commission if you book, at no extra cost to you.' },
   ja: { code: 'JA', back: '← 探す', crumbHome: 'ホーム', crumb: '観光・アクティビティ', photo: '写真',
     h1: (c) => `${c}の観光・アクティビティ：チケットとツアー`,
-    title: (c) => `${c}の観光・アクティビティ（${new Date().getFullYear()}年）｜チケット・ツアー・電車で行く日帰り旅`,
-    desc: (c) => `${c}でやること：人気のチケットとツアーを最新の料金と口コミで比較、定番スポット、電車で行ける日帰り旅、アクセス。KlookまたはGetYourGuideで予約できます。`,
+    title: (c) => `${c}の観光（${new Date().getFullYear()}年）｜チケット・ツアー・日帰り旅`,
+    desc: (c, p) => `${c}でやること：人気のチケットとツアーを最新料金で比較、定番スポット、電車で行ける日帰り旅。${p}で予約できます。`, moreC: (r) => `${r}のほかの都市`,
     top: (c) => `${c}で人気の予約`, topLead: 'Klookが自動で更新する最新の料金と口コミです。', tickets: '入場チケット', tours: 'ツアー・食べ歩き',
     more: (c) => `GetYourGuideで見る${c}のアクティビティ`, moreLead: 'GetYourGuideの写真・所要時間・口コミ。料金はGetYourGuideで表示されます。',
     must: (c) => `${c}の定番スポット`, see: 'Klookでチケットを見る', facts: '基本情報', day: (c) => `${c}から電車で行く日帰り旅`, dayLead: (c) => `${c}から電車で2時間以内の場所（最速の所要時間）：`,
@@ -101,8 +101,8 @@ const FQ = {
 Object.assign(T, {
   es: { code: 'ES', back: '← Descubre', crumbHome: 'Inicio', crumb: 'Qué hacer', photo: 'Foto',
     h1: (c) => `Qué hacer en ${c}: entradas, tours y actividades`,
-    title: (c) => `Qué hacer en ${c} (${new Date().getFullYear()}): entradas, tours y excursiones en tren`,
-    desc: (c) => `Qué hacer en ${c}: las entradas y los tours más reservados con precios y reseñas en vivo, lugares imperdibles, excursiones de un día en tren y cómo llegar. Reserva en Klook o GetYourGuide.`,
+    title: (c) => `Qué hacer en ${c} (${new Date().getFullYear()}): entradas, tours y excursiones`,
+    desc: (c, p) => `Qué hacer en ${c}: entradas y tours más reservados con precios en vivo, imperdibles y excursiones de un día en tren. Reserva en ${p}.`, moreC: (r) => `Más ciudades en ${r}`,
     top: (c) => `Lo más reservado en ${c}`, topLead: 'Precios y reseñas en vivo de Klook, actualizados por Klook.', tickets: 'Entradas a atracciones', tours: 'Tours y tours gastronómicos',
     more: (c) => `Más actividades en ${c} en GetYourGuide`, moreLead: 'Fotos, duración y reseñas de GetYourGuide. El precio aparece en GetYourGuide.',
     must: (c) => `Imperdibles de ${c}`, see: 'Ver entradas en Klook', facts: 'Datos clave', day: (c) => `Excursiones de un día en tren desde ${c}`, dayLead: (c) => `Lugares a menos de 2 horas en tren desde ${c}, con el tren más rápido:`,
@@ -112,8 +112,8 @@ Object.assign(T, {
     note: 'Los precios y la disponibilidad los fijan Klook y GetYourGuide y pueden cambiar. WoW Train recibe una comisión si reservas, sin costo extra para ti.' },
   fr: { code: 'FR', back: '← Découvrir', crumbHome: 'Accueil', crumb: 'Que faire', photo: 'Photo',
     h1: (c) => `Que faire à ${c} : billets, visites et activités`,
-    title: (c) => `Que faire à ${c} (${new Date().getFullYear()}) : billets, visites et excursions en train`,
-    desc: (c) => `Que faire à ${c} : les billets et visites les plus réservés avec prix et avis en direct, les incontournables, les excursions d’une journée en train et comment y aller. Réservez sur Klook ou GetYourGuide.`,
+    title: (c) => `Que faire à ${c} (${new Date().getFullYear()}) : billets, visites, excursions`,
+    desc: (c, p) => `Que faire à ${c} : billets et visites les plus réservés avec prix en direct, incontournables et excursions en train. Réservez sur ${p}.`, moreC: (r) => `Autres villes : ${r}`,
     top: (c) => `Les plus réservés à ${c}`, topLead: 'Prix et avis en direct de Klook, mis à jour par Klook.', tickets: 'Billets d’attractions', tours: 'Visites et visites gourmandes',
     more: (c) => `Plus d’activités à ${c} sur GetYourGuide`, moreLead: 'Photos, durée et avis de GetYourGuide. Le prix s’affiche sur GetYourGuide.',
     must: (c) => `Les incontournables de ${c}`, see: 'Voir les billets sur Klook', facts: 'Repères', day: (c) => `Excursions d’une journée en train depuis ${c}`, dayLead: (c) => `Lieux à moins de 2 heures de train de ${c}, avec le train le plus rapide :`,
@@ -123,8 +123,8 @@ Object.assign(T, {
     note: 'Les prix et la disponibilité sont fixés par Klook et GetYourGuide et peuvent changer. WoW Train touche une commission si vous réservez, sans coût supplémentaire pour vous.' },
   it: { code: 'IT', back: '← Scopri', crumbHome: 'Home', crumb: 'Cosa fare', photo: 'Foto',
     h1: (c) => `Cosa fare a ${c}: biglietti, tour e attività`,
-    title: (c) => `Cosa fare a ${c} (${new Date().getFullYear()}): biglietti, tour e gite in treno`,
-    desc: (c) => `Cosa fare a ${c}: i biglietti e i tour più prenotati con prezzi e recensioni in tempo reale, i luoghi da non perdere, le gite di un giorno in treno e come arrivare. Prenota su Klook o GetYourGuide.`,
+    title: (c) => `Cosa fare a ${c} (${new Date().getFullYear()}): biglietti, tour e gite`,
+    desc: (c, p) => `Cosa fare a ${c}: biglietti e tour più prenotati con prezzi in tempo reale, imperdibili e gite in treno. Prenota su ${p}.`, moreC: (r) => `Altre città: ${r}`,
     top: (c) => `I più prenotati a ${c}`, topLead: 'Prezzi e recensioni in tempo reale di Klook, aggiornati da Klook.', tickets: 'Biglietti per le attrazioni', tours: 'Tour e tour gastronomici',
     more: (c) => `Altre attività a ${c} su GetYourGuide`, moreLead: 'Foto, durata e recensioni di GetYourGuide. Il prezzo compare su GetYourGuide.',
     must: (c) => `Da non perdere a ${c}`, see: 'Vedi i biglietti su Klook', facts: 'Dati chiave', day: (c) => `Gite di un giorno in treno da ${c}`, dayLead: (c) => `Luoghi a meno di 2 ore di treno da ${c}, con il treno più veloce:`,
@@ -134,8 +134,8 @@ Object.assign(T, {
     note: 'Prezzi e disponibilità sono stabiliti da Klook e GetYourGuide e possono cambiare. WoW Train riceve una commissione se prenoti, senza costi aggiuntivi per te.' },
   de: { code: 'DE', back: '← Entdecken', crumbHome: 'Start', crumb: 'Unternehmungen', photo: 'Foto',
     h1: (c) => `Was man in ${c} unternehmen kann: Tickets, Touren und Aktivitäten`,
-    title: (c) => `Was man in ${c} unternehmen kann (${new Date().getFullYear()}): Tickets, Touren und Tagesausflüge mit dem Zug`,
-    desc: (c) => `Was man in ${c} unternehmen kann: die meistgebuchten Tickets und Touren mit Live-Preisen und Bewertungen, Highlights, Tagesausflüge mit dem Zug und Anreise. Buchbar bei Klook oder GetYourGuide.`,
+    title: (c) => `${c}: Unternehmungen ${new Date().getFullYear()}, Tickets & Tagesausflüge`,
+    desc: (c, p) => `Was man in ${c} unternehmen kann: meistgebuchte Tickets und Touren mit Live-Preisen, Highlights und Tagesausflüge mit dem Zug. Buchbar bei ${p}.`, moreC: (r) => `Weitere Städte: ${r}`,
     top: (c) => `Meistgebucht in ${c}`, topLead: 'Live-Preise und Bewertungen von Klook, von Klook aktualisiert.', tickets: 'Tickets für Sehenswürdigkeiten', tours: 'Touren und Food-Touren',
     more: (c) => `Weitere Aktivitäten in ${c} bei GetYourGuide`, moreLead: 'Fotos, Dauer und Bewertungen von GetYourGuide. Den Preis siehst du bei GetYourGuide.',
     must: (c) => `Highlights in ${c}`, see: 'Tickets bei Klook ansehen', facts: 'Eckdaten', day: (c) => `Tagesausflüge mit dem Zug ab ${c}`, dayLead: (c) => `Ziele unter 2 Stunden Zugfahrt ab ${c}, mit dem schnellsten Zug:`,
@@ -145,8 +145,8 @@ Object.assign(T, {
     note: 'Preise und Verfügbarkeit legen Klook und GetYourGuide fest; sie können sich ändern. WoW Train erhält eine Provision, wenn du buchst, ohne Mehrkosten für dich.' },
   pt: { code: 'PT', back: '← Descobrir', crumbHome: 'Início', crumb: 'O que fazer', photo: 'Foto',
     h1: (c) => `O que fazer em ${c}: ingressos, passeios e atividades`,
-    title: (c) => `O que fazer em ${c} (${new Date().getFullYear()}): ingressos, passeios e bate-voltas de trem`,
-    desc: (c) => `O que fazer em ${c}: os ingressos e passeios mais reservados com preços e avaliações ao vivo, lugares imperdíveis, bate-voltas de trem e como chegar. Reserve no Klook ou no GetYourGuide.`,
+    title: (c) => `O que fazer em ${c} (${new Date().getFullYear()}): ingressos e passeios`,
+    desc: (c, p) => `O que fazer em ${c}: ingressos e passeios mais reservados com preços ao vivo, imperdíveis e bate-voltas de trem. Reserve no ${p}.`, moreC: (r) => `Mais cidades: ${r}`,
     top: (c) => `Os mais reservados em ${c}`, topLead: 'Preços e avaliações ao vivo do Klook, atualizados pelo Klook.', tickets: 'Ingressos para atrações', tours: 'Passeios e tours gastronômicos',
     more: (c) => `Mais atividades em ${c} no GetYourGuide`, moreLead: 'Fotos, duração e avaliações do GetYourGuide. O preço aparece no GetYourGuide.',
     must: (c) => `Imperdíveis de ${c}`, see: 'Ver ingressos no Klook', facts: 'Dados principais', day: (c) => `Bate-voltas de trem a partir de ${c}`, dayLead: (c) => `Lugares a menos de 2 horas de trem de ${c}, com o trem mais rápido:`,
@@ -156,8 +156,8 @@ Object.assign(T, {
     note: 'Os preços e a disponibilidade são definidos pelo Klook e pelo GetYourGuide e podem mudar. A WoW Train recebe uma comissão se você reservar, sem custo extra.' },
   zh: { code: 'ZH', back: '← 探索', crumbHome: '首页', crumb: '玩什么', photo: '图片',
     h1: (c) => `${c}玩什么：门票、旅游团和活动`,
-    title: (c) => `${c}玩什么（${new Date().getFullYear()}年）：门票、旅游团和火车一日游`,
-    desc: (c) => `${c}玩什么：最热门的门票和旅游团，实时价格和评价，必去景点，火车一日游和交通方式。可在 Klook 或 GetYourGuide 预订。`,
+    title: (c) => `${c}玩什么（${new Date().getFullYear()}）：门票、旅游团和一日游`,
+    desc: (c, p) => `${c}玩什么：热门门票和旅游团（实时价格）、必去景点及火车一日游。可在 ${p} 预订。`, moreC: (r) => `${r}的其他城市`,
     top: (c) => `${c}最热门的预订`, topLead: '来自 Klook 的实时价格和评价，由 Klook 自动更新。', tickets: '景点门票', tours: '旅游团和美食团',
     more: (c) => `在 GetYourGuide 查看${c}的更多活动`, moreLead: 'GetYourGuide 的图片、时长和评价。价格显示在 GetYourGuide。',
     must: (c) => `${c}必去景点`, see: '在 Klook 查看门票', facts: '关键信息', day: (c) => `从${c}出发的火车一日游`, dayLead: (c) => `从${c}乘火车 2 小时以内的地方（最快车次）：`,
@@ -288,7 +288,11 @@ function page(c, lg) {
     : `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
   const faq = c.faq ? c.faq(lg, m) : [...(c.facts || []).filter(([k]) => m[k]).slice(0, 3).map(([k, n]) => FQ[lg](c.name[lg], n[lg] || n.en, dur(m[k], lg))), ...(c.faqExtra ? [c.faqExtra[lg]] : [])];
   const alt = {}; LANGS.forEach((x) => { alt[x] = urlOf(c.slug, x); });
-  const title = t.title(cn), desc = t.desc(cn), h1 = t.h1(cn);
+  const OR = { en: ' or ', es: ' o ', fr: ' ou ', it: ' o ', de: ' oder ', pt: ' ou ', ja: 'または', zh: ' 或 ' }[lg];
+  const partners = c.kl ? (gp ? `GetYourGuide${OR}Klook` : `Klook${OR}GetYourGuide`) : 'GetYourGuide';
+  const title = t.title(cn), desc = t.desc(cn, partners), h1 = t.h1(cn);
+  const sib = CITIES.filter((x) => x !== c && regionOf(x) === regionOf(c));
+  const moreBlock = sib.length ? `<h2>${esc(t.moreC(HUB[lg].reg[regionOf(c)]))}</h2>\n    <ul class="qh-days">${sib.map((x) => `<li><a href="${urlOf(x.slug, lg).replace(SITE, '')}" onclick="itClick('${tag('more-' + x.slug)}')">${esc(x.name[lg])}</a></li>`).join('')}<li><a href="${hubOf(lg)}" onclick="itClick('${tag('hub')}')">${esc(HUB[lg].h1)} →</a></li></ul>` : '';
   const asiaOrder = `    <section class="qh-block">
       <h2>${esc(t.top(cn))}</h2>
       <p class="qh-lead">${t.topLead}</p>
@@ -357,6 +361,7 @@ ${gp ? gygFirst : asiaOrder}
 
     <h2>${t.faq}</h2>
     <div class="qh-faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+    ${moreBlock}
     <p class="qh-note">${t.note}</p>`;
   const jsonld = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description: desc, image: c.photo.url, inLanguage: hl(lg), author: org, publisher: org, datePublished: TODAY, dateModified: TODAY, mainEntityOfPage: url, about: { '@type': 'City', name: c.name.en } },
@@ -433,14 +438,14 @@ ${body}
 
 // Índice /que-hacer/ (12-dic-2026): todas las ciudades por región, en 8 idiomas
 const HUB = {
-  en: { title: (n) => `Things to Do by City: Tickets, Tours and Day Trips by Train | WoW Train`, desc: (n) => `Guides to ${n} cities in Japan, China, Europe and the USA: the most-booked tickets and tours, must-sees and day trips by train.`, h1: 'Things to do by city', lead: 'Pick a city to see the most-booked tickets and tours, its must-sees and the day trips you can make by train.', reg: { jp: 'Japan', cn: 'China', eu: 'Europe', us: 'USA' } },
-  es: { title: (n) => `Qué hacer por ciudad: entradas, tours y excursiones en tren | WoW Train`, desc: (n) => `Guías de ${n} ciudades de Japón, China, Europa y EE. UU.: las entradas y tours más reservados, imperdibles y excursiones de un día en tren.`, h1: 'Qué hacer por ciudad', lead: 'Elige una ciudad para ver las entradas y tours más reservados, sus imperdibles y las excursiones de un día que puedes hacer en tren.', reg: { jp: 'Japón', cn: 'China', eu: 'Europa', us: 'EE. UU.' } },
-  fr: { title: (n) => `Que faire par ville : billets, visites et excursions en train | WoW Train`, desc: (n) => `Guides de ${n} villes au Japon, en Chine, en Europe et aux États-Unis : billets et visites les plus réservés, incontournables et excursions d’une journée en train.`, h1: 'Que faire par ville', lead: 'Choisissez une ville pour voir les billets et visites les plus réservés, ses incontournables et les excursions d’une journée en train.', reg: { jp: 'Japon', cn: 'Chine', eu: 'Europe', us: 'États-Unis' } },
-  it: { title: (n) => `Cosa fare per città: biglietti, tour e gite in treno | WoW Train`, desc: (n) => `Guide a ${n} città in Giappone, Cina, Europa e USA: biglietti e tour più prenotati, imperdibili e gite di un giorno in treno.`, h1: 'Cosa fare per città', lead: 'Scegli una città per vedere biglietti e tour più prenotati, gli imperdibili e le gite di un giorno in treno.', reg: { jp: 'Giappone', cn: 'Cina', eu: 'Europa', us: 'Stati Uniti' } },
-  de: { title: (n) => `Unternehmungen nach Stadt: Tickets, Touren und Tagesausflüge mit dem Zug | WoW Train`, desc: (n) => `Guides zu ${n} Städten in Japan, China, Europa und den USA: meistgebuchte Tickets und Touren, Highlights und Tagesausflüge mit dem Zug.`, h1: 'Unternehmungen nach Stadt', lead: 'Wähle eine Stadt und sieh die meistgebuchten Tickets und Touren, die Highlights und die Tagesausflüge mit dem Zug.', reg: { jp: 'Japan', cn: 'China', eu: 'Europa', us: 'USA' } },
-  pt: { title: (n) => `O que fazer por cidade: ingressos, passeios e bate-voltas de trem | WoW Train`, desc: (n) => `Guias de ${n} cidades no Japão, China, Europa e EUA: ingressos e passeios mais reservados, imperdíveis e bate-voltas de trem.`, h1: 'O que fazer por cidade', lead: 'Escolha uma cidade para ver os ingressos e passeios mais reservados, os imperdíveis e os bate-voltas que dá para fazer de trem.', reg: { jp: 'Japão', cn: 'China', eu: 'Europa', us: 'EUA' } },
-  ja: { title: (n) => `都市別の観光・アクティビティ：チケット、ツアー、電車での日帰り旅 | WoW Train`, desc: (n) => `日本、中国、ヨーロッパ、アメリカの${n}都市ガイド。人気のチケットとツアー、必見スポット、電車で行ける日帰り旅。`, h1: '都市別の観光・アクティビティ', lead: '都市を選ぶと、人気のチケットやツアー、必見スポット、電車で行ける日帰り旅がわかります。', reg: { jp: '日本', cn: '中国', eu: 'ヨーロッパ', us: 'アメリカ' } },
-  zh: { title: (n) => `各城市玩什么：门票、旅游团和火车一日游 | WoW Train`, desc: (n) => `日本、中国、欧洲和美国 ${n} 座城市指南：热门门票和旅游团、必去景点及火车一日游。`, h1: '各城市玩什么', lead: '选择一座城市，查看热门门票和旅游团、必去景点，以及可乘火车前往的一日游。', reg: { jp: '日本', cn: '中国', eu: '欧洲', us: '美国' } }
+  en: { title: (n) => `Things to Do by City: Tickets, Tours & Day Trips | WoW Train`, desc: (n) => `Guides to ${n} cities in Japan, China, Europe and the USA: the most-booked tickets and tours, must-sees and day trips by train.`, h1: 'Things to do by city', lead: 'Pick a city to see the most-booked tickets and tours, its must-sees and the day trips you can make by train.', reg: { jp: 'Japan', cn: 'China', eu: 'Europe', us: 'USA' } },
+  es: { title: (n) => `Qué hacer por ciudad: entradas, tours y excursiones en tren`, desc: (n) => `Guías de ${n} ciudades de Japón, China, Europa y EE. UU.: las entradas y tours más reservados, imperdibles y excursiones de un día en tren.`, h1: 'Qué hacer por ciudad', lead: 'Elige una ciudad para ver las entradas y tours más reservados, sus imperdibles y las excursiones de un día que puedes hacer en tren.', reg: { jp: 'Japón', cn: 'China', eu: 'Europa', us: 'EE. UU.' } },
+  fr: { title: (n) => `Que faire par ville : billets, visites et excursions en train`, desc: (n) => `Guides de ${n} villes au Japon, en Chine, en Europe et aux États-Unis : billets et visites les plus réservés, incontournables et excursions d’une journée en train.`, h1: 'Que faire par ville', lead: 'Choisissez une ville pour voir les billets et visites les plus réservés, ses incontournables et les excursions d’une journée en train.', reg: { jp: 'Japon', cn: 'Chine', eu: 'Europe', us: 'États-Unis' } },
+  it: { title: (n) => `Cosa fare per città: biglietti, tour e gite in treno`, desc: (n) => `Guide a ${n} città in Giappone, Cina, Europa e USA: biglietti e tour più prenotati, imperdibili e gite di un giorno in treno.`, h1: 'Cosa fare per città', lead: 'Scegli una città per vedere biglietti e tour più prenotati, gli imperdibili e le gite di un giorno in treno.', reg: { jp: 'Giappone', cn: 'Cina', eu: 'Europa', us: 'Stati Uniti' } },
+  de: { title: (n) => `Unternehmungen nach Stadt: Tickets, Touren, Tagesausflüge`, desc: (n) => `Guides zu ${n} Städten in Japan, China, Europa und den USA: meistgebuchte Tickets und Touren, Highlights und Tagesausflüge mit dem Zug.`, h1: 'Unternehmungen nach Stadt', lead: 'Wähle eine Stadt und sieh die meistgebuchten Tickets und Touren, die Highlights und die Tagesausflüge mit dem Zug.', reg: { jp: 'Japan', cn: 'China', eu: 'Europa', us: 'USA' } },
+  pt: { title: (n) => `O que fazer por cidade: ingressos, passeios e bate-voltas`, desc: (n) => `Guias de ${n} cidades no Japão, China, Europa e EUA: ingressos e passeios mais reservados, imperdíveis e bate-voltas de trem.`, h1: 'O que fazer por cidade', lead: 'Escolha uma cidade para ver os ingressos e passeios mais reservados, os imperdíveis e os bate-voltas que dá para fazer de trem.', reg: { jp: 'Japão', cn: 'China', eu: 'Europa', us: 'EUA' } },
+  ja: { title: (n) => `都市別の観光：チケット、ツアー、電車での日帰り旅`, desc: (n) => `日本、中国、ヨーロッパ、アメリカの${n}都市ガイド。人気のチケットとツアー、必見スポット、電車で行ける日帰り旅。`, h1: '都市別の観光・アクティビティ', lead: '都市を選ぶと、人気のチケットやツアー、必見スポット、電車で行ける日帰り旅がわかります。', reg: { jp: '日本', cn: '中国', eu: 'ヨーロッパ', us: 'アメリカ' } },
+  zh: { title: (n) => `各城市玩什么：门票、旅游团和火车一日游`, desc: (n) => `日本、中国、欧洲和美国 ${n} 座城市指南：热门门票和旅游团、必去景点及火车一日游。`, h1: '各城市玩什么', lead: '选择一座城市，查看热门门票和旅游团、必去景点，以及可乘火车前往的一日游。', reg: { jp: '日本', cn: '中国', eu: '欧洲', us: '美国' } }
 };
 const regionOf = (c) => (c.hash === undefined ? 'jp' : c.hash === '#china' ? 'cn' : c.hash === '#usa' ? 'us' : 'eu');
 const firstSentence = (x) => { const m = String(x).match(/^.*?[。.](?=\s|$)/); return m ? m[0] : x; };
