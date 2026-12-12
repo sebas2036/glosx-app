@@ -1624,3 +1624,6 @@ body.home-v2 .exp-pop-row .hotels-city.exp-city.on, .exp-pop-row .hotels-city.ex
 .exp-reg.on { background: #fff; color: #C10016; box-shadow: 0 1px 4px rgba(20,21,26,.1); }
 .exp-reg:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
 @media (max-width: 760px) { .exp-regions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; box-sizing: border-box; } .exp-reg { padding: 9px 4px; font-size: 14px; } }
+.exp-guide { display: inline-flex; margin: 14px 0 0 18px; font-size: 15px; font-weight: 600; color: #14151a; text-decoration: underline; text-underline-offset: 3px; }
+.exp-guide[hidden] { display: none; }
+@media (max-width: 760px) { .exp-guide { display: flex; margin: 10px 0 0; } }

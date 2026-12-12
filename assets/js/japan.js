@@ -2431,6 +2431,9 @@
     eu: [['Paris', 0], ['Rome', 0], ['London', 0], ['Barcelona', 0], ['Amsterdam', 0], ['Madrid', 0], ['Venice', 0], ['Florence', 0], ['Prague', 0], ['Vienna', 0], ['Berlin', 0], ['Lisbon', 0]],
     us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
   };
+  // páginas /que-hacer/<ciudad>/ ya publicadas y sus idiomas (generate-que-hacer.js)
+  var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: ['en', 'ja'] } };
+  var EXP_GUIDE_TXT = { en: 'Full guide: things to do in {c} →', ja: '{c}の観光ガイドを見る →', es: 'Guía completa: qué hacer en {c} →', fr: 'Guide complet : que faire à {c} →', it: 'Guida completa: cosa fare a {c} →', de: 'Kompletter Guide: was man in {c} macht →', pt: 'Guia completo: o que fazer em {c} →', zh: '完整指南：{c}玩什么 →' };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
   var EXP_ZONES = ['eu', 'jp', 'cn', 'us'];
   var EXP_REG = {
@@ -2464,7 +2467,7 @@
       '<form class="exp-bar" autocomplete="off"><label class="hotels-field exp-field"><span class="hotels-lab exp-lab"></span><input type="text" class="hotels-input exp-input" /></label>' +
       '<button type="button" class="exp-btn exp-btn-1"></button><button type="button" class="exp-btn exp-btn-2"></button></form>' +
       '<div class="exp-pop"><span class="hotels-pop-lab exp-pop-lab"></span><div class="exp-pop-row"></div></div>' +
-      '<div class="exp-live"><h4 class="exp-top"></h4><div class="exp-widget" aria-live="polite"></div><a class="exp-all" href="#" target="_blank" rel="noopener sponsored"></a></div>' +
+      '<div class="exp-live"><h4 class="exp-top"></h4><div class="exp-widget" aria-live="polite"></div><a class="exp-all" href="#" target="_blank" rel="noopener sponsored"></a><a class="exp-guide" href="#" hidden></a></div>' +
       '<ul class="exp-trust"></ul>';
     card.appendChild(panel);
     var inp = panel.querySelector('.exp-input'), b1 = panel.querySelector('.exp-btn-1'), b2 = panel.querySelector('.exp-btn-2'),
@@ -2510,6 +2513,9 @@
       top.textContent = u.top.replace('{c}', cn);
       all.textContent = u.all.replace('{c}', cn).replace('{p}', pn) + ' →';
       all.href = partnerUrl(b, city, 'exp-all-' + expSlug(city)); all.setAttribute('data-brand', b);
+      var gd = panel.querySelector('.exp-guide'), g = EXP_GUIDE[city];
+      if (g && g.langs.indexOf(lg) !== -1) { gd.hidden = false; gd.href = '/que-hacer/' + g.slug + '/' + (lg === 'en' ? '' : lg + '/'); gd.textContent = (EXP_GUIDE_TXT[lg] || EXP_GUIDE_TXT.en).replace('{c}', cn); gd.onclick = function () { track('exp_guide_' + g.slug); }; }
+      else gd.hidden = true;
       row.innerHTML = '';
       (EXP_CITIES[zone] || []).forEach(function (x) {
         var c = x[0], bt = document.createElement('button');
