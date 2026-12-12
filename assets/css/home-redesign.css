@@ -860,6 +860,17 @@ html body.home-v2[data-region="japan"] .search-card .ai-suggestion { border-colo
 html body.home-v2[data-region="japan"] .search-card .ai-suggestion:hover { background: #FFF3EB !important; }
 html body.home-v2[data-region="japan"] .search-card .ai-swap-btn { border-color: rgba(232,89,12,.4) !important; color: #E8590C !important; }
 html body.home-v2[data-region="japan"] .scenic-card .scenic-guide { color: #E8590C; border-bottom-color: rgba(232,89,12,.35); }
+/* 12-dic-2026: Europa y EE. UU. reservan en Omio → colores oficiales de Omio (leídos de omio.es: coral-500 #FA6B6B con texto blanco,
+   navy-blue-500 #132968, navy-blue-50 #F6F8FD), igual que Japón y China llevan los de Klook. Así el salto a Omio no es brusco. */
+html body.home-v2:not([data-region="japan"]) .search-tab.on { color: #132968 !important; box-shadow: inset 0 -3px 0 #FA6B6B !important; }
+html body.home-v2:not([data-region="japan"]) .search-card > .region-switch { background: #F6F8FD !important; }
+html body.home-v2:not([data-region="japan"]):not(.hotels-mode) .search-card > .region-switch .region-btn.on:not(.region-hotels) { background: #fff !important; color: #132968 !important; box-shadow: 0 1px 3px rgba(19,41,104,.2) !important; outline: none !important; border: 0 !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-input-aurora { background: #F6F8FD !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-generate-btn { background: #FA6B6B !important; color: #fff !important; box-shadow: 0 6px 16px rgba(250,107,107,.25) !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-generate-btn:hover { background: #D45353 !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-suggestion { border-color: rgba(19,41,104,.18) !important; color: #132968 !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-suggestion:hover { background: #F6F8FD !important; }
+html body.home-v2:not([data-region="japan"]) .search-card .ai-swap-btn { border-color: rgba(19,41,104,.35) !important; color: #132968 !important; }
 .scenic-feature .scenic-guide { display: inline-block; margin-left: 18px; font-weight: 700; font-size: 16px; color: #fff; text-decoration: none; border-bottom: 1.5px solid rgba(255,255,255,.6); padding-bottom: 1px; vertical-align: middle; }
 
 /* Señales de "tren" en el planificador (08-nov-2026) */

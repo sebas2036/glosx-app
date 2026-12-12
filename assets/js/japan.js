@@ -167,6 +167,7 @@
     switchEl.setAttribute('aria-label', t('aria'));
     document.querySelectorAll('[data-hotels-brand]').forEach(function (el) { el.textContent = t('hotels'); });
     switchEl.querySelectorAll('.region-btn').forEach(function (b) {
+      if (b.classList.contains('region-itin')) return; // 12-dic: el enlace «Itinerarios» no es una región; antes se repintaba como «Hoteles y planes»
       var r = b.getAttribute('data-region');
       if (!r) { b.textContent = t('hotelsTab') || t('hotels'); return; }
       if (r === 'usa') return; // el botón de EE. UU. lo pinta usa.js
