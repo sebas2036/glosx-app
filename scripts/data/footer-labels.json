@@ -35,6 +35,10 @@
     "t": "Itineraries"
    },
    {
+    "i18n": "",
+    "t": "Things to do"
+   },
+   {
     "i18n": "footer_privacy",
     "t": "Privacy Policy"
    },
@@ -157,6 +161,10 @@
    {
     "i18n": "",
     "t": "Itinerarios"
+   },
+   {
+    "i18n": "",
+    "t": "Qué hacer"
    },
    {
     "i18n": "footer_privacy",
@@ -283,6 +291,10 @@
     "t": "Itinéraires"
    },
    {
+    "i18n": "",
+    "t": "Que faire"
+   },
+   {
     "i18n": "footer_privacy",
     "t": "Politique de confidentialité"
    },
@@ -405,6 +417,10 @@
    {
     "i18n": "",
     "t": "Itinerari"
+   },
+   {
+    "i18n": "",
+    "t": "Cosa fare"
    },
    {
     "i18n": "footer_privacy",
@@ -531,6 +547,10 @@
     "t": "Reisepläne"
    },
    {
+    "i18n": "",
+    "t": "Unternehmungen"
+   },
+   {
     "i18n": "footer_privacy",
     "t": "Datenschutz"
    },
@@ -653,6 +673,10 @@
    {
     "i18n": "",
     "t": "Roteiros"
+   },
+   {
+    "i18n": "",
+    "t": "O que fazer"
    },
    {
     "i18n": "footer_privacy",
@@ -779,6 +803,10 @@
     "t": "旅程"
    },
    {
+    "i18n": "",
+    "t": "観光・アクティビティ"
+   },
+   {
     "i18n": "footer_privacy",
     "t": "プライバシー"
    },
@@ -901,6 +929,10 @@
    {
     "i18n": "",
     "t": "行程"
+   },
+   {
+    "i18n": "",
+    "t": "玩什么"
    },
    {
     "i18n": "footer_privacy",

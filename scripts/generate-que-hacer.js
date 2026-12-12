@@ -22,6 +22,7 @@ const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</
 const HREFLANG = { zh: 'zh-Hans' }, hl = (lg) => HREFLANG[lg] || lg;
 const LANG_NAMES = { en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', de: 'Deutsch', pt: 'Português', ja: '日本語', zh: '简体中文' };
 const homeOf = (lg) => (lg === 'en' ? '/' : `/${lg}/`);
+const hubOf = (lg) => `/que-hacer/${lg === 'en' ? '' : lg + '/'}`;
 const urlOf = (slug, lg) => `${SITE}/que-hacer/${slug}/${lg === 'en' ? '' : lg + '/'}`;
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n  </script>`;
 const org = { '@type': 'Organization', name: 'GLOSX', alternateName: 'WoW Train', '@id': `${SITE}/#organization`, url: `${SITE}/` };
@@ -337,7 +338,7 @@ function page(c, lg) {
       <a class="qh-all" href="${klUrl(c.slug, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
     </section>` : ''}
 `;
-  const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › ${t.crumb}</p>
+  const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › <a href="${hubOf(lg)}" style="color:inherit">${t.crumb}</a> › ${esc(cn)}</p>
     <h1>${esc(h1)}</h1>
     <img class="qh-hero" src="${esc(c.photo.url)}" alt="${esc(c.photo.alt[lg])}" width="940" height="650" loading="eager" />
     <p class="qh-credit">${t.photo}: <a href="${esc(c.photo.page)}" target="_blank" rel="noopener">Pexels</a></p>
@@ -360,8 +361,14 @@ ${gp ? gygFirst : asiaOrder}
   const jsonld = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description: desc, image: c.photo.url, inLanguage: hl(lg), author: org, publisher: org, datePublished: TODAY, dateModified: TODAY, mainEntityOfPage: url, about: { '@type': 'City', name: c.name.en } },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.crumbHome, item: SITE + homeOf(lg) }, { '@type': 'ListItem', position: 2, name: h1, item: url }] }
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.crumbHome, item: SITE + homeOf(lg) }, { '@type': 'ListItem', position: 2, name: t.crumb, item: SITE + hubOf(lg) }, { '@type': 'ListItem', position: 3, name: cn, item: url }] }
   ];
+  return shell({ lg, title, desc, url, alt, img: c.photo.url, type: 'article', jsonld, body });
+}
+
+
+function shell({ lg, title, desc, url, alt, img, type, jsonld, body }) {
+  const t = T[lg];
   const dd = LANGS.map((x) => `<a class="lang-option${x === lg ? ' active' : ''}" href="${alt[x]}" onclick="itLang('${x}')">${LANG_NAMES[x]}</a>`).join('');
   return `<!DOCTYPE html>
 <html lang="${hl(lg)}">
@@ -374,13 +381,13 @@ ${gp ? gygFirst : asiaOrder}
   <link rel="canonical" href="${url}" />
 ${LANGS.map((x) => `  <link rel="alternate" hreflang="${hl(x)}" href="${alt[x]}" />`).join('\n')}
   <link rel="alternate" hreflang="x-default" href="${alt.en}" />
-  <meta property="og:type" content="article" />
+  <meta property="og:type" content="${type}" />
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(desc)}" />
   <meta property="og:url" content="${url}" />
-  <meta property="og:image" content="${esc(c.photo.url)}" />
+  <meta property="og:image" content="${esc(img)}" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="${esc(c.photo.url)}" />
+  <meta name="twitter:image" content="${esc(img)}" />
   <link rel="icon" type="image/png" href="/logo.png" />
   <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
@@ -424,6 +431,54 @@ ${body}
 `;
 }
 
+// Índice /que-hacer/ (12-dic-2026): todas las ciudades por región, en 8 idiomas
+const HUB = {
+  en: { title: (n) => `Things to Do by City: Tickets, Tours and Day Trips by Train | WoW Train`, desc: (n) => `Guides to ${n} cities in Japan, China, Europe and the USA: the most-booked tickets and tours, must-sees and day trips by train.`, h1: 'Things to do by city', lead: 'Pick a city to see the most-booked tickets and tours, its must-sees and the day trips you can make by train.', reg: { jp: 'Japan', cn: 'China', eu: 'Europe', us: 'USA' } },
+  es: { title: (n) => `Qué hacer por ciudad: entradas, tours y excursiones en tren | WoW Train`, desc: (n) => `Guías de ${n} ciudades de Japón, China, Europa y EE. UU.: las entradas y tours más reservados, imperdibles y excursiones de un día en tren.`, h1: 'Qué hacer por ciudad', lead: 'Elige una ciudad para ver las entradas y tours más reservados, sus imperdibles y las excursiones de un día que puedes hacer en tren.', reg: { jp: 'Japón', cn: 'China', eu: 'Europa', us: 'EE. UU.' } },
+  fr: { title: (n) => `Que faire par ville : billets, visites et excursions en train | WoW Train`, desc: (n) => `Guides de ${n} villes au Japon, en Chine, en Europe et aux États-Unis : billets et visites les plus réservés, incontournables et excursions d’une journée en train.`, h1: 'Que faire par ville', lead: 'Choisissez une ville pour voir les billets et visites les plus réservés, ses incontournables et les excursions d’une journée en train.', reg: { jp: 'Japon', cn: 'Chine', eu: 'Europe', us: 'États-Unis' } },
+  it: { title: (n) => `Cosa fare per città: biglietti, tour e gite in treno | WoW Train`, desc: (n) => `Guide a ${n} città in Giappone, Cina, Europa e USA: biglietti e tour più prenotati, imperdibili e gite di un giorno in treno.`, h1: 'Cosa fare per città', lead: 'Scegli una città per vedere biglietti e tour più prenotati, gli imperdibili e le gite di un giorno in treno.', reg: { jp: 'Giappone', cn: 'Cina', eu: 'Europa', us: 'Stati Uniti' } },
+  de: { title: (n) => `Unternehmungen nach Stadt: Tickets, Touren und Tagesausflüge mit dem Zug | WoW Train`, desc: (n) => `Guides zu ${n} Städten in Japan, China, Europa und den USA: meistgebuchte Tickets und Touren, Highlights und Tagesausflüge mit dem Zug.`, h1: 'Unternehmungen nach Stadt', lead: 'Wähle eine Stadt und sieh die meistgebuchten Tickets und Touren, die Highlights und die Tagesausflüge mit dem Zug.', reg: { jp: 'Japan', cn: 'China', eu: 'Europa', us: 'USA' } },
+  pt: { title: (n) => `O que fazer por cidade: ingressos, passeios e bate-voltas de trem | WoW Train`, desc: (n) => `Guias de ${n} cidades no Japão, China, Europa e EUA: ingressos e passeios mais reservados, imperdíveis e bate-voltas de trem.`, h1: 'O que fazer por cidade', lead: 'Escolha uma cidade para ver os ingressos e passeios mais reservados, os imperdíveis e os bate-voltas que dá para fazer de trem.', reg: { jp: 'Japão', cn: 'China', eu: 'Europa', us: 'EUA' } },
+  ja: { title: (n) => `都市別の観光・アクティビティ：チケット、ツアー、電車での日帰り旅 | WoW Train`, desc: (n) => `日本、中国、ヨーロッパ、アメリカの${n}都市ガイド。人気のチケットとツアー、必見スポット、電車で行ける日帰り旅。`, h1: '都市別の観光・アクティビティ', lead: '都市を選ぶと、人気のチケットやツアー、必見スポット、電車で行ける日帰り旅がわかります。', reg: { jp: '日本', cn: '中国', eu: 'ヨーロッパ', us: 'アメリカ' } },
+  zh: { title: (n) => `各城市玩什么：门票、旅游团和火车一日游 | WoW Train`, desc: (n) => `日本、中国、欧洲和美国 ${n} 座城市指南：热门门票和旅游团、必去景点及火车一日游。`, h1: '各城市玩什么', lead: '选择一座城市，查看热门门票和旅游团、必去景点，以及可乘火车前往的一日游。', reg: { jp: '日本', cn: '中国', eu: '欧洲', us: '美国' } }
+};
+const regionOf = (c) => (c.hash === undefined ? 'jp' : c.hash === '#china' ? 'cn' : c.hash === '#usa' ? 'us' : 'eu');
+const firstSentence = (x) => { const m = String(x).match(/^.*?[。.](?=\s|$)/); return m ? m[0] : x; };
+const hubCss = `<style>
+    .qh-regnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+    .qh-regnav a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 1.5px solid #e3e5ec; border-radius: 999px; background: #fff; font-weight: 600; font-size: 15px; color: #1d2030; text-decoration: none; }
+    .qh-regnav a:hover, .qh-regnav a:focus-visible { border-color: var(--primary); color: var(--primary); }
+    .qh-regnav small { color: var(--muted); font-weight: 500; }
+    .qh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; list-style: none; padding: 0; margin: 12px 0 26px; }
+    .qh-card { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+    .qh-card:hover, .qh-card:focus-visible { border-color: var(--primary); transform: translateY(-2px); }
+    .qh-card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #eee; }
+    .qh-card span { display: block; padding: 12px 14px 14px; }
+    .qh-card strong { display: block; font-size: 18px; margin-bottom: 4px; }
+    .qh-card em { font-style: normal; color: var(--muted); font-size: 14px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    @media (prefers-reduced-motion: reduce) { .qh-card { transition: none; } .qh-card:hover { transform: none; } }
+  </style>`;
+function hubPage(lg) {
+  const t = T[lg], H = HUB[lg], n = CITIES.length, url = SITE + hubOf(lg);
+  const alt = {}; LANGS.forEach((x) => { alt[x] = SITE + hubOf(x); });
+  const regs = ['jp', 'cn', 'eu', 'us'].map((r) => ({ r, cs: CITIES.filter((c) => regionOf(c) === r) })).filter((x) => x.cs.length);
+  const thumb = (u) => u.replace(/h=\d+&w=\d+/, 'h=350&w=560').replace(/&/g, '&amp;');
+  const card = (c) => `<li><a class="qh-card" href="${urlOf(c.slug, lg).replace(SITE, '')}" onclick="itClick('que-hub-${c.slug}')"><img src="${thumb(c.photo.url)}" alt="${esc(c.photo.alt[lg])}" width="560" height="350" loading="lazy" decoding="async" /><span><strong>${esc(c.name[lg])}</strong><em>${esc(firstSentence(c.tldr[lg]))}</em></span></a></li>`;
+  const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › ${t.crumb}</p>
+    <h1>${esc(H.h1)}</h1>
+    <p class="qh-lead" style="font-size:17px">${esc(H.lead)}</p>
+    <div class="qh-regnav" role="navigation" aria-label="${esc(H.h1)}">${regs.map((x) => `<a href="#reg-${x.r}">${esc(H.reg[x.r])}<small>${x.cs.length}</small></a>`).join('')}</div>
+${regs.map((x) => `    <h2 id="reg-${x.r}">${esc(H.reg[x.r])}</h2>\n    <ul class="qh-grid">\n      ${x.cs.map(card).join('\n      ')}\n    </ul>`).join('\n')}
+    <p class="qh-note">${t.note}</p>
+  ${hubCss}`;
+  const jsonld = [
+    { '@context': 'https://schema.org', '@type': 'CollectionPage', name: H.h1, description: H.desc(n), inLanguage: hl(lg), url, publisher: org,
+      mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: regs.flatMap((x) => x.cs).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name[lg], url: urlOf(c.slug, lg) })) } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.crumbHome, item: SITE + homeOf(lg) }, { '@type': 'ListItem', position: 2, name: t.crumb, item: url }] }
+  ];
+  return shell({ lg, title: H.title(n), desc: H.desc(n), url, alt, img: CITIES[0].photo.url, type: 'website', jsonld, body });
+}
+
 // 12-dic-2026: Tokio y Kioto (y las que sigan) viven en scripts/que-hacer-ciudades.js
 CITIES.push(...require('./que-hacer-ciudades.js')(dur));
 CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapporo
@@ -442,6 +497,12 @@ for (const c of CITIES) for (const lg of LANGS) {
   const pub = (old.match(/"datePublished": "(\d{4}-\d{2}-\d{2})"/) || [])[1];
   fs.writeFileSync(f, pub ? html.replace(`"datePublished": "${TODAY}"`, `"datePublished": "${pub}"`) : html);
   urls.push(urlOf(c.slug, lg));
+}
+for (const lg of LANGS) {
+  const dir = path.join(ROOT, 'que-hacer', lg === 'en' ? '' : lg);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), hubPage(lg));
+  urls.push(SITE + hubOf(lg));
 }
 // sitemap.xml (idempotente)
 const sm = path.join(ROOT, 'sitemap.xml'); let s = fs.readFileSync(sm, 'utf8'); let add = 0;

@@ -22,7 +22,7 @@ LABELS = json.load(open('scripts/data/footer-labels.json', encoding='utf-8'))
 # Si un destino aún no existe en un idioma, cae a la versión en inglés (y de ahí a la página base) hasta que se cree.
 # Los anclas de la portada van absolutas para que funcionen desde cualquier página.
 HREFS1 = ['/es/rutas/', '/es/explore/', '/es/#scenic', '/es/#partners', '/es/ai-planner/', '/es/blog.html', '/es/about.html',
-          '/itinerarios/es/', '/privacy.html', '/cookies.html', '/terms.html', '/imprint.html', '/es/support.html']
+          '/itinerarios/es/', '/que-hacer/es/', '/privacy.html', '/cookies.html', '/terms.html', '/imprint.html', '/es/support.html']
 HREFS2 = ['/es/trenes-suiza/', '/france-trains/', '/germany-trains/', '/italy-trains/', '/horarios-trenes-espana/', '/es/trenes-austria/',
           '/benelux-trains/', '/es/trenes-noruega/', '/es/trenes-suecia/', '/es/trenes-finlandia/', '/es/blog-japan-train-guide.html',
           '/es/china-trains/', '/es/usa-trains/']
@@ -40,7 +40,7 @@ def _alternates(href):
             hr = re.search(r'href="([^"]+)"', m.group(0))
             if hr: alts[m.group(1).split('-')[0].lower()] = re.sub(r'^https://glosx\.app', '', hr.group(1))
     alts.setdefault('es', base)
-    if base.startswith('/es/') or base.startswith('/itinerarios/es/') or not alts.get('en'):
+    if base.startswith('/es/') or base.startswith('/itinerarios/es/') or base.startswith('/que-hacer/es/') or not alts.get('en'):
         alts.setdefault('en', base)
     return {l: (u + ('#' + anc if anc else '')) for l, u in alts.items()}
 
