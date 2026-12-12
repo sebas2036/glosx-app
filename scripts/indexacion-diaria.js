@@ -19,6 +19,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
+const { auditar, LARGO } = require('./auditar-pagina.js');   // 12-dic-2026: nada sale sin pasar la auditoría
 
 const ROOT = path.join(__dirname, '..');
 const DIR = path.join(os.homedir(), '.config/glosx/indexacion');
@@ -67,10 +68,26 @@ function grupos() {
 }
 const NOMBRES = { prio: 'Prioritarias (páginas nuevas)', itin: 'Itinerarios (nuevos)', usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };
 
+// 12-dic-2026: se mandaron 232 páginas nuevas a IndexNow antes de auditarlas. Desde ahora cada URL pendiente pasa por
+// scripts/auditar-pagina.js. Una página NUEVA (nunca enviada a ningún buscador) tiene que pasar todo, incluido el largo
+// del title y la description; una ya enviada a algún canal solo se frena por errores graves (sin h1, noindex, huérfana...).
+const RETENIDAS = {};
+function retenida(u) {
+  if (u in RETENIDAS) return RETENIDAS[u];
+  const nueva = !reg.google[u] && !reg.indexnow[u] && !reg.bing[u];
+  const e = auditar(u).filter((x) => nueva || !LARGO.test(x));
+  return (RETENIDAS[u] = e.length ? e : null);
+}
 function pendientes(G, canal) {
   const out = [];
-  for (const k of ['prio', 'itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u]) out.push(u);
+  for (const k of ['prio', 'itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u] && !retenida(u)) out.push(u);
   return out;
+}
+function resumenRetenidas() {
+  const r = Object.entries(RETENIDAS).filter(([, e]) => e), motivos = {};
+  r.forEach(([, e]) => e.forEach((x) => { motivos[x] = (motivos[x] || 0) + 1; }));
+  fs.writeFileSync(path.join(DIR, 'retenidas.txt'), r.map(([u, e]) => `${u}\t${e.join(', ')}`).join('\n') + (r.length ? '\n' : ''));
+  return { n: r.length, motivos: Object.entries(motivos).map(([k, v]) => `${k} ${v}`).join(', ') };
 }
 
 // ── Envíos (reusan los scripts de siempre) ───────────────────────────────
@@ -157,7 +174,7 @@ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}th{f
 h2{font-size:15px;margin:22px 0 8px}.foot{color:var(--mut);font-size:13px}
 @media (max-width:560px){.num{grid-template-columns:1fr}.top{flex-direction:row}}
 </style></head><body><main>
-<h1>Indexación de glosx.app</h1><p class="sub">Agente diario · orden: Itinerarios → EE. UU. → China nuevas → resto · actualizado ${esc(ahora())}</p>
+<h1>Indexación de glosx.app</h1><p class="sub">Agente diario · audita antes de enviar · orden: Itinerarios → EE. UU. → China nuevas → resto · actualizado ${esc(ahora())}</p>
 <div class="top"><div class="sem">${luz('rojo')}${luz('amarillo')}${luz('verde')}</div>
 <div class="estado"><b>${{ verde: 'Todo en orden', amarillo: 'Funciona, con avisos', rojo: 'Necesita atención' }[color]}</b><span>${esc(motivo)}</span></div></div>
 <div class="num">
@@ -165,6 +182,7 @@ h2{font-size:15px;margin:22px 0 8px}.foot{color:var(--mut);font-size:13px}
 <div class="box"><div class="v">${tot.g.toLocaleString('es')}</div><div class="l">enviadas a Google</div></div>
 <div class="box"><div class="v">${(tot.t - tot.g).toLocaleString('es')}</div><div class="l">restan para Google${dias ? ` · ~${dias} día${dias > 1 ? 's' : ''}` : ''}</div></div>
 </div>
+${(() => { const r = Object.entries(RETENIDAS).filter(([, e]) => e); return r.length ? `<h2>Retenidas por la auditoría (${r.length}) · no se envían hasta corregirlas</h2><table><thead><tr><th>Página</th><th>Motivo</th></tr></thead><tbody>${r.slice(0, 30).map(([u, e]) => `<tr><td>${esc(u.replace('https://glosx.app', ''))}</td><td>${esc(e.join(', '))}</td></tr>`).join('')}</tbody></table>${r.length > 30 ? `<p class="foot">…y ${r.length - 30} más en retenidas.txt</p>` : ''}` : '<p class="foot">Auditoría previa: ninguna página retenida.</p>'; })()}
 <table><thead><tr><th>Grupo</th><th>Total</th><th>Google enviadas</th><th>Restan</th><th>Avance</th><th>IndexNow / Bing</th></tr></thead><tbody>
 ${filas.map(f => `<tr><td><b>${NOMBRES[f.k]}</b></td><td>${f.t}</td><td>${f.g}</td><td>${f.rg}</td><td><div class="bar"><i style="width:${pct(f.g, f.t)}%"></i></div></td><td>${f.n} de ${f.t}</td></tr>`).join('')}
 </tbody></table>
@@ -194,7 +212,7 @@ function notificar(titulo, texto) {
     catch (e) { log('Aviso: no se pudo hacer git pull; sigo con lo que hay en disco.'); }
   }
   const G = grupos();
-  if (SOLO_ESTADO) { fs.writeFileSync(HTML, panel(G)); console.log('Panel actualizado:', HTML); return; }
+  if (SOLO_ESTADO) { ['google', 'indexnow', 'bing'].forEach((c) => pendientes(G, c)); const rt = resumenRetenidas(); console.log(`Retenidas por auditoría: ${rt.n}${rt.n ? ' (' + rt.motivos + ')' : ''}`); fs.writeFileSync(HTML, panel(G)); console.log('Panel actualizado:', HTML); return; }
 
   const corrida = { cuando: new Date().toISOString(), google: 0, indexnow: 0, bing: 0, avisos: [], error: null };
   try {
@@ -236,6 +254,9 @@ function notificar(titulo, texto) {
     if (b.error) corrida.avisos.push('Bing API: ' + b.error);
     log(`Bing API: ${b.ok}.`);
     if (g.error && n.error) corrida.error = 'Fallaron Google e IndexNow.';
+    const rt = resumenRetenidas();
+    corrida.retenidas = rt.n;
+    if (rt.n) { corrida.avisos.push(`Auditoría: ${rt.n} sin enviar (${rt.motivos}); lista en retenidas.txt`); log(`Auditoría: ${rt.n} retenidas (${rt.motivos}).`); }
   } catch (e) { corrida.error = e.message; error = e; log('ERROR: ' + e.message); }
 
   reg.corridas.push(corrida); reg.corridas = reg.corridas.slice(-90); guardar();
