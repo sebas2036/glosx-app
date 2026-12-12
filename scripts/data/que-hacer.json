@@ -2,6 +2,8 @@
  {
   "slug": "osaka",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Osaka",
    "ja": "大阪",
@@ -26,6 +28,8 @@
  {
   "slug": "tokyo",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Tokyo",
    "es": "Tokio",
@@ -50,6 +54,8 @@
  {
   "slug": "kyoto",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Kyoto",
    "es": "Kioto",
@@ -74,6 +80,8 @@
  {
   "slug": "hiroshima",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Hiroshima",
    "es": "Hiroshima",
@@ -98,6 +106,8 @@
  {
   "slug": "sapporo",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Sapporo",
    "es": "Sapporo",
@@ -124,6 +134,8 @@
   "alias": [
    "hongkong"
   ],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Hong Kong",
    "es": "Hong Kong",
@@ -148,6 +160,8 @@
  {
   "slug": "shanghai",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Shanghai",
    "es": "Shanghái",
@@ -172,6 +186,8 @@
  {
   "slug": "beijing",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Beijing",
    "es": "Pekín",
@@ -196,6 +212,8 @@
  {
   "slug": "xian",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Xi’an",
    "es": "Xi’an",
@@ -220,6 +238,8 @@
  {
   "slug": "paris",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Paris",
    "es": "París",
@@ -244,6 +264,8 @@
  {
   "slug": "rome",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Rome",
    "es": "Roma",
@@ -268,6 +290,8 @@
  {
   "slug": "barcelona",
   "alias": [],
+  "exclude": [],
+  "excludeRe": "",
   "name": {
    "en": "Barcelona",
    "es": "Barcelona",
@@ -277,6 +301,240 @@
    "pt": "Barcelona",
    "ja": "バルセロナ",
    "zh": "巴塞罗那"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "london",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "new-london",
+  "name": {
+   "en": "London",
+   "es": "Londres",
+   "fr": "Londres",
+   "it": "Londra",
+   "de": "London",
+   "pt": "Londres",
+   "ja": "ロンドン",
+   "zh": "伦敦"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "amsterdam",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Amsterdam",
+   "es": "Ámsterdam",
+   "fr": "Amsterdam",
+   "it": "Amsterdam",
+   "de": "Amsterdam",
+   "pt": "Amsterdã",
+   "ja": "アムステルダム",
+   "zh": "阿姆斯特丹"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "madrid",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Madrid",
+   "es": "Madrid",
+   "fr": "Madrid",
+   "it": "Madrid",
+   "de": "Madrid",
+   "pt": "Madri",
+   "ja": "マドリード",
+   "zh": "马德里"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "venice",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Venice",
+   "es": "Venecia",
+   "fr": "Venise",
+   "it": "Venezia",
+   "de": "Venedig",
+   "pt": "Veneza",
+   "ja": "ヴェネツィア",
+   "zh": "威尼斯"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "florence",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Florence",
+   "es": "Florencia",
+   "fr": "Florence",
+   "it": "Firenze",
+   "de": "Florenz",
+   "pt": "Florença",
+   "ja": "フィレンツェ",
+   "zh": "佛罗伦萨"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "prague",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Prague",
+   "es": "Praga",
+   "fr": "Prague",
+   "it": "Praga",
+   "de": "Prag",
+   "pt": "Praga",
+   "ja": "プラハ",
+   "zh": "布拉格"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "vienna",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Vienna",
+   "es": "Viena",
+   "fr": "Vienne",
+   "it": "Vienna",
+   "de": "Wien",
+   "pt": "Viena",
+   "ja": "ウィーン",
+   "zh": "维也纳"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "berlin",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Berlin",
+   "es": "Berlín",
+   "fr": "Berlin",
+   "it": "Berlino",
+   "de": "Berlin",
+   "pt": "Berlim",
+   "ja": "ベルリン",
+   "zh": "柏林"
+  },
+  "langs": [
+   "en",
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
+  ]
+ },
+ {
+  "slug": "lisbon",
+  "alias": [],
+  "exclude": [],
+  "excludeRe": "",
+  "name": {
+   "en": "Lisbon",
+   "es": "Lisboa",
+   "fr": "Lisbonne",
+   "it": "Lisbona",
+   "de": "Lissabon",
+   "pt": "Lisboa",
+   "ja": "リスボン",
+   "zh": "里斯本"
   },
   "langs": [
    "en",

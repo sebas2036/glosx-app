@@ -25,7 +25,7 @@ const homeOf = (lg) => (lg === 'en' ? '/' : `/${lg}/`);
 const urlOf = (slug, lg) => `${SITE}/que-hacer/${slug}/${lg === 'en' ? '' : lg + '/'}`;
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n  </script>`;
 const org = { '@type': 'Organization', name: 'GLOSX', alternateName: 'WoW Train', '@id': `${SITE}/#organization`, url: `${SITE}/` };
-const dur = (m, lg) => { const h = Math.floor(m / 60), mi = m % 60; if (lg === 'ja') return (h ? `${h}時間` : '') + (mi || !h ? `${mi}分` : ''); if (lg === 'zh') return ((h ? `${h} 小时` : '') + (mi || !h ? ` ${mi} 分钟` : '')).trim(); return h ? `${h} h ${String(mi).padStart(2, '0')} min` : `${mi} min`; };
+const dur = (m, lg) => { const h = Math.floor(m / 60), mi = m % 60; if (lg === 'ja') return (h ? `${h}時間` : '') + (mi || !h ? `${mi}分` : ''); if (lg === 'zh') return ((h ? `${h} 小时` : '') + (mi || !h ? ` ${mi} 分钟` : '')).trim(); return h ? (mi ? `${h} h ${String(mi).padStart(2, '0')} min` : `${h} h`) : `${mi} min`; };
 
 // Textos de la plantilla por idioma (los 6 idiomas restantes se agregan después de revisar en y ja)
 const T = {
@@ -83,6 +83,19 @@ const CITIES = [{
   ]
 }];
 const LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
+// preguntas de tren genéricas (ciudades con faqExtra): [pregunta, respuesta]; "el aeropuerto…" se usa sin artículo en la pregunta
+const noArt = (n) => n.replace(/^(el|la|l’|o|a|the) /i, '');
+const frDe = (a) => (/^[aeiouhâéèêîôûAEIOUHÉ]/.test(a) ? `d’${a}` : `de ${a}`);
+const FQ = {
+  en: (a, b, d) => [`How long is the train from ${a} to ${noArt(b)}?`, `About ${d} on the fastest train.`],
+  es: (a, b, d) => [`¿Cuánto tarda el tren de ${a} a ${noArt(b)}?`, `Alrededor de ${d} en el tren más rápido.`],
+  fr: (a, b, d) => [`Combien de temps dure le train ${frDe(a)} à ${noArt(b)} ?`, `Environ ${d} avec le train le plus rapide.`],
+  it: (a, b, d) => [`Quanto dura il treno da ${a} a ${noArt(b)}?`, `Circa ${d} con il treno più veloce.`],
+  de: (a, b, d) => [`Wie lange fährt der Zug von ${a} nach ${b}?`, `Etwa ${d} mit dem schnellsten Zug.`],
+  pt: (a, b, d) => [`Quanto tempo leva o trem de ${a} a ${noArt(b)}?`, `Cerca de ${d} no trem mais rápido.`],
+  ja: (a, b, d) => [`${a}から${b}まで電車でどのくらい？`, `最速の列車で約${d}です。`],
+  zh: (a, b, d) => [`从${a}到${b}坐火车要多久？`, `最快的列车约 ${d}。`]
+};
 // 12-dic-2026: los otros 6 idiomas (español neutro)
 Object.assign(T, {
   es: { code: 'ES', back: '← Descubre', crumbHome: 'Inicio', crumb: 'Qué hacer', photo: 'Foto',
@@ -250,7 +263,7 @@ const extraCss = `<style>
 
 function routesOf(c) {
   const dir = path.join(ROOT, 'rutas'), keys = [c.slug, ...(c.alias || [])];   // alias: Hong Kong aparece como hong-kong y hongkong
-  return fs.readdirSync(dir).filter((d) => keys.some((k) => d.startsWith(k + '-') || d.endsWith('-' + k)) && RD[d] && RD[d].m && RD[d].m.train)
+  return fs.readdirSync(dir).filter((d) => keys.some((k) => d.startsWith(k + '-') || d.endsWith('-' + k)) && !(c.exclude || []).includes(d) && !(c.excludeRe && new RegExp(c.excludeRe).test(d)) && RD[d] && RD[d].m && RD[d].m.train)
     .map((d) => ({ d, t: RD[d].m.train })).sort((a, b) => a.t - b.t);
 }
 function h1Of(rel) {
@@ -272,7 +285,7 @@ function page(c, lg) {
   const must = c.must.map((x) => gp
     ? `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn qh-btn-gyg" href="${AFF}/getyourguide?q=${encodeURIComponent(x.q || (x.n.en + ' ' + c.gyg))}&amp;sub=${tag('must-' + x.k)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.seeG}</a></li>`
     : `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
-  const faq = c.faq(lg, m);
+  const faq = c.faq ? c.faq(lg, m) : [...(c.facts || []).filter(([k]) => m[k]).slice(0, 3).map(([k, n]) => FQ[lg](c.name[lg], n[lg] || n.en, dur(m[k], lg))), ...(c.faqExtra ? [c.faqExtra[lg]] : [])];
   const alt = {}; LANGS.forEach((x) => { alt[x] = urlOf(c.slug, x); });
   const title = t.title(cn), desc = t.desc(cn), h1 = t.h1(cn);
   const asiaOrder = `    <section class="qh-block">
@@ -417,6 +430,7 @@ CITIES.push(...require('./que-hacer-ciudades-2.js')(dur));   // Hiroshima y Sapp
 CITIES.push(...require('./que-hacer-ciudades-3.js')(dur));   // Hong Kong y Shanghái
 CITIES.push(...require('./que-hacer-ciudades-4.js')(dur));   // Pekín y Xi'an
 CITIES.push(...require('./que-hacer-ciudades-5.js')(dur));   // París, Roma y Barcelona (GetYourGuide principal)
+for (const f of ['6', '7', '8', '9', '10']) { const fp = path.join(__dirname, `que-hacer-ciudades-${f}.js`); if (fs.existsSync(fp)) CITIES.push(...require(fp)(dur)); }   // resto de Europa y EE. UU.
 
 const urls = [];
 for (const c of CITIES) for (const lg of LANGS) {
@@ -433,5 +447,5 @@ for (const c of CITIES) for (const lg of LANGS) {
 const sm = path.join(ROOT, 'sitemap.xml'); let s = fs.readFileSync(sm, 'utf8'); let add = 0;
 for (const u of urls) if (!s.includes(`<loc>${u}</loc>`)) { s = s.replace('</urlset>', `  <url><loc>${u}</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>\n</urlset>`); add++; }
 fs.writeFileSync(sm, s);
-fs.writeFileSync(path.join(__dirname, 'data', 'que-hacer.json'), JSON.stringify(CITIES.map((c) => ({ slug: c.slug, alias: c.alias || [], name: c.name, langs: LANGS })), null, 1));
+fs.writeFileSync(path.join(__dirname, 'data', 'que-hacer.json'), JSON.stringify(CITIES.map((c) => ({ slug: c.slug, alias: c.alias || [], exclude: c.exclude || [], excludeRe: c.excludeRe || '', name: c.name, langs: LANGS })), null, 1));
 console.log(`que-hacer: ${urls.length} páginas · sitemap +${add}`);

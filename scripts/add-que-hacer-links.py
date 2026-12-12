@@ -23,7 +23,7 @@ for c in DATA:
     for lg in c['langs']:
         sub = '' if lg == 'en' else lg + '/'
         for k in [s] + c.get('alias', []):
-            files += [(lg, f) for f in glob.glob(f'rutas/*-{k}/{sub}index.html')]
+            files += [(lg, f) for f in glob.glob(f'rutas/*-{k}/{sub}index.html') if f.split('/')[1] not in c.get('exclude', []) and not (c.get('excludeRe') and re.search(c['excludeRe'], f.split('/')[1]))]
         f = f'itinerarios/3-days-in-{s}/{sub}index.html'
         if os.path.exists(f): files.append((lg, f))
     for lg, f in files:
