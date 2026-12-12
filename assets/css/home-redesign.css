@@ -1563,10 +1563,10 @@ body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="tr"] { background: #2C61FE;
 body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="tr"]:hover { background: #1F4FE0; border-color: #1F4FE0; box-shadow: 0 0 0 3px rgba(44,97,254,.18); }
 body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="kl"] { background: #FF5B00; border-color: #FF5B00; color: #fff; }
 body.home-v2 .hotels-bar > .hotels-go-kl[data-brand="kl"]:hover { background: #E65200; border-color: #E65200; box-shadow: 0 0 0 3px rgba(255,91,0,.18); }
-.plan-hotels > .plan-bk[data-brand="tr"] { border-color: #2C61FE; color: #2C61FE; }
-.plan-hotels > .plan-bk[data-brand="tr"]:hover { box-shadow: 0 0 0 3px rgba(44,97,254,.14); }
-.plan-hotels > .plan-bk[data-brand="kl"] { border-color: #FF5B00; color: #C2410C; }
-.plan-hotels > .plan-bk[data-brand="kl"]:hover { box-shadow: 0 0 0 3px rgba(255,91,0,.14); }
+.plan-hotels > .plan-bk[data-brand="tr"] { background: #2C61FE; border-color: #2C61FE; color: #fff; }
+.plan-hotels > .plan-bk[data-brand="tr"]:hover { background: #1F4FE0; border-color: #1F4FE0; box-shadow: 0 0 0 3px rgba(44,97,254,.18); }
+.plan-hotels > .plan-bk[data-brand="kl"] { background: #FF5B00; border-color: #FF5B00; color: #fff; }
+.plan-hotels > .plan-bk[data-brand="kl"]:hover { background: #E65200; border-color: #E65200; box-shadow: 0 0 0 3px rgba(255,91,0,.18); }
 /* 11-dic-2026: «Buscar solo hotel» con la misma grilla en todas las regiones (antes China/Japón quedaban en una sola fila
    y el campo de destino se aplastaba). Fila 1: destino · entrada · salida · personas. Fila 2: botón principal y secundario. */
 body.home-v2 .hotels-panel .hotels-bar { display: grid !important; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .8fr); gap: 12px; align-items: stretch; }
