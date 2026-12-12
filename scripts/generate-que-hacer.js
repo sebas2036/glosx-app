@@ -287,7 +287,7 @@ function page(c, lg) {
   const gp = c.primary === 'gyg';   // Europa y EE. UU.: GetYourGuide es el socio principal
   const must = c.must.map((x) => gp
     ? `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn qh-btn-gyg" href="${AFF}/getyourguide?q=${encodeURIComponent(x.q || (x.n.en + ' ' + c.gyg))}&amp;sub=${tag('must-' + x.k)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.seeG}</a></li>`
-    : `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
+    : `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}&amp;sub=${tag('m-' + x.k)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
   const faq = c.faq ? c.faq(lg, m) : [...(c.facts || []).filter(([k]) => m[k]).slice(0, 3).map(([k, n]) => FQ[lg](c.name[lg], n[lg] || n.en, dur(m[k], lg))), ...(c.faqExtra ? [c.faqExtra[lg]] : [])];
   const alt = {}; LANGS.forEach((x) => { alt[x] = urlOf(c.slug, x); });
   const OR = { en: ' or ', es: ' o ', fr: ' ou ', it: ' o ', de: ' oder ', pt: ' ou ', ja: 'または', zh: ' 或 ' }[lg];
@@ -309,7 +309,7 @@ function page(c, lg) {
     <section class="qh-block">
       <h2>${t.tours}</h2>
       <div class="qh-w">${klWidget(c, lg, 2, tag('tours'))}</div>
-      <a class="qh-all" href="${klUrl(c.slug, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
+      <a class="qh-all" href="${klUrl(c.slug, lg)}&amp;sub=${tag('all-klook')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
     </section>
 
     <h2>${esc(t.must(cn))}</h2>
@@ -341,7 +341,7 @@ function page(c, lg) {
       <h2>${t.klp}</h2>
       <p class="qh-lead">${t.topLead}</p>
       <div class="qh-w">${klWidget(c, lg, 4, tag('klook'))}</div>
-      <a class="qh-all" href="${klUrl(c.slug, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
+      <a class="qh-all" href="${klUrl(c.slug, lg)}&amp;sub=${tag('all-klook')}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('all-klook')}')">${esc(t.all(cn, 'Klook'))}</a>
     </section>` : ''}
 `;
   const body = `    <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="${homeOf(lg)}" style="color:inherit">${t.crumbHome}</a> › <a href="${hubOf(lg)}" style="color:inherit">${t.crumb}</a> › ${esc(cn)}</p>
