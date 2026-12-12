@@ -2434,6 +2434,7 @@
   // páginas /que-hacer/<ciudad>/ ya publicadas y sus idiomas (generate-que-hacer.js)
   var EXP_GUIDE = { Osaka: { slug: 'osaka', langs: ['en', 'ja'] } };
   var EXP_GUIDE_TXT = { en: 'Full guide: things to do in {c} →', ja: '{c}の観光ガイドを見る →', es: 'Guía completa: qué hacer en {c} →', fr: 'Guide complet : que faire à {c} →', it: 'Guida completa: cosa fare a {c} →', de: 'Kompletter Guide: was man in {c} macht →', pt: 'Guia completo: o que fazer em {c} →', zh: '完整指南：{c}玩什么 →' };
+  var EXP_KLP = { en: 'Live prices on Klook', es: 'Precios en vivo en Klook', fr: 'Prix en direct sur Klook', it: 'Prezzi in tempo reale su Klook', de: 'Live-Preise bei Klook', pt: 'Preços ao vivo no Klook', ja: 'Klookの最新料金', zh: 'Klook 实时价格' };
   var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
   var EXP_ZONES = ['eu', 'jp', 'cn', 'us'];
   var EXP_REG = {
@@ -2486,12 +2487,20 @@
       var key = city + '|' + lang();
       if (key === loaded) return;
       loaded = key; seq++;
-      var lg = lang(), id = klId(city), sm = '734304.exp-' + expSlug(city), s = document.createElement('script');
-      s.async = true; s.charset = 'utf-8';
-      s.src = id
-        ? 'https://tpwidg.com/content?currency=USD&trs=534570&shmarker=' + sm + '&locale=' + (lg === 'ja' ? 'ja-JP' : lg === 'zh' ? 'zh-CN' : 'en-US') + '&city_id=' + id + '&category=4&amount=3&powered_by=true&campaign_id=137&promo_id=4497&n=' + seq
-        : 'https://tpwidg.com/content?trs=534570&shmarker=' + sm + '&place=' + encodeURIComponent(city.replace('’', "'")) + '&items=8&locale=' + (GYG_LOC[lg] || 'en-US') + '&powered_by=true&campaign_id=108&promo_id=4039&n=' + seq;
-      wbox.innerHTML = ''; wbox.setAttribute('data-brand', id ? 'kl' : 'gyg'); wbox.appendChild(s);
+      // 12-dic-2026: primero la grilla grande de GetYourGuide en todas las ciudades (formato parejo);
+      // debajo, en ciudades con número de Klook, la franja de Klook con precio en vivo
+      var lg = lang(), id = klId(city), sm = '734304.exp-' + expSlug(city);
+      function scr(src) { var e = document.createElement('script'); e.async = true; e.charset = 'utf-8'; e.src = src; return e; }
+      wbox.innerHTML = ''; wbox.setAttribute('data-brand', 'gyg');
+      var g = document.createElement('div'); g.className = 'exp-w-gyg';
+      g.appendChild(scr('https://tpwidg.com/content?trs=534570&shmarker=' + sm + '&place=' + encodeURIComponent(city.replace('’', "'")) + '&items=8&locale=' + (GYG_LOC[lg] || 'en-US') + '&powered_by=true&campaign_id=108&promo_id=4039&n=' + seq));
+      wbox.appendChild(g);
+      if (id) {
+        var k = document.createElement('div'); k.className = 'exp-w-kl';
+        var kh = document.createElement('h5'); kh.className = 'exp-klp'; kh.textContent = EXP_KLP[lg] || EXP_KLP.en; k.appendChild(kh);
+        k.appendChild(scr('https://tpwidg.com/content?currency=' + (lg === 'ja' ? 'JPY' : 'USD') + '&trs=534570&shmarker=' + sm + '-kl&locale=' + (lg === 'ja' ? 'ja-JP' : lg === 'zh' ? 'zh-CN' : 'en-US') + '&city_id=' + id + '&category=4&amount=3&powered_by=true&campaign_id=137&promo_id=4497&n=' + seq));
+        wbox.appendChild(k);
+      }
     }
     function paint() {
       var u = U(), lg = lang(), cn = expName(lg, city), b = brand(city), pn = b === 'kl' ? 'Klook' : 'GetYourGuide';
