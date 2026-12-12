@@ -250,9 +250,9 @@ const extraCss = `<style>
     .qh-must { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; list-style: none; padding: 0; margin: 12px 0 8px; }
     .qh-must li { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; }
     .qh-must strong { font-size: 18px; } .qh-must p { margin: 0; color: var(--muted); font-size: 15px; flex: 1; }
-    .qh-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: 8px; border-radius: 12px; background: #C10016; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+    .qh-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: 8px; border-radius: 12px; background: #FF5B00; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
     .qh-btn::before { content: ""; width: 20px; height: 20px; border-radius: 5px; background: #fff url("/assets/img/fav/klook.com.png") center / 16px 16px no-repeat; }
-    .qh-btn:hover { background: #a30013; }
+    .qh-btn:hover { background: #E65200; }   /* 12-dic: naranja de Klook (#FF5B00), como en klook.com */
     .qh-btn-gyg { background: #EB4B1F; } .qh-btn-gyg:hover { background: #d23f15; } .qh-btn-gyg::before { background-image: url("/assets/img/fav/getyourguide.com.png"); } .qh-btn:focus-visible, .qh-all:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
     .qh-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 8px 0 18px; font-size: 15px; }
     .qh-table th, .qh-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid rgba(20,21,26,0.08); }
