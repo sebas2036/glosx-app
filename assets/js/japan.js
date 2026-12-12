@@ -2411,17 +2411,38 @@
     new MutationObserver(function () { setTimeout(localize, 0); }).observe(res, { childList: true, subtree: true, characterData: true });
   })();
 
-  // Pestaña "Experiencias" (junto a Ruleta de destinos): GetYourGuide + tours y actividades de Klook, ambos por el proxy de afiliados.
+  // Pestaña "Experiencias" (12-dic-2026): buscador + destinos por región + widget en vivo de la ciudad elegida.
+  // Japón y China: widget de Klook (TP promo 4497, categoría 4 = lo más vendido, precio en vivo; el widget solo acepta 1-3 actividades).
+  // Europa, EE. UU. y ciudades sin número de Klook: widget de GetYourGuide (TP promo 4039; foto, duración y reseñas, sin precio).
+  // Números de ciudad de Klook verificados en klook.com el 12-dic-2026. Sub ID por ciudad: 734304.exp-<ciudad>.
   var EXP = {
-    en: { tab: 'Experiences', t: 'Tours and experiences', s: 'Find things to do at your destination before you book.', kl: 'Klook', kld: 'Tours, tickets and activities with instant confirmation', tr: 'GetYourGuide', trd: 'Tours, day trips and skip-the-line tickets', go: 'Explore' },
-    es: { tab: 'Experiencias', t: 'Tours y experiencias', s: 'Descubre qué hacer en tu destino antes de reservar.', kl: 'Klook', kld: 'Tours, entradas y actividades con confirmación inmediata', tr: 'GetYourGuide', trd: 'Tours, excursiones y entradas sin colas', go: 'Explorar' },
-    fr: { tab: 'Expériences', t: 'Visites et expériences', s: 'Découvrez quoi faire à destination avant de réserver.', kl: 'Klook', kld: 'Visites, billets et activités avec confirmation immédiate', tr: 'GetYourGuide', trd: 'Visites, excursions et billets coupe-file', go: 'Explorer' },
-    it: { tab: 'Esperienze', t: 'Tour ed esperienze', s: 'Scopri cosa fare a destinazione prima di prenotare.', kl: 'Klook', kld: 'Tour, biglietti e attività con conferma immediata', tr: 'GetYourGuide', trd: 'Tour, escursioni e biglietti salta la fila', go: 'Esplora' },
-    de: { tab: 'Erlebnisse', t: 'Touren und Erlebnisse', s: 'Entdecke vor der Buchung, was du am Ziel unternehmen kannst.', kl: 'Klook', kld: 'Touren, Tickets und Aktivitäten mit sofortiger Bestätigung', tr: 'GetYourGuide', trd: 'Touren, Tagesausflüge und Tickets ohne Anstehen', go: 'Entdecken' },
-    pt: { tab: 'Experiências', t: 'Passeios e experiências', s: 'Descubra o que fazer no destino antes de reservar.', kl: 'Klook', kld: 'Passeios, ingressos e atividades com confirmação imediata', tr: 'GetYourGuide', trd: 'Passeios, excursões e ingressos sem fila', go: 'Explorar' },
-    ja: { tab: '体験', t: 'ツアーと体験', s: '予約の前に、目的地での楽しみ方を探しましょう。', kl: 'Klook', kld: 'ツアー・チケット・アクティビティを即時確認で', tr: 'GetYourGuide', trd: 'ツアー、日帰り旅行、優先入場チケット', go: '見る' },
-    zh: { tab: '体验', t: '旅游团与体验', s: '预订前，先看看目的地有什么好玩的。', kl: 'Klook', kld: '旅游团、门票和活动，即时确认', tr: 'GetYourGuide', trd: '旅游团、一日游和免排队门票', go: '探索' }
+    en: { tab: 'Experiences', t: 'Tours and experiences', s: 'Tickets, tours and activities at your destination. Pick a city to see the most booked ones.', where: 'Where to?', ph: 'City', kl: 'Search on Klook', gyg: 'Search on GetYourGuide', pop: 'Popular destinations', top: 'Most booked in {c}', all: 'See everything in {c} on {p}', trust: ['Live prices and reviews from Klook and GetYourGuide', 'Free cancellation on many activities', 'You pay on the official partner site'] },
+    es: { tab: 'Experiencias', t: 'Tours y experiencias', s: 'Entradas, tours y actividades en tu destino. Elige una ciudad para ver lo más reservado.', where: '¿A dónde?', ph: 'Ciudad', kl: 'Buscar en Klook', gyg: 'Buscar en GetYourGuide', pop: 'Destinos populares', top: 'Lo más reservado en {c}', all: 'Ver todo en {c} en {p}', trust: ['Precios y reseñas en vivo de Klook y GetYourGuide', 'Cancelación gratis en muchas actividades', 'Pagas en la plataforma oficial del socio'] },
+    fr: { tab: 'Expériences', t: 'Visites et expériences', s: 'Billets, visites et activités à destination. Choisissez une ville pour voir les plus réservées.', where: 'Où ?', ph: 'Ville', kl: 'Rechercher sur Klook', gyg: 'Rechercher sur GetYourGuide', pop: 'Destinations populaires', top: 'Les plus réservées à {c}', all: 'Tout voir à {c} sur {p}', trust: ['Prix et avis en direct de Klook et GetYourGuide', 'Annulation gratuite sur de nombreuses activités', 'Vous payez sur le site officiel du partenaire'] },
+    it: { tab: 'Esperienze', t: 'Tour ed esperienze', s: 'Biglietti, tour e attività a destinazione. Scegli una città per vedere le più prenotate.', where: 'Dove?', ph: 'Città', kl: 'Cerca su Klook', gyg: 'Cerca su GetYourGuide', pop: 'Destinazioni popolari', top: 'Le più prenotate a {c}', all: 'Vedi tutto a {c} su {p}', trust: ['Prezzi e recensioni in tempo reale di Klook e GetYourGuide', 'Cancellazione gratuita su molte attività', 'Paghi sul sito ufficiale del partner'] },
+    de: { tab: 'Erlebnisse', t: 'Touren und Erlebnisse', s: 'Tickets, Touren und Aktivitäten am Ziel. Wähle eine Stadt und sieh die meistgebuchten.', where: 'Wohin?', ph: 'Stadt', kl: 'Bei Klook suchen', gyg: 'Bei GetYourGuide suchen', pop: 'Beliebte Reiseziele', top: 'Meistgebucht in {c}', all: 'Alles in {c} bei {p} ansehen', trust: ['Live-Preise und Bewertungen von Klook und GetYourGuide', 'Kostenlose Stornierung bei vielen Aktivitäten', 'Du bezahlst auf der offiziellen Partnerseite'] },
+    pt: { tab: 'Experiências', t: 'Passeios e experiências', s: 'Ingressos, passeios e atividades no destino. Escolha uma cidade para ver os mais reservados.', where: 'Para onde?', ph: 'Cidade', kl: 'Buscar no Klook', gyg: 'Buscar no GetYourGuide', pop: 'Destinos populares', top: 'Os mais reservados em {c}', all: 'Ver tudo em {c} no {p}', trust: ['Preços e avaliações ao vivo do Klook e do GetYourGuide', 'Cancelamento grátis em muitas atividades', 'Você paga no site oficial do parceiro'] },
+    ja: { tab: '体験', t: 'ツアーと体験', s: '目的地のチケット、ツアー、アクティビティ。都市を選ぶと人気の予約が見られます。', where: '行き先', ph: '都市', kl: 'Klookで探す', gyg: 'GetYourGuideで探す', pop: '人気の行き先', top: '{c}で人気の予約', all: '{p}で{c}をすべて見る', trust: ['KlookとGetYourGuideの最新の料金と口コミ', '無料キャンセルできるアクティビティも多数', '支払いは各社の公式サイトで'] },
+    zh: { tab: '体验', t: '旅游团与体验', s: '目的地的门票、旅游团和活动。选择城市，查看最热门的预订。', where: '目的地', ph: '城市', kl: '在 Klook 搜索', gyg: '在 GetYourGuide 搜索', pop: '热门目的地', top: '{c}最热门的预订', all: '在 {p} 查看{c}的全部', trust: ['来自 Klook 和 GetYourGuide 的实时价格和评价', '许多活动可免费取消', '在合作方官网付款'] }
   };
+  var EXP_CITIES = {
+    jp: [['Tokyo', 28], ['Osaka', 29], ['Kyoto', 30], ['Sapporo', 133938], ['Nagoya', 71], ['Okinawa', 13641], ['Hiroshima', 0], ['Nara', 0], ['Hakone', 0]],
+    cn: [['Hong Kong', 2], ['Shanghai', 0], ['Beijing', 0], ['Xi’an', 0], ['Chengdu', 0], ['Guilin', 0]],
+    eu: [['Paris', 0], ['Rome', 0], ['London', 0], ['Barcelona', 0], ['Amsterdam', 0], ['Madrid', 0], ['Venice', 0], ['Florence', 0], ['Prague', 0], ['Vienna', 0], ['Berlin', 0], ['Lisbon', 0]],
+    us: [['New York', 0], ['Las Vegas', 0], ['Los Angeles', 0], ['San Francisco', 0], ['Miami', 0], ['Orlando', 0], ['Washington', 0], ['Chicago', 0]]
+  };
+  var EXP_FIRST = { jp: 'Osaka', cn: 'Hong Kong', eu: 'Paris', us: 'New York' };
+  var GYG_LOC = { es: 'es-ES', en: 'en-US', fr: 'fr-FR', it: 'it-IT', de: 'de-DE', pt: 'pt-PT', ja: 'ja-JP', zh: 'zh-CN' };
+  var EXP_NAMES = { Okinawa: { ja: '沖縄', zh: '冲绳' }, 'Hong Kong': { ja: '香港', zh: '香港' }, 'Las Vegas': { ja: 'ラスベガス', zh: '拉斯维加斯' } };
+  function expName(lg, c) { return (EXP_NAMES[c] && EXP_NAMES[c][lg]) || hname(lg, c); }
+  function expSlug(x) { return String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24); }
+  function expZone() {
+    var b = document.body, rg = b.getAttribute('data-region');
+    if (rg === 'usa') return 'us';
+    if (b.getAttribute('data-klook') === 'china') return 'cn';
+    if (rg === 'japan') return 'jp';
+    return 'eu';
+  }
   function buildExperiences() {
     var tabs = document.querySelector('.search-tabs'), card = document.querySelector('.search-card');
     if (!tabs || !card || tabs.querySelector('[data-tab="experiences"]')) return;
@@ -2430,20 +2451,77 @@
     tabs.appendChild(tab);
     var panel = document.createElement('div');
     panel.className = 'search-panel exp-panel'; panel.setAttribute('data-panel', 'experiences');
-    panel.innerHTML = '<div class="exp-head"><h3 class="exp-title"></h3><p class="exp-sub"></p></div><div class="exp-grid">' +
-      '<a href="#" class="exp-card exp-klook" data-exp="klook"><img class="exp-logo" src="/assets/img/fav/klook.com.png" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a>' +
-      '<a href="#" class="exp-card exp-gyg" data-exp="getyourguide"><img class="exp-logo" src="/assets/img/fav/getyourguide.com.png" alt="" width="32" height="32"><span class="exp-name"></span><span class="exp-desc"></span><span class="exp-go"></span></a></div>';
+    panel.innerHTML = '<div class="exp-head"><h3 class="exp-title"></h3><p class="exp-sub"></p></div>' +
+      '<form class="exp-bar" autocomplete="off"><label class="hotels-field exp-field"><span class="hotels-lab exp-lab"></span><input type="text" class="hotels-input exp-input" /></label>' +
+      '<button type="button" class="exp-btn exp-btn-1"></button><button type="button" class="exp-btn exp-btn-2"></button></form>' +
+      '<div class="exp-pop"><span class="hotels-pop-lab exp-pop-lab"></span><div class="exp-pop-row"></div></div>' +
+      '<div class="exp-live"><h4 class="exp-top"></h4><div class="exp-widget" aria-live="polite"></div><a class="exp-all" href="#" target="_blank" rel="noopener sponsored"></a></div>' +
+      '<ul class="exp-trust"></ul>';
     card.appendChild(panel);
+    var inp = panel.querySelector('.exp-input'), b1 = panel.querySelector('.exp-btn-1'), b2 = panel.querySelector('.exp-btn-2'),
+        row = panel.querySelector('.exp-pop-row'), wbox = panel.querySelector('.exp-widget'), top = panel.querySelector('.exp-top'), all = panel.querySelector('.exp-all');
+    var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
+    var zone = expZone(), city = EXP_FIRST[zone], loaded = '', seq = 0;
+    function U() { return EXP[lang()] || EXP.en; }
+    function klId(c) { var z = EXP_CITIES[zone] || [], i; for (i = 0; i < z.length; i++) if (z[i][0] === c) return z[i][1]; return 0; }
+    function brand(c) { return klId(c) ? 'kl' : 'gyg'; }   // Klook donde hay número de ciudad; si no, GetYourGuide
+    function track(s, extra) { try { if (typeof gtag === 'function') gtag('event', 'ui_click', Object.assign({ source: s }, extra || {})); } catch (er) {} }
+    function partnerUrl(b, c, sub) {
+      if (b === 'kl') return base + '/klook-experiences?city=' + encodeURIComponent(expSlug(c)) + '&lang=' + lang();
+      return base + '/getyourguide?q=' + encodeURIComponent(c) + '&sub=' + encodeURIComponent(sub);
+    }
+    function loadWidget() {
+      var key = city + '|' + lang();
+      if (key === loaded) return;
+      loaded = key; seq++;
+      var lg = lang(), id = klId(city), sm = '734304.exp-' + expSlug(city), s = document.createElement('script');
+      s.async = true; s.charset = 'utf-8';
+      s.src = id
+        ? 'https://tpwidg.com/content?currency=USD&trs=534570&shmarker=' + sm + '&locale=' + (lg === 'ja' ? 'ja-JP' : lg === 'zh' ? 'zh-CN' : 'en-US') + '&city_id=' + id + '&category=4&amount=3&powered_by=true&campaign_id=137&promo_id=4497&n=' + seq
+        : 'https://tpwidg.com/content?trs=534570&shmarker=' + sm + '&place=' + encodeURIComponent(city.replace('’', "'")) + '&items=8&locale=' + (GYG_LOC[lg] || 'en-US') + '&powered_by=true&campaign_id=108&promo_id=4039&n=' + seq;
+      wbox.innerHTML = ''; wbox.setAttribute('data-brand', id ? 'kl' : 'gyg'); wbox.appendChild(s);
+    }
     function paint() {
-      var u = EXP[lang()] || EXP.en;
+      var u = U(), lg = lang(), cn = expName(lg, city), b = brand(city), pn = b === 'kl' ? 'Klook' : 'GetYourGuide';
       tab.textContent = u.tab;
       panel.querySelector('.exp-title').textContent = u.t; panel.querySelector('.exp-sub').textContent = u.s;
-      var k = panel.querySelector('.exp-klook'), t = panel.querySelector('.exp-gyg');
-      k.querySelector('.exp-name').textContent = u.kl; k.querySelector('.exp-desc').textContent = u.kld; k.querySelector('.exp-go').textContent = u.go + ' →';
-      t.querySelector('.exp-name').textContent = u.tr; t.querySelector('.exp-desc').textContent = u.trd; t.querySelector('.exp-go').textContent = u.go + ' →';
+      panel.querySelector('.exp-lab').textContent = u.where; inp.placeholder = u.ph;
+      panel.querySelector('.exp-pop-lab').textContent = u.pop;
+      // botón principal = socio de la región (Japón y China: Klook; Europa y EE. UU.: GetYourGuide)
+      var p1 = zone === 'jp' || zone === 'cn' ? 'kl' : 'gyg';
+      b1.setAttribute('data-brand', p1); b1.textContent = p1 === 'kl' ? u.kl : u.gyg;
+      b2.setAttribute('data-brand', p1 === 'kl' ? 'gyg' : 'kl'); b2.textContent = p1 === 'kl' ? u.gyg : u.kl;
+      top.textContent = u.top.replace('{c}', cn);
+      all.textContent = u.all.replace('{c}', cn).replace('{p}', pn) + ' →';
+      all.href = partnerUrl(b, city, 'exp-all-' + expSlug(city)); all.setAttribute('data-brand', b);
+      row.innerHTML = '';
+      (EXP_CITIES[zone] || []).forEach(function (x) {
+        var c = x[0], bt = document.createElement('button');
+        bt.type = 'button'; bt.className = 'hotels-city exp-city' + (c === city ? ' on' : ''); bt.textContent = expName(lg, c);
+        bt.setAttribute('aria-pressed', c === city ? 'true' : 'false');
+        bt.addEventListener('click', function () { city = c; inp.value = ''; paint(); loadWidget(); track('exp_city_' + expSlug(c)); });
+        row.appendChild(bt);
+      });
+      var tl = panel.querySelector('.exp-trust'); tl.innerHTML = '';
+      u.trust.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; tl.appendChild(li); });
     }
+    function search(which) {
+      var q = inp.value.trim() || city, b = which === 1 ? b1.getAttribute('data-brand') : b2.getAttribute('data-brand');
+      window.open(partnerUrl(b, q, 'exp-search-' + expSlug(q)), '_blank', 'noopener');
+      track('exp_search_' + b, { city: q });
+    }
+    b1.addEventListener('click', function () { search(1); });
+    b2.addEventListener('click', function () { search(2); });
+    panel.querySelector('.exp-bar').addEventListener('submit', function (e) { e.preventDefault(); search(1); });
+    all.addEventListener('click', function () { track('exp_all_' + all.getAttribute('data-brand'), { city: city }); });
     paint();
-    new MutationObserver(function () { setTimeout(paint, 80); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    function visible() { return panel.classList.contains('on'); }
+    // cambio de idioma o de región (Europa / Japón / China / EE. UU.): repinta y, si el panel está abierto, recarga el widget
+    new MutationObserver(function () { setTimeout(function () { paint(); if (visible()) loadWidget(); }, 80); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    new MutationObserver(function () {
+      var z = expZone(); if (z === zone) return;
+      zone = z; city = EXP_FIRST[z]; paint(); if (visible()) loadWidget();
+    }).observe(document.body, { attributes: true, attributeFilter: ['data-region', 'data-klook'] });
     function show() {
       if (document.body.classList.contains('hotels-mode')) {
         document.body.classList.remove('hotels-mode');
@@ -2451,20 +2529,13 @@
       }
       document.querySelectorAll('.search-tab').forEach(function (x) { var on = x === tab; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
       document.querySelectorAll('.search-panel').forEach(function (x) { x.classList.toggle('on', x === panel); });
+      loadWidget();   // el widget se carga recién al abrir la pestaña: no pesa en la portada
     }
     tab.addEventListener('click', show);
     // al elegir otra pestaña, esta se apaga (el script de pestañas de la portada no la conoce)
     document.addEventListener('click', function (e) {
       var t = e.target.closest && e.target.closest('.search-tab');
       if (t && t !== tab) { tab.classList.remove('on'); tab.setAttribute('aria-pressed', 'false'); panel.classList.remove('on'); }
-    });
-    panel.addEventListener('click', function (e) {
-      var c = e.target.closest && e.target.closest('.exp-card'); if (!c) return;
-      e.preventDefault();
-      var base = typeof PROXY_BASE === 'string' ? PROXY_BASE : 'https://voxa-production-dc15.up.railway.app/affiliate';
-      var kind = c.getAttribute('data-exp');
-      window.open(base + '/' + (kind === 'klook' ? 'klook-experiences?lang=' + lang() : kind), '_blank');
-      try { if (typeof gtag === 'function') gtag('event', 'ui_click', { source: 'experiences_' + c.getAttribute('data-exp') }); } catch (er) {}
     });
   }
   buildExperiences();

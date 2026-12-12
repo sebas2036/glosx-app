@@ -1584,3 +1584,36 @@ body.home-v2 .hotels-panel .hotels-value { width: calc(50% - 6px); text-align: c
 .plan-zone-go[data-brand="tr"] { display: inline-flex; align-items: center; gap: 8px; background: #C10016; border-color: #C10016; color: #fff; }
 .plan-zone-go[data-brand="tr"]::before { content: ""; width: 18px; height: 18px; flex: none; border-radius: 5px; background: #fff url("/assets/img/fav/trip.com.png") center / 16px 16px no-repeat; }
 .plan-zone-go[data-brand="tr"]:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
+/* 12-dic-2026: pestaña Experiencias estilo Klook / GetYourGuide (buscador + destinos + widget en vivo) */
+.exp-panel .exp-head { margin: 0 0 16px; }
+.exp-panel .exp-bar { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: stretch; margin: 0 0 18px; }
+.exp-panel .exp-field { min-width: 0 !important; }
+.exp-btn { appearance: none; cursor: pointer; font: inherit; font-size: 16px; font-weight: 700; min-height: 56px; padding: 0 18px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-align: center; line-height: 1.2; }
+.exp-btn::before { content: ""; width: 22px; height: 22px; flex: none; border-radius: 6px; background: #fff center / 18px 18px no-repeat; }
+.exp-btn[data-brand="kl"]::before { background-image: url("/assets/img/fav/klook.com.png"); }
+.exp-btn[data-brand="gyg"]::before { background-image: url("/assets/img/fav/getyourguide.com.png"); }
+.exp-btn-1 { background: #C10016; border: 1.5px solid #C10016; color: #fff; }
+.exp-btn-1:hover { background: #a30013; border-color: #a30013; box-shadow: 0 0 0 3px rgba(193,0,22,.16); }
+.exp-btn-2 { background: #fff; border: 1.5px solid #e3e5ec; color: #14151a; }
+.exp-btn-2:hover { border-color: #c9cddb; }
+.exp-btn:focus-visible, .exp-city:focus-visible, .exp-all:focus-visible { outline: 3px solid #C10016; outline-offset: 2px; }
+.exp-pop { margin: 0 0 18px; }
+.exp-pop .exp-pop-lab { display: block; margin: 0 0 10px; }
+.exp-pop-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.exp-city.on { background: #14151a; border-color: #14151a; color: #fff; }
+.exp-live { border-top: 1px solid #eceef3; padding-top: 18px; }
+.exp-top { margin: 0 0 12px; font-size: 18px; font-weight: 700; color: #14151a; }
+.exp-widget { min-height: 300px; }
+.exp-all { display: inline-flex; align-items: center; margin: 14px 0 0; font-size: 15px; font-weight: 600; color: #C10016; text-decoration: none; }
+.exp-all:hover { text-decoration: underline; }
+.exp-trust { list-style: none; padding: 16px 0 0; margin: 18px 0 0; border-top: 1px solid #eceef3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.exp-trust li { position: relative; padding-left: 26px; font-size: 14px; line-height: 1.4; color: #3d4152; }
+.exp-trust li::before { content: ""; position: absolute; left: 0; top: 1px; width: 18px; height: 18px; border-radius: 50%; background: #fdecee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C10016' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 11px 11px no-repeat; }
+@media (max-width: 760px) {
+  .exp-panel .exp-bar { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .exp-btn { min-height: 52px; font-size: 15px; }
+  .exp-trust { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .exp-widget { min-height: 420px; }
+}
+@media (prefers-reduced-motion: reduce) { .exp-btn, .exp-city { transition: none; } }
+body.home-v2 .exp-pop-row .hotels-city.exp-city.on, .exp-pop-row .hotels-city.exp-city.on { background: #14151a; border-color: #14151a; color: #fff; }
