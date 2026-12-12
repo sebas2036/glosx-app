@@ -25,7 +25,7 @@ const homeOf = (lg) => (lg === 'en' ? '/' : `/${lg}/`);
 const urlOf = (slug, lg) => `${SITE}/que-hacer/${slug}/${lg === 'en' ? '' : lg + '/'}`;
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n  </script>`;
 const org = { '@type': 'Organization', name: 'GLOSX', alternateName: 'WoW Train', '@id': `${SITE}/#organization`, url: `${SITE}/` };
-const dur = (m, lg) => { const h = Math.floor(m / 60), mi = m % 60; if (lg === 'ja') return (h ? `${h}時間` : '') + (mi || !h ? `${mi}分` : ''); return h ? `${h} h ${String(mi).padStart(2, '0')} min` : `${mi} min`; };
+const dur = (m, lg) => { const h = Math.floor(m / 60), mi = m % 60; if (lg === 'ja') return (h ? `${h}時間` : '') + (mi || !h ? `${mi}分` : ''); if (lg === 'zh') return ((h ? `${h} 小时` : '') + (mi || !h ? ` ${mi} 分钟` : '')).trim(); return h ? `${h} h ${String(mi).padStart(2, '0')} min` : `${mi} min`; };
 
 // Textos de la plantilla por idioma (los 6 idiomas restantes se agregan después de revisar en y ja)
 const T = {
@@ -82,7 +82,124 @@ const CITIES = [{
     ['Where can you buy Universal Studios Japan tickets?', 'Klook sells the Studio Pass and the Express Pass; this page shows their current price.']
   ]
 }];
-const LANGS = ['en', 'ja'];
+const LANGS = ['en', 'es', 'fr', 'it', 'de', 'pt', 'ja', 'zh'];
+// 12-dic-2026: los otros 6 idiomas (español neutro)
+Object.assign(T, {
+  es: { code: 'ES', back: '← Descubre', crumbHome: 'Inicio', crumb: 'Qué hacer', photo: 'Foto',
+    h1: (c) => `Qué hacer en ${c}: entradas, tours y actividades`,
+    title: (c) => `Qué hacer en ${c} (${new Date().getFullYear()}): entradas, tours y excursiones en tren`,
+    desc: (c) => `Qué hacer en ${c}: las entradas y los tours más reservados con precios y reseñas en vivo, lugares imperdibles, excursiones de un día en tren y cómo llegar. Reserva en Klook o GetYourGuide.`,
+    top: (c) => `Lo más reservado en ${c}`, topLead: 'Precios y reseñas en vivo de Klook, actualizados por Klook.', tickets: 'Entradas a atracciones', tours: 'Tours y tours gastronómicos',
+    more: (c) => `Más actividades en ${c} en GetYourGuide`, moreLead: 'Fotos, duración y reseñas de GetYourGuide. El precio aparece en GetYourGuide.',
+    must: (c) => `Imperdibles de ${c}`, see: 'Ver entradas en Klook', facts: 'Datos clave', day: (c) => `Excursiones de un día en tren desde ${c}`, dayLead: (c) => `Lugares a menos de 2 horas en tren desde ${c}, con el tren más rápido:`,
+    trains: (c) => `Cómo llegar a ${c} en tren`, trLead: (c) => `Rutas de tren desde y hacia ${c} en WoW Train, ordenadas por duración:`, th: ['Ruta', 'Tren más rápido'],
+    itin: (c) => `Ver el itinerario de 3 días en ${c}`, plan: 'Planifica tu viaje con IA', faq: 'Preguntas frecuentes', all: (c, p) => `Ver todo en ${c} en ${p} →`,
+    by: (n) => `${/^el /.test(n) ? 'al ' + n.slice(3) : 'a ' + n} en tren`,
+    note: 'Los precios y la disponibilidad los fijan Klook y GetYourGuide y pueden cambiar. WoW Train recibe una comisión si reservas, sin costo extra para ti.' },
+  fr: { code: 'FR', back: '← Découvrir', crumbHome: 'Accueil', crumb: 'Que faire', photo: 'Photo',
+    h1: (c) => `Que faire à ${c} : billets, visites et activités`,
+    title: (c) => `Que faire à ${c} (${new Date().getFullYear()}) : billets, visites et excursions en train`,
+    desc: (c) => `Que faire à ${c} : les billets et visites les plus réservés avec prix et avis en direct, les incontournables, les excursions d’une journée en train et comment y aller. Réservez sur Klook ou GetYourGuide.`,
+    top: (c) => `Les plus réservés à ${c}`, topLead: 'Prix et avis en direct de Klook, mis à jour par Klook.', tickets: 'Billets d’attractions', tours: 'Visites et visites gourmandes',
+    more: (c) => `Plus d’activités à ${c} sur GetYourGuide`, moreLead: 'Photos, durée et avis de GetYourGuide. Le prix s’affiche sur GetYourGuide.',
+    must: (c) => `Les incontournables de ${c}`, see: 'Voir les billets sur Klook', facts: 'Repères', day: (c) => `Excursions d’une journée en train depuis ${c}`, dayLead: (c) => `Lieux à moins de 2 heures de train de ${c}, avec le train le plus rapide :`,
+    trains: (c) => `Comment aller à ${c} en train`, trLead: (c) => `Itinéraires en train depuis et vers ${c} sur WoW Train, par durée :`, th: ['Itinéraire', 'Train le plus rapide'],
+    itin: (c) => `Voir l’itinéraire de 3 jours à ${c}`, plan: 'Planifiez votre voyage avec l’IA', faq: 'Questions fréquentes', all: (c, p) => `Tout voir à ${c} sur ${p} →`,
+    by: (n) => `jusqu’à ${n} en train`,
+    note: 'Les prix et la disponibilité sont fixés par Klook et GetYourGuide et peuvent changer. WoW Train touche une commission si vous réservez, sans coût supplémentaire pour vous.' },
+  it: { code: 'IT', back: '← Scopri', crumbHome: 'Home', crumb: 'Cosa fare', photo: 'Foto',
+    h1: (c) => `Cosa fare a ${c}: biglietti, tour e attività`,
+    title: (c) => `Cosa fare a ${c} (${new Date().getFullYear()}): biglietti, tour e gite in treno`,
+    desc: (c) => `Cosa fare a ${c}: i biglietti e i tour più prenotati con prezzi e recensioni in tempo reale, i luoghi da non perdere, le gite di un giorno in treno e come arrivare. Prenota su Klook o GetYourGuide.`,
+    top: (c) => `I più prenotati a ${c}`, topLead: 'Prezzi e recensioni in tempo reale di Klook, aggiornati da Klook.', tickets: 'Biglietti per le attrazioni', tours: 'Tour e tour gastronomici',
+    more: (c) => `Altre attività a ${c} su GetYourGuide`, moreLead: 'Foto, durata e recensioni di GetYourGuide. Il prezzo compare su GetYourGuide.',
+    must: (c) => `Da non perdere a ${c}`, see: 'Vedi i biglietti su Klook', facts: 'Dati chiave', day: (c) => `Gite di un giorno in treno da ${c}`, dayLead: (c) => `Luoghi a meno di 2 ore di treno da ${c}, con il treno più veloce:`,
+    trains: (c) => `Come arrivare a ${c} in treno`, trLead: (c) => `Tratte in treno da e per ${c} su WoW Train, per durata:`, th: ['Tratta', 'Treno più veloce'],
+    itin: (c) => `Vedi l’itinerario di 3 giorni a ${c}`, plan: 'Pianifica il viaggio con l’IA', faq: 'Domande frequenti', all: (c, p) => `Vedi tutto a ${c} su ${p} →`,
+    by: (n) => `per ${n} in treno`,
+    note: 'Prezzi e disponibilità sono stabiliti da Klook e GetYourGuide e possono cambiare. WoW Train riceve una commissione se prenoti, senza costi aggiuntivi per te.' },
+  de: { code: 'DE', back: '← Entdecken', crumbHome: 'Start', crumb: 'Unternehmungen', photo: 'Foto',
+    h1: (c) => `Was man in ${c} unternehmen kann: Tickets, Touren und Aktivitäten`,
+    title: (c) => `Was man in ${c} unternehmen kann (${new Date().getFullYear()}): Tickets, Touren und Tagesausflüge mit dem Zug`,
+    desc: (c) => `Was man in ${c} unternehmen kann: die meistgebuchten Tickets und Touren mit Live-Preisen und Bewertungen, Highlights, Tagesausflüge mit dem Zug und Anreise. Buchbar bei Klook oder GetYourGuide.`,
+    top: (c) => `Meistgebucht in ${c}`, topLead: 'Live-Preise und Bewertungen von Klook, von Klook aktualisiert.', tickets: 'Tickets für Sehenswürdigkeiten', tours: 'Touren und Food-Touren',
+    more: (c) => `Weitere Aktivitäten in ${c} bei GetYourGuide`, moreLead: 'Fotos, Dauer und Bewertungen von GetYourGuide. Den Preis siehst du bei GetYourGuide.',
+    must: (c) => `Highlights in ${c}`, see: 'Tickets bei Klook ansehen', facts: 'Eckdaten', day: (c) => `Tagesausflüge mit dem Zug ab ${c}`, dayLead: (c) => `Ziele unter 2 Stunden Zugfahrt ab ${c}, mit dem schnellsten Zug:`,
+    trains: (c) => `So kommst du mit dem Zug nach ${c}`, trLead: (c) => `Zugverbindungen von und nach ${c} bei WoW Train, nach Fahrzeit:`, th: ['Strecke', 'Schnellster Zug'],
+    itin: (c) => `3-Tage-Reiseplan für ${c} ansehen`, plan: 'Reise mit KI planen', faq: 'Häufige Fragen', all: (c, p) => `Alles in ${c} bei ${p} ansehen →`,
+    by: (n) => `${/^Flughafen/.test(n) ? 'zum ' + n : 'nach ' + n} mit dem Zug`,
+    note: 'Preise und Verfügbarkeit legen Klook und GetYourGuide fest; sie können sich ändern. WoW Train erhält eine Provision, wenn du buchst, ohne Mehrkosten für dich.' },
+  pt: { code: 'PT', back: '← Descobrir', crumbHome: 'Início', crumb: 'O que fazer', photo: 'Foto',
+    h1: (c) => `O que fazer em ${c}: ingressos, passeios e atividades`,
+    title: (c) => `O que fazer em ${c} (${new Date().getFullYear()}): ingressos, passeios e bate-voltas de trem`,
+    desc: (c) => `O que fazer em ${c}: os ingressos e passeios mais reservados com preços e avaliações ao vivo, lugares imperdíveis, bate-voltas de trem e como chegar. Reserve no Klook ou no GetYourGuide.`,
+    top: (c) => `Os mais reservados em ${c}`, topLead: 'Preços e avaliações ao vivo do Klook, atualizados pelo Klook.', tickets: 'Ingressos para atrações', tours: 'Passeios e tours gastronômicos',
+    more: (c) => `Mais atividades em ${c} no GetYourGuide`, moreLead: 'Fotos, duração e avaliações do GetYourGuide. O preço aparece no GetYourGuide.',
+    must: (c) => `Imperdíveis de ${c}`, see: 'Ver ingressos no Klook', facts: 'Dados principais', day: (c) => `Bate-voltas de trem a partir de ${c}`, dayLead: (c) => `Lugares a menos de 2 horas de trem de ${c}, com o trem mais rápido:`,
+    trains: (c) => `Como chegar a ${c} de trem`, trLead: (c) => `Rotas de trem de e para ${c} na WoW Train, por duração:`, th: ['Rota', 'Trem mais rápido'],
+    itin: (c) => `Ver o roteiro de 3 dias em ${c}`, plan: 'Planeje a viagem com IA', faq: 'Perguntas frequentes', all: (c, p) => `Ver tudo em ${c} no ${p} →`,
+    by: (n) => `até ${n} de trem`,
+    note: 'Os preços e a disponibilidade são definidos pelo Klook e pelo GetYourGuide e podem mudar. A WoW Train recebe uma comissão se você reservar, sem custo extra.' },
+  zh: { code: 'ZH', back: '← 探索', crumbHome: '首页', crumb: '玩什么', photo: '图片',
+    h1: (c) => `${c}玩什么：门票、旅游团和活动`,
+    title: (c) => `${c}玩什么（${new Date().getFullYear()}年）：门票、旅游团和火车一日游`,
+    desc: (c) => `${c}玩什么：最热门的门票和旅游团，实时价格和评价，必去景点，火车一日游和交通方式。可在 Klook 或 GetYourGuide 预订。`,
+    top: (c) => `${c}最热门的预订`, topLead: '来自 Klook 的实时价格和评价，由 Klook 自动更新。', tickets: '景点门票', tours: '旅游团和美食团',
+    more: (c) => `在 GetYourGuide 查看${c}的更多活动`, moreLead: 'GetYourGuide 的图片、时长和评价。价格显示在 GetYourGuide。',
+    must: (c) => `${c}必去景点`, see: '在 Klook 查看门票', facts: '关键信息', day: (c) => `从${c}出发的火车一日游`, dayLead: (c) => `从${c}乘火车 2 小时以内的地方（最快车次）：`,
+    trains: (c) => `如何乘火车前往${c}`, trLead: (c) => `WoW Train 上往返${c}的火车路线（按时长排序）：`, th: ['路线', '最快车次'],
+    itin: (c) => `查看${c} 3 天行程`, plan: '用 AI 规划行程', faq: '常见问题', all: (c, p) => `在 ${p} 查看${c}的全部 →`,
+    by: (n) => `乘火车到${n}`,
+    note: '价格和名额由 Klook 和 GetYourGuide 设定，可能变动。通过本站预订，WoW Train 会获得佣金，你无需额外付费。' }
+});
+T.en.by = (n) => `to ${n} by train`; T.ja.by = (n) => `${n}まで電車で`;
+{
+  const o = CITIES[0];
+  Object.assign(o.name, { es: 'Osaka', fr: 'Osaka', it: 'Osaka', de: 'Osaka', pt: 'Osaka', zh: '大阪' });
+  Object.assign(o.photo.alt, { es: 'Calle del barrio de Namba, en Osaka', fr: 'Rue du quartier de Namba à Osaka', it: 'Strada del quartiere di Namba a Osaka', de: 'Straße im Viertel Namba in Osaka', pt: 'Rua do bairro de Namba, em Osaka', zh: '大阪难波街景' });
+  Object.assign(o.tldr, {
+    es: 'Osaka es la ciudad japonesa de la comida y el entretenimiento: Universal Studios Japan, el Castillo de Osaka, los neones de Dotonbori y la comida callejera del mercado de Kuromon. También es la mejor base para excursiones en tren: Kioto y Kobe quedan a menos de 15 minutos en los trenes más rápidos.',
+    fr: 'Osaka est la ville japonaise de la gastronomie et du divertissement : Universal Studios Japan, le château d’Osaka, les néons de Dotonbori et la cuisine de rue du marché de Kuromon. C’est aussi la meilleure base pour les excursions en train : Kyoto et Kobe sont à moins de 15 minutes avec les trains les plus rapides.',
+    it: 'Osaka è la città giapponese del cibo e del divertimento: Universal Studios Japan, il Castello di Osaka, i neon di Dotonbori e lo street food del mercato di Kuromon. È anche la base migliore per le gite in treno: Kyoto e Kobe sono a meno di 15 minuti con i treni più veloci.',
+    de: 'Osaka ist Japans Stadt für Essen und Unterhaltung: Universal Studios Japan, die Burg Osaka, die Neonlichter von Dotonbori und Streetfood auf dem Kuromon-Markt. Zugleich ist sie die beste Basis für Tagesausflüge mit dem Zug: Kyoto und Kobe liegen mit den schnellsten Zügen weniger als 15 Minuten entfernt.',
+    pt: 'Osaka é a cidade japonesa da comida e do entretenimento: Universal Studios Japan, o Castelo de Osaka, os neons de Dotonbori e a comida de rua do mercado de Kuromon. Também é a melhor base para bate-voltas de trem: Kyoto e Kobe ficam a menos de 15 minutos nos trens mais rápidos.',
+    zh: '大阪是日本的美食和娱乐之城：日本环球影城、大阪城、道顿堀的霓虹灯，还有黑门市场的街头美食。这里也是火车一日游的最佳据点：乘最快的列车到京都和神户都不到 15 分钟。'
+  });
+  const M = {
+    'universal-studios-japan': [{ es: 'Universal Studios Japan', fr: 'Universal Studios Japan', it: 'Universal Studios Japan', de: 'Universal Studios Japan', pt: 'Universal Studios Japan', zh: '日本环球影城' },
+      { es: 'Parque temático con Super Nintendo World y The Wizarding World of Harry Potter. Los Express Pass reducen las filas.', fr: 'Parc à thème avec Super Nintendo World et The Wizarding World of Harry Potter. Les Express Pass réduisent l’attente.', it: 'Parco a tema con Super Nintendo World e The Wizarding World of Harry Potter. Gli Express Pass riducono le code.', de: 'Freizeitpark mit Super Nintendo World und The Wizarding World of Harry Potter. Express Pässe verkürzen die Wartezeit.', pt: 'Parque temático com Super Nintendo World e The Wizarding World of Harry Potter. Os Express Pass reduzem as filas.', zh: '主题乐园，设有超级任天堂世界和哈利·波特魔法世界。快速通行证可以减少排队时间。' }],
+    'osaka-castle': [{ es: 'Castillo de Osaka', fr: 'Château d’Osaka', it: 'Castello di Osaka', de: 'Burg Osaka', pt: 'Castelo de Osaka', zh: '大阪城' },
+      { es: 'El símbolo de la ciudad, con un museo dentro de la torre principal y un gran parque alrededor.', fr: 'Le symbole de la ville, avec un musée dans le donjon et un grand parc autour.', it: 'Il simbolo della città, con un museo nella torre principale e un grande parco intorno.', de: 'Das Wahrzeichen der Stadt, mit einem Museum im Hauptturm und einem großen Park ringsum.', pt: 'O símbolo da cidade, com um museu na torre principal e um grande parque ao redor.', zh: '大阪的地标，天守阁内是博物馆，周围是大型公园。' }],
+    'dotonbori': [{ es: 'Dotonbori', fr: 'Dotonbori', it: 'Dotonbori', de: 'Dotonbori', pt: 'Dotonbori', zh: '道顿堀' },
+      { es: 'Calle junto al canal con carteles de neón y comida callejera; por el canal salen cruceros.', fr: 'Rue au bord du canal, néons et cuisine de rue ; des croisières naviguent sur le canal.', it: 'Via lungo il canale con insegne al neon e street food; sul canale partono crociere.', de: 'Straße am Kanal mit Neonschildern und Streetfood; auf dem Kanal fahren Bootstouren.', pt: 'Rua à beira do canal com letreiros de neon e comida de rua; pelo canal saem cruzeiros.', zh: '运河边的街道，霓虹招牌和街头美食，运河上有游船。' }],
+    'kuromon-market': [{ es: 'Mercado de Kuromon', fr: 'Marché de Kuromon', it: 'Mercato di Kuromon', de: 'Kuromon-Markt', pt: 'Mercado de Kuromon', zh: '黑门市场' },
+      { es: 'Mercado cubierto de mariscos frescos y comida callejera; muchos tours gastronómicos empiezan aquí.', fr: 'Marché couvert de fruits de mer frais et de cuisine de rue ; de nombreuses visites gourmandes y commencent.', it: 'Mercato coperto di pesce fresco e street food; molti tour gastronomici partono da qui.', de: 'Überdachter Markt mit frischen Meeresfrüchten und Streetfood; viele Food-Touren starten hier.', pt: 'Mercado coberto de frutos do mar frescos e comida de rua; muitos tours gastronômicos começam aqui.', zh: '有顶棚的市场，海鲜新鲜，街头小吃多，很多美食团从这里出发。' }],
+    'umeda-sky-building': [{ es: 'Umeda Sky Building', fr: 'Umeda Sky Building', it: 'Umeda Sky Building', de: 'Umeda Sky Building', pt: 'Umeda Sky Building', zh: '梅田蓝天大厦' },
+      { es: 'Mirador al aire libre en el piso 40, con vista de toda la ciudad.', fr: 'Observatoire en plein air au 40e étage, avec vue sur toute la ville.', it: 'Osservatorio all’aperto al 40° piano, con vista su tutta la città.', de: 'Aussichtsplattform unter freiem Himmel im 40. Stock mit Blick über die ganze Stadt.', pt: 'Mirante ao ar livre no 40º andar, com vista de toda a cidade.', zh: '40 层的露天观景台，可以俯瞰整座城市。' }],
+    'osaka-aquarium-kaiyukan': [{ es: 'Acuario Kaiyukan', fr: 'Aquarium Kaiyukan', it: 'Acquario Kaiyukan', de: 'Aquarium Kaiyukan', pt: 'Aquário Kaiyukan', zh: '海游馆' },
+      { es: 'Uno de los acuarios más grandes de Japón, con tiburones ballena en su tanque central.', fr: 'L’un des plus grands aquariums du Japon, avec des requins-baleines dans le bassin central.', it: 'Uno degli acquari più grandi del Giappone, con squali balena nella vasca centrale.', de: 'Eines der größten Aquarien Japans, mit Walhaien im zentralen Becken.', pt: 'Um dos maiores aquários do Japão, com tubarões-baleia no tanque central.', zh: '日本最大的水族馆之一，中央大水槽里有鲸鲨。' }]
+  };
+  o.must.forEach((x) => { Object.assign(x.n, M[x.k][0]); Object.assign(x.d, M[x.k][1]); });
+  const DN = { 'osaka-kyoto': { es: 'Kioto', fr: 'Kyoto', it: 'Kyoto', de: 'Kyoto', pt: 'Kyoto', zh: '京都' }, 'osaka-kobe': { es: 'Kobe', fr: 'Kobe', it: 'Kobe', de: 'Kobe', pt: 'Kobe', zh: '神户' },
+    'osaka-himeji': { es: 'Himeji', fr: 'Himeji', it: 'Himeji', de: 'Himeji', pt: 'Himeji', zh: '姬路' }, 'osaka-wakayama': { es: 'Wakayama', fr: 'Wakayama', it: 'Wakayama', de: 'Wakayama', pt: 'Wakayama', zh: '和歌山' } };
+  o.day.forEach((d) => Object.assign(d[1], DN[d[0]]));
+  o.factNames = { 'kansai-airport-osaka': { en: 'Kansai Airport', ja: '関西空港', es: 'el aeropuerto de Kansai', fr: 'l’aéroport du Kansai', it: 'l’aeroporto del Kansai', de: 'Flughafen Kansai', pt: 'o aeroporto de Kansai', zh: '关西机场' },
+    'tokyo-osaka': { en: 'Tokyo', ja: '東京', es: 'Tokio', fr: 'Tokyo', it: 'Tokyo', de: 'Tokio', pt: 'Tóquio', zh: '东京' } };
+  const enjaFaq = o.faq;
+  o.faq = (lg, m) => {
+    const d = (k) => dur(m[k], lg);
+    const F = {
+      es: [['¿Cuánto tarda el tren de Osaka a Kioto?', `Unos ${d('osaka-kyoto')} en el tren más rápido, así que es una excursión de un día fácil.`], ['¿Cómo ir del aeropuerto de Kansai a Osaka?', `En tren, en unos ${d('kansai-airport-osaka')}.`], ['¿Cuánto tarda el Shinkansen de Tokio a Osaka?', `Unas ${d('tokyo-osaka')} en el Shinkansen más rápido.`], ['¿Dónde comprar entradas para Universal Studios Japan?', 'Klook vende el Studio Pass y el Express Pass; en esta página ves su precio actual.']],
+      fr: [['Combien de temps dure le train d’Osaka à Kyoto ?', `Environ ${d('osaka-kyoto')} avec le train le plus rapide : une excursion d’une journée facile.`], ['Comment aller de l’aéroport du Kansai à Osaka ?', `En train, en environ ${d('kansai-airport-osaka')}.`], ['Combien de temps dure le Shinkansen de Tokyo à Osaka ?', `Environ ${d('tokyo-osaka')} avec le Shinkansen le plus rapide.`], ['Où acheter des billets pour Universal Studios Japan ?', 'Klook vend le Studio Pass et l’Express Pass ; cette page affiche leur prix actuel.']],
+      it: [['Quanto dura il treno da Osaka a Kyoto?', `Circa ${d('osaka-kyoto')} con il treno più veloce: una gita di un giorno facile.`], ['Come arrivare dall’aeroporto del Kansai a Osaka?', `In treno, in circa ${d('kansai-airport-osaka')}.`], ['Quanto dura lo Shinkansen da Tokyo a Osaka?', `Circa ${d('tokyo-osaka')} con lo Shinkansen più veloce.`], ['Dove comprare i biglietti per Universal Studios Japan?', 'Klook vende lo Studio Pass e l’Express Pass; in questa pagina vedi il prezzo attuale.']],
+      de: [['Wie lange fährt der Zug von Osaka nach Kyoto?', `Etwa ${d('osaka-kyoto')} mit dem schnellsten Zug, also ein einfacher Tagesausflug.`], ['Wie kommt man vom Flughafen Kansai nach Osaka?', `Mit dem Zug in etwa ${d('kansai-airport-osaka')}.`], ['Wie lange fährt der Shinkansen von Tokio nach Osaka?', `Etwa ${d('tokyo-osaka')} mit dem schnellsten Shinkansen.`], ['Wo kauft man Tickets für Universal Studios Japan?', 'Klook verkauft den Studio Pass und den Express Pass; auf dieser Seite siehst du den aktuellen Preis.']],
+      pt: [['Quanto tempo leva o trem de Osaka a Kyoto?', `Cerca de ${d('osaka-kyoto')} no trem mais rápido, um bate-volta fácil.`], ['Como ir do aeroporto de Kansai a Osaka?', `De trem, em cerca de ${d('kansai-airport-osaka')}.`], ['Quanto tempo leva o Shinkansen de Tóquio a Osaka?', `Cerca de ${d('tokyo-osaka')} no Shinkansen mais rápido.`], ['Onde comprar ingressos para o Universal Studios Japan?', 'O Klook vende o Studio Pass e o Express Pass; nesta página você vê o preço atual.']],
+      zh: [['从大阪到京都坐火车要多久？', `最快的列车约 ${d('osaka-kyoto')}，一日游很轻松。`], ['从关西机场怎么去大阪市区？', `乘火车约 ${d('kansai-airport-osaka')}。`], ['从东京到大阪坐新干线要多久？', `最快的新干线约 ${d('tokyo-osaka')}。`], ['在哪里买日本环球影城门票？', 'Klook 出售影城门票和快速通行证，本页显示当前价格。']]
+    };
+    return F[lg] || enjaFaq(lg, m);
+  };
+}
+
 
 const KL_LOC = { ja: 'ja-JP', zh: 'zh-CN' }, GYG_LOC = { es: 'es-ES', en: 'en-US', fr: 'fr-FR', it: 'it-IT', de: 'de-DE', pt: 'pt-PT', ja: 'ja-JP', zh: 'zh-CN' };
 const klWidget = (c, lg, cat, tag) => `<script async src="https://tpwidg.com/content?currency=${lg === 'ja' ? 'JPY' : 'USD'}&amp;trs=534570&amp;shmarker=734304.${tag}&amp;locale=${KL_LOC[lg] || 'en-US'}&amp;city_id=${c.kl}&amp;category=${cat}&amp;amount=3&amp;powered_by=true&amp;campaign_id=137&amp;promo_id=4497" charset="utf-8"></script>`;
@@ -137,8 +254,9 @@ function page(c, lg) {
   const m = {}; Object.keys(RD).forEach((k) => { if (RD[k] && RD[k].m && RD[k].m.train) m[k] = RD[k].m.train; });
   const routes = routesOf(c.slug);
   const rows = routes.map((r) => { const rel = `${r.d}/${lg === 'en' ? '' : lg + '/'}`; const tx = h1Of(rel); return tx ? `<tr><td><a href="/rutas/${rel}">${esc(tx)}</a></td><td><strong>${dur(r.t, lg)}</strong></td></tr>` : ''; }).filter(Boolean);
-  const facts = [['osaka-kyoto', c.day[0][1]], ['osaka-kobe', c.day[1][1]], ['kansai-airport-osaka', { en: 'Kansai Airport', ja: '関西空港' }], ['tokyo-osaka', { en: 'Tokyo', ja: '東京' }]]
-    .filter(([k]) => m[k]).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${lg === 'ja' ? `${esc(n.ja)}まで電車で` : `to ${esc(n.en)} by train`}</span></li>`).join('');
+  const fn = c.factNames || {};
+  const facts = [['osaka-kyoto', c.day[0][1]], ['osaka-kobe', c.day[1][1]], ['kansai-airport-osaka', fn['kansai-airport-osaka']], ['tokyo-osaka', fn['tokyo-osaka']]]
+    .filter(([k, n]) => m[k] && n).map(([k, n]) => `<li><strong>${dur(m[k], lg)}</strong><span>${esc(t.by(n[lg] || n.en))}</span></li>`).join('');
   const days = c.day.filter(([k]) => m[k] && m[k] <= 120).map(([k, n]) => `<li><a href="/rutas/${k}/${lg === 'en' ? '' : lg + '/'}" onclick="itClick('${tag('day')}')">${esc(n[lg])} — ${dur(m[k], lg)}</a></li>`).join('');
   const must = c.must.map((x) => `<li><strong>${esc(x.n[lg])}</strong><p>${esc(x.d[lg])}</p><a class="qh-btn" href="${klUrl(x.k, lg)}" target="_blank" rel="noopener sponsored" onclick="itClick('${tag('must-' + x.k)}')">${t.see}</a></li>`).join('\n      ');
   const faq = c.faq(lg, m);

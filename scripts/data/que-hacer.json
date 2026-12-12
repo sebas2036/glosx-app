@@ -3,11 +3,23 @@
   "slug": "osaka",
   "name": {
    "en": "Osaka",
-   "ja": "大阪"
+   "ja": "大阪",
+   "es": "Osaka",
+   "fr": "Osaka",
+   "it": "Osaka",
+   "de": "Osaka",
+   "pt": "Osaka",
+   "zh": "大阪"
   },
   "langs": [
    "en",
-   "ja"
+   "es",
+   "fr",
+   "it",
+   "de",
+   "pt",
+   "ja",
+   "zh"
   ]
  }
 ]
