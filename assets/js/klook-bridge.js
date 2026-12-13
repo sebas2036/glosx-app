@@ -252,4 +252,12 @@
     e.preventDefault();
     openWithTransition(a.href);
   }, true);
+
+  // 13-dic-2026: puente de hoteles y actividades (Trip.com, Klook hotel, Booking, GYG, Klook experiencias)
+  if (!document.querySelector('script[src*="stay-bridge.js"]')) {
+    var sb = document.createElement('script');
+    sb.src = '/assets/js/stay-bridge.js?v=1';
+    sb.defer = true;
+    document.head.appendChild(sb);
+  }
 })();
