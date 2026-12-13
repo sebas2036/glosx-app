@@ -237,6 +237,8 @@ const MORE5 = require('./route-deep-5');
 Object.assign(DEEP, MORE5.deep);
 const MORE6 = require('./route-deep-6');
 Object.assign(DEEP, MORE6.deep);
+const MORE7 = require('./route-deep-7');
+Object.assign(DEEP, MORE7.deep);
 
 const BASE_STYLE = 'width:100%;border-collapse:collapse;margin:12px 0 8px;font-size:14px;';
 const TH = 'padding:8px 12px;color:#C10016;font-weight:700;text-align:left;';
@@ -316,7 +318,7 @@ const STATION_LINE = {
   'london-edinburgh': 'London King\'s Cross → Edinburgh Waverley', 'london-amsterdam': 'London St Pancras International → Amsterdam Centraal',
   'london-brussels': 'London St Pancras International → Brussels-Midi'
 };
-Object.assign(STATION_LINE, MORE.stationLines, MORE3.stationLines, MORE4.stationLines, MORE5.stationLines, MORE6.stationLines);
+Object.assign(STATION_LINE, MORE.stationLines, MORE3.stationLines, MORE4.stationLines, MORE5.stationLines, MORE6.stationLines, MORE7.stationLines);
 const STN = { en: 'Stations', es: 'Estaciones', fr: 'Gares', it: 'Stazioni' };
 function postProcess(slug, lang, html) {
   if (!STATION_LINE[slug] || !STN[lang]) return html;

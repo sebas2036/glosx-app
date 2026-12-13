@@ -1585,3 +1585,7 @@ https://glosx.app/rutas/paris-milan/	2026-12-13
 https://glosx.app/rutas/graz-vienna/	2026-12-13
 https://glosx.app/rutas/shinjuku-kawaguchiko/	2026-12-13
 https://glosx.app/rutas/zurich-geneva/	2026-12-13
+https://glosx.app/rutas/frankfurt-berlin/	2026-12-13
+https://glosx.app/rutas/strasbourg-paris/	2026-12-13
+https://glosx.app/rutas/munich-vienna/	2026-12-13
+https://glosx.app/rutas/paris-london/	2026-12-13

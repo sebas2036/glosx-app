@@ -1,3 +1,7 @@
+https://glosx.app/rutas/frankfurt-berlin/
+https://glosx.app/rutas/strasbourg-paris/
+https://glosx.app/rutas/munich-vienna/
+https://glosx.app/rutas/paris-london/
 https://glosx.app/rutas/london-edinburgh/ja/
 https://glosx.app/rutas/philadelphia-washington/ja/
 https://glosx.app/rutas/beijing-guangzhou/zh/
