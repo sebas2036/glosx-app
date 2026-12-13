@@ -14,7 +14,7 @@
   'use strict';
 
   var MARK = '/affiliate/europe-train';
-  var HOLD_MS = 300;      // duración de la animación antes de redirigir
+  var HOLD_MS = 700;      // duración de la animación antes de redirigir
   var TOAST_MS = 6500;
 
   var T = {
@@ -30,41 +30,75 @@
 
   // Tarjeta de transición (la misma en la pestaña nueva y en el respaldo de esta pestaña)
   var CARD_CSS = [
-    '.omb-card{width:min(440px,100%);box-sizing:border-box;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#182C66;border:1px solid rgba(24,44,102,.14);border-radius:16px;padding:24px 24px 22px;box-shadow:0 18px 48px rgba(20,21,26,.14);font-family:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;animation:ombIn .22s cubic-bezier(.2,.7,.2,1) both}',
-    '.omb-brand{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#182C66}',
-    '.omb-brand img{width:36px;height:36px;border-radius:10px;background:#fff;box-shadow:0 0 0 1px rgba(24,44,102,.12);padding:5px}',
-    '.omb-route{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0 0 16px}',
-    '.omb-route svg{width:18px;height:18px;flex:none;stroke:#FB6B6C;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
-    '.omb-title{font-size:15px;font-weight:600;margin:0 0 4px}',
-    '.omb-body{font-size:14px;line-height:1.5;color:#4A5578;margin:0 0 16px}',
-    '.omb-track{display:flex;align-items:center;gap:12px;margin:0 0 16px}',
-    '.omb-node{flex:none;width:38px;height:38px;display:flex;align-items:center;justify-content:center}',
-    '.omb-node.is-glosx{background:#C10016;color:#fff;border-radius:10px;font-weight:700;font-size:19px;animation:ombPulse 1.4s ease-in-out infinite}',
-    '.omb-node.is-omio{width:42px;height:42px;background:#fff;border:2px solid #FB6B6C;border-radius:50%;animation:ombPulseCoral 1.4s ease-in-out infinite}',
-    '.omb-node.is-omio img{width:24px;height:24px;border-radius:5px}',
-    '.omb-bar{flex:1;height:5px;border-radius:5px;background:rgba(24,44,102,.12);overflow:hidden}',
-    '.omb-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#C10016,#FB6B6C);border-radius:5px;animation:ombFill 2.4s cubic-bezier(.1,.8,.3,1) forwards}',
-    '.omb-fid{font-size:13px;line-height:1.5;color:#182C66;background:#EEF3FB;border-radius:8px;padding:10px 12px;margin:0}',
+    '.omb-card{position:relative;width:min(420px,100%);box-sizing:border-box;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#2A2118;border:1px solid rgba(255,255,255,.6);border-radius:16px;padding:22px 24px 20px;box-shadow:0 18px 48px rgba(20,21,26,.3);font-family:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;animation:ombIn .22s cubic-bezier(.2,.7,.2,1) both}',
+    '.omb-eye{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A6D58}',
+    '.omb-w{flex:none;width:22px;height:22px;border-radius:6px;background:#C10016;color:#fff;font-size:13px;font-weight:700;letter-spacing:0;display:flex;align-items:center;justify-content:center}',
+    '.omb-title{font-size:19px;line-height:1.3;font-weight:700;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}',
+    '.omb-title b{color:#182C66}',
+    '.omb-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}',
+    '.omb-list li{display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.35;opacity:0;transform:translateY(4px);animation:ombRow .28s ease forwards}',
+    '.omb-list svg{flex:none;width:20px;height:20px;border-radius:50%;background:#FB6B6C;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;padding:4px;box-sizing:border-box}',
+    '.omb-lab{min-width:58px;font-size:13px;color:#8A6D58}',
+    '.omb-fid{display:flex;gap:8px;font-size:13px;line-height:1.5;color:#2A2118;background:#FFF3EA;border-radius:8px;padding:10px 12px;margin:0 0 14px;opacity:0;animation:ombRow .28s ease forwards}',
+    '.omb-open{display:flex;align-items:center;gap:10px;margin:0;padding-top:12px;border-top:1px solid rgba(42,33,24,.1);font-size:14px;color:#6B5B4D;opacity:0;animation:ombRow .28s ease forwards}',
+    '.omb-spin{flex:none;width:16px;height:16px;border-radius:50%;border:2px solid rgba(42,33,24,.15);border-top-color:#FB6B6C;animation:ombSpin .8s linear infinite}',
     '@keyframes ombIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}',
-    '@keyframes ombFill{from{width:6%}to{width:100%}}',
-    '@keyframes ombPulse{0%,100%{box-shadow:0 0 0 0 rgba(193,0,22,.35)}50%{box-shadow:0 0 0 8px rgba(193,0,22,0)}}',
-    '@keyframes ombPulseCoral{0%,100%{box-shadow:0 0 0 0 rgba(251,107,108,.45)}50%{box-shadow:0 0 0 9px rgba(251,107,108,0)}}',
-    '@media (prefers-reduced-motion:reduce){.omb-card,.omb-node.is-glosx,.omb-node.is-omio{animation:none}.omb-bar i{animation:none;width:100%}}'
+    '@keyframes ombRow{to{opacity:1;transform:none}}',
+    '@keyframes ombSpin{to{transform:rotate(360deg)}}',
+    '@media (prefers-reduced-motion:reduce){.omb-card,.omb-list li,.omb-fid,.omb-open{animation:none;opacity:1;transform:none}.omb-spin{animation:none}}'
   ].join('');
 
-  // Fondo: la cabecera de Omio (índigo a celeste) desde el primer fotograma, para generar confianza
-  var BG_CSS = [
-    '.bg1,.bg2{position:absolute;inset:0}',
-    // foto de tren ya desenfocada en el archivo (sin filter: Safari se colgaba con blur animado), URL absoluta
-    // porque la pestaña nueva es about:blank; encima, un velo índigo-coral de Omio
-    '.bg1{background:#EEF1F7 url(https://glosx.app/assets/img/omio-bridge-bg.jpg) center/cover no-repeat;transform:scale(1.08);animation:ombDrift 9s ease-in-out infinite alternate}',
-    '.bg2{background:radial-gradient(55% 45% at 50% 42%,rgba(251,107,108,.14) 0%,rgba(251,107,108,0) 70%),linear-gradient(160deg,rgba(245,246,248,.92) 0%,rgba(236,240,248,.84) 55%,rgba(214,226,244,.74) 100%)}',
-    '@keyframes ombDrift{from{transform:scale(1.08)}to{transform:scale(1.14) translate(-1.5%,-1%)}}',
-    '@media (prefers-reduced-motion:reduce){.bg1{animation:none}}'
-  ].join('');
+  // Fondo: foto de la ciudad (sin filter: el blur de CSS cuelga Safari) bajo un velo oscuro cálido
+  function bgCSS(img) {
+    return [
+      '.bg1,.bg2{position:absolute;inset:0}',
+      '.bg1{background:#3a2a20 url(' + JSON.stringify(img).replace(/</g, '%3C') + ') center/cover no-repeat;transform:scale(1.06);animation:ombDrift 9s ease-in-out infinite alternate}',
+      '.bg2{background:radial-gradient(60% 50% at 50% 45%,rgba(20,21,26,.18) 0%,rgba(20,21,26,.55) 100%),linear-gradient(180deg,rgba(42,26,20,.25) 0%,rgba(20,21,26,.55) 100%)}',
+      '@keyframes ombDrift{from{transform:scale(1.06)}to{transform:scale(1.12) translate(-1.5%,-1%)}}',
+      '@media (prefers-reduced-motion:reduce){.bg1{animation:none}}'
+    ].join('');
+  }
 
   var PAGE_CSS = '*{box-sizing:border-box}html,body{height:100%;margin:0}' +
     'body{position:relative;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}.omb-card{position:relative}';
+
+
+  // 13-dic-2026: mismo diseño que el puente de hoteles («Tu viaje sigue»): se tildan la salida y la
+  // llegada (lo único que viaja en el enlace) sobre la foto de la ciudad que se está mirando.
+  var LOOK = {
+    en: { eye: 'Your trip continues', title: 'Passing your plan to {p}', open: 'Opening {p}…', from: 'From', to: 'To' },
+    es: { eye: 'Tu viaje sigue', title: 'Pasando tu plan a {p}', open: 'Abriendo {p}…', from: 'Salida', to: 'Llegada' },
+    fr: { eye: 'Votre voyage continue', title: 'Transfert de votre plan vers {p}', open: 'Ouverture de {p}…', from: 'Départ', to: 'Arrivée' },
+    de: { eye: 'Deine Reise geht weiter', title: 'Dein Plan geht an {p}', open: '{p} wird geöffnet…', from: 'Ab', to: 'Nach' },
+    it: { eye: 'Il tuo viaggio continua', title: 'Passiamo il tuo piano a {p}', open: 'Apertura di {p}…', from: 'Partenza', to: 'Arrivo' },
+    pt: { eye: 'A tua viagem continua', title: 'A passar o teu plano para {p}', open: 'A abrir {p}…', from: 'Partida', to: 'Chegada' },
+    ja: { eye: '旅の続き', title: '{p}にプランを引き継いでいます', open: '{p}を開いています…', from: '出発', to: '到着' },
+    zh: { eye: '继续您的行程', title: '正在把您的计划转到 {p}', open: '正在打开 {p}…', from: '出发', to: '到达' }
+  };
+  var PARTNER = 'Omio';
+  function lk() { var l = String(document.documentElement.lang || 'en').slice(0, 2).toLowerCase(); return LOOK[l] || LOOK.en; }
+
+  // foto de fondo: la más cercana al botón (plan) o la del destino de la ruta; si no hay, la de tren de siempre
+  var lastEl = null;
+  document.addEventListener('pointerdown', function (e) { lastEl = e.target; }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') lastEl = e.target; }, true);
+  function bgUrl(el) {
+    try {
+      var all = (getComputedStyle(el).backgroundImage || '').match(/url\((['"]?)(https?:[^'")]+)\1\)/g);
+      return all ? all[all.length - 1].replace(/^url\((['"]?)/, '').replace(/['"]?\)$/, '') : null;
+    } catch (e) { return null; }
+  }
+  function photo() {
+    for (var n = lastEl, i = 0; n && n !== document.body && i < 6; n = n.parentElement, i++) {
+      var ims = n.querySelectorAll ? n.querySelectorAll('img') : [];
+      for (var j = 0; j < ims.length; j++) {
+        var im = ims[j], s = im.currentSrc || im.src || '';
+        if (im.complete && im.naturalWidth >= 140 && /^https?:/.test(s) && !/\/fav\/|logo|\.svg(\?|$)/i.test(s)) return s;
+      }
+    }
+    var h = document.querySelector('.route-hero');
+    return (h && bgUrl(h)) || 'https://glosx.app/assets/img/omio-bridge-bg.jpg';
+  }
 
   var toast, toastTimer;
 
@@ -78,7 +112,7 @@
     for (var i = 0; i < list.length; i++) {
       if (list[i].slug === slug && list[i].display) return String(list[i].display).split(' / ')[0];
     }
-    return String(slug || '').replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    return String(slug || '').replace(/-/g, ' ').replace(/(^|\s)(\S)/g, function (m, a, c) { return a + c.toUpperCase(); });
   }
 
   function esc(s) {
@@ -92,21 +126,19 @@
   }
 
   function cardHTML(r, tx) {
+    var t = lk(), chk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     return '<div class="omb-card" role="status" aria-live="polite">' +
-      '<div class="omb-brand"><img src="/assets/img/fav/omio.com-128.png" alt="" width="36" height="36"><span>Omio</span></div>' +
-      '<p class="omb-route"><span>' + esc(r.from) + '</span>' +
-        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
-        '<span>' + esc(r.to) + '</span></p>' +
-      '<p class="omb-title">' + esc(tx.title) + '</p>' +
-      '<p class="omb-body">' + esc(tx.body) + '</p>' +
-      '<div class="omb-track" aria-hidden="true">' +
-        '<span class="omb-node is-glosx">W</span>' +
-        '<div class="omb-bar"><i></i></div>' +
-        '<span class="omb-node is-omio"><img src="/assets/img/fav/omio.com-128.png" alt="" width="24" height="24"></span>' +
-      '</div>' +
-      '<p class="omb-fid">' + esc(tx.fidelity) + '</p>' +
+      '<p class="omb-eye"><span class="omb-w" aria-hidden="true">W</span>' + esc(t.eye) + '</p>' +
+      '<p class="omb-title">' + esc(t.title).replace('{p}', '<b>' + PARTNER + '</b>') + '</p>' +
+      '<ul class="omb-list">' +
+        '<li style="animation-delay:120ms">' + chk + '<span class="omb-lab">' + esc(t.from) + '</span><span>' + esc(r.from) + '</span></li>' +
+        '<li style="animation-delay:260ms">' + chk + '<span class="omb-lab">' + esc(t.to) + '</span><span>' + esc(r.to) + '</span></li>' +
+      '</ul>' +
+      '<p class="omb-fid" style="animation-delay:400ms">' + esc(tx.fidelity) + '</p>' +
+      '<p class="omb-open" style="animation-delay:540ms"><span class="omb-spin" aria-hidden="true"></span>' + esc(t.open.replace('{p}', PARTNER)) + '</p>' +
     '</div>';
   }
+
 
   // Documento completo que se escribe en la pestaña nueva; se redirige solo a Omio.
   function transitionDoc(url, r, tx, l) {
@@ -114,7 +146,7 @@
     return '<!DOCTYPE html><html lang="' + l + '"><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width,initial-scale=1">' +
       '<meta name="robots" content="noindex"><link rel="preconnect" href="https://tp.media"><link rel="preconnect" href="https://www.omio.com"><title>' + esc(tx.title) + '</title>' +
-      '<style>' + PAGE_CSS + BG_CSS + CARD_CSS + '</style></head><body>' +
+      '<style>' + PAGE_CSS + bgCSS(photo()) + CARD_CSS + '</style></head><body>' +
       '<div class="bg1"></div><div class="bg2"></div>' + cardHTML(r, tx) +
       '<script>try{window.opener=null}catch(e){}' +
       'var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;' +
@@ -165,10 +197,10 @@
 
   // ---- respaldo: la misma transición en esta pestaña y después se navega ----
   function sameTab(url, r, tx) {
-    if (!document.getElementById('omb-style-card')) {
+    if (true) {
       var st = document.createElement('style');
       st.id = 'omb-style-card';
-      st.textContent = '.omb-overlay{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}' + BG_CSS + CARD_CSS;
+      st.textContent = '.omb-overlay{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}' + bgCSS(photo()) + CARD_CSS;
       document.head.appendChild(st);
     }
     var overlay = document.createElement('div');

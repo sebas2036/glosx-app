@@ -23,14 +23,14 @@
   var RX = /\/affiliate\/(trip-hotel|klook-hotel|booking-hotel|getyourguide|klook-experiences)(?:[?#]|$)/;
 
   var T = {
-    en: { eye: 'Your trip continues', title: 'Passing your plan to {p}', open: 'Opening {p}…', hotel: 'Your chosen hotel', n1: 'night', n: 'nights', a1: 'adult', a: 'adults', exp: 'Experiences in {c}', done: '{p} opened in a new tab with your plan.', again: 'Open {p} again', close: 'Close' },
-    es: { eye: 'Tu viaje sigue', title: 'Pasando tu plan a {p}', open: 'Abriendo {p}…', hotel: 'Tu hotel elegido', n1: 'noche', n: 'noches', a1: 'adulto', a: 'adultos', exp: 'Experiencias en {c}', done: '{p} se abrió en una pestaña nueva con tu plan.', again: 'Abrir {p} de nuevo', close: 'Cerrar' },
-    fr: { eye: 'Votre voyage continue', title: 'Transfert de votre plan vers {p}', open: 'Ouverture de {p}…', hotel: 'Votre hôtel choisi', n1: 'nuit', n: 'nuits', a1: 'adulte', a: 'adultes', exp: 'Activités à {c}', done: '{p} s’est ouvert dans un nouvel onglet avec votre plan.', again: 'Rouvrir {p}', close: 'Fermer' },
-    de: { eye: 'Deine Reise geht weiter', title: 'Dein Plan geht an {p}', open: '{p} wird geöffnet…', hotel: 'Dein gewähltes Hotel', n1: 'Nacht', n: 'Nächte', a1: 'Erwachsener', a: 'Erwachsene', exp: 'Erlebnisse in {c}', done: '{p} wurde mit deinem Plan in einem neuen Tab geöffnet.', again: '{p} erneut öffnen', close: 'Schließen' },
-    it: { eye: 'Il tuo viaggio continua', title: 'Passiamo il tuo piano a {p}', open: 'Apertura di {p}…', hotel: 'Il tuo hotel scelto', n1: 'notte', n: 'notti', a1: 'adulto', a: 'adulti', exp: 'Esperienze a {c}', done: '{p} si è aperto in una nuova scheda con il tuo piano.', again: 'Riapri {p}', close: 'Chiudi' },
-    pt: { eye: 'A tua viagem continua', title: 'A passar o teu plano para {p}', open: 'A abrir {p}…', hotel: 'O teu hotel escolhido', n1: 'noite', n: 'noites', a1: 'adulto', a: 'adultos', exp: 'Experiências em {c}', done: '{p} abriu num novo separador com o teu plano.', again: 'Abrir {p} de novo', close: 'Fechar' },
-    ja: { eye: '旅の続き', title: '{p}にプランを引き継いでいます', open: '{p}を開いています…', hotel: '選んだホテル', nf: '{n}泊', af: '大人{n}名', exp: '{c}の体験', done: '{p}を新しいタブで開きました。プランは引き継ぎ済みです。', again: '{p}をもう一度開く', close: '閉じる' },
-    zh: { eye: '继续您的行程', title: '正在把您的计划转到 {p}', open: '正在打开 {p}…', hotel: '您选择的酒店', nf: '{n}晚', af: '{n}位成人', exp: '{c}的体验', done: '{p} 已在新标签页中打开，计划已带过去。', again: '再次打开 {p}', close: '关闭' }
+    en: { fid: 'Our AI already did the planning: you won’t need to search again.', eye: 'Your trip continues', title: 'Passing your plan to {p}', open: 'Opening {p}…', hotel: 'Your chosen hotel', n1: 'night', n: 'nights', a1: 'adult', a: 'adults', exp: 'Experiences in {c}', done: '{p} opened in a new tab with your plan.', again: 'Open {p} again', close: 'Close' },
+    es: { fid: 'Nuestra IA ya hizo el trabajo previo: no tendrás que volver a buscar.', eye: 'Tu viaje sigue', title: 'Pasando tu plan a {p}', open: 'Abriendo {p}…', hotel: 'Tu hotel elegido', n1: 'noche', n: 'noches', a1: 'adulto', a: 'adultos', exp: 'Experiencias en {c}', done: '{p} se abrió en una pestaña nueva con tu plan.', again: 'Abrir {p} de nuevo', close: 'Cerrar' },
+    fr: { fid: 'Notre IA a déjà fait le travail : vous n’aurez pas à chercher de nouveau.', eye: 'Votre voyage continue', title: 'Transfert de votre plan vers {p}', open: 'Ouverture de {p}…', hotel: 'Votre hôtel choisi', n1: 'nuit', n: 'nuits', a1: 'adulte', a: 'adultes', exp: 'Activités à {c}', done: '{p} s’est ouvert dans un nouvel onglet avec votre plan.', again: 'Rouvrir {p}', close: 'Fermer' },
+    de: { fid: 'Unsere KI hat die Planung schon erledigt: Du musst nicht erneut suchen.', eye: 'Deine Reise geht weiter', title: 'Dein Plan geht an {p}', open: '{p} wird geöffnet…', hotel: 'Dein gewähltes Hotel', n1: 'Nacht', n: 'Nächte', a1: 'Erwachsener', a: 'Erwachsene', exp: 'Erlebnisse in {c}', done: '{p} wurde mit deinem Plan in einem neuen Tab geöffnet.', again: '{p} erneut öffnen', close: 'Schließen' },
+    it: { fid: 'La nostra IA ha già fatto il lavoro: non dovrai cercare di nuovo.', eye: 'Il tuo viaggio continua', title: 'Passiamo il tuo piano a {p}', open: 'Apertura di {p}…', hotel: 'Il tuo hotel scelto', n1: 'notte', n: 'notti', a1: 'adulto', a: 'adulti', exp: 'Esperienze a {c}', done: '{p} si è aperto in una nuova scheda con il tuo piano.', again: 'Riapri {p}', close: 'Chiudi' },
+    pt: { fid: 'A nossa IA já fez o trabalho prévio: não precisas de voltar a pesquisar.', eye: 'A tua viagem continua', title: 'A passar o teu plano para {p}', open: 'A abrir {p}…', hotel: 'O teu hotel escolhido', n1: 'noite', n: 'noites', a1: 'adulto', a: 'adultos', exp: 'Experiências em {c}', done: '{p} abriu num novo separador com o teu plano.', again: 'Abrir {p} de novo', close: 'Fechar' },
+    ja: { fid: 'AIが下準備を済ませました。もう一度検索する必要はありません。', eye: '旅の続き', title: '{p}にプランを引き継いでいます', open: '{p}を開いています…', hotel: '選んだホテル', nf: '{n}泊', af: '大人{n}名', exp: '{c}の体験', done: '{p}を新しいタブで開きました。プランは引き継ぎ済みです。', again: '{p}をもう一度開く', close: '閉じる' },
+    zh: { fid: '我们的 AI 已完成规划，您无需再次搜索。', eye: '继续您的行程', title: '正在把您的计划转到 {p}', open: '正在打开 {p}…', hotel: '您选择的酒店', nf: '{n}晚', af: '{n}位成人', exp: '{c}的体验', done: '{p} 已在新标签页中打开，计划已带过去。', again: '再次打开 {p}', close: '关闭' }
   };
 
   function lang() {
@@ -47,7 +47,7 @@
   function place(s) {
     s = String(s || '').trim();
     if (!s) return '';
-    if (/^[a-z0-9-]+$/.test(s)) s = s.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    if (/^[a-z0-9-]+$/.test(s)) s = s.replace(/-/g, ' ').replace(/(^|\s)(\S)/g, function (m, a, c) { return a + c.toUpperCase(); });
     return s;
   }
   function isoDate(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '')); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
@@ -125,12 +125,13 @@
       '.stb-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}',
       '.stb-list li{display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.35;opacity:0;transform:translateY(4px);animation:stbRow .28s ease forwards}',
       '.stb-list svg{flex:none;width:20px;height:20px;border-radius:50%;background:' + color + ';stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;padding:4px;box-sizing:border-box}',
+      '.stb-fid{font-size:13px;line-height:1.5;color:#2A2118;background:#FFF3EA;border-radius:8px;padding:10px 12px;margin:0 0 14px;opacity:0;animation:stbRow .28s ease forwards}',
       '.stb-open{display:flex;align-items:center;gap:10px;margin:0;padding-top:12px;border-top:1px solid rgba(42,33,24,.1);font-size:14px;color:#6B5B4D;opacity:0;animation:stbRow .28s ease forwards}',
       '.stb-spin{flex:none;width:16px;height:16px;border-radius:50%;border:2px solid rgba(42,33,24,.15);border-top-color:' + color + ';animation:stbSpin .8s linear infinite}',
       '@keyframes stbIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}',
       '@keyframes stbRow{to{opacity:1;transform:none}}',
       '@keyframes stbSpin{to{transform:rotate(360deg)}}',
-      '@media (prefers-reduced-motion:reduce){.stb-card,.stb-list li,.stb-open{animation:none;opacity:1;transform:none}.stb-spin{animation:none}}'
+      '@media (prefers-reduced-motion:reduce){.stb-card,.stb-list li,.stb-fid,.stb-open{animation:none;opacity:1;transform:none}.stb-spin{animation:none}}'
     ].join('');
   }
   function bgCSS(img) {
@@ -155,7 +156,8 @@
       '<p class="stb-eye"><span class="stb-w" aria-hidden="true">W</span>' + esc(tx.eye) + '</p>' +
       '<p class="stb-title">' + t + '</p>' +
       (li ? '<ul class="stb-list">' + li + '</ul>' : '') +
-      '<p class="stb-open" style="animation-delay:' + (120 + rows.length * 140) + 'ms"><span class="stb-spin" aria-hidden="true"></span>' + esc(fill(tx.open, { p: p.name })) + '</p>' +
+      '<p class="stb-fid" style="animation-delay:' + (120 + rows.length * 140) + 'ms">' + esc(tx.fid) + '</p>' +
+      '<p class="stb-open" style="animation-delay:' + (260 + rows.length * 140) + 'ms"><span class="stb-spin" aria-hidden="true"></span>' + esc(fill(tx.open, { p: p.name })) + '</p>' +
     '</div>';
   }
 

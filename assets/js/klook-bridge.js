@@ -12,7 +12,7 @@
 
   var MARK = '/affiliate/klook-train';
   var MARK_CN = '/affiliate/klook-china-train';
-  var HOLD_MS = 250;      // duración de la animación antes de redirigir
+  var HOLD_MS = 700;      // duración de la animación antes de redirigir
   var TOAST_MS = 6500;
 
   var T = {
@@ -28,41 +28,75 @@
 
   // Tarjeta de transición (la misma en la pestaña nueva y en el respaldo de esta pestaña)
   var CARD_CSS = [
-    '.klb-card{width:min(440px,100%);box-sizing:border-box;background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#2A2118;border:1px solid rgba(255,91,0,.22);border-radius:16px;padding:24px 24px 22px;box-shadow:0 18px 48px rgba(20,21,26,.22);font-family:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;animation:klbIn .22s cubic-bezier(.2,.7,.2,1) both}',
-    '.klb-brand{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#2A2118}',
-    '.klb-brand img{width:36px;height:36px;border-radius:10px;background:#fff;box-shadow:0 0 0 1px rgba(255,91,0,.25);padding:5px}',
-    '.klb-route{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0 0 16px}',
-    '.klb-route svg{width:18px;height:18px;flex:none;stroke:#FF5B00;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
-    '.klb-title{font-size:15px;font-weight:600;margin:0 0 4px}',
-    '.klb-body{font-size:14px;line-height:1.5;color:#6B5B4D;margin:0 0 16px}',
-    '.klb-track{display:flex;align-items:center;gap:12px;margin:0 0 16px}',
-    '.klb-node{flex:none;width:38px;height:38px;display:flex;align-items:center;justify-content:center}',
-    '.klb-node.is-glosx{background:#C10016;color:#fff;border-radius:10px;font-weight:700;font-size:19px;animation:klbPulse 1.4s ease-in-out infinite}',
-    '.klb-node.is-klook{width:42px;height:42px;background:#fff;border:2px solid #FF5B00;border-radius:50%;animation:klbPulseOrange 1.4s ease-in-out infinite}',
-    '.klb-node.is-klook img{width:24px;height:24px;border-radius:5px}',
-    '.klb-bar{flex:1;height:5px;border-radius:5px;background:rgba(255,91,0,.14);overflow:hidden}',
-    '.klb-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#C10016,#FF5B00);border-radius:5px;animation:klbFill 2.4s cubic-bezier(.1,.8,.3,1) forwards}',
-    '.klb-fid{font-size:13px;line-height:1.5;color:#2A2118;background:#FFF1E8;border-radius:8px;padding:10px 12px;margin:0}',
+    '.klb-card{position:relative;width:min(420px,100%);box-sizing:border-box;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#2A2118;border:1px solid rgba(255,255,255,.6);border-radius:16px;padding:22px 24px 20px;box-shadow:0 18px 48px rgba(20,21,26,.3);font-family:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;animation:klbIn .22s cubic-bezier(.2,.7,.2,1) both}',
+    '.klb-eye{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A6D58}',
+    '.klb-w{flex:none;width:22px;height:22px;border-radius:6px;background:#C10016;color:#fff;font-size:13px;font-weight:700;letter-spacing:0;display:flex;align-items:center;justify-content:center}',
+    '.klb-title{font-size:19px;line-height:1.3;font-weight:700;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}',
+    '.klb-title b{color:#D94E00}',
+    '.klb-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}',
+    '.klb-list li{display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.35;opacity:0;transform:translateY(4px);animation:klbRow .28s ease forwards}',
+    '.klb-list svg{flex:none;width:20px;height:20px;border-radius:50%;background:#FF5B00;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;padding:4px;box-sizing:border-box}',
+    '.klb-lab{min-width:58px;font-size:13px;color:#8A6D58}',
+    '.klb-fid{display:flex;gap:8px;font-size:13px;line-height:1.5;color:#2A2118;background:#FFF3EA;border-radius:8px;padding:10px 12px;margin:0 0 14px;opacity:0;animation:klbRow .28s ease forwards}',
+    '.klb-open{display:flex;align-items:center;gap:10px;margin:0;padding-top:12px;border-top:1px solid rgba(42,33,24,.1);font-size:14px;color:#6B5B4D;opacity:0;animation:klbRow .28s ease forwards}',
+    '.klb-spin{flex:none;width:16px;height:16px;border-radius:50%;border:2px solid rgba(42,33,24,.15);border-top-color:#FF5B00;animation:klbSpin .8s linear infinite}',
     '@keyframes klbIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}',
-    '@keyframes klbFill{from{width:6%}to{width:100%}}',
-    '@keyframes klbPulse{0%,100%{box-shadow:0 0 0 0 rgba(193,0,22,.35)}50%{box-shadow:0 0 0 8px rgba(193,0,22,0)}}',
-    '@keyframes klbPulseOrange{0%,100%{box-shadow:0 0 0 0 rgba(255,91,0,.45)}50%{box-shadow:0 0 0 9px rgba(255,91,0,0)}}',
-    '@media (prefers-reduced-motion:reduce){.klb-card,.klb-node.is-glosx,.klb-node.is-klook{animation:none}.klb-bar i{animation:none;width:100%}}'
+    '@keyframes klbRow{to{opacity:1;transform:none}}',
+    '@keyframes klbSpin{to{transform:rotate(360deg)}}',
+    '@media (prefers-reduced-motion:reduce){.klb-card,.klb-list li,.klb-fid,.klb-open{animation:none;opacity:1;transform:none}.klb-spin{animation:none}}'
   ].join('');
 
-  // Fondo: el naranja de Klook desde el primer fotograma, para generar confianza
-  var BG_CSS = [
-    '.bg1,.bg2{position:absolute;inset:0}',
-    // Shinkansen ya desenfocado en el archivo (sin filter, que cuelga Safari), URL absoluta porque la pestaña
-    // nueva es about:blank; encima, un velo naranja de Klook con un brillo claro detrás de la tarjeta
-    '.bg1{background:#FF5B00 url(https://glosx.app/assets/img/klook-bridge-bg.jpg) center/cover no-repeat;transform:scale(1.08);animation:klbDrift 9s ease-in-out infinite alternate}',
-    '.bg2{background:radial-gradient(55% 45% at 50% 42%,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 70%),linear-gradient(160deg,rgba(255,138,61,.78) 0%,rgba(255,91,0,.72) 60%,rgba(200,60,0,.78) 100%)}',
-    '@keyframes klbDrift{from{transform:scale(1.08)}to{transform:scale(1.14) translate(-1.5%,-1%)}}',
-    '@media (prefers-reduced-motion:reduce){.bg1{animation:none}}'
-  ].join('');
+  // Fondo: foto de la ciudad (sin filter: el blur de CSS cuelga Safari) bajo un velo oscuro cálido
+  function bgCSS(img) {
+    return [
+      '.bg1,.bg2{position:absolute;inset:0}',
+      '.bg1{background:#3a2a20 url(' + JSON.stringify(img).replace(/</g, '%3C') + ') center/cover no-repeat;transform:scale(1.06);animation:klbDrift 9s ease-in-out infinite alternate}',
+      '.bg2{background:radial-gradient(60% 50% at 50% 45%,rgba(20,21,26,.18) 0%,rgba(20,21,26,.55) 100%),linear-gradient(180deg,rgba(42,26,20,.25) 0%,rgba(20,21,26,.55) 100%)}',
+      '@keyframes klbDrift{from{transform:scale(1.06)}to{transform:scale(1.12) translate(-1.5%,-1%)}}',
+      '@media (prefers-reduced-motion:reduce){.bg1{animation:none}}'
+    ].join('');
+  }
 
   var PAGE_CSS = '*{box-sizing:border-box}html,body{height:100%;margin:0}' +
     'body{position:relative;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}.klb-card{position:relative}';
+
+
+  // 13-dic-2026: mismo diseño que el puente de hoteles («Tu viaje sigue»): se tildan la salida y la
+  // llegada (lo único que viaja en el enlace) sobre la foto de la ciudad que se está mirando.
+  var LOOK = {
+    en: { eye: 'Your trip continues', title: 'Passing your plan to {p}', open: 'Opening {p}…', from: 'From', to: 'To' },
+    es: { eye: 'Tu viaje sigue', title: 'Pasando tu plan a {p}', open: 'Abriendo {p}…', from: 'Salida', to: 'Llegada' },
+    fr: { eye: 'Votre voyage continue', title: 'Transfert de votre plan vers {p}', open: 'Ouverture de {p}…', from: 'Départ', to: 'Arrivée' },
+    de: { eye: 'Deine Reise geht weiter', title: 'Dein Plan geht an {p}', open: '{p} wird geöffnet…', from: 'Ab', to: 'Nach' },
+    it: { eye: 'Il tuo viaggio continua', title: 'Passiamo il tuo piano a {p}', open: 'Apertura di {p}…', from: 'Partenza', to: 'Arrivo' },
+    pt: { eye: 'A tua viagem continua', title: 'A passar o teu plano para {p}', open: 'A abrir {p}…', from: 'Partida', to: 'Chegada' },
+    ja: { eye: '旅の続き', title: '{p}にプランを引き継いでいます', open: '{p}を開いています…', from: '出発', to: '到着' },
+    zh: { eye: '继续您的行程', title: '正在把您的计划转到 {p}', open: '正在打开 {p}…', from: '出发', to: '到达' }
+  };
+  var PARTNER = 'Klook';
+  function lk() { var l = String(document.documentElement.lang || 'en').slice(0, 2).toLowerCase(); return LOOK[l] || LOOK.en; }
+
+  // foto de fondo: la más cercana al botón (plan) o la del destino de la ruta; si no hay, la de tren de siempre
+  var lastEl = null;
+  document.addEventListener('pointerdown', function (e) { lastEl = e.target; }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') lastEl = e.target; }, true);
+  function bgUrl(el) {
+    try {
+      var all = (getComputedStyle(el).backgroundImage || '').match(/url\((['"]?)(https?:[^'")]+)\1\)/g);
+      return all ? all[all.length - 1].replace(/^url\((['"]?)/, '').replace(/['"]?\)$/, '') : null;
+    } catch (e) { return null; }
+  }
+  function photo() {
+    for (var n = lastEl, i = 0; n && n !== document.body && i < 6; n = n.parentElement, i++) {
+      var ims = n.querySelectorAll ? n.querySelectorAll('img') : [];
+      for (var j = 0; j < ims.length; j++) {
+        var im = ims[j], s = im.currentSrc || im.src || '';
+        if (im.complete && im.naturalWidth >= 140 && /^https?:/.test(s) && !/\/fav\/|logo|\.svg(\?|$)/i.test(s)) return s;
+      }
+    }
+    var h = document.querySelector('.route-hero');
+    return (h && bgUrl(h)) || 'https://glosx.app/assets/img/klook-bridge-bg.jpg';
+  }
 
   var toast, toastTimer;
 
@@ -81,7 +115,7 @@
     }
     var k = String(slug || '').toLowerCase().replace(/[^a-z]/g, '');
     if (EN_CITY[k]) return EN_CITY[k];
-    return String(slug || '').replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    return String(slug || '').replace(/-/g, ' ').replace(/(^|\s)(\S)/g, function (m, a, c) { return a + c.toUpperCase(); });
   }
 
   function esc(s) {
@@ -95,21 +129,19 @@
   }
 
   function cardHTML(r, tx) {
+    var t = lk(), chk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     return '<div class="klb-card" role="status" aria-live="polite">' +
-      '<div class="klb-brand"><img src="https://glosx.app/assets/img/klook-logo.png" alt="Klook" width="36" height="36"><span>Klook</span></div>' +
-      '<p class="klb-route"><span>' + esc(r.from) + '</span>' +
-        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
-        '<span>' + esc(r.to) + '</span></p>' +
-      '<p class="klb-title">' + esc(tx.title) + '</p>' +
-      '<p class="klb-body">' + esc(tx.body) + '</p>' +
-      '<div class="klb-track" aria-hidden="true">' +
-        '<span class="klb-node is-glosx">W</span>' +
-        '<div class="klb-bar"><i></i></div>' +
-        '<span class="klb-node is-klook"><img src="https://glosx.app/assets/img/klook-logo.png" alt="" width="24" height="24"></span>' +
-      '</div>' +
-      '<p class="klb-fid">' + esc(tx.fidelity) + '</p>' +
+      '<p class="klb-eye"><span class="klb-w" aria-hidden="true">W</span>' + esc(t.eye) + '</p>' +
+      '<p class="klb-title">' + esc(t.title).replace('{p}', '<b>' + PARTNER + '</b>') + '</p>' +
+      '<ul class="klb-list">' +
+        '<li style="animation-delay:120ms">' + chk + '<span class="klb-lab">' + esc(t.from) + '</span><span>' + esc(r.from) + '</span></li>' +
+        '<li style="animation-delay:260ms">' + chk + '<span class="klb-lab">' + esc(t.to) + '</span><span>' + esc(r.to) + '</span></li>' +
+      '</ul>' +
+      '<p class="klb-fid" style="animation-delay:400ms">' + esc(tx.fidelity) + '</p>' +
+      '<p class="klb-open" style="animation-delay:540ms"><span class="klb-spin" aria-hidden="true"></span>' + esc(t.open.replace('{p}', PARTNER)) + '</p>' +
     '</div>';
   }
+
 
   // Documento completo que se escribe en la pestaña nueva; se redirige solo a Klook.
   function transitionDoc(url, r, tx, l) {
@@ -117,7 +149,7 @@
     return '<!DOCTYPE html><html lang="' + l + '"><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width,initial-scale=1">' +
       '<meta name="robots" content="noindex"><link rel="preconnect" href="https://voxa-production-dc15.up.railway.app"><link rel="preconnect" href="https://www.klook.com"><title>' + esc(tx.title) + '</title>' +
-      '<style>' + PAGE_CSS + BG_CSS + CARD_CSS + '</style></head><body>' +
+      '<style>' + PAGE_CSS + bgCSS(photo()) + CARD_CSS + '</style></head><body>' +
       '<div class="bg1"></div><div class="bg2"></div>' + cardHTML(r, tx) +
       '<script>try{window.opener=null}catch(e){}' +
       'var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;' +
@@ -168,10 +200,10 @@
 
   // ---- respaldo: la misma transición en esta pestaña y después se navega ----
   function sameTab(url, r, tx) {
-    if (!document.getElementById('klb-style-card')) {
+    if (true) {
       var st = document.createElement('style');
       st.id = 'klb-style-card';
-      st.textContent = '.klb-overlay{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}' + BG_CSS + CARD_CSS;
+      st.textContent = '.klb-overlay{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}' + bgCSS(photo()) + CARD_CSS;
       document.head.appendChild(st);
     }
     var overlay = document.createElement('div');
@@ -256,7 +288,7 @@
   // 13-dic-2026: puente de hoteles y actividades (Trip.com, Klook hotel, Booking, GYG, Klook experiencias)
   if (!document.querySelector('script[src*="stay-bridge.js"]')) {
     var sb = document.createElement('script');
-    sb.src = '/assets/js/stay-bridge.js?v=1';
+    sb.src = '/assets/js/stay-bridge.js?v=2';
     sb.defer = true;
     document.head.appendChild(sb);
   }
