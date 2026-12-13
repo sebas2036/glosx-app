@@ -78,9 +78,27 @@ function retenida(u) {
   const e = auditar(u).filter((x) => nueva || !LARGO.test(x));
   return (RETENIDAS[u] = e.length ? e : null);
 }
+// 13-dic-2026: páginas cuyo contenido cambió después de enviarlas (p. ej. descripciones nuevas). Archivo
+// scripts/data/reenviar-indexacion.txt, una por línea: URL<TAB>fecha del cambio (AAAA-MM-DD). Una URL vuelve a estar
+// pendiente en un canal si su último envío a ese canal es anterior a la fecha del cambio; al reenviarla queda al día.
+let REENVIO = null;
+function reenvio() {
+  if (REENVIO) return REENVIO;
+  REENVIO = {};
+  const f = path.join(ROOT, 'scripts/data/reenviar-indexacion.txt');
+  if (fs.existsSync(f)) for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
+    const [u, d] = l.trim().split('\t');
+    if (u && !u.startsWith('#') && /^\d{4}-\d{2}-\d{2}$/.test(d || '')) REENVIO[u] = d;
+  }
+  return REENVIO;
+}
+function pendiente(canal, u) {
+  const env = reg[canal][u], cambio = reenvio()[u];
+  return !env || (cambio && String(env).slice(0, 10) < cambio);
+}
 function pendientes(G, canal) {
   const out = [];
-  for (const k of ['prio', 'itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (!reg[canal][u] && !retenida(u)) out.push(u);
+  for (const k of ['prio', 'itin', 'usa', 'china', 'resto']) for (const u of G[k]) if (pendiente(canal, u) && !retenida(u)) out.push(u);
   return out;
 }
 function resumenRetenidas() {
@@ -138,7 +156,7 @@ function panel(G) {
   const ult = reg.corridas[reg.corridas.length - 1];
   const horas = ult ? (Date.now() - new Date(ult.cuando).getTime()) / 36e5 : Infinity;
   const fila = k => {
-    const t = G[k].length, g = G[k].filter(u => reg.google[u]).length, n = G[k].filter(u => reg.indexnow[u]).length;
+    const t = G[k].length, g = G[k].filter(u => !pendiente("google", u)).length, n = G[k].filter(u => !pendiente("indexnow", u)).length;
     return { k, t, g, n, rg: t - g, rn: t - n };
   };
   const filas = ['prio', 'itin', 'usa', 'china', 'resto'].map(fila);
