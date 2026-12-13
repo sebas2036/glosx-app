@@ -49,7 +49,7 @@ const PAGES = [
     meta: {
       de: ['KI-Reiseplaner für Europa — Zugreisen in Sekunden planen | WoW Train · glosx.app', 'Der KI-Reiseplaner für Züge in Europa. Beschreibe deine Reise in eigenen Worten und erhalte eine komplette Route mit Fahrplänen, Betreibern und Buchungslinks zu Omio.'],
       pt: ['Planeador de viagens com IA para a Europa — planeie viagens de comboio num instante | WoW Train · glosx.app', 'O planeador de viagens com IA para comboios europeus. Descreva a sua viagem por palavras suas e receba uma rota completa com horários, operadores e links de reserva na Omio.'],
-      zh: ['欧洲 AI 旅行规划器 — 几秒钟规划火车旅行 | WoW Train · glosx.app', '专为欧洲火车打造的 AI 旅行规划器。用平常的话描述你的行程，就能得到包含时刻、运营商和 Omio 订票链接的完整线路。'],
+      zh: ['欧洲 AI 旅行规划器 — 几秒钟规划火车旅行 | WoW Train · glosx.app', '专为欧洲火车打造的 AI 旅行规划器。用平常的话描述你的行程，就能得到包含时刻、运营商和 Omio 订票链接的完整线路。完全免费，无需注册，也能规划日本和中国的火车行程。'],
       ja: ['ヨーロッパのAI旅行プランナー — 鉄道旅行をすぐに計画 | WoW Train · glosx.app', 'ヨーロッパの鉄道のためのAI旅行プランナー。旅の希望をふだんの言葉で書くだけで、時刻、運行会社、Omioの予約リンクつきのルートが完成します。'] } },
   { id: 'explore', path: l => l === 'en' ? 'explore/index.html' : `${l}/explore/index.html`, url: l => l === 'en' ? '/explore/' : `/${l}/explore/`, langs: ['de', 'pt', 'zh'],
     inline: 'var T = ', extra: { zh: EXTRA_EA.explore },

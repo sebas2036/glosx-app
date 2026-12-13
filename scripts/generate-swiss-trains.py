@@ -107,7 +107,7 @@ T['it'] = dict(dir='it/treni-svizzera', tpl='it/rutas/index.html', home='/it/', 
    showcase='WoW Train è presente tra gli <a href="{sc}" rel="noopener">showcase di opentransportdata.swiss</a>.', dl='Collegamenti svizzeri')
 T['ja'] = dict(dir='ja/swiss-trains', tpl='ja/rutas/index.html', home='/ja/', all_routes='/ja/rutas/', back='&larr; すべての路線', suffix='ja/',
    title='スイスの列車時刻（SBBオープンデータ）· glosx.app',
-   desc='スイスの鉄道{n}区間の始発・終電・1日の直通本数・最速所要時間を、opentransportdata.swiss（SBB）のオープン時刻表から集計。表とCSV、路線ガイド付き。',
+   desc='スイスの鉄道{n}区間の始発・終電・1日の直通本数・最速所要時間を、opentransportdata.swiss（SBB）のオープン時刻表から集計。表とCSV、路線ガイド付き。チューリッヒ、ジュネーブ、ルツェルンなどの移動計画にそのまま使えます。',
    h1='スイスの列車', sub='スイスの{n}区間について、始発・終電・1日の直通本数・最速所要時間を、opentransportdata.swiss（SBB）の公式オープン時刻表からglosx.appが集計しました。',
    guides='スイスの路線ガイド', cols=['区間', '始発', '終電', '平日', '土曜', '日曜', '最速'],
    src='出典：opentransportdata.swiss（SBB）のオープン時刻表をもとにglosx.appが作成。', csv='CSVでデータをダウンロード',
