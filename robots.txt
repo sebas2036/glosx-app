@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://glosx.app/sitemap.xml
 Sitemap: https://glosx.app/sitemap-index.xml
-Sitemap: https://glosx.app/sitemap-zh.xml
