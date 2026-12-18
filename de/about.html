@@ -512,15 +512,7 @@
       applyLang(lang);
     }
 
-    (function() {
-      var bot = /googlebot|bingbot|yandex|duckduckbot|slurp|baiduspider|facebookexternalhit|twitterbot|linkedinbot|applebot|gptbot|chatgpt|claudebot|anthropic|bytespider|ccbot/i.test(navigator.userAgent || '');
-      var saved = null;
-      try { saved = localStorage.getItem('wt_lang'); } catch (e) {}
-      var br = (navigator.language || 'en').slice(0, 2).toLowerCase();
-      var lang = (saved && T[saved]) ? saved : (T[br] ? br : 'en');
-      if (!bot && lang !== 'en') { setLang(lang); return; }
-      applyLang('en');
-    })();
+    applyLang('de');
   </script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>
