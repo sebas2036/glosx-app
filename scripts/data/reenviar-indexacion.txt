@@ -1589,3 +1589,6 @@ https://glosx.app/rutas/frankfurt-berlin/	2026-12-13
 https://glosx.app/rutas/strasbourg-paris/	2026-12-13
 https://glosx.app/rutas/munich-vienna/	2026-12-13
 https://glosx.app/rutas/paris-london/	2026-12-13
+https://glosx.app/pt/about.html	2026-12-18
+https://glosx.app/de/about.html	2026-12-18
+https://glosx.app/zh/about.html	2026-12-18
