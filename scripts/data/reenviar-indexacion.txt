@@ -1592,3 +1592,5 @@ https://glosx.app/rutas/paris-london/	2026-12-13
 https://glosx.app/pt/about.html	2026-12-18
 https://glosx.app/de/about.html	2026-12-18
 https://glosx.app/zh/about.html	2026-12-18
+https://glosx.app/blog-japan-train-guide.html	2026-12-19
+https://glosx.app/es/blog-japan-train-guide.html	2026-12-19
