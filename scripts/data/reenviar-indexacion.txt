@@ -159,7 +159,7 @@ https://glosx.app/rutas/new-york-niagara-falls/zh/	2026-12-13
 https://glosx.app/rutas/london-liverpool/zh/	2026-12-13
 https://glosx.app/rutas/lisbon-madrid/zh/	2026-12-13
 https://glosx.app/rutas/madrid-barcelona/zh/	2026-12-13
-https://glosx.app/rutas/west-palm-beach-boca-raton/zh/	2026-12-13
+https://glosx.app/rutas/west-palm-beach-boca-raton/zh/	2026-12-19
 https://glosx.app/rutas/shanghai-guangzhou/ja/	2026-12-13
 https://glosx.app/rutas/nanning-beihai/zh/	2026-12-13
 https://glosx.app/rutas/kanazawa-nanao/zh/	2026-12-13
@@ -375,7 +375,7 @@ https://glosx.app/rutas/malaga-barcelona/zh/	2026-12-13
 https://glosx.app/rutas/hiroshima-kumamoto/zh/	2026-12-13
 https://glosx.app/rutas/nanning-beihai/ja/	2026-12-13
 https://glosx.app/rutas/huangshan-jingdezhen/ja/	2026-12-13
-https://glosx.app/rutas/orlando-boca-raton/ja/	2026-12-13
+https://glosx.app/rutas/orlando-boca-raton/ja/	2026-12-19
 https://glosx.app/rutas/newark-charlotte/zh/	2026-12-13
 https://glosx.app/rutas/washington-williamsburg/zh/	2026-12-13
 https://glosx.app/rutas/philadelphia-providence/zh/	2026-12-13
@@ -432,7 +432,7 @@ https://glosx.app/rutas/frankfurt-munich/ja/	2026-12-13
 https://glosx.app/rutas/zhengzhou-xian/zh/	2026-12-13
 https://glosx.app/rutas/tokyo-nagaoka/zh/	2026-12-13
 https://glosx.app/rutas/morioka-akita/ja/	2026-12-13
-https://glosx.app/rutas/miami-aventura/zh/	2026-12-13
+https://glosx.app/rutas/miami-aventura/zh/	2026-12-19
 https://glosx.app/rutas/boston-portland-maine/zh/	2026-12-13
 https://glosx.app/rutas/hakodate-shin-hakodate-hokuto/zh/	2026-12-13
 https://glosx.app/rutas/chicago-salt-lake-city/ja/	2026-12-13
@@ -524,7 +524,7 @@ https://glosx.app/rutas/fuzhou-guangzhou/ja/	2026-12-13
 https://glosx.app/rutas/philadelphia-baltimore/ja/	2026-12-13
 https://glosx.app/rutas/nanjing-yangzhou/ja/	2026-12-13
 https://glosx.app/rutas/madrid-valencia/zh/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-aventura/ja/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-aventura/ja/	2026-12-19
 https://glosx.app/rutas/miami-jacksonville/zh/	2026-12-13
 https://glosx.app/rutas/takayama-gero/ja/	2026-12-13
 https://glosx.app/rutas/los-angeles-sacramento/zh/	2026-12-13
@@ -670,7 +670,7 @@ https://glosx.app/rutas/washington-charlotte/ja/	2026-12-13
 https://glosx.app/rutas/sacramento-san-jose/zh/	2026-12-13
 https://glosx.app/rutas/tende-nice/ja/	2026-12-13
 https://glosx.app/rutas/raleigh-charlotte/ja/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-west-palm-beach/ja/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-west-palm-beach/ja/	2026-12-19
 https://glosx.app/rutas/harbin-changchun/ja/	2026-12-13
 https://glosx.app/rutas/paris-lourdes/ja/	2026-12-13
 https://glosx.app/rutas/boston-portland-maine/ja/	2026-12-13
@@ -726,7 +726,7 @@ https://glosx.app/rutas/los-angeles-san-diego/ja/	2026-12-13
 https://glosx.app/rutas/los-angeles-san-diego/zh/	2026-12-13
 https://glosx.app/rutas/okayama-kurashiki/ja/	2026-12-13
 https://glosx.app/rutas/miami-jacksonville/ja/	2026-12-13
-https://glosx.app/rutas/miami-fort-lauderdale/zh/	2026-12-13
+https://glosx.app/rutas/miami-fort-lauderdale/zh/	2026-12-19
 https://glosx.app/rutas/baltimore-trenton/zh/	2026-12-13
 https://glosx.app/rutas/guangzhou-shenzhen/zh/	2026-12-13
 https://glosx.app/rutas/chicago-grand-rapids/ja/	2026-12-13
@@ -757,7 +757,7 @@ https://glosx.app/rutas/seville-cordoba/zh/	2026-12-13
 https://glosx.app/rutas/new-haven-wilmington/zh/	2026-12-13
 https://glosx.app/rutas/beijing-guiyang/ja/	2026-12-13
 https://glosx.app/rutas/shanghai-wuhan/ja/	2026-12-13
-https://glosx.app/rutas/west-palm-beach-aventura/zh/	2026-12-13
+https://glosx.app/rutas/west-palm-beach-aventura/zh/	2026-12-19
 https://glosx.app/rutas/san-diego-santa-ana/ja/	2026-12-13
 https://glosx.app/rutas/chicago-miami/ja/	2026-12-13
 https://glosx.app/rutas/beijing-dalian/ja/	2026-12-13
@@ -767,7 +767,7 @@ https://glosx.app/rutas/london-liverpool/ja/	2026-12-13
 https://glosx.app/rutas/guangzhou-hangzhou/ja/	2026-12-13
 https://glosx.app/rutas/naples-sorrento/zh/	2026-12-13
 https://glosx.app/rutas/anaheim-oceanside/ja/	2026-12-13
-https://glosx.app/rutas/orlando-aventura/zh/	2026-12-13
+https://glosx.app/rutas/orlando-aventura/zh/	2026-12-19
 https://glosx.app/rutas/koblenz-mainz/zh/	2026-12-13
 https://glosx.app/rutas/beijing-datong/ja/	2026-12-13
 https://glosx.app/rutas/new-york-poughkeepsie/ja/	2026-12-13
@@ -905,7 +905,7 @@ https://glosx.app/rutas/beijing-hohhot/ja/	2026-12-13
 https://glosx.app/rutas/miami-raleigh/ja/	2026-12-13
 https://glosx.app/rutas/kyoto-gifu/zh/	2026-12-13
 https://glosx.app/rutas/madrid-granada/zh/	2026-12-13
-https://glosx.app/rutas/west-palm-beach-boca-raton/ja/	2026-12-13
+https://glosx.app/rutas/west-palm-beach-boca-raton/ja/	2026-12-19
 https://glosx.app/rutas/flagstaff-albuquerque/zh/	2026-12-13
 https://glosx.app/rutas/interlaken-lucerne/ja/	2026-12-13
 https://glosx.app/rutas/osaka-nagoya/zh/	2026-12-13
@@ -921,10 +921,10 @@ https://glosx.app/rutas/sendai-aomori/zh/	2026-12-13
 https://glosx.app/rutas/guangzhou-jinan/ja/	2026-12-13
 https://glosx.app/rutas/paris-marseille/ja/	2026-12-13
 https://glosx.app/rutas/osaka-kii-tanabe/zh/	2026-12-13
-https://glosx.app/rutas/miami-boca-raton/zh/	2026-12-13
-https://glosx.app/rutas/west-palm-beach-aventura/ja/	2026-12-13
+https://glosx.app/rutas/miami-boca-raton/zh/	2026-12-19
+https://glosx.app/rutas/west-palm-beach-aventura/ja/	2026-12-19
 https://glosx.app/rutas/hiroshima-okayama/zh/	2026-12-13
-https://glosx.app/rutas/miami-west-palm-beach/zh/	2026-12-13
+https://glosx.app/rutas/miami-west-palm-beach/zh/	2026-12-19
 https://glosx.app/rutas/kyoto-himeji/zh/	2026-12-13
 https://glosx.app/rutas/brno-vienna/ja/	2026-12-13
 https://glosx.app/rutas/tokyo-yamagata/zh/	2026-12-13
@@ -947,7 +947,7 @@ https://glosx.app/rutas/chicago-new-orleans/zh/	2026-12-13
 https://glosx.app/rutas/chicago-buffalo/zh/	2026-12-13
 https://glosx.app/rutas/hiroshima-fukuoka/zh/	2026-12-13
 https://glosx.app/rutas/tokyo-nagano/zh/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-west-palm-beach/zh/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-west-palm-beach/zh/	2026-12-19
 https://glosx.app/rutas/new-haven-bridgeport/zh/	2026-12-13
 https://glosx.app/rutas/chicago-champaign/ja/	2026-12-13
 https://glosx.app/rutas/amsterdam-bruges/ja/	2026-12-13
@@ -991,7 +991,7 @@ https://glosx.app/rutas/zhengzhou-luoyang/ja/	2026-12-13
 https://glosx.app/rutas/new-york-new-london/ja/	2026-12-13
 https://glosx.app/rutas/atlanta-new-orleans/zh/	2026-12-13
 https://glosx.app/rutas/washington-savannah/ja/	2026-12-13
-https://glosx.app/rutas/miami-west-palm-beach/ja/	2026-12-13
+https://glosx.app/rutas/miami-west-palm-beach/ja/	2026-12-19
 https://glosx.app/rutas/oakland-bakersfield/zh/	2026-12-13
 https://glosx.app/rutas/changsha-zhangjiajie/ja/	2026-12-13
 https://glosx.app/rutas/emeishan-leshan/zh/	2026-12-13
@@ -1001,7 +1001,7 @@ https://glosx.app/rutas/philadelphia-charlotte/ja/	2026-12-13
 https://glosx.app/rutas/philadelphia-savannah/ja/	2026-12-13
 https://glosx.app/rutas/hiroshima-fukuoka/ja/	2026-12-13
 https://glosx.app/rutas/guangzhou-qingdao/ja/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-boca-raton/ja/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-boca-raton/ja/	2026-12-19
 https://glosx.app/rutas/miami-orlando/ja/	2026-12-13
 https://glosx.app/rutas/graz-vienna/zh/	2026-12-13
 https://glosx.app/rutas/new-haven-hartford/zh/	2026-12-13
@@ -1038,7 +1038,7 @@ https://glosx.app/rutas/washington-charlottesville/ja/	2026-12-13
 https://glosx.app/rutas/baltimore-charleston/zh/	2026-12-13
 https://glosx.app/rutas/philadelphia-new-orleans/ja/	2026-12-13
 https://glosx.app/rutas/guangzhou-leshan/zh/	2026-12-13
-https://glosx.app/rutas/miami-aventura/ja/	2026-12-13
+https://glosx.app/rutas/miami-aventura/ja/	2026-12-19
 https://glosx.app/rutas/osaka-wakayama/zh/	2026-12-13
 https://glosx.app/rutas/jinan-qingdao/ja/	2026-12-13
 https://glosx.app/rutas/oslo-gothenburg/zh/	2026-12-13
@@ -1155,7 +1155,7 @@ https://glosx.app/rutas/san-diego-oceanside/zh/	2026-12-13
 https://glosx.app/rutas/new-orleans-charlotte/ja/	2026-12-13
 https://glosx.app/rutas/guangzhou-xian/ja/	2026-12-13
 https://glosx.app/rutas/chicago-emeryville/zh/	2026-12-13
-https://glosx.app/rutas/orlando-boca-raton/zh/	2026-12-13
+https://glosx.app/rutas/orlando-boca-raton/zh/	2026-12-19
 https://glosx.app/rutas/budapest-ljubljana/ja/	2026-12-13
 https://glosx.app/rutas/new-york-charleston/zh/	2026-12-13
 https://glosx.app/rutas/nice-monaco/ja/	2026-12-13
@@ -1212,7 +1212,7 @@ https://glosx.app/rutas/suzhou-hangzhou/zh/	2026-12-13
 https://glosx.app/rutas/sendai-ichinoseki/zh/	2026-12-13
 https://glosx.app/rutas/nanjing-hangzhou/zh/	2026-12-13
 https://glosx.app/rutas/zurich-geneva/ja/	2026-12-13
-https://glosx.app/rutas/orlando-aventura/ja/	2026-12-13
+https://glosx.app/rutas/orlando-aventura/ja/	2026-12-19
 https://glosx.app/rutas/fukuoka-hita/ja/	2026-12-13
 https://glosx.app/rutas/amsterdam-berlin/ja/	2026-12-13
 https://glosx.app/rutas/munich-berlin/ja/	2026-12-13
@@ -1238,7 +1238,7 @@ https://glosx.app/rutas/sendai-akita/zh/	2026-12-13
 https://glosx.app/rutas/florence-siena/zh/	2026-12-13
 https://glosx.app/rutas/zurich-geneva/zh/	2026-12-13
 https://glosx.app/rutas/xian-yinchuan/zh/	2026-12-13
-https://glosx.app/rutas/miami-fort-lauderdale/ja/	2026-12-13
+https://glosx.app/rutas/miami-fort-lauderdale/ja/	2026-12-19
 https://glosx.app/rutas/austin-fort-worth/ja/	2026-12-13
 https://glosx.app/rutas/osaka-nagoya/ja/	2026-12-13
 https://glosx.app/rutas/nanjing-suzhou/ja/	2026-12-13
@@ -1253,7 +1253,7 @@ https://glosx.app/rutas/marseille-nice/zh/	2026-12-13
 https://glosx.app/rutas/new-york-poughkeepsie/zh/	2026-12-13
 https://glosx.app/rutas/shinjuku-kawaguchiko/ja/	2026-12-13
 https://glosx.app/rutas/boston-williamsburg/zh/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-boca-raton/zh/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-boca-raton/zh/	2026-12-19
 https://glosx.app/rutas/tokyo-maibara/ja/	2026-12-13
 https://glosx.app/rutas/tokyo-odawara/ja/	2026-12-13
 https://glosx.app/rutas/new-york-wilmington/zh/	2026-12-13
@@ -1353,7 +1353,7 @@ https://glosx.app/rutas/los-angeles-oxnard/zh/	2026-12-13
 https://glosx.app/rutas/asakusa-nikko/zh/	2026-12-13
 https://glosx.app/rutas/san-diego-santa-barbara/zh/	2026-12-13
 https://glosx.app/rutas/atlanta-baltimore/ja/	2026-12-13
-https://glosx.app/rutas/miami-boca-raton/ja/	2026-12-13
+https://glosx.app/rutas/miami-boca-raton/ja/	2026-12-19
 https://glosx.app/rutas/shanghai-hangzhou/ja/	2026-12-13
 https://glosx.app/rutas/kanazawa-toyama/ja/	2026-12-13
 https://glosx.app/rutas/newark-pittsburgh/ja/	2026-12-13
@@ -1501,7 +1501,7 @@ https://glosx.app/rutas/richmond-raleigh/zh/	2026-12-13
 https://glosx.app/rutas/marseille-miramas/ja/	2026-12-13
 https://glosx.app/rutas/fukuoka-takeo-onsen/zh/	2026-12-13
 https://glosx.app/rutas/chicago-boston/zh/	2026-12-13
-https://glosx.app/rutas/fort-lauderdale-aventura/zh/	2026-12-13
+https://glosx.app/rutas/fort-lauderdale-aventura/zh/	2026-12-19
 https://glosx.app/rutas/sendai-aomori/ja/	2026-12-13
 https://glosx.app/rutas/new-york-hartford/zh/	2026-12-13
 https://glosx.app/rutas/graz-vienna/ja/	2026-12-13
@@ -1594,3 +1594,17 @@ https://glosx.app/de/about.html	2026-12-18
 https://glosx.app/zh/about.html	2026-12-18
 https://glosx.app/blog-japan-train-guide.html	2026-12-19
 https://glosx.app/es/blog-japan-train-guide.html	2026-12-19
+https://glosx.app/rutas/miami-orlando/	2026-12-19
+https://glosx.app/rutas/fort-lauderdale-orlando/	2026-12-19
+https://glosx.app/rutas/orlando-west-palm-beach/	2026-12-19
+https://glosx.app/rutas/orlando-aventura/	2026-12-19
+https://glosx.app/rutas/orlando-boca-raton/	2026-12-19
+https://glosx.app/rutas/miami-fort-lauderdale/	2026-12-19
+https://glosx.app/rutas/miami-west-palm-beach/	2026-12-19
+https://glosx.app/rutas/miami-boca-raton/	2026-12-19
+https://glosx.app/rutas/fort-lauderdale-boca-raton/	2026-12-19
+https://glosx.app/rutas/fort-lauderdale-west-palm-beach/	2026-12-19
+https://glosx.app/rutas/west-palm-beach-aventura/	2026-12-19
+https://glosx.app/rutas/west-palm-beach-boca-raton/	2026-12-19
+https://glosx.app/rutas/miami-aventura/	2026-12-19
+https://glosx.app/rutas/fort-lauderdale-aventura/	2026-12-19
