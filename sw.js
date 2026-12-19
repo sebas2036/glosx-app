@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v35';
+const CACHE_VERSION = 'v36';
 const CACHE_NAME = `glosx-static-${CACHE_VERSION}`;
 
 const PRECACHE_URLS = [
@@ -40,8 +40,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          // Solo se guardan respuestas buenas: un 404 o un error del servidor no debe quedar como copia sin conexión.
+          if (response.ok) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
           return response;
         })
         .catch(() => caches.match(request))
@@ -60,7 +63,7 @@ self.addEventListener('fetch', (event) => {
         cache.match(request).then((cached) => {
           const fetchPromise = fetch(request)
             .then((response) => {
-              cache.put(request, response.clone());
+              if (response.ok) cache.put(request, response.clone());
               return response;
             })
             .catch(() => cached);

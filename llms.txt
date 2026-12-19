@@ -2,7 +2,7 @@
 
 > Free train trip planner for 30 countries in Europe, plus Japan, China and the United States. Describe a trip in plain language and get a rail itinerary with routes, journey times, operators and booking links. Comprehensive route guides in 8 languages, plus open-data timetable pages built from official rail operator data. No account, no signup. Independent project by GLOSX, not affiliated with any rail operator.
 
-WoW Train is a website, not a mobile app. Bookings are completed on partner platforms (Omio for Europe, Klook for Japan and China); WoW Train never processes payments and earns an affiliate commission at no extra cost to the traveller. Prices shown on the site are indicative; the final fare is the one on the partner site for the chosen date.
+WoW Train is a website, not a mobile app. Bookings are completed on partner platforms (trains: Omio for Europe and the United States, Klook for Japan and China; hotels: Trip.com, with Booking.com in Europe and the United States, Rakuten Travel in Japan and Klook in China as a second option); WoW Train never processes payments and earns an affiliate commission at no extra cost to the traveller. Prices shown on the site are indicative; the final fare is the one on the partner site for the chosen date.
 
 ## AI & Machine Learning Integration (WebMCP)
 - [WebMCP AI Catalog](https://glosx.app/.well-known/ard.json): Structured metadata catalog for AI agents and LLMs to discover WoW Train tools and affiliate booking endpoints.
