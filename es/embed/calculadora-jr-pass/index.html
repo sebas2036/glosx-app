@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora del JR Pass · WoW Train</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://glosx.app/es/calculadora-jr-pass/" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="/assets/css/fonts.css?v=1" rel="stylesheet" />
+  <base target="_blank" />
+  <style>
+    :root { --bg:#fafaf8; --text:#14151a; --muted:#55565f; --red:#C10016; --line:rgba(20,21,26,.12); --card:#fff; --soft:#faf8f5; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:'Figtree',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.5; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:16px 20px; border-bottom:1.5px solid var(--text); }
+    nav a { color:var(--text); text-decoration:none; font-weight:600; }
+    header { max-width:960px; margin:0 auto; padding:40px 20px 8px; }
+    header h1 { font-size:30px; line-height:1.12; margin:0 0 12px; letter-spacing:-.6px; text-wrap:balance; }
+    header p { color:var(--muted); font-size:17px; max-width:680px; margin:0; }
+    main { max-width:960px; margin:0 auto; padding:8px 20px 64px; }
+    main h2 { font-size:20px; margin:36px 0 12px; }
+    .kpi { display:grid; grid-template-columns:1fr; gap:12px; margin-top:24px; }
+    .kpi div { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+    .kpi small { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); font-weight:700; }
+    .kpi strong { display:block; font-size:28px; font-variant-numeric:tabular-nums; color:var(--red); margin:2px 0; }
+    .kpi span { font-size:14px; }
+    .calc { display:grid; grid-template-columns:1fr; gap:20px; margin-top:28px; }
+    .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .box h2 { margin:0 0 6px; font-size:18px; }
+    .hint { color:var(--muted); font-size:14px; margin:0 0 12px; }
+    .pre { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; padding:0; list-style:none; }
+    .pre button, .days button, .clr { font:inherit; font-size:14px; padding:8px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; min-height:40px; }
+    .pre button:hover, .days button:hover { border-color:var(--red); }
+    .days { display:flex; gap:8px; flex-wrap:wrap; }
+    .days button[aria-pressed="true"] { background:var(--text); color:#fff; border-color:var(--text); }
+    .legs { list-style:none; margin:0; padding:0; }
+    .legs li { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid rgba(20,21,26,.07); }
+    .legs li:last-child { border-bottom:0; }
+    .legs li.on .ln { font-weight:700; }
+    .ln { font-size:15px; }
+    .ln small { display:block; color:var(--muted); font-size:13px; font-weight:400; font-variant-numeric:tabular-nums; }
+    .ct { display:flex; align-items:center; gap:6px; flex:none; }
+    .ct button { width:40px; height:40px; border-radius:10px; border:1px solid var(--line); background:var(--soft); font-size:20px; line-height:1; color:var(--text); cursor:pointer; }
+    .ct button:hover { border-color:var(--red); }
+    .ct output { min-width:22px; text-align:center; font-variant-numeric:tabular-nums; font-weight:700; }
+    button:focus-visible { outline:2px solid var(--red); outline-offset:2px; }
+    .res { position:sticky; top:12px; }
+    .bars { display:grid; gap:10px; margin:14px 0; }
+    .bar small { display:flex; justify-content:space-between; font-size:14px; color:var(--muted); }
+    .bar small b { color:var(--text); font-variant-numeric:tabular-nums; }
+    .bar i { display:block; height:12px; border-radius:0 6px 6px 0; background:var(--text); width:0; transition:width .25s ease; }
+    .bar.ps i { background:var(--red); }
+    .verdict { font-size:19px; font-weight:700; margin:8px 0 4px; text-wrap:balance; }
+    .sub { color:var(--muted); font-size:14px; margin:0 0 14px; }
+    .cta { display:block; text-align:center; background:var(--red); color:#fff; text-decoration:none; font-weight:700; padding:14px 18px; border-radius:12px; }
+    .cta.alt { background:var(--text); }
+    .noz { font-size:13px; color:var(--muted); background:var(--soft); border-radius:12px; padding:12px 14px; margin-top:14px; }
+    .clr { margin-top:12px; }
+    .tw { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+    table { border-collapse:collapse; width:100%; min-width:620px; font-size:14px; }
+    th, td { padding:10px 12px; text-align:left; border-bottom:1px solid rgba(20,21,26,.07); }
+    th { font-size:12px; text-transform:uppercase; letter-spacing:.6px; color:#6b6c75; background:var(--soft); }
+    td:nth-child(3) { font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr:last-child td { border-bottom:0; }
+    main a { color:var(--red); }
+    .qa section { border-bottom:1px solid var(--line); padding:14px 0; }
+    .qa h3 { font-size:17px; margin:0; text-wrap:balance; }
+    .qa p { margin:6px 0 0; color:var(--muted); max-width:70ch; }
+    .gl { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+    .gl a { display:inline-block; padding:8px 14px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--text); font-size:14px; background:var(--card); }
+    .gl a:hover { border-color:var(--red); }
+    .note { font-size:13px; color:#6b6c75; }
+    footer { text-align:center; padding:28px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+    footer a { color:var(--muted); }
+    @media (min-width:760px) { header h1 { font-size:40px; } .kpi { grid-template-columns:repeat(3,minmax(0,1fr)); } .calc { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); align-items:start; } }
+    @media (prefers-reduced-motion:reduce) { .bar i { transition:none; } }
+      body { background:var(--card); } main { padding:12px; max-width:none; } .calc { margin-top:0; } .legs { max-height:300px; overflow-y:auto; padding-right:6px; } .box { padding:14px; } .res { position:static; } .by { font-size:12px; color:var(--muted); text-align:center; margin:12px 0 0; } .by a { color:var(--muted); }
+    [hidden] { display:none !important; } .legs { max-height:240px; } .noz { display:none; } @media (max-width:599px) { .res { order:-1; } }
+    @media (min-width:600px) { .calc { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); } .legs { max-height:330px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="calc">
+      <section class="box" aria-labelledby="s1">
+        <h2 id="s1">Tus trayectos</h2>
+        <p class="hint">Cada trayecto es de ida. Toca + dos veces para ida y vuelta.</p>
+        <p class="hint" style="margin-bottom:6px">Prueba un ejemplo</p>
+        <ul class="pre"><li><button type="button" data-p="tk">Tokio–Kioto ida y vuelta</button></li><li><button type="button" data-p="gold">Tokio, Kioto, Nara, Osaka, Hiroshima</button></li><li><button type="button" data-p="goldair">Lo mismo, más Narita ida y vuelta</button></li><li><button type="button" data-p="south">Tokio a Kagoshima y vuelta</button></li></ul>
+        <ul class="legs"><li data-k="tokyo-kyoto" data-y="13970"><span class="ln">Tokio – Kioto<small>Nozomi · 13.970 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-shinosaka" data-y="14520"><span class="ln">Tokio – Shin-Osaka<small>Nozomi · 14.520 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-nagoya" data-y="11100"><span class="ln">Tokio – Nagoya<small>Nozomi · 11.100 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-hiroshima" data-y="19560"><span class="ln">Tokio – Hiroshima<small>Nozomi · 19.560 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="shinosaka-hiroshima" data-y="10750"><span class="ln">Shin-Osaka – Hiroshima<small>Nozomi · 10.750 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="shinosaka-hakata" data-y="15820"><span class="ln">Shin-Osaka – Hakata (Fukuoka)<small>Nozomi · 15.820 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="nagoya-kyoto" data-y="5500"><span class="ln">Nagoya – Kioto<small>Hikari · 5.500 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="hiroshima-hakata" data-y="8900"><span class="ln">Hiroshima – Hakata (Fukuoka)<small>Hikari · 8.900 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-kanazawa" data-y="14400"><span class="ln">Tokio – Kanazawa<small>Kagayaki · 14.400 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-nagano" data-y="8250"><span class="ln">Tokio – Nagano<small>Asama · 8.250 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="hakata-kumamoto" data-y="5640"><span class="ln">Hakata (Fukuoka) – Kumamoto<small>Sakura · 5.640 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="hakata-kagoshima" data-y="11750"><span class="ln">Hakata (Fukuoka) – Kagoshima-Chuo<small>Sakura · 11.750 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="kyoto-nara" data-y="720"><span class="ln">Kioto – Nara<small>JR Nara Line · 720 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="kyoto-shinosaka" data-y="580"><span class="ln">Kioto – Shin-Osaka<small>JR Kyoto Line · 580 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-narita" data-y="3140"><span class="ln">Tokio – Aeropuerto de Narita<small>Narita Express (N'EX) · 3.140 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li><li data-k="tokyo-sendai" data-y="11430"><span class="ln">Tokio – Sendai<small>Hayabusa · 11.430 ¥</small></span><span class="ct"><button type="button" class="m" aria-label="−">−</button><output>0</output><button type="button" class="p" aria-label="+">+</button></span></li></ul>
+        <button type="button" class="clr">Borrar</button>
+      </section>
+      <section class="box res" aria-labelledby="s2" aria-live="polite">
+        <h2 id="s2">El pase</h2>
+        <div class="days" role="group" aria-label="2. El pase"><button type="button" data-d="7" aria-pressed="true">7 días</button><button type="button" data-d="14" aria-pressed="false">14 días</button><button type="button" data-d="21" aria-pressed="false">21 días</button></div>
+        <div class="bars">
+          <div class="bar"><small>Billetes sueltos<b id="vs">0 ¥</b></small><i id="bs"></i></div>
+          <div class="bar ps"><small>JR Pass<b id="vp">50.000 ¥</b></small><i id="bp"></i></div>
+        </div>
+        <p class="verdict" id="vd">Agrega al menos un trayecto para ver el resultado.</p>
+        <p class="sub" id="vsb"></p>
+        <a class="cta" href="https://glosx.app/es/calculadora-jr-pass/?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=jrpass" target="_blank" rel="noopener">Ver el detalle completo</a><a id="cta" href="#" hidden></a>
+        <p class="noz">El Japan Rail Pass no cubre el Nozomi ni el Mizuho, los Shinkansen más rápidos. Con el Japan Rail Pass viajas en Hikari o Kodama, o compras un billete especial para el Nozomi: 4.960 ¥ Tokio–Kioto o Tokio–Shin-Osaka, 6.500 ¥ Tokio–Hiroshima, 4.960 ¥ Nagoya–Hiroshima.</p>
+      </section>
+    </div>
+    <p class="by">Tarifas consultadas el 19 de diciembre de 2026 en el buscador oficial de JR Central y en las páginas de JR East. <a href="https://glosx.app/es/calculadora-jr-pass/?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=jrpass">Calculadora del JR Pass de WoW Train (glosx.app)</a></p>
+  </main>
+  <script>
+  (function(){
+    var PASS={"7":50000,"14":80000,"21":100000}, PRE={"tk":{"tokyo-kyoto":2},"gold":{"tokyo-kyoto":1,"kyoto-nara":2,"kyoto-shinosaka":1,"shinosaka-hiroshima":1,"tokyo-hiroshima":1},"goldair":{"tokyo-narita":2,"tokyo-kyoto":1,"kyoto-nara":2,"kyoto-shinosaka":1,"shinosaka-hiroshima":1,"tokyo-hiroshima":1},"south":{"tokyo-hiroshima":1,"hiroshima-hakata":1,"hakata-kagoshima":2,"shinosaka-hakata":1,"kyoto-shinosaka":1,"tokyo-kyoto":1}}, L="es";
+    var S={win:"El JR Pass te ahorra {x} ¥ por adulto.",lose:"Te conviene comprar billetes sueltos: ahorras {x} ¥ por adulto.",even:"Empate: los dos cuestan lo mismo.",winSub:"El Japan Rail Pass también cubre los trenes locales de JR, como la línea Yamanote de Tokio, que esta calculadora no suma.",loseSub:"Te faltan {y} ¥ en trayectos para que el Japan Rail Pass se pague solo.",res0:"Agrega al menos un trayecto para ver el resultado.",ctaPass:"Ver el JR Pass en Klook",ctaSingle:"Buscar billetes sueltos en Klook"};
+    var days=7, q=document.querySelectorAll('.legs li'), cta=document.getElementById('cta'), base=cta.getAttribute('href');
+    function f(n){return n.toLocaleString(L==='es'?'de-DE':'en-US')}
+    function calc(){
+      var s=0, any=0; q.forEach(function(li){var n=+li.querySelector('output').value||0; li.classList.toggle('on',n>0); s+=n*(+li.dataset.y); any+=n});
+      var p=PASS[days], m=Math.max(s,p,1);
+      document.getElementById('vs').textContent=f(s)+' ¥'; document.getElementById('vp').textContent=f(p)+' ¥';
+      document.getElementById('bs').style.width=(s/m*100)+'%'; document.getElementById('bp').style.width=(p/m*100)+'%';
+      var vd=document.getElementById('vd'), sb=document.getElementById('vsb');
+      if(!any){vd.textContent=S.res0; sb.textContent=''; cta.textContent=S.ctaPass; cta.className='cta'; cta.href=base; return}
+      if(s>p){vd.textContent=S.win.replace('{x}',f(s-p)); sb.textContent=S.winSub; cta.textContent=S.ctaPass; cta.className='cta'; cta.href=base}
+      else if(s<p){vd.textContent=S.lose.replace('{x}',f(p-s)); sb.textContent=S.loseSub.replace('{y}',f(p-s)); cta.textContent=S.ctaSingle; cta.className='cta alt'; cta.href='https://voxa-production-dc15.up.railway.app/affiliate/klook-train?from=Tokyo&to=Kyoto&sub=jrcalc_single_'+L}
+      else {vd.textContent=S.even; sb.textContent=''; cta.textContent=S.ctaPass; cta.className='cta'; cta.href=base}
+    }
+    q.forEach(function(li){var o=li.querySelector('output');
+      li.querySelector('.p').addEventListener('click',function(){o.value=Math.min(9,(+o.value||0)+1); calc()});
+      li.querySelector('.m').addEventListener('click',function(){o.value=Math.max(0,(+o.value||0)-1); calc()}); });
+    document.querySelectorAll('.days button').forEach(function(b){b.addEventListener('click',function(){days=+b.dataset.d; document.querySelectorAll('.days button').forEach(function(x){x.setAttribute('aria-pressed',x===b)}); calc()})});
+    document.querySelectorAll('.pre button').forEach(function(b){b.addEventListener('click',function(){var P=PRE[b.dataset.p]; q.forEach(function(li){li.querySelector('output').value=P[li.dataset.k]||0}); calc(); try{gtag('event','jrpass_preset',{preset:b.dataset.p})}catch(e){}})});
+    document.querySelector('.clr').addEventListener('click',function(){q.forEach(function(li){li.querySelector('output').value=0}); calc()});
+    var eb=document.getElementById('embb'); if(eb) eb.addEventListener('click',function(){var a=document.getElementById('embc'); a.select(); try{navigator.clipboard.writeText(a.value)}catch(e){document.execCommand('copy')} eb.textContent="Copiado"; try{gtag('event','embed_copy',{tool:'jr_pass_calculator'})}catch(e){}});
+    cta.addEventListener('click',function(){try{gtag('event','klook_click',{partner:'klook',placement:'jr_pass_calculator',link_text:cta.textContent})}catch(e){}});
+  })();
+  </script>
+</body>
+</html>

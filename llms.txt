@@ -15,6 +15,9 @@ WoW Train is a website, not a mobile app. Bookings are completed on partner plat
   - Japan: [Tokyo to Kyoto](https://glosx.app/rutas/tokyo-kyoto/), [Tokyo to Osaka](https://glosx.app/rutas/tokyo-osaka/), [Tokyo to Kanazawa](https://glosx.app/rutas/tokyo-kanazawa/), [Osaka to Hiroshima](https://glosx.app/rutas/osaka-hiroshima/).
   - China: [Beijing to Shanghai](https://glosx.app/rutas/beijing-shanghai/), [Shanghai to Hangzhou](https://glosx.app/rutas/shanghai-hangzhou/), [Guangzhou to Hong Kong](https://glosx.app/rutas/guangzhou-hong-kong/), [Chengdu to Chongqing](https://glosx.app/rutas/chengdu-chongqing/).
 
+## Tools
+- [JR Pass calculator](https://glosx.app/jr-pass-calculator/) ([Spanish](https://glosx.app/es/calculadora-jr-pass/)): add Shinkansen and JR trips one way at a time and compare the total of single tickets with the 7, 14 and 21-day Japan Rail Pass (50,000 / 80,000 / 100,000 yen, adult, ordinary car). Uses 16 official JR fares checked on 19 December 2026 on the JR Central route search and JR East pages (reserved seat, weekday, regular season). Key results: a Tokyo, Kyoto, Nara, Osaka and Hiroshima loop costs 46,300 yen in single tickets, so the 7-day Japan Rail Pass does not pay off; adding the Narita Express to and from Narita Airport (3,140 yen each way) brings it to 52,580 yen, and then the 7-day Japan Rail Pass saves 2,580 yen. The Japan Rail Pass does not cover the Nozomi or Mizuho. Free embeddable version for blogs: https://glosx.app/embed/jr-pass-calculator/
+
 ## City Itineraries (day-by-day plans with where to stay)
 Day-by-day city itineraries built with AI and curated by WoW Train: morning, afternoon and evening plan for each day, three recommended areas to sleep, ticket links and the train routes that reach the city. 27 city plans in 8 languages. No prices or ratings are shown; bookings are completed on partner platforms.
 - [City itineraries (English)](https://glosx.app/itinerarios/): index of all plans.
