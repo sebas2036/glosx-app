@@ -3411,3 +3411,11 @@ https://glosx.app/rutas/nagoya-hamamatsu/pt/	2026-12-19
 https://glosx.app/rutas/kanazawa-kaga-onsen/pt/	2026-12-19
 https://glosx.app/rutas/tokyo-hiroshima/pt/	2026-12-19
 https://glosx.app/rutas/tokyo-morioka/it/	2026-12-19
+https://glosx.app/usa-trains/	2026-12-19
+https://glosx.app/es/usa-trains/	2026-12-19
+https://glosx.app/de/usa-trains/	2026-12-19
+https://glosx.app/fr/usa-trains/	2026-12-19
+https://glosx.app/it/usa-trains/	2026-12-19
+https://glosx.app/pt/usa-trains/	2026-12-19
+https://glosx.app/ja/usa-trains/	2026-12-19
+https://glosx.app/zh/usa-trains/	2026-12-19

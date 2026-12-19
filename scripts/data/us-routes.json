@@ -265,7 +265,7 @@
      }
     }
    },
-   "fastest_min": 175,
+   "fastest_min": 176,
    "services": [
     "Acela",
     "Cardinal",
@@ -275,7 +275,8 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 175
   },
   "philadelphia-washington": {
    "from": "Philadelphia",
@@ -391,7 +392,7 @@
      }
     }
    },
-   "fastest_min": 96,
+   "fastest_min": 103,
    "services": [
     "Acela",
     "Cardinal",
@@ -401,7 +402,8 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 96
   },
   "new-york-boston": {
    "from": "New York",
@@ -488,11 +490,12 @@
      }
     }
    },
-   "fastest_min": 221,
+   "fastest_min": 226,
    "services": [
     "Acela",
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 221
   },
   "boston-philadelphia": {
    "from": "Boston",
@@ -1213,7 +1216,7 @@
      }
     }
    },
-   "fastest_min": 51,
+   "fastest_min": 55,
    "services": [
     "Acela",
     "Cardinal",
@@ -1225,7 +1228,8 @@
     "Pennsylvanian",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 51
   },
   "washington-newark": {
    "from": "Washington",
@@ -1467,7 +1471,7 @@
      }
     }
    },
-   "fastest_min": 62,
+   "fastest_min": 65,
    "services": [
     "Acela",
     "Cardinal",
@@ -1477,7 +1481,8 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 62
   },
   "washington-baltimore": {
    "from": "Washington",
@@ -1892,12 +1897,13 @@
      }
     }
    },
-   "fastest_min": 128,
+   "fastest_min": 130,
    "services": [
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 128
   },
   "philadelphia-new-haven": {
    "from": "Philadelphia",
@@ -1990,12 +1996,13 @@
      }
     }
    },
-   "fastest_min": 173,
+   "fastest_min": 182,
    "services": [
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 173
   },
   "new-york-providence": {
    "from": "New York",
@@ -3101,14 +3108,15 @@
      }
     }
    },
-   "fastest_min": 140,
+   "fastest_min": 145,
    "services": [
     "Adirondack",
     "Empire Service",
     "Ethan Allen Express",
     "Lake Shore Limited",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 140
   },
   "boston-baltimore": {
    "from": "Boston",
@@ -3532,10 +3540,11 @@
      }
     }
    },
-   "fastest_min": 165,
+   "fastest_min": 170,
    "services": [
     "Mainline"
-   ]
+   ],
+   "fastest_min_both": 165
   },
   "washington-richmond": {
    "from": "Washington",
@@ -4112,11 +4121,12 @@
      }
     }
    },
-   "fastest_min": 1400,
+   "fastest_min": 1415,
    "services": [
     "Floridian",
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1400
   },
   "new-york-richmond": {
    "from": "New York",
@@ -4337,7 +4347,7 @@
      }
     }
    },
-   "fastest_min": 122,
+   "fastest_min": 123,
    "services": [
     "Acela",
     "Cardinal",
@@ -4347,7 +4357,8 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 122
   },
   "fort-lauderdale-west-palm-beach": {
    "from": "Fort Lauderdale",
@@ -4428,10 +4439,11 @@
      }
     }
    },
-   "fastest_min": 35,
+   "fastest_min": 36,
    "services": [
     "Mainline"
-   ]
+   ],
+   "fastest_min_both": 35
   },
   "newark-stamford": {
    "from": "Newark",
@@ -4622,12 +4634,13 @@
      }
     }
    },
-   "fastest_min": 117,
+   "fastest_min": 121,
    "services": [
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 117
   },
   "stamford-new-haven": {
    "from": "Stamford",
@@ -4720,12 +4733,13 @@
      }
     }
    },
-   "fastest_min": 40,
+   "fastest_min": 49,
    "services": [
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 40
   },
   "chicago-st-louis": {
    "from": "Chicago",
@@ -5537,11 +5551,12 @@
      }
     }
    },
-   "fastest_min": 83,
+   "fastest_min": 88,
    "services": [
     "Acela",
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 83
   },
   "baltimore-stamford": {
    "from": "Baltimore",
@@ -5830,12 +5845,13 @@
      }
     }
    },
-   "fastest_min": 480,
+   "fastest_min": 481,
    "services": [
     "Empire Service",
     "Lake Shore Limited",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 480
   },
   "baltimore-providence": {
    "from": "Baltimore",
@@ -6007,10 +6023,11 @@
      }
     }
    },
-   "fastest_min": 1324,
+   "fastest_min": 1354,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1324
   },
   "new-york-miami": {
    "from": "New York",
@@ -6091,10 +6108,11 @@
      }
     }
    },
-   "fastest_min": 1655,
+   "fastest_min": 1709,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1655
   },
   "philadelphia-orlando": {
    "from": "Philadelphia",
@@ -6175,10 +6193,11 @@
      }
     }
    },
-   "fastest_min": 1232,
+   "fastest_min": 1249,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1232
   },
   "philadelphia-miami": {
    "from": "Philadelphia",
@@ -6259,10 +6278,11 @@
      }
     }
    },
-   "fastest_min": 1563,
+   "fastest_min": 1604,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1563
   },
   "chicago-washington": {
    "from": "Chicago",
@@ -6519,10 +6539,11 @@
      }
     }
    },
-   "fastest_min": 1120,
+   "fastest_min": 1136,
    "services": [
     "California Zephyr"
-   ]
+   ],
+   "fastest_min_both": 1120
   },
   "chicago-miami": {
    "from": "Chicago",
@@ -6858,11 +6879,12 @@
      }
     }
    },
-   "fastest_min": 2629,
+   "fastest_min": 2637,
    "services": [
     "Southwest Chief",
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 2629
   },
   "new-york-atlanta": {
    "from": "New York",
@@ -6943,10 +6965,11 @@
      }
     }
    },
-   "fastest_min": 1099,
+   "fastest_min": 1123,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 1099
   },
   "new-york-new-orleans": {
    "from": "New York",
@@ -7027,10 +7050,11 @@
      }
     }
    },
-   "fastest_min": 1898,
+   "fastest_min": 1932,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 1898
   },
   "philadelphia-atlanta": {
    "from": "Philadelphia",
@@ -7111,10 +7135,11 @@
      }
     }
    },
-   "fastest_min": 999,
+   "fastest_min": 1025,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 999
   },
   "philadelphia-new-orleans": {
    "from": "Philadelphia",
@@ -7195,10 +7220,11 @@
      }
     }
    },
-   "fastest_min": 1798,
+   "fastest_min": 1834,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 1798
   },
   "washington-atlanta": {
    "from": "Washington",
@@ -7363,10 +7389,11 @@
      }
     }
    },
-   "fastest_min": 1657,
+   "fastest_min": 1662,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 1657
   },
   "atlanta-new-orleans": {
    "from": "Atlanta",
@@ -7447,10 +7474,11 @@
      }
     }
    },
-   "fastest_min": 770,
+   "fastest_min": 784,
    "services": [
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 770
   },
   "chicago-new-orleans": {
    "from": "Chicago",
@@ -7531,10 +7559,11 @@
      }
     }
    },
-   "fastest_min": 1170,
+   "fastest_min": 1182,
    "services": [
     "City of New Orleans"
-   ]
+   ],
+   "fastest_min_both": 1170
   },
   "chicago-boston": {
    "from": "Chicago",
@@ -7803,11 +7832,12 @@
      }
     }
    },
-   "fastest_min": 533,
+   "fastest_min": 548,
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 533
   },
   "chicago-st-paul": {
    "from": "Chicago",
@@ -7979,10 +8009,11 @@
      }
     }
    },
-   "fastest_min": 306,
+   "fastest_min": 320,
    "services": [
     "Wolverine"
-   ]
+   ],
+   "fastest_min_both": 306
   },
   "new-york-trenton": {
    "from": "New York",
@@ -8710,11 +8741,12 @@
      }
     }
    },
-   "fastest_min": 183,
+   "fastest_min": 189,
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ]
+   ],
+   "fastest_min_both": 183
   },
   "san-jose-emeryville": {
    "from": "San Jose",
@@ -8892,11 +8924,12 @@
      }
     }
    },
-   "fastest_min": 64,
+   "fastest_min": 65,
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ]
+   ],
+   "fastest_min_both": 64
   },
   "washington-trenton": {
    "from": "Washington",
@@ -9285,10 +9318,11 @@
      }
     }
    },
-   "fastest_min": 118,
+   "fastest_min": 126,
    "services": [
     "Gold Runner"
-   ]
+   ],
+   "fastest_min_both": 118
   },
   "new-york-charleston": {
    "from": "New York",
@@ -10103,11 +10137,12 @@
      }
     }
    },
-   "fastest_min": 187,
+   "fastest_min": 195,
    "services": [
     "Floridian",
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 187
   },
   "miami-jacksonville": {
    "from": "Miami",
@@ -10719,11 +10754,12 @@
      }
     }
    },
-   "fastest_min": 737,
+   "fastest_min": 750,
    "services": [
     "Carolinian",
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 737
   },
   "philadelphia-charlotte": {
    "from": "Philadelphia",
@@ -10810,11 +10846,12 @@
      }
     }
    },
-   "fastest_min": 637,
+   "fastest_min": 652,
    "services": [
     "Carolinian",
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 637
   },
   "washington-charlotte": {
    "from": "Washington",
@@ -11433,11 +11470,12 @@
      }
     }
    },
-   "fastest_min": 95,
+   "fastest_min": 102,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 95
   },
   "philadelphia-lancaster": {
    "from": "Philadelphia",
@@ -11524,11 +11562,12 @@
      }
     }
    },
-   "fastest_min": 63,
+   "fastest_min": 65,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 63
   },
   "boston-wilmington": {
    "from": "Boston",
@@ -12210,11 +12249,12 @@
      }
     }
    },
-   "fastest_min": 190,
+   "fastest_min": 196,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 190
   },
   "new-york-lancaster": {
    "from": "New York",
@@ -12301,11 +12341,12 @@
      }
     }
    },
-   "fastest_min": 158,
+   "fastest_min": 159,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 158
   },
   "albany-buffalo": {
    "from": "Albany",
@@ -12398,12 +12439,13 @@
      }
     }
    },
-   "fastest_min": 297,
+   "fastest_min": 309,
    "services": [
     "Empire Service",
     "Lake Shore Limited",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 297
   },
   "santa-barbara-anaheim": {
    "from": "Santa Barbara",
@@ -12484,10 +12526,11 @@
      }
     }
    },
-   "fastest_min": 212,
+   "fastest_min": 224,
    "services": [
     "Pacific Surfliner"
-   ]
+   ],
+   "fastest_min_both": 212
   },
   "emeryville-bakersfield": {
    "from": "Emeryville",
@@ -12568,10 +12611,11 @@
      }
     }
    },
-   "fastest_min": 357,
+   "fastest_min": 365,
    "services": [
     "Gold Runner"
-   ]
+   ],
+   "fastest_min_both": 357
   },
   "oakland-bakersfield": {
    "from": "Oakland",
@@ -12652,10 +12696,11 @@
      }
     }
    },
-   "fastest_min": 375,
+   "fastest_min": 377,
    "services": [
     "Gold Runner"
-   ]
+   ],
+   "fastest_min_both": 375
   },
   "emeryville-fresno": {
    "from": "Emeryville",
@@ -13483,10 +13528,11 @@
      }
     }
    },
-   "fastest_min": 249,
+   "fastest_min": 252,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 249
   },
   "new-york-new-london": {
    "from": "New York",
@@ -13819,10 +13865,11 @@
      }
     }
    },
-   "fastest_min": 1109,
+   "fastest_min": 1134,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1109
   },
   "orlando-newark": {
    "from": "Orlando",
@@ -14177,10 +14224,11 @@
      }
     }
    },
-   "fastest_min": 1017,
+   "fastest_min": 1029,
    "services": [
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 1017
   },
   "orlando-baltimore": {
    "from": "Orlando",
@@ -14597,10 +14645,11 @@
      }
     }
    },
-   "fastest_min": 665,
+   "fastest_min": 721,
    "services": [
     "Adirondack"
-   ]
+   ],
+   "fastest_min_both": 665
   },
   "denver-emeryville": {
    "from": "Denver",
@@ -14681,10 +14730,11 @@
      }
     }
    },
-   "fastest_min": 1999,
+   "fastest_min": 2008,
    "services": [
     "California Zephyr"
-   ]
+   ],
+   "fastest_min_both": 1999
   },
   "chicago-emeryville": {
    "from": "Chicago",
@@ -14765,10 +14815,11 @@
      }
     }
    },
-   "fastest_min": 3151,
+   "fastest_min": 3194,
    "services": [
     "California Zephyr"
-   ]
+   ],
+   "fastest_min_both": 3151
   },
   "denver-salt-lake-city": {
    "from": "Denver",
@@ -14933,10 +14984,11 @@
      }
     }
    },
-   "fastest_min": 2059,
+   "fastest_min": 2068,
    "services": [
     "California Zephyr"
-   ]
+   ],
+   "fastest_min_both": 2059
   },
   "miami-tampa": {
    "from": "Miami",
@@ -15185,10 +15237,11 @@
      }
     }
    },
-   "fastest_min": 105,
+   "fastest_min": 128,
    "services": [
     "Floridian"
-   ]
+   ],
+   "fastest_min_both": 105
   },
   "washington-tampa": {
    "from": "Washington",
@@ -15269,10 +15322,11 @@
      }
     }
    },
-   "fastest_min": 1343,
+   "fastest_min": 1359,
    "services": [
     "Floridian"
-   ]
+   ],
+   "fastest_min_both": 1343
   },
   "orlando-raleigh": {
    "from": "Orlando",
@@ -15353,10 +15407,11 @@
      }
     }
    },
-   "fastest_min": 851,
+   "fastest_min": 856,
    "services": [
     "Floridian"
-   ]
+   ],
+   "fastest_min_both": 851
   },
   "orlando-pittsburgh": {
    "from": "Orlando",
@@ -15437,10 +15492,11 @@
      }
     }
    },
-   "fastest_min": 1720,
+   "fastest_min": 1730,
    "services": [
     "Floridian"
-   ]
+   ],
+   "fastest_min_both": 1720
   },
   "chicago-raleigh": {
    "from": "Chicago",
@@ -15941,10 +15997,11 @@
      }
     }
    },
-   "fastest_min": 515,
+   "fastest_min": 608,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 515
   },
   "chicago-san-antonio": {
    "from": "Chicago",
@@ -16025,10 +16082,11 @@
      }
     }
    },
-   "fastest_min": 1861,
+   "fastest_min": 1956,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 1861
   },
   "dallas-austin": {
    "from": "Dallas",
@@ -16109,10 +16167,11 @@
      }
     }
    },
-   "fastest_min": 357,
+   "fastest_min": 389,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 357
   },
   "chicago-austin": {
    "from": "Chicago",
@@ -16193,10 +16252,11 @@
      }
     }
    },
-   "fastest_min": 1703,
+   "fastest_min": 1737,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 1703
   },
   "dallas-fort-worth": {
    "from": "Dallas",
@@ -16277,10 +16337,11 @@
      }
     }
    },
-   "fastest_min": 60,
+   "fastest_min": 67,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 60
   },
   "chicago-fort-worth": {
    "from": "Chicago",
@@ -16361,10 +16422,11 @@
      }
     }
    },
-   "fastest_min": 1406,
+   "fastest_min": 1415,
    "services": [
     "Texas Eagle"
-   ]
+   ],
+   "fastest_min_both": 1406
   },
   "dallas-st-louis": {
    "from": "Dallas",
@@ -17873,10 +17935,11 @@
      }
     }
    },
-   "fastest_min": 630,
+   "fastest_min": 637,
    "services": [
     "City of New Orleans"
-   ]
+   ],
+   "fastest_min_both": 630
   },
   "new-york-raleigh": {
    "from": "New York",
@@ -18125,10 +18188,11 @@
      }
     }
    },
-   "fastest_min": 687,
+   "fastest_min": 699,
    "services": [
     "Lake Shore Limited"
-   ]
+   ],
+   "fastest_min_both": 687
   },
   "boston-albany": {
    "from": "Boston",
@@ -18209,10 +18273,11 @@
      }
     }
    },
-   "fastest_min": 305,
+   "fastest_min": 320,
    "services": [
     "Lake Shore Limited"
-   ]
+   ],
+   "fastest_min_both": 305
   },
   "richmond-savannah": {
    "from": "Richmond",
@@ -18397,11 +18462,12 @@
      }
     }
    },
-   "fastest_min": 350,
+   "fastest_min": 378,
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 350
   },
   "buffalo-niagara-falls": {
    "from": "Buffalo",
@@ -18488,11 +18554,12 @@
      }
     }
    },
-   "fastest_min": 46,
+   "fastest_min": 61,
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ]
+   ],
+   "fastest_min_both": 46
   },
   "milwaukee-st-paul": {
    "from": "Milwaukee",
@@ -18579,11 +18646,12 @@
      }
     }
    },
-   "fastest_min": 348,
+   "fastest_min": 352,
    "services": [
     "Borealis",
     "Empire Builder"
-   ]
+   ],
+   "fastest_min_both": 348
   },
   "raleigh-charlotte": {
    "from": "Raleigh",
@@ -19155,7 +19223,7 @@
      }
     }
    },
-   "fastest_min": 31,
+   "fastest_min": 32,
    "services": [
     "Cardinal",
     "Carolinian",
@@ -19166,7 +19234,8 @@
     "Pennsylvanian",
     "Silver Meteor",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 31
   },
   "newark-wilmington": {
    "from": "Newark",
@@ -20630,12 +20699,13 @@
      }
     }
    },
-   "fastest_min": 81,
+   "fastest_min": 85,
    "services": [
     "California Zephyr",
     "Capitol Corridor",
     "Coast Starlight"
-   ]
+   ],
+   "fastest_min_both": 81
   },
   "oakland-davis": {
    "from": "Oakland",
@@ -20722,11 +20792,12 @@
      }
     }
    },
-   "fastest_min": 94,
+   "fastest_min": 95,
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ]
+   ],
+   "fastest_min_both": 94
   },
   "emeryville-martinez": {
    "from": "Emeryville",
@@ -21363,11 +21434,12 @@
      }
     }
    },
-   "fastest_min": 691,
+   "fastest_min": 695,
    "services": [
     "Floridian",
     "Silver Meteor"
-   ]
+   ],
+   "fastest_min_both": 691
   },
   "savannah-charleston": {
    "from": "Savannah",
@@ -21630,10 +21702,11 @@
      }
     }
    },
-   "fastest_min": 541,
+   "fastest_min": 547,
    "services": [
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 541
   },
   "richmond-raleigh": {
    "from": "Richmond",
@@ -21720,11 +21793,12 @@
      }
     }
    },
-   "fastest_min": 206,
+   "fastest_min": 214,
    "services": [
     "Carolinian",
     "Floridian"
-   ]
+   ],
+   "fastest_min_both": 206
   },
   "new-haven-wilmington": {
    "from": "New Haven",
@@ -21909,11 +21983,12 @@
      }
     }
    },
-   "fastest_min": 712,
+   "fastest_min": 730,
    "services": [
     "Carolinian",
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 712
   },
   "baltimore-charlotte": {
    "from": "Baltimore",
@@ -22000,11 +22075,12 @@
      }
     }
    },
-   "fastest_min": 562,
+   "fastest_min": 570,
    "services": [
     "Carolinian",
     "Crescent"
-   ]
+   ],
+   "fastest_min_both": 562
   },
   "richmond-providence": {
    "from": "Richmond",
@@ -22085,10 +22161,11 @@
      }
     }
    },
-   "fastest_min": 597,
+   "fastest_min": 606,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 597
   },
   "richmond-new-haven": {
    "from": "Richmond",
@@ -22169,10 +22246,11 @@
      }
     }
    },
-   "fastest_min": 484,
+   "fastest_min": 499,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 484
   },
   "richmond-stamford": {
    "from": "Richmond",
@@ -22253,10 +22331,11 @@
      }
     }
    },
-   "fastest_min": 437,
+   "fastest_min": 442,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 437
   },
   "baltimore-williamsburg": {
    "from": "Baltimore",
@@ -22589,10 +22668,11 @@
      }
     }
    },
-   "fastest_min": 328,
+   "fastest_min": 331,
    "services": [
     "Gold Runner"
-   ]
+   ],
+   "fastest_min_both": 328
   },
   "fort-lauderdale-boca-raton": {
    "from": "Fort Lauderdale",
@@ -23671,10 +23751,11 @@
      }
     }
    },
-   "fastest_min": 7,
+   "fastest_min": 11,
    "services": [
     "Pacific Surfliner"
-   ]
+   ],
+   "fastest_min_both": 7
   },
   "anaheim-oceanside": {
    "from": "Anaheim",
@@ -23755,10 +23836,11 @@
      }
     }
    },
-   "fastest_min": 71,
+   "fastest_min": 75,
    "services": [
     "Pacific Surfliner"
-   ]
+   ],
+   "fastest_min_both": 71
   },
   "newark-harrisburg": {
    "from": "Newark",
@@ -23845,11 +23927,12 @@
      }
     }
    },
-   "fastest_min": 171,
+   "fastest_min": 179,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 171
   },
   "newark-lancaster": {
    "from": "Newark",
@@ -23936,11 +24019,12 @@
      }
     }
    },
-   "fastest_min": 139,
+   "fastest_min": 142,
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ]
+   ],
+   "fastest_min_both": 139
   },
   "albany-poughkeepsie": {
    "from": "Albany",
@@ -24412,11 +24496,12 @@
      }
     }
    },
-   "fastest_min": 163,
+   "fastest_min": 165,
    "services": [
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 163
   },
   "chicago-champaign": {
    "from": "Chicago",
@@ -24699,12 +24784,13 @@
      }
     }
    },
-   "fastest_min": 296,
+   "fastest_min": 302,
    "services": [
     "Cardinal",
     "Crescent",
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 296
   },
   "philadelphia-lynchburg": {
    "from": "Philadelphia",
@@ -24791,11 +24877,12 @@
      }
     }
    },
-   "fastest_min": 377,
+   "fastest_min": 385,
    "services": [
     "Crescent",
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 377
   },
   "washington-lynchburg": {
    "from": "Washington",
@@ -25057,11 +25144,12 @@
      }
     }
    },
-   "fastest_min": 201,
+   "fastest_min": 208,
    "services": [
     "Northeast Regional",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 201
   },
   "new-york-hartford": {
    "from": "New York",
@@ -25251,13 +25339,14 @@
      }
     }
    },
-   "fastest_min": 78,
+   "fastest_min": 83,
    "services": [
     "Amtrak Hartford Line",
     "Northeast Regional",
     "Valley Flyer",
     "Vermonter"
-   ]
+   ],
+   "fastest_min_both": 78
   },
   "new-haven-hartford": {
    "from": "New Haven",
@@ -25443,10 +25532,11 @@
      }
     }
    },
-   "fastest_min": 470,
+   "fastest_min": 511,
    "services": [
     "Adirondack"
-   ]
+   ],
+   "fastest_min_both": 470
   },
   "emeryville-salt-lake-city": {
    "from": "Emeryville",
@@ -25863,10 +25953,11 @@
      }
     }
    },
-   "fastest_min": 335,
+   "fastest_min": 362,
    "services": [
     "Southwest Chief"
-   ]
+   ],
+   "fastest_min_both": 335
   },
   "kansas-city-albuquerque": {
    "from": "Kansas City",
@@ -26031,10 +26122,11 @@
      }
     }
    },
-   "fastest_min": 505,
+   "fastest_min": 514,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 505
   },
   "washington-norfolk": {
    "from": "Washington",
@@ -26115,10 +26207,11 @@
      }
     }
    },
-   "fastest_min": 269,
+   "fastest_min": 274,
    "services": [
     "Northeast Regional"
-   ]
+   ],
+   "fastest_min_both": 269
   },
   "san-diego-san-luis-obispo": {
    "from": "San Diego",
