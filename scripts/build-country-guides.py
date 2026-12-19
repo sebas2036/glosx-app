@@ -83,6 +83,68 @@ GUIDE = {
               'fr': ['Accueil', 'Trains aux États-Unis'], 'it': ['Home', 'Treni negli Stati Uniti'], 'pt': ['Início', 'Comboios nos Estados Unidos'],
               'ja': ['ホーム', 'アメリカの鉄道'], 'zh': ['首页', '美国火车']},
   },
+  'jp': {
+    'slug': {'en': 'japan-train-guide', 'es': 'guia-tren-japon', 'de': 'zug-reisefuehrer-japan', 'fr': 'guide-train-japon',
+             'it': 'guida-treni-giappone', 'pt': 'guia-comboio-japao', 'ja': 'japan-train-guide', 'zh': 'japan-train-guide'},
+    'shell': 'tokyo-kyoto',
+    'hero': 'https://images.pexels.com/photos/23345456/pexels-photo-23345456.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    'top': ['tokyo-kyoto', 'tokyo-osaka', 'osaka-kyoto', 'tokyo-hiroshima', 'narita-tokyo', 'shinjuku-kawaguchiko', 'tokyo-kanazawa',
+            'osaka-hiroshima', 'kyoto-nagoya', 'tokyo-nagano', 'osaka-fukuoka', 'tokyo-sendai'],
+    'title': {'en': 'Traveling by Train in Japan: Complete Guide (Shinkansen and JR)',
+              'es': 'Viajar en tren por Japón: guía completa (Shinkansen y JR)',
+              'de': 'Mit dem Zug durch Japan: der komplette Ratgeber (Shinkansen und JR)',
+              'fr': 'Voyager en train au Japon : le guide complet (Shinkansen et JR)',
+              'it': 'Viaggiare in treno in Giappone: la guida completa (Shinkansen e JR)',
+              'pt': 'Viajar de comboio no Japão: guia completo (Shinkansen e JR)',
+              'ja': '日本の鉄道旅行ガイド：新幹線とJRの乗り方', 'zh': '日本火车出行完全指南（新干线与 JR）'},
+    'h1': {'en': 'Traveling by train in Japan', 'es': 'Viajar en tren por Japón', 'de': 'Mit dem Zug durch Japan',
+           'fr': 'Voyager en train au Japon', 'it': 'Viaggiare in treno in Giappone', 'pt': 'Viajar de comboio no Japão',
+           'ja': '日本を鉄道で旅する', 'zh': '在日本乘火车出行'},
+    'badge': {'en': 'Travel guide · Japan', 'es': 'Guía de viaje · Japón', 'de': 'Reiseratgeber · Japan', 'fr': 'Guide de voyage · Japon',
+              'it': 'Guida di viaggio · Giappone', 'pt': 'Guia de viagem · Japão', 'ja': '旅行ガイド · 日本', 'zh': '出行指南 · 日本'},
+    'desc': {'en': 'What is the same on every JR and Shinkansen trip: punctuality, platform markings, luggage rules, seat reservations, train manners, the Japan Visitor Hotline and useful phrases. From JR and JNTO official pages.',
+             'es': 'Lo que es igual en todos los viajes en JR y Shinkansen: puntualidad, marcas del andén, normas de equipaje, reservas de asiento, costumbres a bordo, la línea de ayuda para visitantes y frases útiles. Con fuentes oficiales de JR y JNTO.',
+             'de': 'Was bei jeder Fahrt mit JR und Shinkansen gleich ist: Pünktlichkeit, Markierungen am Bahnsteig, Gepäckregeln, Sitzplatzreservierung, Verhalten im Zug, die Japan Visitor Hotline und nützliche Sätze. Nach offiziellen Seiten von JR und JNTO.',
+             'fr': 'Ce qui est identique sur tous les trajets JR et Shinkansen : ponctualité, marquages sur le quai, règles pour les bagages, réservation de siège, savoir-vivre à bord, la Japan Visitor Hotline et phrases utiles. D’après les pages officielles de JR et de la JNTO.',
+             'it': 'Ciò che vale per ogni viaggio con JR e Shinkansen: puntualità, segnaletica sul binario, regole per i bagagli, prenotazione del posto, buone maniere a bordo, la Japan Visitor Hotline e frasi utili. Dalle pagine ufficiali di JR e JNTO.',
+             'pt': 'O que é igual em todas as viagens de JR e Shinkansen: pontualidade, marcações na plataforma, regras de bagagem, reserva de lugar, regras de comportamento a bordo, a Japan Visitor Hotline e frases úteis. Com páginas oficiais da JR e da JNTO.',
+             'ja': 'JR と新幹線のどの列車にも共通すること：時間の正確さ、ホームの乗車位置、荷物のルール、座席の予約、車内のマナー、訪日外国人向けホットライン、役に立つフレーズ。JR と JNTO の公式情報にもとづいています。',
+             'zh': 'JR 和新干线每趟列车都通用的规定：准点、站台标记、行李规定、座位预订、车上礼仪、访日旅客热线和实用短语。信息来自 JR 和日本国家旅游局官方网页。'},
+    'lead': {'en': 'These rules apply to every JR and Shinkansen trip in Japan. Each route guide keeps only what is specific to that train: journey time, train names, luggage rules for that line.',
+             'es': 'Estas normas valen para cualquier viaje en JR y Shinkansen por Japón. Cada guía de ruta guarda solo lo propio de ese tren: duración, nombres de los trenes y reglas de equipaje de esa línea.',
+             'de': 'Diese Regeln gelten für jede Fahrt mit JR und Shinkansen in Japan. Jeder Streckenführer zeigt nur, was für diesen Zug gilt: Fahrzeit, Zugnamen und Gepäckregeln dieser Linie.',
+             'fr': 'Ces règles valent pour tous les trajets JR et Shinkansen au Japon. Chaque guide d’itinéraire ne garde que ce qui est propre à ce train : durée, noms des trains et règles de bagages de cette ligne.',
+             'it': 'Queste regole valgono per ogni viaggio con JR e Shinkansen in Giappone. Ogni guida di percorso tiene solo ciò che riguarda quel treno: durata, nomi dei treni e regole per i bagagli di quella linea.',
+             'pt': 'Estas regras valem para qualquer viagem de JR e Shinkansen no Japão. Cada guia de rota mostra só o que é próprio desse comboio: duração, nomes dos comboios e regras de bagagem dessa linha.',
+             'ja': 'ここにある決まりは、日本の JR と新幹線のどの旅にも当てはまります。各ルートのガイドには、その列車だけの情報（所要時間、列車名、その路線の荷物のルール）を載せています。',
+             'zh': '以下规定适用于日本所有 JR 和新干线行程。每条线路指南只保留该列车特有的信息：行程时间、车次名称和该线路的行李规定。'},
+    'op_title': {}, 'op_anchor': {'JR': 'jr'},
+    'route_h2': {'en': 'Good to know for this route', 'es': 'Lo que conviene saber de esta ruta', 'de': 'Gut zu wissen für diese Strecke',
+                 'fr': 'Bon à savoir pour ce trajet', 'it': 'Da sapere su questo percorso', 'pt': 'O que convém saber desta rota',
+                 'ja': 'このルートで知っておきたいこと', 'zh': '这条线路的实用信息'},
+    'route_link': {'en': 'Platform manners, luggage on JR trains, the visitor hotline and useful phrases are the same on every trip: read our <a href="{url}">guide to traveling by train in Japan</a>.',
+                   'es': 'Las costumbres en el andén, el equipaje en los trenes de JR, la línea de ayuda para visitantes y las frases útiles son iguales en todos los viajes: lo tienes en nuestra <a href="{url}">guía para viajar en tren por Japón</a>.',
+                   'de': 'Verhalten am Bahnsteig, Gepäck in JR-Zügen, die Hotline für Besucher und nützliche Sätze sind bei jeder Fahrt gleich: alles steht in unserem <a href="{url}">Ratgeber für Zugreisen in Japan</a>.',
+                   'fr': 'Le savoir-vivre sur le quai, les bagages dans les trains JR, la ligne d’aide pour les visiteurs et les phrases utiles sont les mêmes sur tous les trajets : tout est dans notre <a href="{url}">guide pour voyager en train au Japon</a>.',
+                   'it': 'Le buone maniere sul binario, i bagagli sui treni JR, la linea di assistenza per i visitatori e le frasi utili sono uguali in ogni viaggio: trovi tutto nella nostra <a href="{url}">guida per viaggiare in treno in Giappone</a>.',
+                   'pt': 'As regras na plataforma, a bagagem nos comboios da JR, a linha de apoio aos visitantes e as frases úteis são iguais em todas as viagens: está tudo no nosso <a href="{url}">guia para viajar de comboio no Japão</a>.',
+                   'ja': 'ホームでのマナー、JR の荷物のルール、訪日外国人向けホットライン、役に立つフレーズはどの列車でも同じです。詳しくは<a href="{url}">日本の鉄道旅行ガイド</a>をご覧ください。',
+                   'zh': '站台礼仪、JR 列车的行李规定、访日旅客热线和实用短语在所有行程中都一样：详见我们的<a href="{url}">日本火车出行指南</a>。'},
+    'routes_h2': {'en': 'Train routes in Japan', 'es': 'Rutas en tren por Japón', 'de': 'Zugstrecken in Japan', 'fr': 'Trajets en train au Japon',
+                  'it': 'Percorsi in treno in Giappone', 'pt': 'Rotas de comboio no Japão', 'ja': '日本の鉄道ルート', 'zh': '日本火车线路'},
+    'hub': {'en': 'See every route and the fastest journey times in our <a href="{hub}">Japan train guide</a>.',
+            'es': 'Todas las rutas y los tiempos más rápidos están en nuestra <a href="{hub}">guía de trenes en Japón</a>.',
+            'de': 'Alle Strecken und die schnellsten Fahrzeiten findest du in unserem <a href="{hub}">Bahnführer für Japan</a>.',
+            'fr': 'Tous les trajets et les temps de parcours les plus rapides sont dans notre <a href="{hub}">guide du train au Japon</a>.',
+            'it': 'Tutti i percorsi e i tempi più rapidi sono nella nostra <a href="{hub}">guida ai treni in Giappone</a>.',
+            'pt': 'Todas as rotas e os tempos mais rápidos estão no nosso <a href="{hub}">guia de comboios no Japão</a>.',
+            'ja': 'すべてのルートと最速の所要時間は<a href="{hub}">日本の鉄道ガイド</a>にあります。',
+            'zh': '所有线路和最快行程时间请见我们的<a href="{hub}">日本火车指南</a>。'},
+    'hub_url': {l: ('/blog-japan-train-guide.html' if l == 'en' else f'/{l}/blog-japan-train-guide.html') for l in ('en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh')},
+    'crumb': {'en': ['Home', 'Trains in Japan'], 'es': ['Inicio', 'Trenes en Japón'], 'de': ['Startseite', 'Züge in Japan'],
+              'fr': ['Accueil', 'Trains au Japon'], 'it': ['Home', 'Treni in Giappone'], 'pt': ['Início', 'Comboios no Japão'],
+              'ja': ['ホーム', '日本の鉄道'], 'zh': ['首页', '日本火车']},
+  },
 }
 
 
@@ -117,6 +179,9 @@ def parse_tg(sec):
 
 
 def load_group(cc):
+    if cc == 'jp':
+        return {os.path.basename(os.path.dirname(f)): 'JR' for f in sorted(__import__('glob').glob(os.path.join(ROOT, 'rutas/*/index.html')))
+                if 'affiliate/klook-train' in open(f, encoding='utf8').read()}
     routes = json.load(open(os.path.join(ROOT, 'scripts/data/us-routes.json'), encoding='utf8'))['routes']
     return {s: ('Amtrak' if r['operator'].startswith('Amtrak') else r['operator']) for s, r in routes.items()}
 
@@ -128,8 +193,9 @@ def classify(cc, lang, ops):
     for slug, op in ops.items():
         p = page_path(slug, lang)
         if not os.path.exists(p): continue
-        m = TG_RE.search(open(p, encoding='utf8').read())
-        if not m: continue
+        txt = open(p, encoding='utf8').read()
+        m = TG_RE.search(txt)
+        if not m or 'class="tg-guide"' in txt: continue  # ya convertida: no sirve para clasificar
         n[op] += 1
         head = None
         seen = set()
@@ -180,14 +246,19 @@ def build_guide(cc, lang, ops, general, sample, order, n, shell_slug):
     srcs = []
     for op in sorted(general, key=lambda o: -n[o]):
         if not general[op]: continue
-        parts.append(f'<h2 id="{G["op_anchor"].get(op, op.lower())}">{G["op_title"].get(op, {}).get(lang, op)}</h2>')
+        if len([o for o in general if general[o]]) > 1:
+            parts.append(f'<h2 id="{G["op_anchor"].get(op, op.lower())}">{G["op_title"].get(op, {}).get(lang, op)}</h2>')
+        else:
+            parts.append(f'<span id="{G["op_anchor"].get(op, op.lower())}"></span>')
         byhead = collections.OrderedDict()
         for k in order[op]:
             if k not in general[op]: continue
             head, li, isphr = sample[op][k]
             byhead.setdefault((head, isphr), []).append(li)
+        printed = set()
         for (head, isphr), lis in byhead.items():
-            parts.append(f'<h3>{head}</h3>' if head else '')
+            if head and head not in printed:
+                parts.append(f'<h3>{head}</h3>'); printed.add(head)
             parts.append(f'<ul{" class=\"tg-phr\"" if isphr else ""}>' + ''.join(f'<li>{x}</li>' for x in lis) + '</ul>')
         # fuentes del operador (de una ruta del grupo)
         for slug, o in ops.items():
@@ -197,8 +268,11 @@ def build_guide(cc, lang, ops, general, sample, order, n, shell_slug):
                 s = [b[1] for b in parse_tg(m.group(0)) if b[0] == 'src']
                 if s: parts.append(f'<p class="tg-src">{s[0]}</p>'); break
     # enlaces a las rutas con más demanda (score del archivo de datos)
-    routes = json.load(open(os.path.join(ROOT, 'scripts/data/us-routes.json'), encoding='utf8'))['routes']
-    top = sorted(routes.items(), key=lambda x: -x[1]['score'])[:12]
+    if G.get('top'):
+        top = [(s, {'from': s, 'to': ''}) for s in G['top']]
+    else:
+        routes = json.load(open(os.path.join(ROOT, 'scripts/data/us-routes.json'), encoding='utf8'))['routes']
+        top = sorted(routes.items(), key=lambda x: -x[1]['score'])[:12]
     def rname(s, r):
         m = re.search(r'train-segment-title">([^<]+)<', open(page_path(s, lang), encoding='utf8').read())
         return m.group(1).strip().replace('→', '&rarr;') if m else f'{r["from"]} &rarr; {r["to"]}'
@@ -214,7 +288,6 @@ def build_guide(cc, lang, ops, general, sample, order, n, shell_slug):
     for a in ('property="og:title"', 'name="twitter:title"'):
         h = re.sub(rf'(<meta {a} content=")[^"]*', lambda m: m.group(1) + H.escape(title), h)
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h)
-    h = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*', lambda m: m.group(1) + 'https://glosx.app' + G['hero'], h)
     h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, h)
     def alt(m):
         lg = m.group(1); l2 = {'zh-Hans': 'zh', 'x-default': 'en'}.get(lg, lg)
@@ -224,7 +297,9 @@ def build_guide(cc, lang, ops, general, sample, order, n, shell_slug):
     h = re.sub(rf'/rutas/{shell_slug}/(?:(de|es|fr|it|pt|ja|zh)/)?', lambda m: guide_url(cc, m.group(1) or 'en'), h)
     h = re.sub(r'<h1>.*?</h1>', f'<h1>{G["h1"][lang]}</h1>', h, count=1, flags=re.S)
     h = re.sub(r'(<span class="badge">)[^<]*', lambda m: m.group(1) + G['badge'][lang], h, count=1)
-    h = re.sub(r'url\((["\']?)/assets/img/ciudades/[^)"\']+\1\)', f"url('{G['hero']}')", h)
+    h = re.sub(r'(\.route-hero \{[^}]*?)url\([^)]*\)', lambda m: m.group(1) + f"url('{G['hero']}')", h, count=1)
+    if G['hero'].startswith('/'):
+        h = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*', lambda m: m.group(1) + 'https://glosx.app' + G['hero'], h)
     # JSON-LD propio de la guía
     c1, c2 = G['crumb'][lang]
     home = 'https://glosx.app/' + ('' if lang == 'en' else lang + '/')
@@ -247,14 +322,14 @@ def build_guide(cc, lang, ops, general, sample, order, n, shell_slug):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cc'); ap.add_argument('--langs', default=','.join(LANGS)); ap.add_argument('--rutas', default='')
-    ap.add_argument('--shell', default='new-york-boston'); ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--shell', default=''); ap.add_argument('--dry', action='store_true')
     a = ap.parse_args()
     ops = load_group(a.cc)
     only = set(x for x in a.rutas.split(',') if x)
     for lang in a.langs.split(','):
         general, sample, order, n = classify(a.cc, lang, ops)
         print(lang, 'rutas por operador', dict(n), 'frases generales', {o: len(g) for o, g in general.items()})
-        g = build_guide(a.cc, lang, ops, general, sample, order, n, a.shell)
+        g = build_guide(a.cc, lang, ops, general, sample, order, n, a.shell or GUIDE[a.cc].get('shell', 'new-york-boston'))
         gp = os.path.join(ROOT, guide_url(a.cc, lang).strip('/'), 'index.html')
         if not a.dry:
             os.makedirs(os.path.dirname(gp), exist_ok=True); open(gp, 'w', encoding='utf8').write(g)

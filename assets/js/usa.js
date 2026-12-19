@@ -186,10 +186,14 @@
   function japanRegion(r) { return typeof window.glosxJapanRegion === 'function' ? window.glosxJapanRegion(r) : 'europe'; }
 
   // ── Botón del selector ──
-  var btn = document.createElement('button');
-  btn.type = 'button'; btn.className = 'region-btn'; btn.setAttribute('data-region', 'usa'); btn.setAttribute('aria-pressed', 'false');
+  // 19-dic-2026: el botón lo crea usa-loader.js (carga bajo demanda); si no está, se crea acá como antes
   var hotelsBtn = switchEl.querySelector('.region-hotels');
-  switchEl.insertBefore(btn, hotelsBtn || null);
+  var btn = switchEl.querySelector('.region-btn[data-region="usa"]');
+  if (!btn) {
+    btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'region-btn'; btn.setAttribute('data-region', 'usa'); btn.setAttribute('aria-pressed', 'false');
+    switchEl.insertBefore(btn, hotelsBtn || null);
+  }
   function paintBtn() {
     btn.textContent = t('usa');
     btn.classList.toggle('on', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false');
