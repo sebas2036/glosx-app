@@ -16,11 +16,12 @@
   var P = {
     'trip-hotel':        { name: 'Trip.com',     color: '#2C61FE', kind: 'stay' },
     'klook-hotel':       { name: 'Klook',        color: '#FF5B00', kind: 'stay' },
-    'booking-hotel':     { name: 'Booking.com',  color: '#003580', kind: 'stay' },
+    'booking-hotel':     { name: 'Booking.com',  color: '#003B95', kind: 'stay' },   // azul del encabezado de booking.com (19-dic-2026)
+    'rakuten-hotel':     { name: 'Rakuten Travel', color: '#54822B', kind: 'stay' }, // verde del botón Search de travel.rakuten.com (19-dic-2026)
     'getyourguide':      { name: 'GetYourGuide', color: '#FF5533', kind: 'act' },
     'klook-experiences': { name: 'Klook',        color: '#FF5B00', kind: 'act' }
   };
-  var RX = /\/affiliate\/(trip-hotel|klook-hotel|booking-hotel|getyourguide|klook-experiences)(?:[?#]|$)/;
+  var RX = /\/affiliate\/(trip-hotel|klook-hotel|booking-hotel|rakuten-hotel|getyourguide|klook-experiences)(?:[?#]|$)/;
 
   var T = {
     en: { fid: 'Our AI already did the planning: you won’t need to search again.', eye: 'Your trip continues', title: 'Passing your plan to {p}', open: 'Opening {p}…', hotel: 'Your chosen hotel', n1: 'night', n: 'nights', a1: 'adult', a: 'adults', exp: 'Experiences in {c}', done: '{p} opened in a new tab with your plan.', again: 'Open {p} again', close: 'Close' },
