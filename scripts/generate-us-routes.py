@@ -6,6 +6,12 @@ Armazon (estilos, GA4, scripts de pie): la pagina inglesa de rutas/strasbourg-co
 Sin precios, sin hoteles (hasta tener datos verificados). Boton de reserva: /affiliate/europe-train (Omio via Impact).
 Uso: python3 scripts/generate-us-routes.py [slug ...]   (sin argumentos: las 24). Idempotente.
 """
+# Candado (19-dic-2026): este generador está atrasado respecto al sitio en vivo (puente a Qué hacer, pie unificado,
+# fotos). Correrlo tal cual pisa esas mejoras. Si hay que regenerar: probar en una copia, correr con --force, después
+# python3 scripts/us-brightline-omio.py y python3 scripts/us-hotel-cards.py, y revisar el diff antes de subir.
+import sys as _sys
+if '--force' not in _sys.argv:
+    _sys.exit('PARADO: generate-us-routes.py está atrasado y pisaría mejoras del sitio en vivo. Ver el comentario del candado al inicio.')
 import json, os, re, sys, html, shutil
 from urllib.parse import quote
 

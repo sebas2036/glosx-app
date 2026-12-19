@@ -6,6 +6,15 @@
  * se toman de la página inglesa. Agrega hreflang zh-Hans + opción 中文 a las otras versiones y al sitemap.
  * Idempotente. Uso: node scripts/generate-routes-zh-top.js
  */
+// Candado (19-dic-2026): este generador está atrasado respecto al sitio en vivo. Las páginas publicadas tienen mejoras
+// que se agregaron después con otros scripts (eSIM, guía del viajero, pie y redes unificados, tarjetas de hotel con
+// Trip.com, colores de socio, Rakuten, botones de Omio corregidos). Correrlo tal cual borra todo eso.
+if (!process.argv.includes('--force')) {
+  console.error('PARADO: este generador está atrasado y pisaría mejoras del sitio en vivo (eSIM, guía del viajero, pie, tarjetas de hotel).\n' +
+    'Si de verdad hay que regenerar: probar primero en una copia, correr con --force y después node scripts/hoteles-trip-booking.js, ' +
+    'y revisar el diff página por página antes de subir nada.');
+  process.exit(1);
+}
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
