@@ -315,5 +315,13 @@
   "url": "https://www.pexels.com/photo/a-person-sitting-by-a-vehicle-window-with-a-view-of-mountain-13064249/",
   "alt": "A person gazes out a vehicle window at a rugged mountain landscape, capturing solitude and wanderlust.",
   "source": "Pexels"
+ },
+ "new-york": {
+  "query": "Manhattan skyline New York City",
+  "id": 1461370,
+  "photographer": "Vlad Alexandru Popa",
+  "url": "https://www.pexels.com/photo/1461370/",
+  "alt": "A dramatic view of the skyscrapers of New York City captured from the Brooklyn Bridge.",
+  "note": "19-dic-2026: reemplaza una foto del casino New York-New York de Las Vegas"
  }
 }
