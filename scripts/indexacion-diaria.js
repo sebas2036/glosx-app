@@ -26,7 +26,7 @@ const DIR = path.join(os.homedir(), '.config/glosx/indexacion');
 const REG = path.join(DIR, 'registro.json');
 const HTML = path.join(DIR, 'estado.html');
 const LOG = path.join(DIR, 'diario.log');
-const GOOGLE_DIA = 150;      // la Indexing API permite 200 por día; 40 son del agente de LagarLab (indexacion-lagarlab.mjs)
+const GOOGLE_DIA = 200;      // la Indexing API permite 200 por día; 19-dic-2026: LagarLab frenado, glosx usa el cupo entero
 const INDEXNOW_DIA = 500;
 const SOLO_ESTADO = process.argv.includes('--estado');
 
