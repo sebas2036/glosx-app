@@ -1,0 +1,66 @@
+{
+"beijing-wuhan": [
+228,
+235
+],
+"guangzhou-hangzhou": [
+322,
+340
+],
+"guangzhou-huangshan": [
+293,
+318
+],
+"guangzhou-jinan": [
+438,
+451
+],
+"guangzhou-lanzhou": [
+600,
+774
+],
+"guangzhou-nanchang": [
+198,
+215
+],
+"guangzhou-suzhou": [
+417,
+442
+],
+"guangzhou-xiamen": [
+181,
+198
+],
+"guangzhou-zhangjiajie": [
+321,
+328
+],
+"haikou-sanya": [
+74,
+85
+],
+"lanzhou-jiayuguan": [
+240,
+247
+],
+"lanzhou-zhangye": [
+128,
+161
+],
+"shanghai-huangshan": [
+119,
+142
+],
+"shanghai-shijiazhuang": [
+300,
+373
+],
+"suzhou-hangzhou": [
+37,
+43
+],
+"zhengzhou-luoyang": [
+25,
+36
+]
+}

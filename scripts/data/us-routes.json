@@ -120,7 +120,7 @@
       ]
      },
      "sunday": {
-      "n": 47,
+      "n": 48,
       "first": "03:25",
       "last": "23:20",
       "fastest_min": 74,
@@ -250,7 +250,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 175,
@@ -377,7 +377,7 @@
       ]
      },
      "sunday": {
-      "n": 39,
+      "n": 40,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 96,
@@ -928,8 +928,8 @@
       ]
      },
      "saturday": {
-      "n": 32,
-      "first": "04:48",
+      "n": 34,
+      "first": "00:17",
       "last": "20:34",
       "fastest_min": 17,
       "services": [
@@ -1063,7 +1063,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "06:03",
       "last": "23:01",
       "fastest_min": 142,
@@ -1145,7 +1145,7 @@
       ]
      },
      "sunday": {
-      "n": 47,
+      "n": 48,
       "first": "03:25",
       "last": "23:20",
       "fastest_min": 55,
@@ -1180,8 +1180,8 @@
       ]
      },
      "saturday": {
-      "n": 45,
-      "first": "00:14",
+      "n": 44,
+      "first": "00:28",
       "last": "23:42",
       "fastest_min": 53,
       "services": [
@@ -1282,7 +1282,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 156,
@@ -1456,7 +1456,7 @@
       ]
      },
      "sunday": {
-      "n": 39,
+      "n": 40,
       "first": "06:03",
       "last": "23:01",
       "fastest_min": 64,
@@ -1535,7 +1535,7 @@
       ]
      },
      "sunday": {
-      "n": 39,
+      "n": 40,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 30,
@@ -1581,8 +1581,8 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "00:07",
+      "n": 39,
+      "first": "05:39",
       "last": "23:27",
       "fastest_min": 36,
       "services": [
@@ -2169,8 +2169,8 @@
       ]
      },
      "sunday": {
-      "n": 17,
-      "first": "00:06",
+      "n": 15,
+      "first": "09:33",
       "last": "23:07",
       "fastest_min": 42,
       "services": [
@@ -2339,8 +2339,8 @@
       ]
      },
      "sunday": {
-      "n": 18,
-      "first": "00:08",
+      "n": 17,
+      "first": "06:34",
       "last": "21:18",
       "fastest_min": 38,
       "services": [
@@ -4284,7 +4284,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "06:03",
       "last": "23:01",
       "fastest_min": 123,
@@ -4400,8 +4400,8 @@
       ]
      },
      "sunday": {
-      "n": 18,
-      "first": "06:40",
+      "n": 19,
+      "first": "00:20",
       "last": "23:35",
       "fastest_min": 36,
       "services": [
@@ -4763,7 +4763,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 286,
@@ -4785,7 +4785,7 @@
       ]
      },
      "sunday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 286,
@@ -4809,7 +4809,7 @@
       ]
      },
      "saturday": {
-      "n": 6,
+      "n": 5,
       "first": "04:30",
       "last": "17:40",
       "fastest_min": 295,
@@ -5072,7 +5072,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:58",
       "last": "21:41",
       "fastest_min": 105,
@@ -5166,7 +5166,7 @@
       ]
      },
      "saturday": {
-      "n": 12,
+      "n": 11,
       "first": "07:48",
       "last": "21:21",
       "fastest_min": 115,
@@ -5225,7 +5225,7 @@
       ]
      },
      "saturday": {
-      "n": 12,
+      "n": 11,
       "first": "07:48",
       "last": "21:21",
       "fastest_min": 8,
@@ -5257,7 +5257,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:45",
       "last": "22:48",
       "fastest_min": 8,
@@ -6735,7 +6735,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1318,
@@ -6753,7 +6753,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1318,
@@ -6773,7 +6773,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "15:43",
       "last": "15:43",
       "fastest_min": 1326,
@@ -7861,7 +7861,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 3,
+      "n": 2,
       "first": "11:10",
       "last": "15:05",
       "fastest_min": 451,
@@ -7871,7 +7871,7 @@
       ]
      },
      "saturday": {
-      "n": 3,
+      "n": 2,
       "first": "11:10",
       "last": "15:05",
       "fastest_min": 451,
@@ -7881,7 +7881,7 @@
       ]
      },
      "sunday": {
-      "n": 3,
+      "n": 2,
       "first": "11:10",
       "last": "15:05",
       "fastest_min": 451,
@@ -8117,7 +8117,7 @@
       ]
      },
      "sunday": {
-      "n": 26,
+      "n": 27,
       "first": "05:45",
       "last": "23:47",
       "fastest_min": 53,
@@ -8244,7 +8244,7 @@
       ]
      },
      "sunday": {
-      "n": 37,
+      "n": 38,
       "first": "06:51",
       "last": "23:59",
       "fastest_min": 97,
@@ -8324,7 +8324,7 @@
       ]
      },
      "sunday": {
-      "n": 27,
+      "n": 28,
       "first": "05:15",
       "last": "23:20",
       "fastest_min": 25,
@@ -8357,7 +8357,7 @@
       ]
      },
      "saturday": {
-      "n": 29,
+      "n": 28,
       "first": "00:22",
       "last": "22:18",
       "fastest_min": 26,
@@ -8503,7 +8503,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "06:51",
       "last": "23:59",
       "fastest_min": 19,
@@ -8581,7 +8581,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 74,
@@ -8980,7 +8980,7 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 19,
       "first": "05:20",
       "last": "21:21",
       "fastest_min": 137,
@@ -10425,7 +10425,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "21:30",
       "last": "21:30",
       "fastest_min": 623,
@@ -10434,7 +10434,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "21:30",
       "last": "21:30",
       "fastest_min": 623,
@@ -10443,7 +10443,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "21:30",
       "last": "21:30",
       "fastest_min": 623,
@@ -10454,7 +10454,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "00:39",
       "last": "00:39",
       "fastest_min": 633,
@@ -10463,7 +10463,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "00:39",
       "last": "00:39",
       "fastest_min": 633,
@@ -10472,7 +10472,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "00:39",
       "last": "00:39",
       "fastest_min": 633,
@@ -12370,7 +12370,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 5,
+      "n": 4,
       "first": "10:10",
       "last": "19:05",
       "fastest_min": 309,
@@ -12381,7 +12381,7 @@
       ]
      },
      "saturday": {
-      "n": 5,
+      "n": 4,
       "first": "10:10",
       "last": "19:05",
       "fastest_min": 309,
@@ -12392,7 +12392,7 @@
       ]
      },
      "sunday": {
-      "n": 5,
+      "n": 4,
       "first": "10:10",
       "last": "19:05",
       "fastest_min": 309,
@@ -12405,7 +12405,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 5,
+      "n": 4,
       "first": "04:45",
       "last": "12:40",
       "fastest_min": 297,
@@ -12416,7 +12416,7 @@
       ]
      },
      "saturday": {
-      "n": 5,
+      "n": 4,
       "first": "04:45",
       "last": "12:40",
       "fastest_min": 297,
@@ -12427,7 +12427,7 @@
       ]
      },
      "sunday": {
-      "n": 5,
+      "n": 4,
       "first": "04:45",
       "last": "12:40",
       "fastest_min": 297,
@@ -15940,7 +15940,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 608,
@@ -15958,7 +15958,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 608,
@@ -15978,7 +15978,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "06:48",
       "last": "06:48",
       "fastest_min": 515,
@@ -16025,7 +16025,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1956,
@@ -16043,7 +16043,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1956,
@@ -16063,7 +16063,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "06:48",
       "last": "06:48",
       "fastest_min": 1861,
@@ -16110,7 +16110,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 389,
@@ -16128,7 +16128,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 389,
@@ -16148,7 +16148,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "09:26",
       "last": "09:26",
       "fastest_min": 357,
@@ -16195,7 +16195,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1737,
@@ -16213,7 +16213,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1737,
@@ -16233,7 +16233,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "09:26",
       "last": "09:26",
       "fastest_min": 1703,
@@ -16280,7 +16280,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 67,
@@ -16298,7 +16298,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "12:38",
       "last": "12:38",
       "fastest_min": 67,
@@ -16318,7 +16318,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "14:23",
       "last": "14:23",
       "fastest_min": 60,
@@ -16365,7 +16365,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1415,
@@ -16383,7 +16383,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:10",
       "last": "14:10",
       "fastest_min": 1415,
@@ -16403,7 +16403,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "14:23",
       "last": "14:23",
       "fastest_min": 1406,
@@ -16459,7 +16459,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "15:43",
       "last": "15:43",
       "fastest_min": 947,
@@ -16479,7 +16479,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "20:10",
       "last": "20:10",
       "fastest_min": 958,
@@ -16497,7 +16497,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "20:10",
       "last": "20:10",
       "fastest_min": 958,
@@ -18583,7 +18583,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 3,
+      "n": 2,
       "first": "12:49",
       "last": "16:45",
       "fastest_min": 352,
@@ -18593,7 +18593,7 @@
       ]
      },
      "saturday": {
-      "n": 3,
+      "n": 2,
       "first": "12:49",
       "last": "16:45",
       "fastest_min": 352,
@@ -18603,7 +18603,7 @@
       ]
      },
      "sunday": {
-      "n": 3,
+      "n": 2,
       "first": "12:49",
       "last": "16:45",
       "fastest_min": 352,
@@ -19144,8 +19144,8 @@
       ]
      },
      "saturday": {
-      "n": 29,
-      "first": "00:14",
+      "n": 28,
+      "first": "00:28",
       "last": "23:42",
       "fastest_min": 33,
       "services": [
@@ -19208,7 +19208,7 @@
       ]
      },
      "sunday": {
-      "n": 26,
+      "n": 27,
       "first": "05:45",
       "last": "23:47",
       "fastest_min": 33,
@@ -19336,7 +19336,7 @@
       ]
      },
      "sunday": {
-      "n": 37,
+      "n": 38,
       "first": "06:51",
       "last": "23:59",
       "fastest_min": 78,
@@ -19414,7 +19414,7 @@
       ]
      },
      "sunday": {
-      "n": 38,
+      "n": 39,
       "first": "06:03",
       "last": "23:01",
       "fastest_min": 42,
@@ -19538,7 +19538,7 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 19,
       "first": "06:03",
       "last": "22:03",
       "fastest_min": 96,
@@ -19677,8 +19677,8 @@
       ]
      },
      "sunday": {
-      "n": 18,
-      "first": "06:24",
+      "n": 19,
+      "first": "00:04",
       "last": "23:19",
       "fastest_min": 52,
       "services": [
@@ -19732,8 +19732,8 @@
       ]
      },
      "sunday": {
-      "n": 18,
-      "first": "00:08",
+      "n": 17,
+      "first": "06:34",
       "last": "21:18",
       "fastest_min": 14,
       "services": [
@@ -19761,8 +19761,8 @@
       ]
      },
      "sunday": {
-      "n": 18,
-      "first": "06:24",
+      "n": 19,
+      "first": "00:04",
       "last": "23:19",
       "fastest_min": 14,
       "services": [
@@ -19798,7 +19798,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 118,
@@ -19820,7 +19820,7 @@
       ]
      },
      "sunday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 118,
@@ -19844,7 +19844,7 @@
       ]
      },
      "saturday": {
-      "n": 6,
+      "n": 5,
       "first": "07:06",
       "last": "20:17",
       "fastest_min": 139,
@@ -19896,7 +19896,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 175,
@@ -19918,7 +19918,7 @@
       ]
      },
      "sunday": {
-      "n": 6,
+      "n": 5,
       "first": "07:15",
       "last": "19:10",
       "fastest_min": 175,
@@ -19942,7 +19942,7 @@
       ]
      },
      "saturday": {
-      "n": 6,
+      "n": 5,
       "first": "06:11",
       "last": "19:24",
       "fastest_min": 194,
@@ -20486,7 +20486,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 14,
       "first": "09:26",
       "last": "23:11",
       "fastest_min": 17,
@@ -20581,7 +20581,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "08:37",
       "last": "22:26",
       "fastest_min": 66,
@@ -20644,7 +20644,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:58",
       "last": "21:41",
       "fastest_min": 85,
@@ -20678,7 +20678,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "06:19",
       "last": "21:19",
       "fastest_min": 84,
@@ -20739,7 +20739,7 @@
       ]
      },
      "saturday": {
-      "n": 12,
+      "n": 11,
       "first": "07:48",
       "last": "21:21",
       "fastest_min": 95,
@@ -20771,7 +20771,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "06:19",
       "last": "21:19",
       "fastest_min": 95,
@@ -20832,7 +20832,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:58",
       "last": "21:41",
       "fastest_min": 33,
@@ -20866,7 +20866,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:04",
       "last": "22:06",
       "fastest_min": 35,
@@ -20926,7 +20926,7 @@
       ]
      },
      "saturday": {
-      "n": 12,
+      "n": 11,
       "first": "07:48",
       "last": "21:21",
       "fastest_min": 47,
@@ -20958,7 +20958,7 @@
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 12,
       "first": "07:04",
       "last": "22:06",
       "fastest_min": 50,
@@ -22714,8 +22714,8 @@
       ]
      },
      "sunday": {
-      "n": 12,
-      "first": "06:40",
+      "n": 13,
+      "first": "00:20",
       "last": "23:35",
       "fastest_min": 16,
       "services": [
@@ -22827,8 +22827,8 @@
       ]
      },
      "sunday": {
-      "n": 12,
-      "first": "06:58",
+      "n": 13,
+      "first": "00:38",
       "last": "23:53",
       "fastest_min": 23,
       "services": [
@@ -24656,7 +24656,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 4,
+      "n": 3,
       "first": "13:00",
       "last": "19:01",
       "fastest_min": 146,
@@ -24667,7 +24667,7 @@
       ]
      },
      "saturday": {
-      "n": 4,
+      "n": 3,
       "first": "10:59",
       "last": "19:01",
       "fastest_min": 147,
@@ -24678,7 +24678,7 @@
       ]
      },
      "sunday": {
-      "n": 3,
+      "n": 4,
       "first": "10:59",
       "last": "19:01",
       "fastest_min": 147,
@@ -24751,7 +24751,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 4,
+      "n": 3,
       "first": "13:00",
       "last": "19:01",
       "fastest_min": 296,
@@ -24762,7 +24762,7 @@
       ]
      },
      "saturday": {
-      "n": 4,
+      "n": 3,
       "first": "10:59",
       "last": "19:01",
       "fastest_min": 309,
@@ -24773,7 +24773,7 @@
       ]
      },
      "sunday": {
-      "n": 3,
+      "n": 4,
       "first": "10:59",
       "last": "19:01",
       "fastest_min": 314,
@@ -25653,7 +25653,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "06:48",
       "last": "06:48",
       "fastest_min": 148,
@@ -25673,7 +25673,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "19:22",
       "last": "19:22",
       "fastest_min": 204,
@@ -25691,7 +25691,7 @@
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "19:22",
       "last": "19:22",
       "fastest_min": 204,
@@ -25737,7 +25737,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "06:48",
       "last": "06:48",
       "fastest_min": 429,
@@ -25757,27 +25757,27 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:25",
-      "last": "14:28",
+      "last": "14:25",
       "fastest_min": 498,
       "services": [
        "Texas Eagle"
       ]
      },
      "saturday": {
-      "n": 1,
+      "n": 2,
       "first": "14:25",
-      "last": "14:25",
+      "last": "14:28",
       "fastest_min": 501,
       "services": [
        "Texas Eagle"
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:25",
-      "last": "14:28",
+      "last": "14:25",
       "fastest_min": 498,
       "services": [
        "Texas Eagle"
@@ -25821,7 +25821,7 @@
       ]
      },
      "saturday": {
-      "n": 2,
+      "n": 1,
       "first": "09:26",
       "last": "09:26",
       "fastest_min": 271,
@@ -25841,27 +25841,27 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
+      "n": 1,
       "first": "14:25",
-      "last": "14:28",
+      "last": "14:25",
       "fastest_min": 279,
       "services": [
        "Texas Eagle"
       ]
      },
      "saturday": {
-      "n": 1,
+      "n": 2,
       "first": "14:25",
-      "last": "14:25",
+      "last": "14:28",
       "fastest_min": 282,
       "services": [
        "Texas Eagle"
       ]
      },
      "sunday": {
-      "n": 2,
+      "n": 1,
       "first": "14:25",
-      "last": "14:28",
+      "last": "14:25",
       "fastest_min": 279,
       "services": [
        "Texas Eagle"

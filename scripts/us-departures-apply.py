@@ -49,6 +49,13 @@ NAME_FIX = {'BBY': 'Boston Back Bay', 'BOS': 'Boston South Station', 'BON': 'Bos
             'SPI': 'Springfield (Illinois)', 'ORL': 'Orlando', 'MCO': 'Orlando International Airport', 'RTE': 'Route 128', 'NYP': 'New York Penn Station'}
 
 
+SING = {'en': ('1 direct trains', '1 direct train'), 'es': ('1 trenes directos', '1 tren directo'), 'de': ('1 Direktzüge', '1 Direktzug'), 'fr': ('1 trains directs', '1 train direct'), 'it': ('1 treni diretti', '1 treno diretto'), 'pt': ('1 comboios diretos', '1 comboio direto')}  # un solo tren: sin plural
+
+
+def lead1(t, l, n):
+    return t.replace(*SING[l], 1) if n == 1 and l in SING and t.startswith(SING[l][0]) else t
+
+
 def dur(m, l):  # mismo formato que generate-us-routes.py
     h, mi = divmod(m, 60)
     if l == 'ja': return f'{h}時間{mi:02d}分' if h else f'{mi}分'
@@ -77,7 +84,7 @@ def block(l, d, o):
     summ = ''.join(f'<div><b>{v}</b><span>{k}</span></div>' for k, v in zip(L['sum'], vals))
     keys = ', '.join(html.escape(k) for k in ab['key_stops'])
     s = (f'{blk.CSS}<section class="dep" id="salidas"><h2>{L["h2"]}</h2>'
-         f'<p class="dep-lead">{L["lead"].format(n=ab["n"], a=a, b=b, date=L["date"], op=html.escape(o["operator"]))}</p><div class="dep-sum">{summ}</div>{table(ab, l)}')
+         f'<p class="dep-lead">{lead1(L["lead"].format(n=ab["n"], a=a, b=b, date=L["date"], op=html.escape(o["operator"])), l, ab["n"])}</p><div class="dep-sum">{summ}</div>{table(ab, l)}')
     if keys: s += f'<p class="dep-keys"><strong>{L["keys"]}:</strong> {keys}.</p>'
     if ba['n']: s += f'<details><summary>{L["back"].format(a=a, b=b, n=ba["n"])}</summary>{table(ba, l)}</details>'
     return s + f'<p class="dep-note">{L["note"]}</p></section>\n    '

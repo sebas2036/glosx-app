@@ -1,23 +1,7 @@
 {
- "hold_titulo_vs_klook": [
-  "beijing-wuhan",
-  "guangzhou-hangzhou",
-  "guangzhou-huangshan",
-  "guangzhou-jinan",
-  "guangzhou-lanzhou",
-  "guangzhou-nanchang",
-  "guangzhou-suzhou",
-  "guangzhou-xiamen",
-  "guangzhou-zhangjiajie",
-  "haikou-sanya",
-  "lanzhou-jiayuguan",
-  "lanzhou-zhangye",
-  "shanghai-huangshan",
-  "shanghai-shijiazhuang",
-  "suzhou-hangzhou",
-  "zhengzhou-luoyang"
- ],
+ "hold_titulo_vs_klook": [],
  "hold_estacion_erronea": [
   "beijing-chengde"
- ]
+ ],
+ "nota": "19-dic: las 16 se corrigieron al mínimo de Klook (scripts/cn-fastest-update.py) y ya tienen tabla"
 }

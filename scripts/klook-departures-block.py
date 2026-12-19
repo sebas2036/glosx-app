@@ -73,6 +73,7 @@ CLASS_NAMES = {
  'deluxe_high_speed_sleeper': {'en': 'Deluxe high-speed sleeper', 'es': 'Cama de lujo en alta velocidad', 'de': 'Luxus-Schlafwagen im Hochgeschwindigkeitszug', 'fr': 'Couchette de luxe en grande vitesse', 'it': "Cuccetta deluxe sull'alta velocità", 'pt': 'Cama de luxo em alta velocidade', 'ja': '高級動臥', 'zh': '高级动卧'},
 }
 CN = False
+SING = {'en': ('1 direct trains', '1 direct train'), 'es': ('1 trenes directos', '1 tren directo'), 'de': ('1 Direktzüge', '1 Direktzug'), 'fr': ('1 trains directs', '1 train direct'), 'it': ('1 treni diretti', '1 treno diretto'), 'pt': ('1 comboios diretos', '1 comboio direto')}
 ORDER = ['U', 'R', 'G', 'X', 'P', 'second', 'first', 'premium_first', 'business', 'special', 'hard_seat', 'soft_seat', 'hard_sleeper', 'soft_sleeper', 'deluxe_soft_sleeper', 'second_sleeper', 'first_sleeper', 'high_speed_sleeper', 'deluxe_high_speed_sleeper', 'standing_ticket']
 
 
@@ -150,7 +151,7 @@ def block(slug, l, d, multi_st):
     bars = ''.join(f'<i style="height:{max(3, round(hrs.get(h, 0) / mx * 60))}px" title="{h:02d}:00 · {hrs.get(h, 0)}"></i>' for h in hs)
     labs = ''.join(f'<span>{h}</span>' for h in hs)
     head = f'<thead><tr>{"".join(f"<th>{c}</th>" for c in L["cols"])}</tr></thead>'
-    out = (f'{CSS}<section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{L["lead"].format(n=n, date=DATE[l], chk=CHK[l])}</p>'
+    out = (f'{CSS}<section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{(L["lead"].format(n=n, date=DATE[l], chk=CHK[l]).replace(*SING[l], 1) if n == 1 and l in SING else L["lead"].format(n=n, date=DATE[l], chk=CHK[l]))}</p>'
            f'<div class="dep-sum">{summ}</div>{byt}')
     if clsh: out += f'<h3>{L["classes"]}</h3><ul class="dep-cls">{clsh}</ul>'
     out += f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>'
