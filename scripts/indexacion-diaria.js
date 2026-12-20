@@ -64,6 +64,9 @@ function grupos() {
   }
   // dentro de cada grupo: primero las páginas en inglés, después el resto de idiomas
   for (const k of Object.keys(G)) G[k].sort((a, b) => (ingles(b) - ingles(a)));
+  // 19-dic-2026: las prioritarias salen en el orden del archivo (lo primero de la lista, primero), no en el del sitemap
+  const orden = new Map([...prio].map((u, i) => [u, i]));
+  G.prio.sort((x, y) => orden.get(x) - orden.get(y));
   return G;
 }
 const NOMBRES = { prio: 'Prioritarias (páginas nuevas)', itin: 'Itinerarios (nuevos)', usa: 'EE. UU.', china: 'China nuevas', resto: 'Resto de glosx' };

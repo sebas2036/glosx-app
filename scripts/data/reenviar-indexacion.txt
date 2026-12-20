@@ -8865,3 +8865,16 @@ https://glosx.app/usa-trains/	2026-12-19
 https://glosx.app/zh/blog-china-scenic-train-rides.html	2026-12-19
 https://glosx.app/zh/china-trains/	2026-12-19
 https://glosx.app/zh/usa-trains/	2026-12-19
+https://glosx.app/usa-train-guide/	2026-12-19
+https://glosx.app/japan-train-guide/	2026-12-19
+https://glosx.app/es/guia-tren-eeuu/	2026-12-19
+https://glosx.app/de/zug-reisefuehrer-usa/	2026-12-19
+https://glosx.app/fr/guide-train-etats-unis/	2026-12-19
+https://glosx.app/it/guida-treni-stati-uniti/	2026-12-19
+https://glosx.app/pt/guia-comboio-eua/	2026-12-19
+https://glosx.app/es/guia-tren-japon/	2026-12-19
+https://glosx.app/de/zug-reisefuehrer-japan/	2026-12-19
+https://glosx.app/fr/guide-train-japon/	2026-12-19
+https://glosx.app/it/guida-treni-giappone/	2026-12-19
+https://glosx.app/pt/guia-comboio-japao/	2026-12-19
+https://glosx.app/ja/japan-train-guide/	2026-12-19
