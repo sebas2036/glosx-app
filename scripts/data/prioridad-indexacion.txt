@@ -78,6 +78,14 @@ https://glosx.app/rutas/stockholm-malmo/it/
 https://glosx.app/rutas/stockholm-malmo/pt/
 https://glosx.app/rutas/stockholm-malmo/ja/
 https://glosx.app/rutas/stockholm-malmo/zh/
+https://glosx.app/rutas/stmoritz-zermatt/
+https://glosx.app/rutas/stmoritz-zermatt/es/
+https://glosx.app/rutas/stmoritz-zermatt/de/
+https://glosx.app/rutas/stmoritz-zermatt/fr/
+https://glosx.app/rutas/stmoritz-zermatt/it/
+https://glosx.app/rutas/stmoritz-zermatt/pt/
+https://glosx.app/rutas/stmoritz-zermatt/ja/
+https://glosx.app/rutas/stmoritz-zermatt/zh/
 https://glosx.app/jr-pass-calculator/
 https://glosx.app/es/calculadora-jr-pass/
 https://glosx.app/pt/about.html
@@ -155,7 +163,6 @@ https://glosx.app/rutas/mishima-shizuoka/ja/
 https://glosx.app/rutas/utsunomiya-nasu-shiobara/ja/
 https://glosx.app/rutas/tokyo-utsunomiya/ja/
 https://glosx.app/rutas/nanchang-jingdezhen/zh/
-https://glosx.app/rutas/stmoritz-zermatt/zh/
 https://glosx.app/rutas/osaka-shirahama/ja/
 https://glosx.app/rutas/fukuoka-beppu/ja/
 https://glosx.app/rutas/richmond-raleigh/ja/
@@ -1478,7 +1485,6 @@ https://glosx.app/rutas/kyoto-hiroshima/zh/
 https://glosx.app/rutas/mishima-shin-fuji/zh/
 https://glosx.app/rutas/new-york-lancaster/ja/
 https://glosx.app/rutas/nagoya-nagano/zh/
-https://glosx.app/rutas/stmoritz-zermatt/ja/
 https://glosx.app/rutas/osaka-fukuoka/ja/
 https://glosx.app/rutas/chengdu-leshan/ja/
 https://glosx.app/rutas/kyoto-maibara/ja/

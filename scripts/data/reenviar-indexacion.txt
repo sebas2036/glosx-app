@@ -8934,3 +8934,11 @@ https://glosx.app/rutas/stockholm-malmo/it/	2026-12-19
 https://glosx.app/rutas/stockholm-malmo/pt/	2026-12-19
 https://glosx.app/rutas/stockholm-malmo/ja/	2026-12-19
 https://glosx.app/rutas/stockholm-malmo/zh/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/es/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/de/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/fr/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/it/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/pt/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/ja/	2026-12-19
+https://glosx.app/rutas/stmoritz-zermatt/zh/	2026-12-19

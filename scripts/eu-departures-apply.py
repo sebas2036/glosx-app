@@ -82,8 +82,22 @@ CITY.update({
  'stockholm-malmo': {'en': ('Stockholm', 'Malmö'), 'es': ('Estocolmo', 'Malmö'), 'de': ('Stockholm', 'Malmö'), 'fr': ('Stockholm', 'Malmö'), 'it': ('Stoccolma', 'Malmö'),
                      'pt': ('Estocolmo', 'Malmö'), 'ja': ('ストックホルム', 'マルメ'), 'zh': ('斯德哥尔摩', '马尔默')},
 })
+CITY['stmoritz-zermatt'] = {l: ('St. Moritz', 'Zermatt') for l in ('en', 'es', 'de', 'fr', 'it', 'pt')}
+CITY['stmoritz-zermatt'].update({'ja': ('サンモリッツ', 'ツェルマット'), 'zh': ('圣莫里茨', '采尔马特')})
+SRC['stmoritz-zermatt'] = 'SBB (opentransportdata.swiss)'
+# Trenes directos que el GTFS parte en tramos de compañía (eu.departures_chain): se buscan con las cadenas «sin bajar del tren»
+CHAIN = {'stmoritz-zermatt', 'montreux-interlaken'}
+TRAIN_NAME = {'GEX': 'Glacier Express', 'GPX': 'GoldenPass Express'}
+# Un solo tren: sin plural (se aplica a toda la página generada cuando n == 1)
+ONE = {'en': [('1 Trains a Day', '1 Train a Day'), ('1 direct trains run on a weekday', '1 direct train runs on a weekday'), ('There are 1 direct trains', 'There is 1 direct train'), ('1 direct trains', '1 direct train')],
+       'es': [('1 trenes al día', '1 tren al día'), ('Hay 1 trenes directos', 'Hay 1 tren directo'), ('1 trenes directos', '1 tren directo')],
+       'de': [('1 Züge pro Tag', '1 Zug pro Tag'), ('1 Direktzüge', '1 Direktzug')],
+       'fr': [('1 trains par jour', '1 train par jour'), ('1 trains directs circulent', '1 train direct circule'), ('Il y a 1 départs directs', 'Il y a 1 départ direct'), ('1 trains directs', '1 train direct')],
+       'it': [('1 treni al giorno', '1 treno al giorno'), ('Ci sono 1 treni diretti', 'C’è 1 treno diretto'), ('1 treni diretti', '1 treno diretto')],
+       'pt': [('1 comboios por dia', '1 comboio por dia'), ('1 comboios diretos', '1 comboio direto')], 'ja': [], 'zh': []}
+ONE_ALL = {'en': 'The only departure', 'es': 'La única salida', 'de': 'Die einzige Abfahrt', 'fr': 'Le seul départ', 'it': 'L’unica partenza', 'pt': 'A única partida', 'ja': '1本のみ', 'zh': '仅此一班'}
 # Lote publicado (19-dic-2026): rutas con trenes directos en el GTFS vigente y sin cifras de Omio que lo contradigan
-LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo']
+LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo', 'stmoritz-zermatt']
 SRC.update({'interlaken-lauterbrunnen': 'SBB (opentransportdata.swiss)', 'interlaken-lucerne': 'SBB (opentransportdata.swiss)', 'lucerne-bern': 'SBB (opentransportdata.swiss)',
             'oslo-bergen': 'Entur', 'stockholm-malmo': 'Samtrafiken (Trafiklab)'})
 
@@ -172,13 +186,15 @@ def change_duration(h, l, old, new):
         if a and not b:  # el estilo no tiene forma para la nueva (p. ej. «7h» → 6 h 37): se usa la forma completa del estilo
             b = stl[0](*divmod(new, 60)) if stl[0] else None
         if a and b and a != b: pairs.append((a, b))
-    log = []
-    for a, b in sorted(set(pairs), key=lambda x: -len(x[0])):
+    log = []; marks = []
+    # dos pasos con marcadores: un reemplazo no debe volver a tocar lo que cambió otro («8h 00m» → «8h 26m» y después «8h»)
+    for k_, (a, b) in enumerate(sorted(set(pairs), key=lambda x: -len(x[0]))):
         # no tocar el final de un rango («15 bis 20 Minuten vor der Abfahrt», «15 a 20 minutos antes»): no es la duración del viaje
         rx = (r'(?<![0-9A-Za-z])(?<!\d bis )(?<!\d a )(?<!\d to )(?<!\d à )(?<!\d e )(?<!\d y )(?<!\d-)(?<!\d–)(?<!\d〜)(?<!\d～)'
               + re.escape(a) + r'(?![0-9A-Za-zÀ-ÿ])')
         k = len(re.findall(rx, h))
-        if k: h = re.sub(rx, b, h); log.append(f'«{a}» → «{b}» ×{k}')
+        if k: h = re.sub(rx, f'\x01{k_}\x01', h); marks.append((k_, b)); log.append(f'«{a}» → «{b}» ×{k}')
+    for k_, b in marks: h = h.replace(f'\x01{k_}\x01', b)
     return h, log
 
 
@@ -241,9 +257,9 @@ def block(slug, l, d):
     a, b = d['station_a'][0], d['station_b'][0]
     out = (f'{kb.CSS}<style>.dep table td:first-child{{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}</p>'
            f'<div class="dep-sum">{summ}</div>{byt}'
-           f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>')
+           + (f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>' if n >= 4 else ''))  # con 1-3 trenes el gráfico no aporta
     if n <= 25:
-        out += f'<h3>{L["all"].format(n=n)}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(row(r, l, fast) for r in rows)}</tbody></table></div>'
+        out += f'<h3>{ONE_ALL[l] if n == 1 else L["all"].format(n=n)}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(row(r, l, fast) for r in rows)}</tbody></table></div>'
     else:
         keyr = rows[:5] + sorted(rows, key=lambda r: r['min'])[:5] + rows[-5:]
         seen = []; [seen.append(r) for r in sorted(keyr, key=lambda r: r['dep']) if r not in seen]
@@ -265,7 +281,13 @@ def textual(h, l, old_txt, new_txt):
 
 def main():
     log = {}
-    todo = eu.departures_many(ONLY or LOTE, [DAY])
+    sel = ONLY or LOTE
+    todo = eu.departures_many([r for r in sel if r not in CHAIN], [DAY]) if [r for r in sel if r not in CHAIN] else {}
+    if [r for r in sel if r in CHAIN]: todo.update(eu.departures_chain([r for r in sel if r in CHAIN], [DAY]))
+    for v in todo.values():
+        for x in v['trains']:
+            c = x['train'].split(' ')[0]
+            if c in TRAIN_NAME: x['train'] = x['train'].replace(c, TRAIN_NAME[c], 1); x['cat'] = TRAIN_NAME[c]
     for slug in (ONLY or LOTE):
         d = todo[(slug, DAY)]; n = d['n']; fast = d['fastest']
         if not n: raise SystemExit(f'{slug}: sin trenes directos el {DAY}')
@@ -296,6 +318,7 @@ def main():
             # 3) título y descripción con las dos cifras
             ca, cb = CITY[slug][l]
             ops = ' / '.join(sorted({x['operator'].replace('Schweizerische Bundesbahnen SBB', 'SBB').replace('BLS AG (bls)', 'BLS').replace('Berner Oberland-Bahnen', 'BOB') for x in d['trains']}))
+            if all(x['cat'] in TRAIN_NAME.values() for x in d['trains']): ops = ' / '.join(sorted({x['cat'] for x in d['trains']}))  # Glacier Express, no las compañías de cada tramo
             nt = TITLE[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n)
             nd = DESC[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, o=ops)
             if l == 'fr': nt, nd = fr_de(nt), fr_de(nd)
@@ -326,6 +349,8 @@ def main():
             m = re.search(r'<h2[\s>]', h[h.find('<main'):]); k = h.find('<main') + m.start()
             h = h[:k] + block(slug, l, d) + h[k:]
             if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
+            if n == 1:
+                for a_, b_ in ONE[l]: h = h.replace(a_, b_)
             dst = OUT + src; os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'w', encoding='utf8').write(h)
             log[f'{slug}/{l}'] = ch
     print(json.dumps(log, ensure_ascii=False, indent=1))

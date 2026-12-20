@@ -197,3 +197,79 @@ def departures_many(route_ids, days):
                 out[(r, d)] = {'route': r, 'day': d, 'n': len(ded), 'station_a': an, 'station_b': bn, 'operators': sorted({x['operator'] for x in ded}),
                                'fastest': min((x['min'] for x in ded), default=None), 'trains': ded}
     return out
+
+
+def departures_chain(route_ids, days, max_legs=3):
+    """Trenes directos que el GTFS parte en varios viajes (19-dic-2026): Glacier Express, GoldenPass Express...
+    SBB publica cada tramo de compañía como un viaje aparte y los une con transfers.txt transfer_type=4
+    («se queda en el asiento»), con su propio calendario (service_id). Se siguen esas cadenas: sale de A en un viaje,
+    pasa a los siguientes sin bajarse y llega a B. Solo cadenas de 2 o más viajes (los de un viaje los da departures_many)."""
+    out = {}
+    by_feed = {}
+    for r in route_ids: by_feed.setdefault(ROUTES[r][0], []).append(r)
+    for feed, rs in by_feed.items():
+        z = zipfile.ZipFile(FEEDS[feed])
+        st = {r: (station_ids(z, ROUTES[r][1]), station_ids(z, ROUTES[r][2])) for r in rs}
+        on = {d: active(z, d) for d in days}
+        allsvc = set().union(*on.values())
+        edges = {}
+        for x in rd(z, 'transfers.txt'):
+            if x.get('transfer_type', '').strip() == '4' and x.get('from_trip_id') and x.get('to_trip_id'):
+                edges.setdefault(x['from_trip_id'].strip(), []).append((x['to_trip_id'].strip(), x['from_stop_id'].strip(), (x.get('service_id') or '').strip(), (x.get('to_stop_id') or x['from_stop_id']).strip()))
+        involved = set(edges) | {t for v in edges.values() for t, _, _, _ in v}
+        routes = {x['route_id']: x for x in rd(z, 'routes.txt')}
+        agency = {x.get('agency_id', ''): x['agency_name'] for x in rd(z, 'agency.txt')}
+        rail = lambda x: x.get('route_type', '').strip() == '2' or 100 <= int(x.get('route_type', '0').strip() or 0) <= 199
+        trips = {t['trip_id'].strip(): t for t in rd(z, 'trips.txt')
+                 if t['trip_id'].strip() in involved and t['service_id'].strip() in allsvc and rail(routes.get(t['route_id'], {}))}
+        stops = {}
+        for x in rd(z, 'stop_times.txt'):
+            tid = x['trip_id'].strip()
+            if tid in trips:
+                stops.setdefault(tid, []).append((int(x['stop_sequence']), x['stop_id'].strip(), x['arrival_time'].strip(), x['departure_time'].strip(),
+                                                  x.get('pickup_type', '').strip(), x.get('drop_off_type', '').strip()))
+        for v in stops.values(): v.sort()
+        for r in rs:
+            (A, an), (B, bn) = st[r]
+            for d in days:
+                found = {}
+                for tid, lst in stops.items():
+                    t0 = trips[tid]
+                    if t0['service_id'].strip() not in on[d]: continue
+                    ia = next((i for i, s in enumerate(lst) if s[1] in A and s[4] != '1'), None)
+                    if ia is None: continue
+                    dep = secs(lst[ia][3]); names = []; ops = []
+                    # recorrer la cadena: (viaje actual, índice desde el que se sigue, tramos)
+                    stack = [(tid, ia, 1, [tid])]
+                    while stack:
+                        cur, i0, legs, path = stack.pop()
+                        cl = stops.get(cur, [])
+                        if legs > 1:  # en tramos siguientes se puede llegar a B
+                            ib = next((i for i in range(i0, len(cl)) if cl[i][1] in B and cl[i][5] != '1'), None)
+                            if ib is not None:
+                                arr = secs(cl[ib][2]); key = (dep, arr)
+                                if key not in found and arr > dep: found[key] = path
+                                continue
+                        if legs >= max_legs: continue
+                        for nxt, stop_id, svc, to_stop in edges.get(cur, []):
+                            if svc and svc not in on[d]: continue
+                            if nxt not in trips or trips[nxt]['service_id'].strip() not in on[d] or nxt in path: continue
+                            ix = next((i for i in range(i0, len(cl)) if cl[i][1] == stop_id), None)
+                            nl = stops.get(nxt, [])
+                            jx = next((j for j, s in enumerate(nl) if s[1] == to_stop), None)  # el andén del viaje siguiente puede tener otro código
+                            if ix is None or jx is None: continue
+                            stack.append((nxt, jx, legs + 1, path + [nxt]))
+                res = []
+                for (dep, arr), path in found.items():
+                    t = trips[path[0]]; ro = routes[t['route_id']]
+                    cat = (ro.get('route_short_name') or '').strip(); num = (t.get('trip_short_name') or '').strip()
+                    ags = []
+                    for p in path:
+                        a_ = agency.get(routes[trips[p]['route_id']].get('agency_id', '').strip(), '')
+                        if a_ and a_ not in ags: ags.append(a_)
+                    res.append({'dep': '%02d:%02d' % divmod(dep // 60, 60), 'min': (arr - dep) // 60, 'train': f'{cat} {num}'.strip(),
+                                'operator': ' / '.join(ags), 'rtype': ro.get('route_type', '').strip(), 'cat': cat, 'stock': '', 'legs': len(path)})
+                res.sort(key=lambda x: (x['dep'], x['min']))
+                out[(r, d)] = {'route': r, 'day': d, 'n': len(res), 'station_a': an, 'station_b': bn, 'operators': sorted({x['operator'] for x in res}),
+                               'fastest': min((x['min'] for x in res), default=None), 'trains': res}
+    return out
