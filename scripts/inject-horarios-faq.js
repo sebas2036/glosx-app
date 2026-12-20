@@ -109,7 +109,7 @@ for (const [slug, r] of Object.entries(DATA.routes)) {
     let html = fs.readFileSync(file, 'utf8');
     const a = nm(lang, R.from), b = nm(lang, R.to);
     const o = {
-      a, b, train: SRC[src].train[lang], trainRest: SRC[src].train[lang].replace(/^(tren|train|treno) /, ''), op: SRC[src].op[lang], of: (SRC[src].of || {})[lang] || SRC[src].op[lang], credit: SRC[src].credit[lang], date: (SRC[src].date || DATE)[lang],
+      a, b, train: SRC[src].train[lang], trainRest: SRC[src].train[lang].replace(/^(tren|train|treno) /, ''), op: SRC[src].op[lang], of: (SRC[src].of || {})[lang] || SRC[src].op[lang], credit: SRC[src].credit[lang], date: (r.date && r.date[lang]) || (SRC[src].date || DATE)[lang],  // 19-dic-2026: fecha propia por ruta (horario 2027)
       wf: tm(lang, one(dirA, 'weekday').first), wl: tm(lang, one(dirA, 'weekday').last), rf: tm(lang, one(dirB, 'weekday').first), rl: tm(lang, one(dirB, 'weekday').last),
       wn: one(dirA, 'weekday').n, sn: one(dirA, 'saturday').n, un: one(dirA, 'sunday').n, rwn: one(dirB, 'weekday').n, rsn: one(dirB, 'saturday').n, run: one(dirB, 'sunday').n
     };
@@ -118,7 +118,8 @@ for (const [slug, r] of Object.entries(DATA.routes)) {
     html = html.replace(/\n      <div class="faq-item" data-more="2">[\s\S]*?<\/div>/g, '');
     html = html.replace(/<script type="application\/ld\+json">(.*?)<\/script>/s, (all, body) => {
       try { const d = JSON.parse(body); const fp = d['@graph'].find((n) => n['@type'] === 'FAQPage'); if (!fp) return all;
-        fp.mainEntity = fp.mainEntity.filter((q) => !(q.acceptedAnswer && q.acceptedAnswer.text.includes((SRC[src].date || DATE)[lang])));
+        const qs = new Set([t.q1(a, b), t.q2(a, b), t.q3(a, b)]);  // por la pregunta, no por la fecha: así se reemplazan aunque cambie la fecha de consulta
+        fp.mainEntity = fp.mainEntity.filter((q) => !qs.has(q.name) && !(q.acceptedAnswer && q.acceptedAnswer.text.includes((SRC[src].date || DATE)[lang])));
         return '<script type="application/ld+json">' + JSON.stringify(d) + '</script>'; } catch (e) { return all; }
     });
     const items = [{ q: t.q1(a, b), a: t.a1(o) }, { q: t.q2(a, b), a: t.a2(o) }, { q: t.q3(a, b), a: t.a3(o) }];

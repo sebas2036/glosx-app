@@ -1,0 +1,335 @@
+"""Fase 4 (Europa): tabla de salidas reales desde el GTFS oficial + cifras sincronizadas (título, metas, texto, FAQ,
+JSON-LD Article/FAQPage/TrainTrip) en rutas europeas. PROTOTIPO 19-dic-2026: por defecto escribe en _proto/ (fuera
+de git, no toca las páginas publicadas). Con --publicar escribe en rutas/ (solo después de validar, tras el 27-dic).
+
+Día de referencia: martes 12-ene-2027 (laborable sin feriados en CH ni SE). Datos: scripts/eu-departures.py.
+Uso: python3 -I scripts/eu-departures-apply.py [--publicar] [ruta ...]"""
+import html as H, importlib.util, json, os, re, sys
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); os.chdir(ROOT)
+PUBLICAR = '--publicar' in sys.argv
+ONLY = [a for a in sys.argv[1:] if not a.startswith('--')]
+OUT = '' if PUBLICAR else '_proto/'
+DEPS = 'assets/data/deps/' if PUBLICAR else '_proto/deps/'
+DAY = '20270112'
+LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
+
+
+def mod(n, p):
+    s = importlib.util.spec_from_file_location(n, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+
+
+eu = mod('eu', 'scripts/eu-departures.py')
+kb = mod('kb', 'scripts/klook-departures-block.py')   # mismo CSS y la misma carga diferida que Japón/China
+
+SRC = {'zurich-lucerne': 'SBB (opentransportdata.swiss)', 'stockholm-gothenburg': 'Samtrafiken (Trafiklab)'}
+T = {
+ 'en': dict(h2='Departures on a weekday', date='Tuesday, 12 January 2027',
+            lead='{n} direct trains from {a} to {b} on {date}, from the official {src} timetable (GTFS{v}). Times are local.',
+            sum=('Direct trains', 'Fastest', 'First', 'Last'), by=('Train', 'Per day', 'Fastest', 'First', 'Last'), hours='Departures by hour',
+            key='Key departures', all='All {n} departures', cols=('Departs', 'Arrives', 'Train', 'Duration'), load='Loading…',
+            note='Timetables change on holidays: check your date when you book.', hs='high-speed', ld='long-distance'),
+ 'es': dict(h2='Salidas de un día laborable', date='martes 12 de enero de 2027',
+            lead='{n} trenes directos de {a} a {b} el {date}, según el horario oficial de {src} (GTFS{v}). Horas locales.',
+            sum=('Trenes directos', 'El más rápido', 'Primero', 'Último'), by=('Tren', 'Por día', 'El más rápido', 'Primero', 'Último'), hours='Salidas por hora',
+            key='Salidas clave', all='Las {n} salidas', cols=('Sale', 'Llega', 'Tren', 'Duración'), load='Cargando…',
+            note='Los horarios cambian en feriados: confirma tu fecha al reservar.', hs='alta velocidad', ld='larga distancia'),
+}
+T.update({
+ 'de': dict(h2='Abfahrten an einem Werktag', date='Dienstag, 12. Januar 2027',
+            lead='{n} Direktzüge von {a} nach {b} am {date}, laut offiziellem Fahrplan von {src} (GTFS{v}). Ortszeit.',
+            sum=('Direktzüge', 'Am schnellsten', 'Erster', 'Letzter'), by=('Zug', 'Pro Tag', 'Am schnellsten', 'Erster', 'Letzter'), hours='Abfahrten pro Stunde',
+            key='Wichtige Abfahrten', all='Alle {n} Abfahrten', cols=('Ab', 'An', 'Zug', 'Fahrzeit'), load='Wird geladen…',
+            note='An Feiertagen ändern sich die Fahrpläne: Prüfe dein Datum bei der Buchung.', hs='Hochgeschwindigkeit', ld='Fernverkehr'),
+ 'fr': dict(h2='Départs un jour de semaine', date='mardi 12 janvier 2027',
+            lead='{n} trains directs de {a} à {b} le {date}, d’après l’horaire officiel de {src} (GTFS{v}). Heures locales.',
+            sum=('Trains directs', 'Le plus rapide', 'Premier', 'Dernier'), by=('Train', 'Par jour', 'Le plus rapide', 'Premier', 'Dernier'), hours='Départs par heure',
+            key='Départs clés', all='Les {n} départs', cols=('Départ', 'Arrivée', 'Train', 'Durée'), load='Chargement…',
+            note='Les horaires changent les jours fériés : vérifiez votre date au moment de réserver.', hs='grande vitesse', ld='grandes lignes'),
+ 'it': dict(h2='Partenze in un giorno feriale', date='martedì 12 gennaio 2027',
+            lead='{n} treni diretti da {a} a {b} {date}, secondo l’orario ufficiale di {src} (GTFS{v}). Orari locali.',
+            sum=('Treni diretti', 'Il più veloce', 'Primo', 'Ultimo'), by=('Treno', 'Al giorno', 'Il più veloce', 'Primo', 'Ultimo'), hours='Partenze per ora',
+            key='Partenze principali', all='Tutte le {n} partenze', cols=('Parte', 'Arriva', 'Treno', 'Durata'), load='Caricamento…',
+            note='Gli orari cambiano nei festivi: controlla la tua data quando prenoti.', hs='alta velocità', ld='lunga percorrenza'),
+ 'pt': dict(h2='Partidas num dia útil', date='terça-feira, 12 de janeiro de 2027',
+            lead='{n} comboios diretos de {a} para {b} na {date}, segundo o horário oficial de {src} (GTFS{v}). Horas locais.',
+            sum=('Comboios diretos', 'O mais rápido', 'Primeiro', 'Último'), by=('Comboio', 'Por dia', 'O mais rápido', 'Primeiro', 'Último'), hours='Partidas por hora',
+            key='Partidas principais', all='As {n} partidas', cols=('Parte', 'Chega', 'Comboio', 'Duração'), load='A carregar…',
+            note='Os horários mudam nos feriados: confirme a sua data ao reservar.', hs='alta velocidade', ld='longo curso'),
+ 'ja': dict(h2='平日の発車時刻', date='2027年1月12日（火）',
+            lead='{date}、{a}から{b}への直通列車は{n}本です（{src}の公式時刻表・GTFS{v}）。時刻は現地時間です。',
+            sum=('直通列車', '最速', '始発', '最終'), by=('列車', '1日の本数', '最速', '始発', '最終'), hours='時間帯別の本数',
+            key='主な発車時刻', all='全{n}本の発車時刻', cols=('発', '着', '列車', '所要時間'), load='読み込み中…',
+            note='祝日は時刻が変わります。予約時にご希望の日付をご確認ください。', hs='高速', ld='長距離'),
+ 'zh': dict(h2='工作日发车时刻', date='2027年1月12日（星期二）',
+            lead='{date}，从{a}到{b}共有{n}班直达列车（{src}官方时刻表，GTFS{v}）。时间为当地时间。',
+            sum=('直达列车', '最快', '首班', '末班'), by=('车次', '每天', '最快', '首班', '末班'), hours='每小时发车数',
+            key='主要车次', all='全部{n}班', cols=('出发', '到达', '车次', '用时'), load='加载中…',
+            note='节假日时刻会有变化，预订时请确认你的日期。', hs='高速', ld='长途'),
+})
+CITY = {'zurich-lucerne': {'en': ('Zurich', 'Lucerne'), 'es': ('Zúrich', 'Lucerna'), 'de': ('Zürich', 'Luzern'), 'fr': ('Zurich', 'Lucerne'), 'it': ('Zurigo', 'Lucerna'),
+                           'pt': ('Zurique', 'Lucerna'), 'ja': ('チューリッヒ', 'ルツェルン'), 'zh': ('苏黎世', '琉森')},
+        'stockholm-gothenburg': {'en': ('Stockholm', 'Gothenburg'), 'es': ('Estocolmo', 'Gotemburgo'), 'de': ('Stockholm', 'Göteborg'), 'fr': ('Stockholm', 'Göteborg'),
+                                 'it': ('Stoccolma', 'Göteborg'), 'pt': ('Estocolmo', 'Gotemburgo'), 'ja': ('ストックホルム', 'ヨーテボリ'), 'zh': ('斯德哥尔摩', '哥德堡')}}
+CITY.update({
+ 'interlaken-lauterbrunnen': {'en': ('Interlaken', 'Lauterbrunnen'), 'es': ('Interlaken', 'Lauterbrunnen'), 'de': ('Interlaken', 'Lauterbrunnen'), 'fr': ('Interlaken', 'Lauterbrunnen'),
+                              'it': ('Interlaken', 'Lauterbrunnen'), 'pt': ('Interlaken', 'Lauterbrunnen'), 'ja': ('インターラーケン', 'ラウターブルンネン'), 'zh': ('因特拉肯', '劳特布龙嫩')},
+ 'interlaken-lucerne': {'en': ('Interlaken', 'Lucerne'), 'es': ('Interlaken', 'Lucerna'), 'de': ('Interlaken', 'Luzern'), 'fr': ('Interlaken', 'Lucerne'),
+                        'it': ('Interlaken', 'Lucerna'), 'pt': ('Interlaken', 'Lucerna'), 'ja': ('インターラーケン', 'ルツェルン'), 'zh': ('因特拉肯', '琉森')},
+ 'lucerne-bern': {'en': ('Lucerne', 'Bern'), 'es': ('Lucerna', 'Berna'), 'de': ('Luzern', 'Bern'), 'fr': ('Lucerne', 'Berne'), 'it': ('Lucerna', 'Berna'),
+                  'pt': ('Lucerna', 'Berna'), 'ja': ('ルツェルン', 'ベルン'), 'zh': ('琉森', '伯尔尼')},
+ 'oslo-bergen': {'en': ('Oslo', 'Bergen'), 'es': ('Oslo', 'Bergen'), 'de': ('Oslo', 'Bergen'), 'fr': ('Oslo', 'Bergen'), 'it': ('Oslo', 'Bergen'),
+                 'pt': ('Oslo', 'Bergen'), 'ja': ('オスロ', 'ベルゲン'), 'zh': ('奥斯陆', '卑尔根')},
+ 'stockholm-malmo': {'en': ('Stockholm', 'Malmö'), 'es': ('Estocolmo', 'Malmö'), 'de': ('Stockholm', 'Malmö'), 'fr': ('Stockholm', 'Malmö'), 'it': ('Stoccolma', 'Malmö'),
+                     'pt': ('Estocolmo', 'Malmö'), 'ja': ('ストックホルム', 'マルメ'), 'zh': ('斯德哥尔摩', '马尔默')},
+})
+# Lote publicado (19-dic-2026): rutas con trenes directos en el GTFS vigente y sin cifras de Omio que lo contradigan
+LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo']
+SRC.update({'interlaken-lauterbrunnen': 'SBB (opentransportdata.swiss)', 'interlaken-lucerne': 'SBB (opentransportdata.swiss)', 'lucerne-bern': 'SBB (opentransportdata.swiss)',
+            'oslo-bergen': 'Entur', 'stockholm-malmo': 'Samtrafiken (Trafiklab)'})
+
+
+def fr_de(x):  # «de Interlaken» → «d’Interlaken»
+    return re.sub(r"\b([Dd])e ([AEIOUÉaeioué])", r"\1’\2", x)
+
+
+TITLE = {'en': '{a} to {b} by Train: {d}, {n} Trains a Day', 'es': 'Tren de {a} a {b}: {d}, {n} trenes al día', 'de': 'Zug von {a} nach {b}: {d}, {n} Züge pro Tag',
+         'fr': 'Train de {a} à {b} : {d}, {n} trains par jour', 'it': 'Treno da {a} a {b}: {d}, {n} treni al giorno', 'pt': 'Comboio de {a} para {b}: {d}, {n} comboios por dia',
+         'ja': '{a}から{b}への列車：最速{d}・平日{n}本', 'zh': '{a}到{b}火车：最快{d}，工作日{n}班'}
+DESC = {'en': '{a} to {b} by train in {d} ({o}), with {n} direct trains on a weekday. Real timetable, stations and how to book.',
+        'es': 'De {a} a {b} en tren en {d} ({o}), con {n} trenes directos en un día laborable. Horario real, estaciones y cómo reservar.',
+        'de': 'Mit dem Zug von {a} nach {b} in {d} ({o}), {n} Direktzüge an Werktagen. Echter Fahrplan, Bahnhöfe und Buchung über Omio.',
+        'fr': 'De {a} à {b} en train en {d} ({o}), avec {n} trains directs un jour de semaine. Horaire réel, gares et réservation.',
+        'it': 'Da {a} a {b} in treno in {d} ({o}), con {n} treni diretti in un giorno feriale. Orario reale, stazioni e prenotazione.',
+        'pt': 'De {a} para {b} de comboio em {d} ({o}), com {n} comboios diretos num dia útil. Horário real, estações e reserva.',
+        'ja': '{a}から{b}まで最速{d}（{o}）、平日は直通{n}本。公式時刻表の発車時刻、駅、Omioでの予約方法。',
+        'zh': '从{a}到{b}乘火车最快{d}（{o}），工作日有{n}班直达车。官方时刻表、车站和 Omio 订票方法。'}
+TTDESC = {'en': '{n} direct trains on a weekday (12 January 2027); the fastest takes {d}.', 'es': '{n} trenes directos en un día laborable (12 de enero de 2027); el más rápido tarda {d}.',
+          'de': '{n} Direktzüge an einem Werktag (12. Januar 2027); der schnellste braucht {d}.', 'fr': '{n} trains directs un jour de semaine (12 janvier 2027) ; le plus rapide met {d}.',
+          'it': '{n} treni diretti in un giorno feriale (12 gennaio 2027); il più veloce impiega {d}.', 'pt': '{n} comboios diretos num dia útil (12 de janeiro de 2027); o mais rápido demora {d}.',
+          'ja': '平日（2027年1月12日）の直通列車は{n}本、最速は{d}。', 'zh': '工作日（2027年1月12日）有{n}班直达列车，最快{d}。'}
+
+
+# Vigencia que se cita en la tabla: solo el feed de SBB tiene horario anual (desde el 13-dic-2026)
+VALID = {'en': ', valid from 13 December 2026', 'es': ', vigente desde el 13 de diciembre de 2026', 'de': ', gültig ab 13. Dezember 2026', 'fr': ', valable dès le 13 décembre 2026',
+         'it': ', valido dal 13 dicembre 2026', 'pt': ', em vigor desde 13 de dezembro de 2026', 'ja': '、2026年12月13日から有効', 'zh': '，2026年12月13日起有效'}
+
+
+# Frases de la plantilla europea que se sincronizan con la tabla (texto exacto de generate-routes)
+SYNC = {
+ 'en': [('with several departures a day', 'with {n} direct trains on a weekday'), ('Several trains run each day', '{n} direct trains run on a weekday'), ('>Several daily<', '>{n} on weekdays<'), ('There are multiple departures daily', 'There are {n} direct trains on a weekday')],
+ 'es': [('con varias salidas al día', 'con {n} trenes directos en un día laborable'), ('Hay varias salidas cada día', 'Hay {n} trenes directos en un día laborable'), ('>Varios al día<', '>{n} en días laborables<'), ('Hay varias salidas diarias', 'Hay {n} trenes directos en un día laborable'), ('Hay salidas varias veces al día', 'Hay {n} trenes directos en un día laborable')],
+ 'fr': [('avec plusieurs départs par jour', 'avec {n} trains directs un jour de semaine'), ('Plusieurs trains circulent chaque jour', '{n} trains directs circulent un jour de semaine'), ('>Plusieurs par jour<', '>{n} en semaine<'), ('Il y a plusieurs départs chaque jour', 'Il y a {n} départs directs un jour de semaine'), ('Il y a plusieurs départs quotidiens', 'Il y a {n} trains directs un jour de semaine')],
+ 'it': [('con diverse partenze al giorno', 'con {n} treni diretti in un giorno feriale'), ('Ci sono più partenze ogni giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('>Diverse al giorno<', '>{n} nei feriali<'), ('Ci sono più partenze al giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('Ci sono diverse partenze giornaliere', 'Ci sono {n} treni diretti in un giorno feriale')],
+ 'ja': [('1日に何本もあります。', '平日は直通列車が{n}本あります。'), ('1日に複数あるので', '平日は直通{n}本あるので'), ('>1日に数本<', '>平日{n}本<'), ('1日に何本もあるので', '平日は直通{n}本あるので')],
+ 'de': [], 'pt': [], 'zh': [],
+}
+# Formas en que cada plantilla escribe una duración. Cada estilo es (con horas y minutos, con horas exactas, solo minutos);
+# la duración vieja se busca en todos los estilos del idioma y se cambia por la nueva en el MISMO estilo.
+W = {'en': ('minutes', 'minute', 'hours', 'hour'), 'es': ('minutos', 'minuto', 'horas', 'hora'), 'fr': ('minutes', 'minute', 'heures', 'heure'),
+     'it': ('minuti', 'minuto', 'ore', 'ora'), 'pt': ('minutos', 'minuto', 'horas', 'hora'), 'de': ('Minuten', 'Minute', 'Stunden', 'Stunde')}
+
+
+def styles(l):
+    st = []
+    if l in ('en', 'es', 'fr', 'it'):
+        st.append((lambda h, m: f'{h}h {m:02d}m', lambda h: f'{h}h 00m', lambda m: f'0h {m:02d}m'))     # plantilla europea «1h 05m», «0h 50m»
+    if l in ('en', 'es', 'fr', 'it', 'pt'):
+        st.append((lambda h, m: f'{h}h{m:02d}', lambda h: f'{h}h', None))                                # títulos «1h50», «7h»
+    if l in W:
+        mi, m1, hs, h1 = W[l]; y = {'en': ' ', 'es': ' y ', 'fr': ' ', 'it': ' e ', 'pt': ' e ', 'de': ' und '}[l]
+        hw = lambda h: f'{h} {h1 if h == 1 else hs}'; mw = lambda m: f'{m} {m1 if m == 1 else mi}'
+        st.append((lambda h, m: hw(h) + y + mw(m), hw, mw))                                               # «1 hora y 5 minutos»
+        st.append((None, None, lambda m: f'{m} min'))
+    if l == 'de':
+        st.append((lambda h, m: f'{h} Std. {m} Min.', lambda h: f'{h} Std.', lambda m: f'{m} Min.'))
+    if l == 'ja':
+        st.append((lambda h, m: f'{h}時間{m}分', lambda h: f'{h}時間', lambda m: f'{m}分'))
+        JA = (lambda h, m: f'{h}時間{m}分', lambda h: f'{h}時間', lambda m: f'{m}分')
+        st.append(('JA_HM',))  # «1h 05m» en páginas japonesas: se reemplaza por la forma japonesa (ver change_duration)
+        st.append((None, None, lambda m: f'0時間{m}分'))
+    if l == 'zh':
+        st.append((lambda h, m: f'{h}小时{m}分钟', lambda h: f'{h}小时', lambda m: f'{m}分钟'))
+        st.append((lambda h, m: f'{h}小时{m}分', None, None))
+    return st
+
+
+def fmt_style(stl, total):
+    full, hour, mins = stl; h, m = divmod(total, 60)
+    if h and m: return full(h, m) if full else None
+    if h: return (hour(h) if hour else (full(h, 0) if full else None))
+    return mins(m) if mins else None
+
+
+def change_duration(h, l, old, new):
+    """Cambia la duración vieja por la nueva en todos los estilos del idioma (de la forma más larga a la más corta)."""
+    pairs = []
+    for stl in styles(l):
+        if stl == ('JA_HM',):
+            h0, m0 = divmod(old, 60)
+            pairs.append((f'{h0}h {m0:02d}m', dur_page(new, 'ja')))
+            continue
+        a, b = fmt_style(stl, old), fmt_style(stl, new)
+        if a and not b:  # el estilo no tiene forma para la nueva (p. ej. «7h» → 6 h 37): se usa la forma completa del estilo
+            b = stl[0](*divmod(new, 60)) if stl[0] else None
+        if a and b and a != b: pairs.append((a, b))
+    log = []
+    for a, b in sorted(set(pairs), key=lambda x: -len(x[0])):
+        # no tocar el final de un rango («15 bis 20 Minuten vor der Abfahrt», «15 a 20 minutos antes»): no es la duración del viaje
+        rx = (r'(?<![0-9A-Za-z])(?<!\d bis )(?<!\d a )(?<!\d to )(?<!\d à )(?<!\d e )(?<!\d y )(?<!\d-)(?<!\d–)(?<!\d〜)(?<!\d～)'
+              + re.escape(a) + r'(?![0-9A-Za-zÀ-ÿ])')
+        k = len(re.findall(rx, h))
+        if k: h = re.sub(rx, b, h); log.append(f'«{a}» → «{b}» ×{k}')
+    return h, log
+
+
+# Textos propios de cada ruta corregidos con el horario 2027 (misma fuente, semana del 11 al 17-ene-2027)
+ROUTE_FIX = {
+ ('zurich-lucerne', 'en'): [('with trains typically every 15-30 minutes throughout the day', 'with two direct trains an hour throughout the day'),],
+ ('zurich-lucerne', 'fr'): [('des trains toutes les 15 à 30 minutes tout au long de la journée', 'deux trains directs par heure tout au long de la journée'),],
+ ('zurich-lucerne', 'it'): [('treni ogni 15-30 minuti durante tutta la giornata', 'due treni diretti all’ora durante tutta la giornata'),],
+ ('zurich-lucerne', 'ja'): [('ふだんは15〜30分間隔です', '直通列車は1時間に2本です'),],
+ ('zurich-lucerne', 'es'): [('con trenes cada 15-30 minutos durante todo el día', 'con dos trenes directos por hora durante todo el día'),],
+}
+
+
+def kind(x, l):
+    if x['cat']: return x['cat']                       # SBB: IR70, IR75, IC...
+    t = T[l]['hs'] if x['rtype'] == '101' else T[l]['ld'] if x['rtype'] == '102' else ''
+    return f"{x['operator']} ({t})" if t else x['operator']
+
+
+def dur_page(m, l='en'):  # formato de cada plantilla europea («3h 25m», «3 Std. 25 Min.», «3h25», «3時間25分»)
+    h, mi = divmod(m, 60)
+    if l == 'de': return (f'{h} Std. {mi} Min.' if mi else f'{h} Std.') if h else f'{mi} Min.'
+    if l == 'pt': return (f'{h}h{mi:02d}' if mi else f'{h}h') if h else f'{mi} min'
+    if l == 'ja': return (f'{h}時間{mi}分' if mi else f'{h}時間') if h else f'{mi}分'
+    if l == 'zh': return (f'{h}小时{mi}分' if mi else f'{h}小时') if h else f'{mi}分钟'
+    return f'{h}h {mi:02d}m' if h else f'{mi} min'
+
+
+def hm(t, html=True):
+    """Hora del día de servicio: 24:08 = 00:08 de la madrugada siguiente (+1)."""
+    h, m = t.split(':')
+    if int(h) < 24: return t
+    return f'{int(h) - 24:02d}:{m}' + (' <small>+1</small>' if html else ' (+1)')
+
+
+# Carga diferida: la misma de Japón/China, con horas de madrugada (+1)
+EU_LAZY_JS = kb.LAZY_JS.replace('var L=d.dataset.l,', 'var L=d.dataset.l,tt=function(t){var x=t.split(":"),h=+x[0];return h>=24?("0"+(h-24)).slice(-2)+":"+x[1]+" <small>+1</small>":t},', 1).replace('"><td>"+r[0]+"</td>', '"><td>"+tt(r[0])+"</td>', 1)
+
+
+def row(r, l, fast):
+    a, nx = kb.arr(r['dep'], r['min'])
+    return (f'<tr{" class=\"fast\"" if r["min"] == fast else ""}><td>{hm(r["dep"])}</td><td>{a}{f" <small>+{nx}</small>" if nx else ""}</td>'
+            f'<td>{H.escape(r["train"])}</td><td>{kb.dur(r["min"], l)}</td></tr>')
+
+
+def block(slug, l, d):
+    L = T[l]; rows = d['trains']; n = len(rows); fast = d['fastest']
+    vals = [str(n), kb.dur(fast, l), hm(rows[0]['dep'], False), hm(rows[-1]['dep'], False)]
+    summ = ''.join(f'<div><b>{v}</b><span>{k}</span></div>' for k, v in zip(L['sum'], vals))
+    by = {}
+    for r in sorted(rows, key=lambda r: r['min']): by.setdefault(kind(r, l), [])
+    for r in rows: by[kind(r, l)].append(r)
+    byt = ''.join(f'<tr><td>{H.escape(k)}</td><td>{len(v)}</td><td>{kb.dur(min(x["min"] for x in v), l)}</td><td>{hm(v[0]["dep"], False)}</td><td>{hm(v[-1]["dep"], False)}</td></tr>' for k, v in by.items())
+    byt = f'<div class="dep-wrap"><table><thead><tr>{"".join(f"<th>{c}</th>" for c in L["by"])}</tr></thead><tbody>{byt}</tbody></table></div>'
+    import collections
+    hrs = collections.Counter(int(r['dep'][:2]) for r in rows); hs = list(range(min(hrs), max(hrs) + 1)); mx = max(hrs.values())
+    bars = ''.join(f'<i style="height:{max(3, round(hrs.get(h, 0) / mx * 60))}px" title="{h:02d}:00 · {hrs.get(h, 0)}"></i>' for h in hs)
+    labs = ''.join(f'<span>{h % 24}</span>' for h in hs)
+    head = f'<thead><tr>{"".join(f"<th>{c}</th>" for c in L["cols"])}</tr></thead>'
+    a, b = d['station_a'][0], d['station_b'][0]
+    out = (f'{kb.CSS}<style>.dep table td:first-child{{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}</p>'
+           f'<div class="dep-sum">{summ}</div>{byt}'
+           f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>')
+    if n <= 25:
+        out += f'<h3>{L["all"].format(n=n)}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(row(r, l, fast) for r in rows)}</tbody></table></div>'
+    else:
+        keyr = rows[:5] + sorted(rows, key=lambda r: r['min'])[:5] + rows[-5:]
+        seen = []; [seen.append(r) for r in sorted(keyr, key=lambda r: r['dep']) if r not in seen]
+        out += (f'<h3>{L["key"]}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(row(r, l, fast) for r in seen)}</tbody></table></div>'
+                f'<details data-deps="/{DEPS}{slug}.json" data-l="{l}"><summary>{L["all"].format(n=n)}</summary><div class="dep-wrap"><table>{head}<tbody><tr><td colspan="4">{L["load"]}</td></tr></tbody></table></div></details>')
+    return out + f'<p class="dep-note">{L["note"]}</p></section>\n    '
+
+
+def textual(h, l, old_txt, new_txt):
+    """Reemplaza un texto en HTML visible, atributos y JSON-LD (formas: tal cual, escapado HTML y escapado JSON)."""
+    # en dos pasos con marcadores: el texto nuevo puede contener al viejo (título «41 min» → «41 min, 40 trenes al día»)
+    forms = [(old_txt, new_txt), (H.escape(old_txt), H.escape(new_txt)), (json.dumps(old_txt, ensure_ascii=False)[1:-1], json.dumps(new_txt, ensure_ascii=False)[1:-1])]
+    for i, (a, _) in enumerate(forms):
+        if a: h = re.sub(re.escape(a) + r'(?![^<"]*\x00)', f'\x00{i}\x00', h)
+    for i, (_, b) in enumerate(forms):
+        h = h.replace(f'\x00{i}\x00', b)
+    return h
+
+
+def main():
+    log = {}
+    todo = eu.departures_many(ONLY or LOTE, [DAY])
+    for slug in (ONLY or LOTE):
+        d = todo[(slug, DAY)]; n = d['n']; fast = d['fastest']
+        if not n: raise SystemExit(f'{slug}: sin trenes directos el {DAY}')
+        rows_json = {'fast': fast, 'rows': [[r['dep'], r['min'], r['train']] for r in d['trains']]}
+        if n > 25:
+            os.makedirs(DEPS, exist_ok=True); json.dump(rows_json, open(DEPS + slug + '.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+        # duración publicada: se lee UNA vez de la página en inglés, antes de escribir ninguna (en modo --publicar se pisa)
+        en_h = open(f'rutas/{slug}/index.html', encoding='utf8').read()
+        old = re.search(r'Duration: (\d+)h (\d+)m', en_h); om = int(old.group(1)) * 60 + int(old.group(2))
+        for l in LANGS:
+            src = f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html'
+            h = open(src, encoding='utf8').read(); ch = []
+            if 'id="salidas"' in h:
+                raise SystemExit(f'{src} ya tiene tabla de salidas: no se aplica dos veces')
+            # 1) duración más rápida: la de la página (leída de la versión en inglés) por la del GTFS
+
+            if om != fast:
+                h, lg = change_duration(h, l, om, fast); ch += lg
+                h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
+            # 2) cantidad de trenes en las frases vagas de la plantilla
+            h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
+            for a, b in SYNC[l]:
+                if a in h: h = h.replace(a, b.format(n=n)); ch.append(f'«{a}» → «{b.format(n=n)}»')
+            for a_, b_ in ROUTE_FIX.get((slug, l), []):
+                assert a_ in h, (slug, l, a_)
+                h = textual(h, l, a_, b_); ch.append(f'texto propio: «{a_}» → «{b_}»')
+            title = H.unescape(re.search(r'<title>(.*?)</title>', h, re.S).group(1)).strip()
+            # 3) título y descripción con las dos cifras
+            ca, cb = CITY[slug][l]
+            ops = ' / '.join(sorted({x['operator'].replace('Schweizerische Bundesbahnen SBB', 'SBB').replace('BLS AG (bls)', 'BLS').replace('Berner Oberland-Bahnen', 'BOB') for x in d['trains']}))
+            nt = TITLE[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n)
+            nd = DESC[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, o=ops)
+            if l == 'fr': nt, nd = fr_de(nt), fr_de(nd)
+            h = textual(h, l, title, nt); h = textual(h, l, H.unescape(re.search(r'<meta name="description" content="([^"]*)"', h).group(1)), nd)
+            ch.append(f'título «{title}» → «{nt}»')
+            # 4) JSON-LD TrainTrip: estaciones por código GTFS, operadores y las cifras de la tabla
+            tt = {'@type': 'TrainTrip', 'name': f'{ca} → {cb}',
+                  'departureStation': {'@type': 'TrainStation', 'name': d['station_a'][0]}, 'arrivalStation': {'@type': 'TrainStation', 'name': d['station_b'][0]},
+                  'provider': [{'@type': 'Organization', 'name': o} for o in ops.split(' / ')],
+                  'description': TTDESC[l].format(n=n, d=dur_page(fast, l)),
+                  'url': f'https://glosx.app/rutas/{slug}/' + ('' if l == 'en' else l + '/')}
+
+            def put_tt(m):
+                o = json.loads(m.group(1)); g = o.get('@graph')
+                nodes = g if isinstance(g, list) else [o]
+                for i, x in enumerate(nodes):
+                    if x.get('@type') == 'TrainTrip':
+                        nodes[i] = tt; return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + '</script>'
+                return m.group(0)
+            h2 = re.sub(r'<script type="application/ld\+json">(.*?)</script>', put_tt, h, flags=re.S)
+            if h2 == h:
+                h2 = h.replace('</head>', '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', **tt}, ensure_ascii=False) + '</script>\n</head>', 1)
+                ch.append('TrainTrip agregado')
+            else:
+                ch.append('TrainTrip actualizado')
+            h = h2
+            # 5) tabla antes del primer H2 del contenido
+            m = re.search(r'<h2[\s>]', h[h.find('<main'):]); k = h.find('<main') + m.start()
+            h = h[:k] + block(slug, l, d) + h[k:]
+            if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
+            dst = OUT + src; os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'w', encoding='utf8').write(h)
+            log[f'{slug}/{l}'] = ch
+    print(json.dumps(log, ensure_ascii=False, indent=1))
+
+
+if __name__ == '__main__':
+    main()
