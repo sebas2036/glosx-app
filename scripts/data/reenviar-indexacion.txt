@@ -8942,3 +8942,11 @@ https://glosx.app/rutas/stmoritz-zermatt/it/	2026-12-19
 https://glosx.app/rutas/stmoritz-zermatt/pt/	2026-12-19
 https://glosx.app/rutas/stmoritz-zermatt/ja/	2026-12-19
 https://glosx.app/rutas/stmoritz-zermatt/zh/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/es/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/de/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/fr/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/it/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/pt/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/ja/	2026-12-19
+https://glosx.app/rutas/montreux-interlaken/zh/	2026-12-19

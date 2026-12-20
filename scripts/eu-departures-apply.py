@@ -7,8 +7,9 @@ Uso: python3 -I scripts/eu-departures-apply.py [--publicar] [ruta ...]"""
 import html as H, importlib.util, json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); os.chdir(ROOT)
 PUBLICAR = '--publicar' in sys.argv
+SOLO_TT = '--solo-traintrip' in sys.argv  # 19-dic: corrige TrainTrip en páginas ya publicadas (no toca nada más)
 ONLY = [a for a in sys.argv[1:] if not a.startswith('--')]
-OUT = '' if PUBLICAR else '_proto/'
+OUT = '' if (PUBLICAR or SOLO_TT) else '_proto/'
 DEPS = 'assets/data/deps/' if PUBLICAR else '_proto/deps/'
 DAY = '20270112'
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
@@ -96,8 +97,43 @@ ONE = {'en': [('1 Trains a Day', '1 Train a Day'), ('1 direct trains run on a we
        'it': [('1 treni al giorno', '1 treno al giorno'), ('Ci sono 1 treni diretti', 'C’è 1 treno diretto'), ('1 treni diretti', '1 treno diretto')],
        'pt': [('1 comboios por dia', '1 comboio por dia'), ('1 comboios diretos', '1 comboio direto')], 'ja': [], 'zh': []}
 ONE_ALL = {'en': 'The only departure', 'es': 'La única salida', 'de': 'Die einzige Abfahrt', 'fr': 'Le seul départ', 'it': 'L’unica partenza', 'pt': 'A única partida', 'ja': '1本のみ', 'zh': '仅此一班'}
+# Montreux-Interlaken (19-dic-2026, decisión del usuario): la página habla del viaje más rápido CON transbordo (unas 2 h);
+# la tabla muestra solo los directos del GoldenPass Express. No se toca la duración ni las frases sobre todas las salidas;
+# título, descripción, TrainTrip y la tabla dicen claramente que son los directos del GoldenPass.
+SPECIAL = {'montreux-interlaken': dict(
+    title={'en': 'Montreux to Interlaken by Train: GoldenPass Express {d}, {n} a Day', 'es': 'Tren de Montreux a Interlaken: GoldenPass Express {d}, {n} al día',
+           'de': 'Zug Montreux–Interlaken: GoldenPass Express {d}, {n} pro Tag', 'fr': 'Train Montreux–Interlaken : GoldenPass Express {d}, {n} par jour',
+           'it': 'Treno Montreux–Interlaken: GoldenPass Express {d}, {n} al giorno', 'pt': 'Comboio Montreux–Interlaken: GoldenPass Express {d}, {n} por dia',
+           'ja': 'モントルー〜インターラーケン：GoldenPass Express直通{d}・平日{n}本', 'zh': '蒙特勒到因特拉肯：GoldenPass Express直达{d}，工作日{n}班'},
+    desc={'en': '{n} direct GoldenPass Express trains a weekday from Montreux to Interlaken, {d} with no change. With a change, the trip takes about 2h. Stations and booking.',
+          'es': '{n} trenes directos GoldenPass Express al día laborable de Montreux a Interlaken: {d} sin transbordo. Con transbordo, unas 2 h. Estaciones y reservas.',
+          'de': '{n} direkte GoldenPass Express an Werktagen von Montreux nach Interlaken: {d} ohne Umsteigen. Mit Umsteigen etwa 2 Std. Bahnhöfe und Buchung.',
+          'fr': '{n} GoldenPass Express directs en semaine de Montreux à Interlaken : {d} sans changement. Avec un changement, environ 2 h. Gares et réservation.',
+          'it': '{n} GoldenPass Express diretti nei feriali da Montreux a Interlaken: {d} senza cambi. Con un cambio, circa 2 ore. Stazioni e prenotazione.',
+          'pt': '{n} GoldenPass Express diretos nos dias úteis de Montreux para Interlaken: {d} sem transbordo. Com transbordo, cerca de 2h. Estações e reserva.',
+          'ja': 'モントルーからインターラーケンへGoldenPass Expressの直通は平日{n}本、乗り換えなしで{d}。乗り換えると約2時間。駅と予約方法。',
+          'zh': '蒙特勒到因特拉肯的 GoldenPass Express 直达车工作日{n}班，不用换车{d}；换乘约2小时。车站和订票方法。'},
+    tt={'en': '{n} direct GoldenPass Express trains on a weekday (12 January 2027), {d} with no change of train.',
+        'es': '{n} trenes directos GoldenPass Express en un día laborable (12 de enero de 2027), {d} sin transbordo.',
+        'de': '{n} direkte GoldenPass Express an einem Werktag (12. Januar 2027), {d} ohne Umsteigen.',
+        'fr': '{n} GoldenPass Express directs un jour de semaine (12 janvier 2027), {d} sans changement.',
+        'it': '{n} GoldenPass Express diretti in un giorno feriale (12 gennaio 2027), {d} senza cambi.',
+        'pt': '{n} GoldenPass Express diretos num dia útil (12 de janeiro de 2027), {d} sem transbordo.',
+        'ja': '平日（2027年1月12日）のGoldenPass Express直通は{n}本、乗り換えなしで{d}。', 'zh': '工作日（2027年1月12日）GoldenPass Express直达车{n}班，不用换车{d}。'},
+    note={'en': ' Only through trains with no change of train; journeys with a change can be faster.',
+          'es': ' Solo trenes sin transbordo; con transbordo puede haber combinaciones más rápidas.',
+          'de': ' Nur Direktzüge ohne Umsteigen; mit Umsteigen kann die Reise schneller sein.',
+          'fr': ' Uniquement les trains sans changement ; avec un changement, le trajet peut être plus rapide.',
+          'it': ' Solo treni senza cambi; con un cambio il viaggio può essere più veloce.',
+          'pt': ' Só comboios sem transbordo; com transbordo a viagem pode ser mais rápida.',
+          'ja': '乗り換えなしの直通列車のみで、乗り換えると早く着く場合があります。', 'zh': '仅列出无需换车的直达列车，换乘有时更快。'})}
+CITY['montreux-interlaken'] = {l: ('Montreux', 'Interlaken') for l in ('en', 'es', 'de', 'fr', 'it', 'pt')}
+CITY['montreux-interlaken'].update({'ja': ('モントルー', 'インターラーケン'), 'zh': ('蒙特勒', '因特拉肯')})
+SRC['montreux-interlaken'] = 'SBB (opentransportdata.swiss)'
+
+
 # Lote publicado (19-dic-2026): rutas con trenes directos en el GTFS vigente y sin cifras de Omio que lo contradigan
-LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo', 'stmoritz-zermatt']
+LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo', 'stmoritz-zermatt', 'montreux-interlaken']
 SRC.update({'interlaken-lauterbrunnen': 'SBB (opentransportdata.swiss)', 'interlaken-lucerne': 'SBB (opentransportdata.swiss)', 'lucerne-bern': 'SBB (opentransportdata.swiss)',
             'oslo-bergen': 'Entur', 'stockholm-malmo': 'Samtrafiken (Trafiklab)'})
 
@@ -255,7 +291,7 @@ def block(slug, l, d):
     labs = ''.join(f'<span>{h % 24}</span>' for h in hs)
     head = f'<thead><tr>{"".join(f"<th>{c}</th>" for c in L["cols"])}</tr></thead>'
     a, b = d['station_a'][0], d['station_b'][0]
-    out = (f'{kb.CSS}<style>.dep table td:first-child{{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}</p>'
+    out = (f'{kb.CSS}<style>.dep table td:first-child,.dep table td:nth-child(3){{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}{H.escape(SPECIAL[slug]['note'][l]) if slug in SPECIAL else ''}</p>'
            f'<div class="dep-sum">{summ}</div>{byt}'
            + (f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>' if n >= 4 else ''))  # con 1-3 trenes el gráfico no aporta
     if n <= 25:
@@ -292,7 +328,7 @@ def main():
         d = todo[(slug, DAY)]; n = d['n']; fast = d['fastest']
         if not n: raise SystemExit(f'{slug}: sin trenes directos el {DAY}')
         rows_json = {'fast': fast, 'rows': [[r['dep'], r['min'], r['train']] for r in d['trains']]}
-        if n > 25:
+        if n > 25 and not SOLO_TT:
             os.makedirs(DEPS, exist_ok=True); json.dump(rows_json, open(DEPS + slug + '.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         # duración publicada: se lee UNA vez de la página en inglés, antes de escribir ninguna (en modo --publicar se pisa)
         en_h = open(f'rutas/{slug}/index.html', encoding='utf8').read()
@@ -300,18 +336,20 @@ def main():
         for l in LANGS:
             src = f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html'
             h = open(src, encoding='utf8').read(); ch = []
-            if 'id="salidas"' in h:
+            if 'id="salidas"' in h and not SOLO_TT:
                 raise SystemExit(f'{src} ya tiene tabla de salidas: no se aplica dos veces')
+            if SOLO_TT and 'id="salidas"' not in h:
+                continue
             # 1) duración más rápida: la de la página (leída de la versión en inglés) por la del GTFS
 
-            if om != fast:
+            if om != fast and slug not in SPECIAL and not SOLO_TT:
                 h, lg = change_duration(h, l, om, fast); ch += lg
                 h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
             # 2) cantidad de trenes en las frases vagas de la plantilla
             h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
-            for a, b in SYNC[l]:
+            for a, b in ([] if (slug in SPECIAL or SOLO_TT) else SYNC[l]):
                 if a in h: h = h.replace(a, b.format(n=n)); ch.append(f'«{a}» → «{b.format(n=n)}»')
-            for a_, b_ in ROUTE_FIX.get((slug, l), []):
+            for a_, b_ in ([] if SOLO_TT else ROUTE_FIX.get((slug, l), [])):
                 assert a_ in h, (slug, l, a_)
                 h = textual(h, l, a_, b_); ch.append(f'texto propio: «{a_}» → «{b_}»')
             title = H.unescape(re.search(r'<title>(.*?)</title>', h, re.S).group(1)).strip()
@@ -322,33 +360,38 @@ def main():
             nt = TITLE[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n)
             nd = DESC[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, o=ops)
             if l == 'fr': nt, nd = fr_de(nt), fr_de(nd)
+            if slug in SPECIAL:
+                nt = SPECIAL[slug]['title'][l].format(d=dur_page(fast, l), n=n); nd = SPECIAL[slug]['desc'][l].format(d=dur_page(fast, l), n=n)
             h = textual(h, l, title, nt); h = textual(h, l, H.unescape(re.search(r'<meta name="description" content="([^"]*)"', h).group(1)), nd)
             ch.append(f'título «{title}» → «{nt}»')
             # 4) JSON-LD TrainTrip: estaciones por código GTFS, operadores y las cifras de la tabla
             tt = {'@type': 'TrainTrip', 'name': f'{ca} → {cb}',
                   'departureStation': {'@type': 'TrainStation', 'name': d['station_a'][0]}, 'arrivalStation': {'@type': 'TrainStation', 'name': d['station_b'][0]},
                   'provider': [{'@type': 'Organization', 'name': o} for o in ops.split(' / ')],
-                  'description': TTDESC[l].format(n=n, d=dur_page(fast, l)),
+                  'description': (SPECIAL[slug]['tt'][l] if slug in SPECIAL else TTDESC[l]).format(n=n, d=dur_page(fast, l)),
                   'url': f'https://glosx.app/rutas/{slug}/' + ('' if l == 'en' else l + '/')}
 
             def put_tt(m):
                 o = json.loads(m.group(1)); g = o.get('@graph')
-                nodes = g if isinstance(g, list) else [o]
-                for i, x in enumerate(nodes):
-                    if x.get('@type') == 'TrainTrip':
-                        nodes[i] = tt; return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + '</script>'
+                if isinstance(g, list):
+                    for i, x in enumerate(g):
+                        if x.get('@type') == 'TrainTrip':
+                            g[i] = tt; return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + '</script>'
+                elif o.get('@type') == 'TrainTrip':  # bloque propio (no dentro de @graph): se reemplaza entero
+                    return '<script type="application/ld+json">' + json.dumps({'@context': o.get('@context', 'https://schema.org'), **tt}, ensure_ascii=False) + '</script>'
                 return m.group(0)
             h2 = re.sub(r'<script type="application/ld\+json">(.*?)</script>', put_tt, h, flags=re.S)
-            if h2 == h:
+            if h2 == h and '"@type": "TrainTrip"' not in h and '"@type":"TrainTrip"' not in h:
                 h2 = h.replace('</head>', '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', **tt}, ensure_ascii=False) + '</script>\n</head>', 1)
                 ch.append('TrainTrip agregado')
             else:
                 ch.append('TrainTrip actualizado')
             h = h2
             # 5) tabla antes del primer H2 del contenido
-            m = re.search(r'<h2[\s>]', h[h.find('<main'):]); k = h.find('<main') + m.start()
-            h = h[:k] + block(slug, l, d) + h[k:]
-            if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
+            if not SOLO_TT:
+                m = re.search(r'<h2[\s>]', h[h.find('<main'):]); k = h.find('<main') + m.start()
+                h = h[:k] + block(slug, l, d) + h[k:]
+                if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
             if n == 1:
                 for a_, b_ in ONE[l]: h = h.replace(a_, b_)
             dst = OUT + src; os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'w', encoding='utf8').write(h)

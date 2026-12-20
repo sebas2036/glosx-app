@@ -86,6 +86,14 @@ https://glosx.app/rutas/stmoritz-zermatt/it/
 https://glosx.app/rutas/stmoritz-zermatt/pt/
 https://glosx.app/rutas/stmoritz-zermatt/ja/
 https://glosx.app/rutas/stmoritz-zermatt/zh/
+https://glosx.app/rutas/montreux-interlaken/
+https://glosx.app/rutas/montreux-interlaken/es/
+https://glosx.app/rutas/montreux-interlaken/de/
+https://glosx.app/rutas/montreux-interlaken/fr/
+https://glosx.app/rutas/montreux-interlaken/it/
+https://glosx.app/rutas/montreux-interlaken/pt/
+https://glosx.app/rutas/montreux-interlaken/ja/
+https://glosx.app/rutas/montreux-interlaken/zh/
 https://glosx.app/jr-pass-calculator/
 https://glosx.app/es/calculadora-jr-pass/
 https://glosx.app/pt/about.html
@@ -905,7 +913,6 @@ https://glosx.app/rutas/beijing-lanzhou/zh/
 https://glosx.app/rutas/richmond-savannah/ja/
 https://glosx.app/rutas/kanazawa-fukui/zh/
 https://glosx.app/rutas/tokyo-yokohama/zh/
-https://glosx.app/rutas/montreux-interlaken/ja/
 https://glosx.app/rutas/newark-pittsburgh/zh/
 https://glosx.app/rutas/hakodate-noboribetsu/zh/
 https://glosx.app/rutas/vienna-prague/zh/
@@ -936,7 +943,6 @@ https://glosx.app/rutas/hangzhou-ningbo/ja/
 https://glosx.app/rutas/zurich-milan/ja/
 https://glosx.app/rutas/new-york-hartford/ja/
 https://glosx.app/rutas/san-diego-oceanside/ja/
-https://glosx.app/rutas/montreux-interlaken/zh/
 https://glosx.app/rutas/albany-niagara-falls/ja/
 https://glosx.app/rutas/chongqing-shenzhen/zh/
 https://glosx.app/rutas/shanghai-changsha/zh/
