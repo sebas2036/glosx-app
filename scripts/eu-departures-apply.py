@@ -132,10 +132,116 @@ CITY['montreux-interlaken'].update({'ja': ('モントルー', 'インターラ�
 SRC['montreux-interlaken'] = 'SBB (opentransportdata.swiss)'
 
 
+CITY['zurich-geneva'] = {'en': ('Zurich', 'Geneva'), 'es': ('Zúrich', 'Ginebra'), 'de': ('Zürich', 'Genf'), 'fr': ('Zurich', 'Genève'), 'it': ('Zurigo', 'Ginevra'),
+                         'pt': ('Zurique', 'Genebra'), 'ja': ('チューリッヒ', 'ジュネーブ'), 'zh': ('苏黎世', '日内瓦')}
+CITY['oslo-trondheim'] = {l: ('Oslo', 'Trondheim') for l in ('en', 'es', 'de', 'fr', 'it', 'pt')}
+CITY['oslo-trondheim'].update({'ja': ('オスロ', 'トロンハイム'), 'zh': ('奥斯陆', '特隆赫姆')})
+SRC.update({'zurich-geneva': 'SBB (opentransportdata.swiss)', 'oslo-trondheim': 'Entur'})
+# Frases con cifras de Omio de oct-2026 (trenes al día, directos, más rápido, media) que contradicen el horario oficial:
+# se reescriben con el GTFS; el consejo de tarifas de Omio se conserva, atribuido. La «media» de Omio se quita (no verificable).
+OMIO_ROUTES = {'zurich-geneva', 'oslo-trondheim'}
+OMIO_DATE = {'en': '12 January 2027', 'es': '12 de enero de 2027', 'fr': '12 janvier 2027', 'it': '12 gennaio 2027', 'ja': '2027年1月12日'}
+OMIO_SRC = {'zurich-geneva': 'SBB', 'oslo-trondheim': 'Entur'}
+OMIO_FIX = {
+ 'en': [(r"Omio lists (?P<op>[^.]+?) as the main operator on this (?P<km>\d+) km route: about \d+ trains a day, (?:\d+ of them direct|all of them direct)\. The fastest journey takes [^.]+? and the average is around [^.]+?\. (?P<fare>Omio's fare data points to booking about \d+ days ahead for the lowest prices\.) Figures from Omio, October 2026; schedules and fares change by date\.",
+         "In the official {src} timetable (GTFS) for {date}, {op} runs {n} direct trains on this {km} km route; the fastest takes {d}. {fare} (Omio fare data, October 2026; schedules and fares change by date.)"),
+        (r"Omio lists about \d+ services a day on this corridor, \d+ of them listed as direct; the others involve a change\. The fastest journey is about [^.]+? and the average, counting slower options, is around [^.]+?\.",
+         "The official {src} timetable shows {n} direct trains on a weekday on this corridor; other journeys involve a change. The fastest direct train takes about {d}.")],
+ 'es': [(r"Omio muestra a (?P<op>.+?) como operador principal en esta ruta de (?P<km>\d+) km: unos \d+ trenes al día, (?:\d+ de ellos directos|todos directos)\. El trayecto más rápido dura [^.]+? y la duración media ronda [^.]+?\. (?P<fare>Los datos de tarifas de Omio indican reservar con unos \d+ días de antelación para conseguir los precios más bajos\.) Cifras de Omio de octubre de 2026; los horarios y las tarifas cambian según la fecha\.",
+         "Según el horario oficial de {src} (GTFS) del {date}, {op} tiene {n} trenes directos en esta ruta de {km} km; el más rápido tarda {d}. {fare} (Datos de tarifas de Omio de octubre de 2026; los horarios y las tarifas cambian según la fecha.)"),
+        (r"Omio muestra unos \d+ servicios al día en este corredor, \d+ de ellos como directos; los demás incluyen un trasbordo\. El trayecto más rápido es de unos [^.]+? y la media, contando las opciones más lentas, ronda las [^.]+?\.",
+         "El horario oficial de {src} muestra {n} trenes directos en un día laborable en este corredor; los demás viajes incluyen un trasbordo. El tren directo más rápido tarda unos {d}.")],
+ 'fr': [(r"Omio indique (?P<op>.+?) comme opérateur principal sur cette ligne de (?P<km>\d+) km : environ \d+ trains par jour, (?:dont \d+ directs|tous directs)\. Le trajet le plus rapide dure [^.]+? et la durée moyenne est d’environ [^.]+?\. (?P<fare>Les données tarifaires d’Omio suggèrent de réserver environ \d+ jours à l’avance pour obtenir les prix les plus bas\.) Chiffres Omio d’octobre 2026 ; les horaires et les tarifs varient selon la date\.",
+         "D’après l’horaire officiel de {src} (GTFS) du {date}, {op} assure {n} trains directs sur cette ligne de {km} km ; le plus rapide met {d}. {fare} (Données tarifaires Omio d’octobre 2026 ; les horaires et les tarifs varient selon la date.)"),
+        (r"Omio indique environ \d+ services par jour sur ce corridor, dont \d+ affichés comme directs ; les autres comportent un changement\. Le trajet le plus rapide est d’environ [^.]+? et la moyenne, en comptant les options plus lentes, tourne autour de [^.]+?\.",
+         "L’horaire officiel de {src} indique {n} trains directs un jour de semaine sur ce corridor ; les autres trajets comportent un changement. Le train direct le plus rapide met environ {d}.")],
+ 'it': [(r"Omio indica (?P<op>.+?) come operatore principale su questa tratta di (?P<km>\d+) km: circa \d+ treni al giorno, (?:\d+ dei quali diretti|tutti diretti)\. Il viaggio più veloce dura [^.]+? e la durata media è di circa [^.]+?\. (?P<fare>I dati tariffari di Omio suggeriscono di prenotare circa \d+ giorni prima per ottenere i prezzi più bassi\.) Dati Omio di ottobre 2026; orari e tariffe cambiano in base alla data\.",
+         "Secondo l’orario ufficiale di {src} (GTFS) del {date}, {op} effettua {n} treni diretti su questa tratta di {km} km; il più veloce impiega {d}. {fare} (Dati tariffari Omio di ottobre 2026; orari e tariffe cambiano in base alla data.)"),
+        (r"Omio indica circa \d+ servizi al giorno su questo corridoio, \d+ dei quali indicati come diretti; gli altri prevedono un cambio\. Il viaggio più veloce è di circa [^.]+? e la media, contando le opzioni più lente, è di circa [^.]+?\.",
+         "L’orario ufficiale di {src} indica {n} treni diretti in un giorno feriale su questo corridoio; gli altri viaggi prevedono un cambio. Il treno diretto più veloce impiega circa {d}.")],
+ 'ja': [(r"Omioによると、この(?P<km>\d+)kmの路線の主な運行会社は(?P<op>.+?)で、1日に約\d+本の列車があります（(?:うち直通\d+本|すべて直通)）。最短は[^、]+?、平均はおよそ[^。]+?です。(?P<fare>Omioの運賃データでは、最安値を狙うなら約\d+日前の予約が目安です。)数値は2026年10月時点のOmioのデータで、時刻や運賃は日付によって変わります。",
+         "{src}の公式時刻表（GTFS、{date}）では、この{km}kmの路線を{op}の直通列車が{n}本走り、最速は{d}です。{fare}（運賃は2026年10月時点のOmioのデータで、時刻や運賃は日付によって変わります。）")],
+}
+
+
+def omio_fix(h, l, slug, n, fast):
+    h0 = h; hh, mm = divmod(fast, 60)
+    d = f'{hh}時間{mm}分' if l == 'ja' else (f'{hh} h {mm} min' if hh else f'{mm} min')
+    for rx, tpl in OMIO_FIX.get(l, []):
+        def rep(m):
+            g = m.groupdict()
+            return tpl.format(src=OMIO_SRC[slug], date=OMIO_DATE[l], n=n, d=d, op=g.get('op', ''), km=g.get('km', ''), fare=g.get('fare', ''))
+        h = re.sub(rx, rep, h)
+    return h, h != h0
+
+
 # Lote publicado (19-dic-2026): rutas con trenes directos en el GTFS vigente y sin cifras de Omio que lo contradigan
-LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo', 'stmoritz-zermatt', 'montreux-interlaken']
+LOTE = ['zurich-lucerne', 'interlaken-lauterbrunnen', 'interlaken-lucerne', 'lucerne-bern', 'oslo-bergen', 'stockholm-gothenburg', 'stockholm-malmo', 'stmoritz-zermatt', 'montreux-interlaken', 'zurich-geneva', 'oslo-trondheim']
 SRC.update({'interlaken-lauterbrunnen': 'SBB (opentransportdata.swiss)', 'interlaken-lucerne': 'SBB (opentransportdata.swiss)', 'lucerne-bern': 'SBB (opentransportdata.swiss)',
             'oslo-bergen': 'Entur', 'stockholm-malmo': 'Samtrafiken (Trafiklab)'})
+
+
+# España (Renfe) y Austria (ÖBB), 20-dic-2026. Los feeds traen un solo operador: lo dicen la tabla, el texto, el título y el TrainTrip
+ES_AT = ['barcelona-girona', 'barcelona-valencia', 'madrid-barcelona', 'madrid-malaga', 'madrid-seville', 'madrid-valencia', 'madrid-zaragoza', 'zaragoza-barcelona',
+         'alicante-madrid', 'madrid-segovia', 'barcelona-seville', 'madrid-toledo', 'madrid-cordoba', 'madrid-granada', 'malaga-barcelona', 'seville-cordoba',
+         'madrid-salamanca', 'girona-figueres', 'santiago-madrid', 'graz-vienna', 'innsbruck-vienna', 'vienna-salzburg', 'vienna-krems']
+OPF = {'renfe2027': 'Renfe', 'oebb2027': 'ÖBB'}
+OPNOTE = {
+ 'renfe2027': {'en': ' Official Renfe timetable (Ouigo and Iryo not included).', 'es': ' Horarios oficiales de Renfe (no incluye Ouigo ni Iryo).',
+               'de': ' Offizieller Fahrplan von Renfe (ohne Ouigo und Iryo).', 'fr': ' Horaires officiels de la Renfe (Ouigo et Iryo non inclus).',
+               'it': ' Orari ufficiali di Renfe (Ouigo e Iryo non inclusi).', 'pt': ' Horários oficiais da Renfe (não inclui Ouigo nem Iryo).',
+               'ja': 'Renfeの公式時刻表です（OuigoとIryoは含みません）。', 'zh': 'Renfe 官方时刻表（不含 Ouigo 和 Iryo）。'},
+ 'oebb2027': {'en': ' Official ÖBB timetable (WESTbahn not included).', 'es': ' Horarios oficiales de ÖBB (no incluye WESTbahn).',
+              'de': ' Offizieller Fahrplan der ÖBB (ohne WESTbahn).', 'fr': ' Horaires officiels des ÖBB (WESTbahn non inclus).',
+              'it': ' Orari ufficiali di ÖBB (WESTbahn non incluso).', 'pt': ' Horários oficiais da ÖBB (não inclui WESTbahn).',
+              'ja': 'ÖBBの公式時刻表です（WESTbahnは含みません）。', 'zh': 'ÖBB 官方时刻表（不含 WESTbahn）。'}}
+# en la entradilla (que ya dice «horario oficial de Renfe») solo lo que falta
+OPLEAD = {'renfe2027': {'en': ' Ouigo and Iryo are not included.', 'es': ' No incluye Ouigo ni Iryo.', 'de': ' Ouigo und Iryo sind nicht enthalten.', 'fr': ' Ouigo et Iryo ne sont pas inclus.',
+                        'it': ' Ouigo e Iryo non sono inclusi.', 'pt': ' Não inclui Ouigo nem Iryo.', 'ja': 'OuigoとIryoは含みません。', 'zh': '不含 Ouigo 和 Iryo。'},
+          'oebb2027': {'en': ' WESTbahn is not included.', 'es': ' No incluye WESTbahn.', 'de': ' WESTbahn ist nicht enthalten.', 'fr': ' WESTbahn n’est pas inclus.',
+                       'it': ' WESTbahn non è incluso.', 'pt': ' Não inclui WESTbahn.', 'ja': 'WESTbahnは含みません。', 'zh': '不含 WESTbahn。'}}
+ONE_OP = {'en': [(r'(?<![\d.,])1 (Renfe|ÖBB) Trains a Day', r'1 \1 Train a Day'), (r'There are 1 direct (Renfe|ÖBB) trains', r'There is 1 direct \1 train'),
+                 (r'(?<![\d.,])1 direct (Renfe|ÖBB) trains', r'1 direct \1 train'), (r'there are 1 direct train', 'there is 1 direct train')],
+          'es': [(r'(?<![\d.,])1 trenes de (Renfe|ÖBB)', r'1 tren de \1'), (r'(?<![\d.,])1 trenes directos', '1 tren directo')],
+          'de': [(r'(?<![\d.,])1 (Renfe|ÖBB)-Züge', r'1 \1-Zug'), (r'(?<![\d.,])1 Direktzüge', '1 Direktzug')],
+          'fr': [(r'(?<![\d.,])1 trains (Renfe|ÖBB)', r'1 train \1'), (r'(?<![\d.,])1 trains directs', '1 train direct')],
+          'it': [(r'(?<![\d.,])1 treni (Renfe|ÖBB)', r'1 treno \1'), (r'(?<![\d.,])1 treni diretti', '1 treno diretto'), (r'ci sono 1 treno', 'c’è 1 treno')],
+          'pt': [(r'(?<![\d.,])1 comboios (Renfe|ÖBB)', r'1 comboio \1'), (r'(?<![\d.,])1 comboios diretos', '1 comboio direto')], 'ja': [], 'zh': []}
+OP_DE = {'Renfe': 'von Renfe', 'ÖBB': 'der ÖBB'}
+TITLE_OP = {'en': '{a} to {b} by Train: {d}, {n} {op} Trains a Day', 'es': 'Tren de {a} a {b}: {d}, {n} trenes de {op} al día', 'de': 'Zug von {a} nach {b}: {d}, {n} {op}-Züge pro Tag',
+            'fr': 'Train de {a} à {b} : {d}, {n} trains {op} par jour', 'it': 'Treno da {a} a {b}: {d}, {n} treni {op} al giorno', 'pt': 'Comboio de {a} para {b}: {d}, {n} comboios {op} por dia',
+            'ja': '{a}から{b}への列車：最速{d}・{op}平日{n}本', 'zh': '{a}到{b}火车：最快{d}，{op}工作日{n}班'}
+
+
+def qualify(t, l, op):
+    """«22 trenes directos» → «22 trenes directos de Renfe» (el feed no trae a los otros operadores)."""
+    rep = {'en': [(r'(\d+) direct trains', r'\1 direct ' + op + ' trains'), (r'(\d+) direct train\b', r'\1 direct ' + op + ' train')],
+           'es': [(r'(\d+) trenes directos', r'\1 trenes directos de ' + op), (r'(\d+) tren directo', r'\1 tren directo de ' + op)],
+           'de': [(r'(\d+) Direktzüge', r'\1 Direktzüge ' + OP_DE[op]), (r'(\d+) Direktzug\b', r'\1 Direktzug ' + OP_DE[op])],
+           'fr': [(r'(\d+) trains directs', r'\1 trains directs ' + op), (r'(\d+) train direct\b', r'\1 train direct ' + op), (r'(\d+) départs directs', r'\1 départs directs ' + op)],
+           'it': [(r'(\d+) treni diretti', r'\1 treni diretti ' + op), (r'(\d+) treno diretto', r'\1 treno diretto ' + op)],
+           'pt': [(r'(\d+) comboios diretos', r'\1 comboios diretos da ' + op), (r'(\d+) comboio direto', r'\1 comboio direto da ' + op)],
+           'ja': [(r'直通列車は(\d+)本', op + r'の直通列車は\1本'), (r'直通(\d+)本', op + r'の直通\1本'), (r'直通列車が(\d+)本', op + r'の直通列車が\1本')],
+           'zh': [(r'有(\d+)班直达', r'有\1班' + op + '直达')]}
+    for a, b in rep[l]:
+        t = re.sub(a + r'(?! (?:' + re.escape(op) + r'|de ' + re.escape(op) + r'|da ' + re.escape(op) + r'|von|der))', b, t)
+    return t
+
+
+def h1_cities(slug, l):
+    t = H.unescape(re.search(r'<h1[^>]*>([^<]*)', open(f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html', encoding='utf8').read()).group(1)).strip()
+    pats = {'en': [r'^(.+?) to (.+?)(?: by [Tt]rain| train)$'], 'es': [r'^Tren de (.+) a (.+)$', r'^Tren (\S+) (\S+)$'], 'fr': [r'^Train (?:de |d’)(.+) à (.+)$', r'^Train (\S+) (\S+)$'],
+            'it': [r'^Treno da (.+) a (.+)$', r'^Treno (\S+) (\S+)$'], 'ja': [r'^(.+?)から(.+?)への列車$']}
+    m = next((x for x in (re.match(p, t) for p in pats.get(l, [r'^(.+?) → (.+)$'])) if x), None)
+    assert m, (slug, l, t)
+    return m.group(1), m.group(2)
+
+
+for _s in ES_AT:
+    CITY[_s] = {l: h1_cities(_s, l) for l in LANGS}
+    if _s == 'santiago-madrid':  # el nombre completo no entra en el título
+        CITY[_s] = {l: ({'ja': 'サンティアゴ', 'zh': '圣地亚哥'}.get(l, 'Santiago'), c[1]) for l, c in CITY[_s].items()}
+    SRC[_s] = 'Renfe' if _s in eu.ROUTES and eu.ROUTES[_s][0] == 'renfe2027' else 'ÖBB'
 
 
 def fr_de(x):  # «de Interlaken» → «d’Interlaken»
@@ -166,11 +272,11 @@ VALID = {'en': ', valid from 13 December 2026', 'es': ', vigente desde el 13 de 
 
 # Frases de la plantilla europea que se sincronizan con la tabla (texto exacto de generate-routes)
 SYNC = {
- 'en': [('with several departures a day', 'with {n} direct trains on a weekday'), ('Several trains run each day', '{n} direct trains run on a weekday'), ('>Several daily<', '>{n} on weekdays<'), ('There are multiple departures daily', 'There are {n} direct trains on a weekday')],
- 'es': [('con varias salidas al día', 'con {n} trenes directos en un día laborable'), ('Hay varias salidas cada día', 'Hay {n} trenes directos en un día laborable'), ('>Varios al día<', '>{n} en días laborables<'), ('Hay varias salidas diarias', 'Hay {n} trenes directos en un día laborable'), ('Hay salidas varias veces al día', 'Hay {n} trenes directos en un día laborable')],
- 'fr': [('avec plusieurs départs par jour', 'avec {n} trains directs un jour de semaine'), ('Plusieurs trains circulent chaque jour', '{n} trains directs circulent un jour de semaine'), ('>Plusieurs par jour<', '>{n} en semaine<'), ('Il y a plusieurs départs chaque jour', 'Il y a {n} départs directs un jour de semaine'), ('Il y a plusieurs départs quotidiens', 'Il y a {n} trains directs un jour de semaine')],
- 'it': [('con diverse partenze al giorno', 'con {n} treni diretti in un giorno feriale'), ('Ci sono più partenze ogni giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('>Diverse al giorno<', '>{n} nei feriali<'), ('Ci sono più partenze al giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('Ci sono diverse partenze giornaliere', 'Ci sono {n} treni diretti in un giorno feriale')],
- 'ja': [('1日に何本もあります。', '平日は直通列車が{n}本あります。'), ('1日に複数あるので', '平日は直通{n}本あるので'), ('>1日に数本<', '>平日{n}本<'), ('1日に何本もあるので', '平日は直通{n}本あるので')],
+ 'en': [('with several departures a day', 'with {n} direct trains on a weekday'), ('Several trains run each day', '{n} direct trains run on a weekday'), ('>Several daily<', '>{n} on weekdays<'), ('with several departures throughout the day', 'with {n} direct trains on a weekday'), ('There are multiple departures daily', 'There are {n} direct trains on a weekday')],
+ 'es': [('con varias salidas al día', 'con {n} trenes directos en un día laborable'), ('Hay varias salidas cada día', 'Hay {n} trenes directos en un día laborable'), ('>Varios al día<', '>{n} en días laborables<'), ('con varias salidas a lo largo del día', 'con {n} trenes directos en un día laborable'), ('Hay varias salidas diarias', 'Hay {n} trenes directos en un día laborable'), ('Hay salidas varias veces al día', 'Hay {n} trenes directos en un día laborable')],
+ 'fr': [('avec plusieurs départs par jour', 'avec {n} trains directs un jour de semaine'), ('Plusieurs trains circulent chaque jour', '{n} trains directs circulent un jour de semaine'), ('>Plusieurs par jour<', '>{n} en semaine<'), ('avec plusieurs départs tout au long de la journée', 'avec {n} trains directs un jour de semaine'), ('Il y a plusieurs départs chaque jour', 'Il y a {n} départs directs un jour de semaine'), ('Il y a plusieurs départs quotidiens', 'Il y a {n} trains directs un jour de semaine')],
+ 'it': [('con diverse partenze al giorno', 'con {n} treni diretti in un giorno feriale'), ('Ci sono più partenze ogni giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('>Diverse al giorno<', '>{n} nei feriali<'), ('con diverse partenze durante la giornata', 'con {n} treni diretti in un giorno feriale'), ('Ci sono più partenze al giorno', 'Ci sono {n} treni diretti in un giorno feriale'), ('Ci sono diverse partenze giornaliere', 'Ci sono {n} treni diretti in un giorno feriale')],
+ 'ja': [('1日に何本もあります。', '平日は直通列車が{n}本あります。'), ('1日に複数あるので', '平日は直通{n}本あるので'), ('>1日に数本<', '>平日{n}本<'), ('1日に何本も出ています。', '平日は直通列車が{n}本出ています。'), ('1日に何本もあるので', '平日は直通{n}本あるので')],
  'de': [], 'pt': [], 'zh': [],
 }
 # Formas en que cada plantilla escribe una duración. Cada estilo es (con horas y minutos, con horas exactas, solo minutos);
@@ -291,7 +397,7 @@ def block(slug, l, d):
     labs = ''.join(f'<span>{h % 24}</span>' for h in hs)
     head = f'<thead><tr>{"".join(f"<th>{c}</th>" for c in L["cols"])}</tr></thead>'
     a, b = d['station_a'][0], d['station_b'][0]
-    out = (f'{kb.CSS}<style>.dep table td:first-child,.dep table td:nth-child(3){{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}{H.escape(SPECIAL[slug]['note'][l]) if slug in SPECIAL else ''}</p>'
+    out = (f'{kb.CSS}<style>.dep table td:first-child,.dep table td:nth-child(3){{white-space:normal}}</style><section class="dep" id="salidas"><h2>{L["h2"]}</h2><p class="dep-lead">{H.escape(L["lead"].format(n=n, a=a, b=b, date=L["date"], src=SRC[slug], v=VALID[l] if eu.ROUTES[slug][0] == 'sbb2027' else ''))}{H.escape(SPECIAL[slug]['note'][l]) if slug in SPECIAL else ''}{H.escape(OPLEAD[eu.ROUTES[slug][0]][l]) if eu.ROUTES[slug][0] in OPLEAD else ''}</p>'
            f'<div class="dep-sum">{summ}</div>{byt}'
            + (f'<h3>{L["hours"]}</h3><div class="dep-hours" style="--n:{len(hs)}" aria-hidden="true">{bars}</div><div class="dep-hlab" style="--n:{len(hs)}">{labs}</div>' if n >= 4 else ''))  # con 1-3 trenes el gráfico no aporta
     if n <= 25:
@@ -301,7 +407,8 @@ def block(slug, l, d):
         seen = []; [seen.append(r) for r in sorted(keyr, key=lambda r: r['dep']) if r not in seen]
         out += (f'<h3>{L["key"]}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(row(r, l, fast) for r in seen)}</tbody></table></div>'
                 f'<details data-deps="/{DEPS}{slug}.json" data-l="{l}"><summary>{L["all"].format(n=n)}</summary><div class="dep-wrap"><table>{head}<tbody><tr><td colspan="4">{L["load"]}</td></tr></tbody></table></div></details>')
-    return out + f'<p class="dep-note">{L["note"]}</p></section>\n    '
+    opn = OPNOTE.get(eu.ROUTES[slug][0], {}).get(l, '').strip()
+    return out + f'<p class="dep-note">{H.escape(opn) + " " if opn else ""}{L["note"]}</p></section>\n    '
 
 
 def textual(h, l, old_txt, new_txt):
@@ -332,7 +439,7 @@ def main():
             os.makedirs(DEPS, exist_ok=True); json.dump(rows_json, open(DEPS + slug + '.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         # duración publicada: se lee UNA vez de la página en inglés, antes de escribir ninguna (en modo --publicar se pisa)
         en_h = open(f'rutas/{slug}/index.html', encoding='utf8').read()
-        old = re.search(r'Duration: (\d+)h (\d+)m', en_h); om = int(old.group(1)) * 60 + int(old.group(2))
+        old = re.search(r'Duration: (?:(\d+)h )?(\d+)(?:m| min)', en_h); om = int(old.group(1) or 0) * 60 + int(old.group(2))
         for l in LANGS:
             src = f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html'
             h = open(src, encoding='utf8').read(); ch = []
@@ -340,15 +447,24 @@ def main():
                 raise SystemExit(f'{src} ya tiene tabla de salidas: no se aplica dos veces')
             if SOLO_TT and 'id="salidas"' not in h:
                 continue
+            if slug in OMIO_ROUTES and not SOLO_TT:
+                h, ok = omio_fix(h, l, slug, n, fast)
+                if ok: ch.append('frases de Omio reescritas con el GTFS')
             # 1) duración más rápida: la de la página (leída de la versión en inglés) por la del GTFS
 
             if om != fast and slug not in SPECIAL and not SOLO_TT:
                 h, lg = change_duration(h, l, om, fast); ch += lg
                 h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
+            if slug in ES_AT and om != fast and not SOLO_TT:
+                h0, m0 = divmod(om, 60); h1, m1 = divmod(fast, 60)
+                if h0 and h1: h = re.sub(rf'(?<![\d〜~-]){h0} h {m0:02d}(?= min|[ ,.;)–]| ;)', f'{h1} h {m1:02d}', h)
+                if not h0 and not h1 and l == 'ja': h = re.sub(rf'(?<![\d〜~-]){m0} min', f'{m1} min', h)
             # 2) cantidad de trenes en las frases vagas de la plantilla
             h = h.replace('Min..', 'Min.').replace('Std..', 'Std.')
             for a, b in ([] if (slug in SPECIAL or SOLO_TT) else SYNC[l]):
-                if a in h: h = h.replace(a, b.format(n=n)); ch.append(f'«{a}» → «{b.format(n=n)}»')
+                bb = b.format(n=n)
+                if OPF.get(eu.ROUTES[slug][0]): bb = qualify(bb, l, OPF[eu.ROUTES[slug][0]])
+                if a in h: h = h.replace(a, bb); ch.append(f'«{a}» → «{bb}»')
             for a_, b_ in ([] if SOLO_TT else ROUTE_FIX.get((slug, l), [])):
                 assert a_ in h, (slug, l, a_)
                 h = textual(h, l, a_, b_); ch.append(f'texto propio: «{a_}» → «{b_}»')
@@ -360,6 +476,12 @@ def main():
             nt = TITLE[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n)
             nd = DESC[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, o=ops)
             if l == 'fr': nt, nd = fr_de(nt), fr_de(nd)
+            opf = OPF.get(eu.ROUTES[slug][0])
+            if opf:
+                nt = TITLE_OP[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, op=opf)
+                if l == 'de' and len(nt) > 70: nt = f'Zug {ca}–{cb}: {dur_page(fast, l)}, {n} {opf}-Züge pro Tag'
+                nd = qualify(re.sub(r' ?[（(]' + re.escape(ops) + r'[)）]', '', DESC[l].format(a=ca, b=cb, d=dur_page(fast, l), n=n, o=ops)), l, opf)
+                if l == 'fr': nt, nd = fr_de(nt), fr_de(nd)
             if slug in SPECIAL:
                 nt = SPECIAL[slug]['title'][l].format(d=dur_page(fast, l), n=n); nd = SPECIAL[slug]['desc'][l].format(d=dur_page(fast, l), n=n)
             h = textual(h, l, title, nt); h = textual(h, l, H.unescape(re.search(r'<meta name="description" content="([^"]*)"', h).group(1)), nd)
@@ -368,7 +490,7 @@ def main():
             tt = {'@type': 'TrainTrip', 'name': f'{ca} → {cb}',
                   'departureStation': {'@type': 'TrainStation', 'name': d['station_a'][0]}, 'arrivalStation': {'@type': 'TrainStation', 'name': d['station_b'][0]},
                   'provider': [{'@type': 'Organization', 'name': o} for o in ops.split(' / ')],
-                  'description': (SPECIAL[slug]['tt'][l] if slug in SPECIAL else TTDESC[l]).format(n=n, d=dur_page(fast, l)),
+                  'description': (lambda t: qualify(t, l, opf) if opf else t)((SPECIAL[slug]['tt'][l] if slug in SPECIAL else TTDESC[l]).format(n=n, d=dur_page(fast, l))),
                   'url': f'https://glosx.app/rutas/{slug}/' + ('' if l == 'en' else l + '/')}
 
             def put_tt(m):
@@ -394,6 +516,7 @@ def main():
                 if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
             if n == 1:
                 for a_, b_ in ONE[l]: h = h.replace(a_, b_)
+                for a_, b_ in (ONE_OP[l] if OPF.get(eu.ROUTES[slug][0]) else []): h = re.sub(a_, b_, h)
             dst = OUT + src; os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'w', encoding='utf8').write(h)
             log[f'{slug}/{l}'] = ch
     print(json.dumps(log, ensure_ascii=False, indent=1))

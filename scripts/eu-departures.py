@@ -8,12 +8,14 @@ Lee el feed por streaming (sin cargar stop_times en memoria: el de SBB tiene dec
 - El mismo tren (misma salida, llegada y nombre) cuenta una vez.
 Uso: python3 -I scripts/eu-departures.py <ruta> [--day 20270112]   (imprime JSON)
 """
-import csv, datetime, io, json, os, sys, zipfile
+import collections, csv, datetime, io, json, os, sys, zipfile
 
 GT = '/Volumes/X9 Pro/gtfs-data'
 FEEDS = {
     'sbb2027': f'{GT}/sbb2027/gtfs_fp2027_20261215.zip',
     'entur': f'{GT}/entur/entur_gtfs.zip',
+    'renfe2027': f'{GT}/renfe2027/google_transit.zip',
+    'oebb2027': f'{GT}/oebb2027/GTFS_Fahrplan_2027.zip',
     'trafiklab': f'{GT}/trafiklab/sweden_gtfs.zip',
 }
 # ruta -> (feed, estación A, estación B, operador mostrado en el texto)
@@ -49,13 +51,65 @@ ROUTES = {
     'stockholm-gothenburg~r': ('trafiklab', '740000002', '740000001', None),
     'stockholm-malmo': ('trafiklab', '740000001', '740000003', None),
     'stockholm-malmo~r': ('trafiklab', '740000003', '740000001', None),
+    # España (Renfe AV/LD, feed del 20-dic-2026: solo trenes de Renfe; Ouigo e Iryo no están). Madrid = Atocha AV + Chamartín
+    'barcelona-girona': ('renfe2027', '71801', '79300', 'Renfe'),
+    'barcelona-girona~r': ('renfe2027', '79300', '71801', 'Renfe'),
+    'barcelona-valencia': ('renfe2027', '71801', '03216|65000', 'Renfe'),
+    'barcelona-valencia~r': ('renfe2027', '03216|65000', '71801', 'Renfe'),
+    'madrid-barcelona': ('renfe2027', '60000|17000', '71801', 'Renfe'),
+    'madrid-barcelona~r': ('renfe2027', '71801', '60000|17000', 'Renfe'),
+    'madrid-malaga': ('renfe2027', '60000|17000', '54413', 'Renfe'),
+    'madrid-malaga~r': ('renfe2027', '54413', '60000|17000', 'Renfe'),
+    'madrid-seville': ('renfe2027', '60000|17000', '51003', 'Renfe'),
+    'madrid-seville~r': ('renfe2027', '51003', '60000|17000', 'Renfe'),
+    'madrid-valencia': ('renfe2027', '60000|17000', '03216|65000', 'Renfe'),
+    'madrid-valencia~r': ('renfe2027', '03216|65000', '60000|17000', 'Renfe'),
+    'madrid-zaragoza': ('renfe2027', '60000|17000', '04040', 'Renfe'),
+    'madrid-zaragoza~r': ('renfe2027', '04040', '60000|17000', 'Renfe'),
+    'zaragoza-barcelona': ('renfe2027', '04040', '71801', 'Renfe'),
+    'zaragoza-barcelona~r': ('renfe2027', '71801', '04040', 'Renfe'),
+    'alicante-madrid': ('renfe2027', '60911', '60000|17000', 'Renfe'),
+    'alicante-madrid~r': ('renfe2027', '60000|17000', '60911', 'Renfe'),
+    'madrid-segovia': ('renfe2027', '60000|17000', '08004|12100', 'Renfe'),
+    'madrid-segovia~r': ('renfe2027', '08004|12100', '60000|17000', 'Renfe'),
+    'barcelona-seville': ('renfe2027', '71801', '51003', 'Renfe'),
+    'barcelona-seville~r': ('renfe2027', '51003', '71801', 'Renfe'),
+    'madrid-toledo': ('renfe2027', '60000|17000', '92102', 'Renfe'),
+    'madrid-toledo~r': ('renfe2027', '92102', '60000|17000', 'Renfe'),
+    'madrid-cordoba': ('renfe2027', '60000|17000', '50500', 'Renfe'),
+    'madrid-cordoba~r': ('renfe2027', '50500', '60000|17000', 'Renfe'),
+    'madrid-granada': ('renfe2027', '60000|17000', '05000', 'Renfe'),
+    'madrid-granada~r': ('renfe2027', '05000', '60000|17000', 'Renfe'),
+    'malaga-barcelona': ('renfe2027', '54413', '71801', 'Renfe'),
+    'malaga-barcelona~r': ('renfe2027', '71801', '54413', 'Renfe'),
+    'seville-cordoba': ('renfe2027', '51003', '50500', 'Renfe'),
+    'seville-cordoba~r': ('renfe2027', '50500', '51003', 'Renfe'),
+    'madrid-salamanca': ('renfe2027', '60000|17000', '30100|30110', 'Renfe'),
+    'madrid-salamanca~r': ('renfe2027', '30100|30110', '60000|17000', 'Renfe'),
+    'girona-figueres': ('renfe2027', '79300', '04307|79309', 'Renfe'),
+    'girona-figueres~r': ('renfe2027', '04307|79309', '79300', 'Renfe'),
+    'santiago-madrid': ('renfe2027', '31400', '60000|17000', 'Renfe'),
+    'santiago-madrid~r': ('renfe2027', '60000|17000', '31400', 'Renfe'),
+    # Austria (ÖBB, Soll-Fahrplan 2027: solo ÖBB; WESTbahn no está). Viena = Wien Hbf; Krems sale de Wien Franz-Josefs-Bahnhof
+    'graz-vienna': ('oebb2027', 'Pat:46:3040', 'Pat:49:1349', 'ÖBB'),
+    'graz-vienna~r': ('oebb2027', 'Pat:49:1349', 'Pat:46:3040', 'ÖBB'),
+    'innsbruck-vienna': ('oebb2027', 'Pat:47:1187', 'Pat:49:1349', 'ÖBB'),
+    'innsbruck-vienna~r': ('oebb2027', 'Pat:49:1349', 'Pat:47:1187', 'ÖBB'),
+    'vienna-salzburg': ('oebb2027', 'Pat:49:1349', 'Pat:45:50002', 'ÖBB'),
+    'vienna-salzburg~r': ('oebb2027', 'Pat:45:50002', 'Pat:49:1349', 'ÖBB'),
+    'vienna-krems': ('oebb2027', 'Pat:49:345', 'Pat:43:3993', 'ÖBB'),
+    'vienna-krems~r': ('oebb2027', 'Pat:43:3993', 'Pat:49:345', 'ÖBB'),
 }
 # «ruta~r» = sentido contrario (solo para las cifras de vuelta del texto)
 
 
 def rd(z, name):
+    """Filas del CSV con claves y valores sin espacios (Renfe rellena las líneas con espacios y se pierde la última columna)."""
     pref = next((n for n in z.namelist() if n.endswith('/' + name) or n == name))
-    return csv.DictReader(io.TextIOWrapper(z.open(pref), encoding='utf-8-sig'))
+    r = csv.reader(io.TextIOWrapper(z.open(pref), encoding='utf-8-sig'))
+    head = [x.strip() for x in next(r)]
+    for row in r:
+        yield dict(zip(head, (x.strip() for x in row)))
 
 
 def secs(t):
@@ -150,6 +204,9 @@ if __name__ == '__main__':
     print(json.dumps(departures(route, day), ensure_ascii=False, indent=1))
 
 
+PRIO = {'AVE': 0, 'AVE Euromed': 1, 'AVLO': 2, 'Intercity': 3, 'AVANT EXP': 4, 'AVANT': 5, 'Regional': 6}  # qué número se muestra si hay dos
+
+
 def departures_many(route_ids, days):
     """Lo mismo que departures(), pero leyendo cada feed una sola vez para varias rutas y días.
     Devuelve {(ruta, día): resultado}."""
@@ -167,6 +224,9 @@ def departures_many(route_ids, days):
         trips = {t['trip_id'].strip(): t for t in rd(z, 'trips.txt') if t['service_id'].strip() in allsvc and rail(routes.get(t['route_id'], {}))}
         watch = set()
         for (A, _), (B, _) in st.values(): watch |= A | B
+        sname = {x['stop_id']: x['stop_name'] for x in rd(z, 'stops.txt')}
+        par = {x['stop_id']: x.get('parent_station', '') for x in rd(z, 'stops.txt')}
+        sname = {k: sname.get(par[k] or k, v) for k, v in sname.items()}  # el nombre de la estación, no el del andén o la parada de bus
         seqs = {}
         for x in rd(z, 'stop_times.txt'):
             sid = x['stop_id'].strip()
@@ -188,13 +248,16 @@ def departures_many(route_ids, days):
                     dep = secs(sa['departure_time']); arr = secs(sb['arrival_time'])
                     ro = routes[t['route_id']]; cat = (ro.get('route_short_name') or '').strip(); num = (t.get('trip_short_name') or '').strip()
                     ag = agency.get(ro.get('agency_id', '').strip(), agency.get('', ''))
-                    res.append({'dep': '%02d:%02d' % divmod(dep // 60, 60), 'min': (arr - dep) // 60, 'train': f'{cat} {num}'.strip() if num else f'{ag} {cat}'.strip(),
+                    if feed == 'oebb2027' and num:  # ÖBB: route_short_name es la línea («A12»); el producto va en el número («RJ 853»)
+                        cat = num.split()[0]; num = ' '.join(num.split()[1:]) or num
+                    res.append({'from': sname.get(a[1], a[1]), 'to': sname.get(b[1], b[1]), 'dep': '%02d:%02d' % divmod(dep // 60, 60), 'min': (arr - dep) // 60, 'train': f'{cat} {num}'.strip() if num else f'{ag} {cat}'.strip(),
                                 'operator': ag, 'rtype': ro.get('route_type', '').strip(), 'cat': cat if num else '', 'stock': (ro.get('route_long_name') or '').strip()})
-                res.sort(key=lambda x: (x['dep'], x['min']))
+                res.sort(key=lambda x: (x['dep'], x['min'], PRIO.get(x['cat'], 9)))
                 ded = []
                 for x in res:
-                    if not any(y['dep'] == x['dep'] and y['min'] == x['min'] and y['train'] == x['train'] for y in ded): ded.append(x)
-                out[(r, d)] = {'route': r, 'day': d, 'n': len(ded), 'station_a': an, 'station_b': bn, 'operators': sorted({x['operator'] for x in ded}),
+                    # mismo tren con dos números comerciales (Renfe: «AVE 09737» y «AVANT 34137», misma salida y llegada): una fila
+                    if not any(y['dep'] == x['dep'] and y['min'] == x['min'] and (feed in ('renfe2027', 'oebb2027') or y['train'] == x['train']) for y in ded): ded.append(x)
+                out[(r, d)] = {'route': r, 'day': d, 'n': len(ded), 'station_a': [k for k, _ in collections.Counter(x['from'] for x in ded).most_common()] or an, 'station_b': [k for k, _ in collections.Counter(x['to'] for x in ded).most_common()] or bn, 'operators': sorted({x['operator'] for x in ded}),
                                'fastest': min((x['min'] for x in ded), default=None), 'trains': ded}
     return out
 
