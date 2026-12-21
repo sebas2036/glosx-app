@@ -224,6 +224,9 @@
   // Abre la pestaña de transición dentro del gesto del usuario (sin bloqueo de ventanas emergentes).
   function openWithTransition(url) {
     url = withLang(url);
+    // 21-dic-2026: evento affiliate_click + &cid= (lo define el bloque de GA4 de cada página). Si el enlace
+    // ya trae cid (clic en un <a>), no hace nada: el evento ya salió.
+    try { if (window.glosxAff) url = window.glosxAff(url); } catch (e) {}
     var r = routeOf(url);
     if (!r) return nativeOpen.call(window, url, '_blank');
     var l = lang(), tx = T[l];
