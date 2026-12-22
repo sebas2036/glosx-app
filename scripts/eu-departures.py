@@ -326,6 +326,8 @@ def departures_chain(route_ids, days, max_legs=3):
                 for (dep, arr), path in found.items():
                     t = trips[path[0]]; ro = routes[t['route_id']]
                     cat = (ro.get('route_short_name') or '').strip(); num = (t.get('trip_short_name') or '').strip()
+                    if feed == 'oebb2027' and num:  # ÖBB: route_short_name es la línea («A18»); el producto va en el número («RJX 161»)
+                        cat = num.split()[0]; num = ' '.join(num.split()[1:]) or num
                     ags = []
                     for p in path:
                         a_ = agency.get(routes[trips[p]['route_id']].get('agency_id', '').strip(), '')

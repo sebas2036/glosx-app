@@ -7,6 +7,7 @@ Uso: python3 -I scripts/eu-departures-apply.py [--publicar] [ruta ...]"""
 import html as H, importlib.util, json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); os.chdir(ROOT)
 PUBLICAR = '--publicar' in sys.argv
+REEMPLAZAR = '--reemplazar' in sys.argv  # 21-dic: rehace la tabla de salidas de las rutas MERGE ya publicadas (y las cifras que dependen de ella)
 SOLO_TT = '--solo-traintrip' in sys.argv  # 19-dic: corrige TrainTrip en páginas ya publicadas (no toca nada más)
 ONLY = [a for a in sys.argv[1:] if not a.startswith('--')]
 OUT = '' if (PUBLICAR or SOLO_TT) else '_proto/'
@@ -88,6 +89,10 @@ CITY['stmoritz-zermatt'].update({'ja': ('サンモリッツ', 'ツェルマッ�
 SRC['stmoritz-zermatt'] = 'SBB (opentransportdata.swiss)'
 # Trenes directos que el GTFS parte en tramos de compañía (eu.departures_chain): se buscan con las cadenas «sin bajar del tren»
 CHAIN = {'stmoritz-zermatt', 'montreux-interlaken'}
+# 21-dic-2026: ÖBB también parte trenes largos en tramos unidos por transfers.txt (Railjet Zúrich–Innsbruck–Viena, Nightjet 467).
+# En estas rutas se suman a los de un solo viaje los encadenados que no estén ya (misma salida y duración).
+# Las salidas >= 28:00 son la mañana del día siguiente de un servicio nocturno: no cuentan para este día.
+MERGE = {'graz-vienna', 'innsbruck-vienna', 'vienna-salzburg', 'vienna-krems'}
 TRAIN_NAME = {'GEX': 'Glacier Express', 'GPX': 'GoldenPass Express'}
 # Un solo tren: sin plural (se aplica a toda la página generada cuando n == 1)
 ONE = {'en': [('1 Trains a Day', '1 Train a Day'), ('1 direct trains run on a weekday', '1 direct train runs on a weekday'), ('There are 1 direct trains', 'There is 1 direct train'), ('1 direct trains', '1 direct train')],
@@ -427,6 +432,17 @@ def main():
     sel = ONLY or LOTE
     todo = eu.departures_many([r for r in sel if r not in CHAIN], [DAY]) if [r for r in sel if r not in CHAIN] else {}
     if [r for r in sel if r in CHAIN]: todo.update(eu.departures_chain([r for r in sel if r in CHAIN], [DAY]))
+    old_n = {k: v['n'] for k, v in todo.items()}   # cifras de un solo viaje: las que ya están publicadas en las rutas MERGE
+    if [r for r in sel if r in MERGE]:
+        for k, v in eu.departures_chain([r for r in sel if r in MERGE], [DAY]).items():
+            base = todo[k]
+            for x in v['trains']:
+                h, m_ = map(int, x['dep'].split(':'))
+                if h >= 28 or any(y['dep'] == x['dep'] and y['min'] == x['min'] for y in base['trains']): continue
+                x.pop('legs', None); x.setdefault('from', base['station_a'][0]); x.setdefault('to', base['station_b'][0]); base['trains'].append(x)
+            base['trains'].sort(key=lambda x: (x['dep'], x['min']))
+            base['n'] = len(base['trains']); base['fastest'] = min(x['min'] for x in base['trains'])
+            base['operators'] = sorted({x['operator'] for x in base['trains']})
     for v in todo.values():
         for x in v['trains']:
             c = x['train'].split(' ')[0]
@@ -443,6 +459,18 @@ def main():
         for l in LANGS:
             src = f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html'
             h = open(src, encoding='utf8').read(); ch = []
+            if 'id="salidas"' in h and REEMPLAZAR and slug in MERGE:
+                i0 = h.find('id="salidas"'); s0 = h.rfind(kb.CSS, 0, i0); e0 = h.find('</section>', i0) + len('</section>')
+                if s0 == -1 or e0 < len('</section>'): raise SystemExit(f'{src}: no se encontró el bloque de salidas para reemplazar')
+                if h[e0:e0 + 5] == '\n    ': e0 += 5
+                h = h[:s0] + h[e0:]; ch.append('tabla de salidas anterior quitada')
+                on_ = old_n[(slug, DAY)]
+                if on_ != n:
+                    opf_ = OPF.get(eu.ROUTES[slug][0])
+                    for a, b in SYNC[l]:
+                        bo, bnew = b.format(n=on_), b.format(n=n)
+                        if opf_: bo, bnew = qualify(bo, l, opf_), qualify(bnew, l, opf_)
+                        if bo in h: h = textual(h, l, bo, bnew); ch.append(f'«{bo}» → «{bnew}»')
             if 'id="salidas"' in h and not SOLO_TT:
                 raise SystemExit(f'{src} ya tiene tabla de salidas: no se aplica dos veces')
             if SOLO_TT and 'id="salidas"' not in h:
@@ -513,7 +541,7 @@ def main():
             if not SOLO_TT:
                 m = re.search(r'<h2[\s>]', h[h.find('<main'):]); k = h.find('<main') + m.start()
                 h = h[:k] + block(slug, l, d) + h[k:]
-                if n > 25: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
+                if n > 25 and EU_LAZY_JS not in h: h = h.replace('\n</body>', '\n' + EU_LAZY_JS + '\n</body>', 1)
             if n == 1:
                 for a_, b_ in ONE[l]: h = h.replace(a_, b_)
                 for a_, b_ in (ONE_OP[l] if OPF.get(eu.ROUTES[slug][0]) else []): h = re.sub(a_, b_, h)

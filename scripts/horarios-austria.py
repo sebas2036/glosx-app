@@ -4,13 +4,13 @@ Horarios de trenes en Austria a partir del GTFS Soll-Fahrplan de ÖBB Open Data 
 Para cada par de estaciones de la lista (en los dos sentidos): trenes directos al día (laborable, sábado, domingo),
 primer y último tren y duración del más rápido y mediana. Solo trenes (route_type ferroviario), sin bus/tram/barco.
 Uso: python3 scripts/horarios-austria.py <ruta al zip> assets/data/horarios-austria.json
-Zip: https://static.web.oebb.at/open-data/soll-fahrplan-gtfs/GTFS_Fahrplan_2026.zip (vía data.oebb.at, aceptando sus términos; ~174 MB, no va al repo).
-El zip trae los archivos dentro de la carpeta GTFS_Fahrplan_2026/; vale hasta el 12-dic-2026.
+Zip: https://static.web.oebb.at/open-data/soll-fahrplan-gtfs/GTFS_Fahrplan_2027.zip (vía data.oebb.at, aceptando sus términos; ~174 MB, no va al repo).
+Fahrplan 2027: vale del 13-dic-2026 al 11-dic-2027 (los archivos van en la raíz del zip). Semana de referencia: 12/16/17-ene-2027 (sin el feriado del 6-ene).
 """
 import csv, io, json, sys, zipfile, unicodedata, datetime, statistics, collections, itertools
 
 ZIP, OUT = sys.argv[1], sys.argv[2]
-REF = {'weekday': datetime.date(2026, 12, 1), 'saturday': datetime.date(2026, 12, 5), 'sunday': datetime.date(2026, 12, 6)}
+REF = {'weekday': datetime.date(2027, 1, 12), 'saturday': datetime.date(2027, 1, 16), 'sunday': datetime.date(2027, 1, 17)}
 norm = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('ø', 'o').replace('æ', 'ae')) if unicodedata.category(c) != 'Mn').strip()
 # nombre de estación en el GTFS (normalizado) -> nombre que mostramos
 STATIONS = {'wien hauptbahnhof': 'Wien Hbf', 'wien meidling': 'Wien Meidling', 'wien westbahnhof': 'Wien Westbahnhof', 'flughafen wien bahnhof': 'Vienna Airport', 'st. polten hauptbahnhof': 'St. Pölten', 'linz/donau hauptbahnhof': 'Linz', 'wels hauptbahnhof': 'Wels', 'attnang-puchheim bahnhof': 'Attnang-Puchheim', 'salzburg hauptbahnhof': 'Salzburg', 'hallein bahnhof': 'Hallein', 'bischofshofen bahnhof': 'Bischofshofen', 'schwarzach-st.veit bahnhof': 'Schwarzach-St. Veit', 'bad gastein bahnhof': 'Bad Gastein', 'zell am see bahnhof': 'Zell am See', 'innsbruck hauptbahnhof': 'Innsbruck', 'jenbach bahnhof': 'Jenbach', 'worgl hauptbahnhof': 'Wörgl', 'kufstein bahnhof': 'Kufstein', 'kitzbuhel bahnhof': 'Kitzbühel', 'landeck-zams bahnhof': 'Landeck-Zams', 'st. anton a. a. bahnhof': 'St. Anton am Arlberg', 'bludenz bahnhof': 'Bludenz', 'feldkirch bahnhof': 'Feldkirch', 'bregenz bahnhof': 'Bregenz', 'graz hauptbahnhof': 'Graz', 'leoben hauptbahnhof': 'Leoben', 'bruck/mur bahnhof': 'Bruck an der Mur', 'murzzuschlag bahnhof': 'Mürzzuschlag', 'semmering bahnhof': 'Semmering', 'wiener neustadt hauptbahnhof': 'Wiener Neustadt', 'klagenfurt hauptbahnhof': 'Klagenfurt', 'villach hauptbahnhof': 'Villach', 'lienz bahnhof': 'Lienz', 'bad ischl bahnhof': 'Bad Ischl', 'hallstatt bahnhst': 'Hallstatt', 'melk bahnhof': 'Melk', 'krems bahnhof': 'Krems', 'amstetten bahnhof': 'Amstetten', 'steyr bahnhof': 'Steyr', 'selzthal bahnhof': 'Selzthal'}
