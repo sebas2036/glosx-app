@@ -34,8 +34,13 @@
    "name": "Renfe",
    "license": "CC BY 4.0",
    "url": "https://data.renfe.com/dataset/horarios-de-alta-velocidad-larga-distancia-y-media-distancia",
-   "valid_from": "20261017",
-   "valid_to": "20270929"
+   "valid_from": "20261218",
+   "valid_to": "20270124",
+   "reference_week": {
+    "weekday": "2027-01-12",
+    "saturday": "2027-01-16",
+    "sunday": "2027-01-17"
+   }
   },
   "renfe": {
    "zip": "renfe/renfe_ave_int.zip",
@@ -136,7 +141,7 @@
        "n": 7,
        "first": "06:30",
        "last": "18:42",
-       "median_min": 205
+       "median_min": 204
       }
      },
      "sunday": {
@@ -144,33 +149,33 @@
        "n": 10,
        "first": "09:06",
        "last": "19:47",
-       "median_min": 203
+       "median_min": 208
       }
      }
     },
     "Barcelona>Valencia": {
      "weekday": {
       "renfe_ld": {
-       "n": 10,
+       "n": 9,
        "first": "07:15",
        "last": "20:15",
-       "median_min": 181
+       "median_min": 185
       }
      },
      "saturday": {
       "renfe_ld": {
        "n": 7,
-       "first": "07:40",
+       "first": "07:37",
        "last": "18:15",
-       "median_min": 178
+       "median_min": 185
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 8,
-       "first": "07:40",
+       "n": 7,
+       "first": "07:37",
        "last": "20:15",
-       "median_min": 178
+       "median_min": 199
       }
      }
     }
@@ -833,49 +838,49 @@
     "Barcelona>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 30,
-       "first": "05:40",
+       "n": 20,
+       "first": "05:50",
        "last": "20:00",
-       "median_min": 197
+       "median_min": 203
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 18,
+       "n": 16,
        "first": "05:50",
        "last": "20:00",
-       "median_min": 220
+       "median_min": 218
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 19,
+       "n": 16,
        "first": "06:35",
        "last": "20:00",
-       "median_min": 217
+       "median_min": 212
       }
      }
     },
     "Madrid>Barcelona": {
      "weekday": {
       "renfe_ld": {
-       "n": 31,
+       "n": 22,
        "first": "06:16",
        "last": "20:30",
-       "median_min": 197
+       "median_min": 199
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 15,
+       "n": 14,
        "first": "06:27",
        "last": "19:34",
-       "median_min": 217
+       "median_min": 212
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 24,
+       "n": 19,
        "first": "06:27",
        "last": "20:30",
        "median_min": 202
@@ -892,52 +897,52 @@
     "Malaga>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 12,
-       "first": "05:47",
-       "last": "20:00",
-       "median_min": 174
+       "n": 9,
+       "first": "07:30",
+       "last": "20:05",
+       "median_min": 173
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 9,
-       "first": "07:25",
-       "last": "20:00",
-       "median_min": 181
+       "n": 7,
+       "first": "07:30",
+       "last": "20:05",
+       "median_min": 173
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 13,
-       "first": "07:25",
-       "last": "21:00",
-       "median_min": 181
+       "n": 9,
+       "first": "07:30",
+       "last": "21:05",
+       "median_min": 173
       }
      }
     },
     "Madrid>Malaga": {
      "weekday": {
       "renfe_ld": {
-       "n": 11,
+       "n": 7,
        "first": "07:20",
-       "last": "20:35",
-       "median_min": 175
+       "last": "19:50",
+       "median_min": 170
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 10,
+       "n": 6,
        "first": "07:20",
-       "last": "20:35",
-       "median_min": 181
+       "last": "19:50",
+       "median_min": 171
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 12,
+       "n": 7,
        "first": "07:20",
-       "last": "20:35",
-       "median_min": 174
+       "last": "19:50",
+       "median_min": 165
       }
      }
     }
@@ -951,52 +956,52 @@
     "Seville>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 19,
+       "n": 13,
        "first": "06:05",
        "last": "20:52",
-       "median_min": 160
+       "median_min": 168
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 16,
+       "n": 11,
        "first": "06:05",
        "last": "20:52",
-       "median_min": 164
+       "median_min": 168
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 20,
+       "n": 14,
        "first": "06:05",
        "last": "20:52",
-       "median_min": 160
+       "median_min": 168
       }
      }
     },
     "Madrid>Seville": {
      "weekday": {
       "renfe_ld": {
-       "n": 17,
-       "first": "07:00",
+       "n": 11,
+       "first": "07:05",
        "last": "20:05",
        "median_min": 160
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 16,
-       "first": "07:00",
-       "last": "21:05",
-       "median_min": 164
+       "n": 9,
+       "first": "07:05",
+       "last": "19:00",
+       "median_min": 160
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 19,
+       "n": 11,
        "first": "07:05",
-       "last": "21:05",
-       "median_min": 161
+       "last": "20:05",
+       "median_min": 159
       }
      }
     }
@@ -1010,7 +1015,7 @@
     "Valencia>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 15,
+       "n": 13,
        "first": "06:32",
        "last": "21:12",
        "median_min": 126
@@ -1018,16 +1023,16 @@
      },
      "saturday": {
       "renfe_ld": {
-       "n": 12,
-       "first": "06:55",
+       "n": 11,
+       "first": "06:57",
        "last": "21:12",
        "median_min": 126
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 14,
-       "first": "06:55",
+       "n": 12,
+       "first": "06:57",
        "last": "21:12",
        "median_min": 126
       }
@@ -1036,15 +1041,15 @@
     "Madrid>Valencia": {
      "weekday": {
       "renfe_ld": {
-       "n": 16,
+       "n": 13,
        "first": "06:30",
        "last": "21:00",
-       "median_min": 120
+       "median_min": 121
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 12,
+       "n": 10,
        "first": "06:30",
        "last": "21:00",
        "median_min": 122
@@ -1052,8 +1057,8 @@
      },
      "sunday": {
       "renfe_ld": {
-       "n": 14,
-       "first": "06:30",
+       "n": 12,
+       "first": "08:30",
        "last": "21:00",
        "median_min": 120
       }
@@ -1069,7 +1074,7 @@
     "Zaragoza>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 22,
+       "n": 17,
        "first": "07:09",
        "last": "21:49",
        "median_min": 115
@@ -1077,7 +1082,7 @@
      },
      "saturday": {
       "renfe_ld": {
-       "n": 20,
+       "n": 16,
        "first": "07:39",
        "last": "21:49",
        "median_min": 115
@@ -1085,7 +1090,7 @@
      },
      "sunday": {
       "renfe_ld": {
-       "n": 18,
+       "n": 15,
        "first": "08:04",
        "last": "21:49",
        "median_min": 115
@@ -1095,7 +1100,7 @@
     "Madrid>Zaragoza": {
      "weekday": {
       "renfe_ld": {
-       "n": 24,
+       "n": 16,
        "first": "06:27",
        "last": "20:30",
        "median_min": 100
@@ -1103,7 +1108,7 @@
      },
      "saturday": {
       "renfe_ld": {
-       "n": 17,
+       "n": 14,
        "first": "06:27",
        "last": "19:34",
        "median_min": 100
@@ -1111,7 +1116,7 @@
      },
      "sunday": {
       "renfe_ld": {
-       "n": 21,
+       "n": 16,
        "first": "06:27",
        "last": "20:30",
        "median_min": 100
@@ -1305,7 +1310,7 @@
     "Zaragoza>Barcelona": {
      "weekday": {
       "renfe_ld": {
-       "n": 33,
+       "n": 21,
        "first": "08:11",
        "last": "22:07",
        "median_min": 121
@@ -1313,15 +1318,15 @@
      },
      "saturday": {
       "renfe_ld": {
-       "n": 26,
+       "n": 19,
        "first": "08:11",
        "last": "21:22",
-       "median_min": 122
+       "median_min": 121
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 32,
+       "n": 22,
        "first": "08:11",
        "last": "22:07",
        "median_min": 121
@@ -1331,26 +1336,26 @@
     "Barcelona>Zaragoza": {
      "weekday": {
       "renfe_ld": {
-       "n": 34,
-       "first": "05:40",
+       "n": 21,
+       "first": "05:50",
        "last": "20:00",
-       "median_min": 106
+       "median_min": 105
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 31,
+       "n": 21,
        "first": "05:50",
        "last": "20:00",
-       "median_min": 106
+       "median_min": 105
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 28,
+       "n": 20,
        "first": "06:35",
        "last": "20:00",
-       "median_min": 106
+       "median_min": 105
       }
      }
     }
@@ -1482,58 +1487,52 @@
     "Madrid>Alicante": {
      "weekday": {
       "renfe_ld": {
-       "n": 16,
+       "n": 12,
        "first": "06:15",
        "last": "20:00",
-       "median_min": 150,
-       "min_min": 143
+       "median_min": 151
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 17,
+       "n": 11,
        "first": "06:15",
        "last": "20:00",
-       "median_min": 148,
-       "min_min": 140
+       "median_min": 150
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 17,
+       "n": 12,
        "first": "06:15",
        "last": "20:00",
-       "median_min": 148,
-       "min_min": 137
+       "median_min": 149
       }
      }
     },
     "Alicante>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 15,
+       "n": 12,
        "first": "05:50",
        "last": "21:05",
-       "median_min": 152,
-       "min_min": 148
+       "median_min": 152
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 13,
+       "n": 11,
        "first": "07:24",
        "last": "21:05",
-       "median_min": 152,
-       "min_min": 143
+       "median_min": 152
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 17,
+       "n": 11,
        "first": "07:24",
        "last": "21:05",
-       "median_min": 150,
-       "min_min": 138
+       "median_min": 152
       }
      }
     }
@@ -1550,8 +1549,7 @@
        "n": 2,
        "first": "08:30",
        "last": "15:41",
-       "median_min": 382,
-       "min_min": 377
+       "median_min": 367
       }
      },
      "saturday": {
@@ -1559,8 +1557,7 @@
        "n": 2,
        "first": "08:30",
        "last": "15:41",
-       "median_min": 382,
-       "min_min": 377
+       "median_min": 367
       }
      },
      "sunday": {
@@ -1568,8 +1565,7 @@
        "n": 2,
        "first": "08:30",
        "last": "15:41",
-       "median_min": 382,
-       "min_min": 377
+       "median_min": 367
       }
      }
     },
@@ -1577,28 +1573,25 @@
      "weekday": {
       "renfe_ld": {
        "n": 2,
-       "first": "08:37",
+       "first": "08:44",
        "last": "16:17",
-       "median_min": 389,
-       "min_min": 377
+       "median_min": 374
       }
      },
      "saturday": {
       "renfe_ld": {
        "n": 2,
-       "first": "08:37",
+       "first": "08:44",
        "last": "16:17",
-       "median_min": 389,
-       "min_min": 377
+       "median_min": 374
       }
      },
      "sunday": {
       "renfe_ld": {
        "n": 2,
-       "first": "08:37",
+       "first": "08:44",
        "last": "16:17",
-       "median_min": 389,
-       "min_min": 377
+       "median_min": 374
       }
      }
     }
@@ -1612,58 +1605,52 @@
     "Cordoba>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 36,
+       "n": 23,
        "first": "06:47",
-       "last": "21:58",
-       "median_min": 115,
-       "min_min": 105
+       "last": "21:36",
+       "median_min": 117
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 32,
+       "n": 19,
        "first": "06:47",
-       "last": "21:58",
-       "median_min": 115,
-       "min_min": 105
+       "last": "21:36",
+       "median_min": 117
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 38,
+       "n": 22,
        "first": "06:47",
-       "last": "21:58",
-       "median_min": 116,
-       "min_min": 105
+       "last": "21:54",
+       "median_min": 116
       }
      }
     },
     "Madrid>Cordoba": {
      "weekday": {
       "renfe_ld": {
-       "n": 35,
-       "first": "07:00",
-       "last": "20:35",
-       "median_min": 105,
-       "min_min": 104
+       "n": 20,
+       "first": "07:05",
+       "last": "20:05",
+       "median_min": 104
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 33,
-       "first": "07:00",
-       "last": "21:05",
-       "median_min": 106,
-       "min_min": 104
+       "n": 17,
+       "first": "07:05",
+       "last": "19:50",
+       "median_min": 105
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 35,
+       "n": 19,
        "first": "07:05",
-       "last": "21:05",
-       "median_min": 105,
-       "min_min": 104
+       "last": "20:05",
+       "median_min": 104
       }
      }
     }
@@ -1677,58 +1664,52 @@
     "Granada>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 5,
+       "n": 6,
        "first": "06:09",
-       "last": "18:05",
-       "median_min": 214,
-       "min_min": 207
+       "last": "18:10",
+       "median_min": 210
       }
      },
      "saturday": {
       "renfe_ld": {
        "n": 5,
-       "first": "06:50",
-       "last": "18:05",
-       "median_min": 216,
-       "min_min": 214
+       "first": "06:55",
+       "last": "18:10",
+       "median_min": 211
       }
      },
      "sunday": {
       "renfe_ld": {
        "n": 5,
-       "first": "06:50",
-       "last": "18:05",
-       "median_min": 216,
-       "min_min": 214
+       "first": "06:55",
+       "last": "18:10",
+       "median_min": 211
       }
      }
     },
     "Madrid>Granada": {
      "weekday": {
       "renfe_ld": {
-       "n": 5,
+       "n": 4,
        "first": "07:20",
        "last": "19:50",
-       "median_min": 214,
-       "min_min": 203
+       "median_min": 209
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 5,
+       "n": 4,
        "first": "07:20",
        "last": "19:50",
-       "median_min": 214,
-       "min_min": 203
+       "median_min": 209
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 5,
+       "n": 4,
        "first": "07:20",
        "last": "19:50",
-       "median_min": 214,
-       "min_min": 203
+       "median_min": 209
       }
      }
     }
@@ -1744,27 +1725,24 @@
       "renfe_ld": {
        "n": 4,
        "first": "06:25",
-       "last": "18:35",
-       "median_min": 100,
-       "min_min": 97
+       "last": "18:44",
+       "median_min": 100
       }
      },
      "saturday": {
       "renfe_ld": {
        "n": 3,
        "first": "08:25",
-       "last": "18:35",
-       "median_min": 101,
-       "min_min": 100
+       "last": "18:44",
+       "median_min": 101
       }
      },
      "sunday": {
       "renfe_ld": {
        "n": 3,
        "first": "08:25",
-       "last": "18:35",
-       "median_min": 101,
-       "min_min": 100
+       "last": "18:44",
+       "median_min": 101
       }
      }
     },
@@ -1774,8 +1752,7 @@
        "n": 4,
        "first": "08:50",
        "last": "21:11",
-       "median_min": 100,
-       "min_min": 97
+       "median_min": 100
       }
      },
      "saturday": {
@@ -1783,8 +1760,7 @@
        "n": 3,
        "first": "10:30",
        "last": "21:11",
-       "median_min": 101,
-       "min_min": 100
+       "median_min": 101
       }
      },
      "sunday": {
@@ -1792,8 +1768,7 @@
        "n": 3,
        "first": "10:30",
        "last": "21:11",
-       "median_min": 101,
-       "min_min": 100
+       "median_min": 101
       }
      }
     }
@@ -1807,58 +1782,52 @@
     "Segovia>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 38,
+       "n": 29,
        "first": "06:50",
        "last": "21:58",
-       "median_min": 28,
-       "min_min": 25
+       "median_min": 28
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 26,
+       "n": 22,
        "first": "08:32",
        "last": "21:58",
-       "median_min": 28,
-       "min_min": 26
+       "median_min": 28
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 28,
+       "n": 24,
        "first": "08:32",
        "last": "21:58",
-       "median_min": 28,
-       "min_min": 25
+       "median_min": 28
       }
      }
     },
     "Madrid>Segovia": {
      "weekday": {
       "renfe_ld": {
-       "n": 38,
+       "n": 28,
        "first": "06:30",
        "last": "21:30",
-       "median_min": 27,
-       "min_min": 25
+       "median_min": 27
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 24,
+       "n": 23,
        "first": "06:30",
        "last": "21:30",
-       "median_min": 27,
-       "min_min": 25
+       "median_min": 27
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 26,
-       "first": "06:55",
+       "n": 22,
+       "first": "07:20",
        "last": "21:30",
-       "median_min": 27,
-       "min_min": 25
+       "median_min": 27
       }
      }
     }
@@ -1872,58 +1841,52 @@
     "Madrid>Toledo": {
      "weekday": {
       "renfe_ld": {
-       "n": 19,
+       "n": 15,
        "first": "06:45",
        "last": "20:45",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 14,
+       "n": 10,
        "first": "08:15",
        "last": "20:45",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 12,
+       "n": 10,
        "first": "08:15",
        "last": "20:45",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      }
     },
     "Toledo>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 19,
+       "n": 15,
        "first": "06:25",
        "last": "21:37",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 12,
+       "n": 10,
        "first": "09:25",
        "last": "21:37",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      },
      "sunday": {
       "renfe_ld": {
-       "n": 14,
+       "n": 10,
        "first": "09:25",
        "last": "21:37",
-       "median_min": 34,
-       "min_min": 34
+       "median_min": 34
       }
      }
     }
@@ -1940,8 +1903,7 @@
        "n": 1,
        "first": "08:30",
        "last": "08:30",
-       "median_min": 401,
-       "min_min": 401
+       "median_min": 393
       }
      },
      "saturday": {
@@ -1949,8 +1911,7 @@
        "n": 1,
        "first": "08:30",
        "last": "08:30",
-       "median_min": 401,
-       "min_min": 401
+       "median_min": 393
       }
      },
      "sunday": {
@@ -1958,8 +1919,7 @@
        "n": 1,
        "first": "08:30",
        "last": "08:30",
-       "median_min": 401,
-       "min_min": 401
+       "median_min": 393
       }
      }
     },
@@ -1967,28 +1927,25 @@
      "weekday": {
       "renfe_ld": {
        "n": 1,
-       "first": "15:50",
-       "last": "15:50",
-       "median_min": 429,
-       "min_min": 429
+       "first": "15:55",
+       "last": "15:55",
+       "median_min": 401
       }
      },
      "saturday": {
       "renfe_ld": {
        "n": 1,
-       "first": "15:50",
-       "last": "15:50",
-       "median_min": 429,
-       "min_min": 429
+       "first": "15:55",
+       "last": "15:55",
+       "median_min": 401
       }
      },
      "sunday": {
       "renfe_ld": {
        "n": 1,
-       "first": "15:50",
-       "last": "15:50",
-       "median_min": 429,
-       "min_min": 429
+       "first": "15:55",
+       "last": "15:55",
+       "median_min": 401
       }
      }
     }
@@ -2002,20 +1959,18 @@
     "Santiago de Compostela>Madrid": {
      "weekday": {
       "renfe_ld": {
-       "n": 9,
+       "n": 8,
        "first": "05:47",
        "last": "20:05",
-       "median_min": 182,
-       "min_min": 177
+       "median_min": 182
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 6,
+       "n": 5,
        "first": "05:47",
        "last": "16:26",
-       "median_min": 182,
-       "min_min": 177
+       "median_min": 182
       }
      },
      "sunday": {
@@ -2023,8 +1978,7 @@
        "n": 5,
        "first": "10:49",
        "last": "20:05",
-       "median_min": 182,
-       "min_min": 180
+       "median_min": 182
       }
      }
     },
@@ -2034,8 +1988,7 @@
        "n": 8,
        "first": "06:30",
        "last": "20:23",
-       "median_min": 187,
-       "min_min": 182
+       "median_min": 187
       }
      },
      "saturday": {
@@ -2043,8 +1996,7 @@
        "n": 4,
        "first": "06:30",
        "last": "18:06",
-       "median_min": 192,
-       "min_min": 182
+       "median_min": 192
       }
      },
      "sunday": {
@@ -2052,8 +2004,7 @@
        "n": 7,
        "first": "10:04",
        "last": "20:23",
-       "median_min": 182,
-       "min_min": 182
+       "median_min": 182
       }
      }
     }
@@ -2067,20 +2018,18 @@
     "Seville>Cordoba": {
      "weekday": {
       "renfe_ld": {
-       "n": 32,
+       "n": 33,
        "first": "06:05",
        "last": "21:36",
-       "median_min": 42,
-       "min_min": 40
+       "median_min": 44
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 27,
+       "n": 28,
        "first": "06:05",
        "last": "20:52",
-       "median_min": 43,
-       "min_min": 40
+       "median_min": 44
       }
      },
      "sunday": {
@@ -2088,37 +2037,33 @@
        "n": 29,
        "first": "06:05",
        "last": "20:52",
-       "median_min": 42,
-       "min_min": 40
+       "median_min": 44
       }
      }
     },
     "Cordoba>Seville": {
      "weekday": {
       "renfe_ld": {
-       "n": 31,
+       "n": 32,
        "first": "06:20",
        "last": "21:52",
-       "median_min": 53,
-       "min_min": 52
+       "median_min": 54
       }
      },
      "saturday": {
       "renfe_ld": {
-       "n": 27,
-       "first": "08:13",
-       "last": "23:03",
-       "median_min": 53,
-       "min_min": 52
+       "n": 26,
+       "first": "08:14",
+       "last": "21:26",
+       "median_min": 55
       }
      },
      "sunday": {
       "renfe_ld": {
        "n": 28,
-       "first": "08:13",
-       "last": "23:03",
-       "median_min": 53,
-       "min_min": 52
+       "first": "08:14",
+       "last": "21:52",
+       "median_min": 55
       }
      }
     }
