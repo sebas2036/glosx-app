@@ -4,11 +4,16 @@
   "brightline": "http://feed.gobrightline.com/bl_gtfs.zip",
   "gold_runner": "https://data.trilliumtransit.com/gtfs/sanjoaquins-ca-us/sanjoaquins-ca-us.zip",
   "reference_days": {
-   "weekday": "20261208",
-   "saturday": "20261212",
-   "sunday": "20261213"
+   "weekday": "20270112",
+   "saturday": "20270116",
+   "sunday": "20270117"
   },
-  "checked": "2026-11-27"
+  "checked": "2026-12-21",
+  "crescent_days": {
+   "weekday": "20270115",
+   "saturday": "20270116",
+   "sunday": "20270116"
+  }
  },
  "routes": {
   "new-york-philadelphia": {
@@ -51,7 +56,7 @@
      },
      "saturday": {
       "n": 45,
-      "first": "00:20",
+      "first": "00:11",
       "last": "23:58",
       "fastest_min": 67,
       "services": [
@@ -67,10 +72,10 @@
       ]
      },
      "sunday": {
-      "n": 50,
+      "n": 45,
       "first": "00:20",
       "last": "23:58",
-      "fastest_min": 68,
+      "fastest_min": 67,
       "services": [
        "Acela",
        "Cardinal",
@@ -89,7 +94,7 @@
      "weekday": {
       "n": 58,
       "first": "03:25",
-      "last": "23:17",
+      "last": "23:15",
       "fastest_min": 74,
       "services": [
        "Acela",
@@ -105,7 +110,7 @@
      "saturday": {
       "n": 45,
       "first": "03:25",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 74,
       "services": [
        "Acela",
@@ -120,9 +125,9 @@
       ]
      },
      "sunday": {
-      "n": 48,
+      "n": 44,
       "first": "03:25",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 74,
       "services": [
        "Acela",
@@ -132,6 +137,7 @@
        "Northeast Regional",
        "Palmetto",
        "Pennsylvanian",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -176,7 +182,7 @@
       "n": 44,
       "first": "04:50",
       "last": "23:23",
-      "fastest_min": 176,
+      "fastest_min": 174,
       "services": [
        "Acela",
        "Carolinian",
@@ -191,7 +197,7 @@
       "n": 35,
       "first": "05:35",
       "last": "23:23",
-      "fastest_min": 178,
+      "fastest_min": 176,
       "services": [
        "Acela",
        "Carolinian",
@@ -203,10 +209,10 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:03",
+      "n": 35,
+      "first": "05:35",
       "last": "23:23",
-      "fastest_min": 179,
+      "fastest_min": 177,
       "services": [
        "Acela",
        "Cardinal",
@@ -238,7 +244,7 @@
       "n": 35,
       "first": "04:48",
       "last": "22:00",
-      "fastest_min": 176,
+      "fastest_min": 173,
       "services": [
        "Acela",
        "Carolinian",
@@ -250,22 +256,23 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "05:20",
+      "n": 34,
+      "first": "04:48",
       "last": "22:00",
-      "fastest_min": 175,
+      "fastest_min": 173,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 176,
+   "fastest_min": 174,
    "services": [
     "Acela",
     "Cardinal",
@@ -275,8 +282,7 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 175
+   ]
   },
   "philadelphia-washington": {
    "from": "Philadelphia",
@@ -302,8 +308,8 @@
      "weekday": {
       "n": 45,
       "first": "04:45",
-      "last": "21:23",
-      "fastest_min": 103,
+      "last": "21:31",
+      "fastest_min": 102,
       "services": [
        "Acela",
        "Carolinian",
@@ -318,7 +324,7 @@
       "n": 36,
       "first": "04:20",
       "last": "21:38",
-      "fastest_min": 107,
+      "fastest_min": 102,
       "services": [
        "Acela",
        "Carolinian",
@@ -330,10 +336,10 @@
       ]
      },
      "sunday": {
-      "n": 41,
-      "first": "04:45",
-      "last": "22:48",
-      "fastest_min": 107,
+      "n": 36,
+      "first": "04:20",
+      "last": "21:38",
+      "fastest_min": 102,
       "services": [
        "Acela",
        "Cardinal",
@@ -377,8 +383,8 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "05:20",
+      "n": 35,
+      "first": "04:48",
       "last": "22:00",
       "fastest_min": 96,
       "services": [
@@ -387,12 +393,13 @@
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 103,
+   "fastest_min": 102,
    "services": [
     "Acela",
     "Cardinal",
@@ -402,8 +409,7 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 96
+   ]
   },
   "new-york-boston": {
    "from": "New York",
@@ -447,10 +453,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 16,
       "first": "05:44",
-      "last": "21:05",
-      "fastest_min": 226,
+      "last": "19:00",
+      "fastest_min": 228,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -479,10 +485,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 223,
+      "fastest_min": 231,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -490,12 +496,11 @@
      }
     }
    },
-   "fastest_min": 226,
+   "fastest_min": 227,
    "services": [
     "Acela",
     "Northeast Regional"
-   ],
-   "fastest_min_both": 221
+   ]
   },
   "boston-philadelphia": {
    "from": "Boston",
@@ -522,7 +527,7 @@
       "n": 17,
       "first": "05:00",
       "last": "19:38",
-      "fastest_min": 308,
+      "fastest_min": 310,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -539,10 +544,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 14,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 306,
+      "fastest_min": 316,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -573,8 +578,8 @@
      "sunday": {
       "n": 16,
       "first": "03:25",
-      "last": "19:35",
-      "fastest_min": 314,
+      "last": "17:18",
+      "fastest_min": 316,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -631,9 +636,9 @@
      },
      "sunday": {
       "n": 15,
-      "first": "05:20",
+      "first": "04:48",
       "last": "22:00",
-      "fastest_min": 414,
+      "fastest_min": 420,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -645,7 +650,7 @@
       "n": 15,
       "first": "05:00",
       "last": "18:45",
-      "fastest_min": 419,
+      "fastest_min": 416,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -655,17 +660,17 @@
       "n": 14,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 422,
+      "fastest_min": 421,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 12,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 422,
+      "fastest_min": 426,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -790,25 +795,25 @@
       "last": "20:45",
       "fastest_min": 209,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
       "n": 13,
       "first": "05:45",
-      "last": "21:00",
+      "last": "20:45",
       "fastest_min": 205,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
-      "first": "06:05",
-      "last": "21:45",
+      "first": "05:45",
+      "last": "22:00",
       "fastest_min": 205,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -819,7 +824,7 @@
       "last": "20:55",
       "fastest_min": 210,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
@@ -828,23 +833,23 @@
       "last": "20:55",
       "fastest_min": 205,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
       "first": "05:40",
-      "last": "21:10",
+      "last": "20:55",
       "fastest_min": 205,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 205,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "new-york-newark": {
@@ -885,7 +890,7 @@
      },
      "saturday": {
       "n": 41,
-      "first": "00:20",
+      "first": "00:11",
       "last": "23:58",
       "fastest_min": 13,
       "services": [
@@ -899,7 +904,7 @@
       ]
      },
      "sunday": {
-      "n": 46,
+      "n": 40,
       "first": "00:20",
       "last": "23:58",
       "fastest_min": 13,
@@ -940,9 +945,9 @@
       ]
      },
      "sunday": {
-      "n": 30,
+      "n": 31,
       "first": "04:48",
-      "last": "20:27",
+      "last": "20:34",
       "fastest_min": 17,
       "services": [
        "Acela",
@@ -986,10 +991,10 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 41,
+      "n": 42,
       "first": "04:50",
       "last": "23:23",
-      "fastest_min": 138,
+      "fastest_min": 132,
       "services": [
        "Acela",
        "Carolinian",
@@ -1016,10 +1021,10 @@
       ]
      },
      "sunday": {
-      "n": 38,
-      "first": "06:03",
+      "n": 34,
+      "first": "05:35",
       "last": "23:23",
-      "fastest_min": 140,
+      "fastest_min": 137,
       "services": [
        "Acela",
        "Cardinal",
@@ -1036,7 +1041,7 @@
      "weekday": {
       "n": 40,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 141,
       "services": [
        "Acela",
@@ -1050,8 +1055,8 @@
      "saturday": {
       "n": 35,
       "first": "05:23",
-      "last": "23:01",
-      "fastest_min": 143,
+      "last": "22:51",
+      "fastest_min": 141,
       "services": [
        "Acela",
        "Carolinian",
@@ -1063,22 +1068,23 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 142,
+      "n": 34,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 141,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 137,
+   "fastest_min": 132,
    "services": [
     "Acela",
     "Cardinal",
@@ -1114,7 +1120,7 @@
      "weekday": {
       "n": 56,
       "first": "03:25",
-      "last": "23:17",
+      "last": "23:15",
       "fastest_min": 55,
       "services": [
        "Acela",
@@ -1130,7 +1136,7 @@
      "saturday": {
       "n": 45,
       "first": "03:25",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 55,
       "services": [
        "Acela",
@@ -1145,9 +1151,9 @@
       ]
      },
      "sunday": {
-      "n": 48,
+      "n": 44,
       "first": "03:25",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 55,
       "services": [
        "Acela",
@@ -1157,6 +1163,7 @@
        "Northeast Regional",
        "Palmetto",
        "Pennsylvanian",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -1164,7 +1171,7 @@
     "ba": {
      "weekday": {
       "n": 55,
-      "first": "00:28",
+      "first": "00:31",
       "last": "23:41",
       "fastest_min": 51,
       "services": [
@@ -1181,7 +1188,7 @@
      },
      "saturday": {
       "n": 44,
-      "first": "00:28",
+      "first": "00:31",
       "last": "23:42",
       "fastest_min": 53,
       "services": [
@@ -1197,9 +1204,9 @@
       ]
      },
      "sunday": {
-      "n": 50,
+      "n": 45,
       "first": "00:14",
-      "last": "23:41",
+      "last": "23:42",
       "fastest_min": 53,
       "services": [
        "Acela",
@@ -1228,8 +1235,7 @@
     "Pennsylvanian",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 51
+   ]
   },
   "washington-newark": {
    "from": "Washington",
@@ -1270,7 +1276,7 @@
       "n": 35,
       "first": "04:48",
       "last": "22:00",
-      "fastest_min": 156,
+      "fastest_min": 154,
       "services": [
        "Acela",
        "Carolinian",
@@ -1282,16 +1288,17 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "05:20",
+      "n": 34,
+      "first": "04:48",
       "last": "22:00",
-      "fastest_min": 156,
+      "fastest_min": 154,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -1301,7 +1308,7 @@
       "n": 40,
       "first": "05:06",
       "last": "23:41",
-      "fastest_min": 160,
+      "fastest_min": 158,
       "services": [
        "Acela",
        "Carolinian",
@@ -1316,7 +1323,7 @@
       "n": 35,
       "first": "05:55",
       "last": "23:42",
-      "fastest_min": 163,
+      "fastest_min": 161,
       "services": [
        "Acela",
        "Carolinian",
@@ -1328,10 +1335,10 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:19",
-      "last": "23:41",
-      "fastest_min": 163,
+      "n": 35,
+      "first": "05:55",
+      "last": "23:42",
+      "fastest_min": 161,
       "services": [
        "Acela",
        "Cardinal",
@@ -1345,7 +1352,7 @@
      }
     }
    },
-   "fastest_min": 155,
+   "fastest_min": 154,
    "services": [
     "Acela",
     "Cardinal",
@@ -1379,10 +1386,10 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 42,
+      "n": 43,
       "first": "04:45",
-      "last": "21:23",
-      "fastest_min": 65,
+      "last": "21:31",
+      "fastest_min": 62,
       "services": [
        "Acela",
        "Carolinian",
@@ -1397,7 +1404,7 @@
       "n": 35,
       "first": "04:20",
       "last": "21:38",
-      "fastest_min": 66,
+      "fastest_min": 60,
       "services": [
        "Acela",
        "Carolinian",
@@ -1409,10 +1416,10 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "04:45",
-      "last": "22:48",
-      "fastest_min": 68,
+      "n": 35,
+      "first": "04:20",
+      "last": "21:38",
+      "fastest_min": 60,
       "services": [
        "Acela",
        "Cardinal",
@@ -1429,7 +1436,7 @@
      "weekday": {
       "n": 41,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 62,
       "services": [
        "Acela",
@@ -1443,8 +1450,8 @@
      "saturday": {
       "n": 36,
       "first": "05:23",
-      "last": "23:01",
-      "fastest_min": 64,
+      "last": "22:51",
+      "fastest_min": 65,
       "services": [
        "Acela",
        "Carolinian",
@@ -1456,22 +1463,23 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 64,
+      "n": 35,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 65,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 65,
+   "fastest_min": 60,
    "services": [
     "Acela",
     "Cardinal",
@@ -1481,8 +1489,7 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 62
+   ]
   },
   "washington-baltimore": {
    "from": "Washington",
@@ -1535,8 +1542,8 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "05:20",
+      "n": 35,
+      "first": "04:48",
       "last": "22:00",
       "fastest_min": 30,
       "services": [
@@ -1545,15 +1552,16 @@
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     },
     "ba": {
      "weekday": {
-      "n": 42,
+      "n": 43,
       "first": "06:04",
-      "last": "22:37",
+      "last": "22:46",
       "fastest_min": 34,
       "services": [
        "Acela",
@@ -1568,8 +1576,8 @@
      "saturday": {
       "n": 35,
       "first": "05:39",
-      "last": "22:54",
-      "fastest_min": 36,
+      "last": "22:49",
+      "fastest_min": 35,
       "services": [
        "Acela",
        "Carolinian",
@@ -1581,10 +1589,10 @@
       ]
      },
      "sunday": {
-      "n": 39,
+      "n": 35,
       "first": "05:39",
-      "last": "23:27",
-      "fastest_min": 36,
+      "last": "22:49",
+      "fastest_min": 35,
       "services": [
        "Acela",
        "Cardinal",
@@ -1656,7 +1664,7 @@
      "sunday": {
       "n": 18,
       "first": "05:44",
-      "last": "21:05",
+      "last": "20:00",
       "fastest_min": 43,
       "services": [
        "Acela",
@@ -1689,7 +1697,7 @@
       ]
      },
      "sunday": {
-      "n": 20,
+      "n": 18,
       "first": "08:25",
       "last": "23:08",
       "fastest_min": 51,
@@ -1752,10 +1760,10 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 18,
       "first": "05:44",
-      "last": "21:05",
-      "fastest_min": 94,
+      "last": "20:00",
+      "fastest_min": 95,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -1787,7 +1795,7 @@
       ]
      },
      "sunday": {
-      "n": 20,
+      "n": 18,
       "first": "07:35",
       "last": "22:20",
       "fastest_min": 94,
@@ -1842,7 +1850,7 @@
       "n": 19,
       "first": "03:25",
       "last": "18:19",
-      "fastest_min": 131,
+      "fastest_min": 130,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -1850,10 +1858,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 18,
       "first": "03:25",
-      "last": "19:19",
-      "fastest_min": 131,
+      "last": "18:19",
+      "fastest_min": 130,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -1866,7 +1874,7 @@
       "n": 20,
       "first": "07:04",
       "last": "23:00",
-      "fastest_min": 128,
+      "fastest_min": 132,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -1885,7 +1893,7 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 17,
       "first": "08:25",
       "last": "23:08",
       "fastest_min": 132,
@@ -1902,8 +1910,7 @@
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 128
+   ]
   },
   "philadelphia-new-haven": {
    "from": "Philadelphia",
@@ -1949,9 +1956,9 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 18,
       "first": "03:25",
-      "last": "19:35",
+      "last": "18:19",
       "fastest_min": 182,
       "services": [
        "Acela",
@@ -1965,7 +1972,7 @@
       "n": 20,
       "first": "06:12",
       "last": "22:12",
-      "fastest_min": 173,
+      "fastest_min": 179,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -1984,7 +1991,7 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 17,
       "first": "07:35",
       "last": "22:20",
       "fastest_min": 180,
@@ -2001,8 +2008,7 @@
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 173
+   ]
   },
   "new-york-providence": {
    "from": "New York",
@@ -2046,9 +2052,9 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 16,
       "first": "05:44",
-      "last": "21:05",
+      "last": "19:00",
       "fastest_min": 183,
       "services": [
        "Acela",
@@ -2078,10 +2084,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "07:15",
       "last": "20:31",
-      "fastest_min": 188,
+      "fastest_min": 193,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2137,10 +2143,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 33,
+      "fastest_min": 36,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2169,10 +2175,10 @@
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 16,
       "first": "09:33",
-      "last": "23:07",
-      "fastest_min": 42,
+      "last": "22:35",
+      "fastest_min": 45,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2213,25 +2219,25 @@
       "last": "23:00",
       "fastest_min": 71,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:45",
-      "last": "23:45",
+      "last": "23:00",
       "fastest_min": 71,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
-      "first": "06:05",
+      "first": "05:45",
       "last": "23:00",
       "fastest_min": 71,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -2242,32 +2248,32 @@
       "last": "23:09",
       "fastest_min": 75,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:50",
       "last": "23:09",
       "fastest_min": 75,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
       "first": "05:50",
-      "last": "23:24",
+      "last": "23:09",
       "fastest_min": 75,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 71,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "miami-fort-lauderdale": {
@@ -2297,25 +2303,25 @@
       "last": "23:00",
       "fastest_min": 33,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:45",
-      "last": "23:45",
+      "last": "23:00",
       "fastest_min": 33,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
-      "first": "06:05",
+      "first": "05:45",
       "last": "23:00",
       "fastest_min": 33,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -2326,32 +2332,32 @@
       "last": "23:53",
       "fastest_min": 38,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "06:34",
       "last": "23:53",
       "fastest_min": 38,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 18,
       "first": "06:34",
-      "last": "21:18",
+      "last": "23:53",
       "fastest_min": 38,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 33,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "washington-stamford": {
@@ -2390,7 +2396,7 @@
       "n": 18,
       "first": "04:48",
       "last": "22:00",
-      "fastest_min": 232,
+      "fastest_min": 229,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2398,10 +2404,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
-      "first": "05:20",
+      "n": 17,
+      "first": "04:48",
       "last": "22:00",
-      "fastest_min": 232,
+      "fastest_min": 229,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2414,7 +2420,7 @@
       "n": 18,
       "first": "07:04",
       "last": "21:55",
-      "fastest_min": 240,
+      "fastest_min": 237,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2425,7 +2431,7 @@
       "n": 17,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 245,
+      "fastest_min": 243,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2433,10 +2439,10 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 15,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 245,
+      "fastest_min": 243,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2445,7 +2451,7 @@
      }
     }
    },
-   "fastest_min": 232,
+   "fastest_min": 229,
    "services": [
     "Acela",
     "Northeast Regional",
@@ -2496,7 +2502,7 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 17,
       "first": "05:20",
       "last": "22:00",
       "fastest_min": 282,
@@ -2512,7 +2518,7 @@
       "n": 18,
       "first": "06:12",
       "last": "21:10",
-      "fastest_min": 287,
+      "fastest_min": 285,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2523,7 +2529,7 @@
       "n": 17,
       "first": "07:35",
       "last": "21:10",
-      "fastest_min": 293,
+      "fastest_min": 290,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2531,10 +2537,10 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 15,
       "first": "07:35",
       "last": "21:10",
-      "fastest_min": 293,
+      "fastest_min": 290,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -2594,7 +2600,7 @@
      "sunday": {
       "n": 16,
       "first": "03:25",
-      "last": "19:35",
+      "last": "17:18",
       "fastest_min": 271,
       "services": [
        "Acela",
@@ -2624,10 +2630,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 14,
       "first": "07:15",
       "last": "20:31",
-      "fastest_min": 271,
+      "fastest_min": 278,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2666,7 +2672,7 @@
       "n": 17,
       "first": "05:00",
       "last": "19:38",
-      "fastest_min": 253,
+      "fastest_min": 255,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2683,10 +2689,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 14,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 248,
+      "fastest_min": 259,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2697,7 +2703,7 @@
      "weekday": {
       "n": 16,
       "first": "04:48",
-      "last": "19:04",
+      "last": "19:06",
       "fastest_min": 255,
       "services": [
        "Acela",
@@ -2715,10 +2721,10 @@
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 16,
       "first": "04:48",
-      "last": "20:27",
-      "fastest_min": 264,
+      "last": "18:28",
+      "fastest_min": 258,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2774,10 +2780,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 168,
+      "fastest_min": 174,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2808,8 +2814,8 @@
      "sunday": {
       "n": 15,
       "first": "06:34",
-      "last": "21:57",
-      "fastest_min": 186,
+      "last": "19:52",
+      "fastest_min": 181,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2865,10 +2871,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "06:35",
       "last": "19:50",
-      "fastest_min": 124,
+      "fastest_min": 127,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2880,7 +2886,7 @@
       "n": 16,
       "first": "07:13",
       "last": "21:42",
-      "fastest_min": 130,
+      "fastest_min": 134,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2897,10 +2903,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 15,
       "first": "07:39",
-      "last": "22:56",
-      "fastest_min": 130,
+      "last": "20:44",
+      "fastest_min": 131,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2957,9 +2963,9 @@
      },
      "sunday": {
       "n": 15,
-      "first": "05:20",
+      "first": "04:48",
       "last": "22:00",
-      "fastest_min": 371,
+      "fastest_min": 373,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2971,7 +2977,7 @@
       "n": 15,
       "first": "05:36",
       "last": "19:25",
-      "fastest_min": 382,
+      "fastest_min": 379,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2981,17 +2987,17 @@
       "n": 14,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 387,
+      "fastest_min": 386,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 12,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 387,
+      "fastest_min": 389,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -2999,7 +3005,7 @@
      }
     }
    },
-   "fastest_min": 371,
+   "fastest_min": 372,
    "services": [
     "Acela",
     "Northeast Regional"
@@ -3115,8 +3121,7 @@
     "Ethan Allen Express",
     "Lake Shore Limited",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 140
+   ]
   },
   "boston-baltimore": {
    "from": "Boston",
@@ -3143,7 +3148,7 @@
       "n": 14,
       "first": "05:00",
       "last": "18:45",
-      "fastest_min": 379,
+      "fastest_min": 381,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -3153,17 +3158,17 @@
       "n": 13,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 381,
+      "fastest_min": 380,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 14,
+      "n": 11,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 381,
+      "fastest_min": 388,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -3174,7 +3179,7 @@
      "weekday": {
       "n": 13,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 379,
       "services": [
        "Acela",
@@ -3184,7 +3189,7 @@
      "saturday": {
       "n": 16,
       "first": "05:23",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 385,
       "services": [
        "Acela",
@@ -3193,9 +3198,9 @@
      },
      "sunday": {
       "n": 15,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 380,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 385,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -3203,7 +3208,7 @@
      }
     }
    },
-   "fastest_min": 379,
+   "fastest_min": 380,
    "services": [
     "Acela",
     "Northeast Regional"
@@ -3404,7 +3409,7 @@
       "last": "20:55",
       "fastest_min": 128,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
@@ -3413,16 +3418,16 @@
       "last": "20:55",
       "fastest_min": 128,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
       "first": "05:40",
-      "last": "21:10",
+      "last": "20:55",
       "fastest_min": 128,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -3433,32 +3438,32 @@
       "last": "22:03",
       "fastest_min": 132,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
       "n": 13,
       "first": "07:03",
-      "last": "22:18",
+      "last": "22:03",
       "fastest_min": 132,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
-      "first": "07:23",
-      "last": "23:03",
+      "first": "07:03",
+      "last": "23:18",
       "fastest_min": 132,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 128,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "fort-lauderdale-orlando": {
@@ -3488,25 +3493,25 @@
       "last": "21:20",
       "fastest_min": 174,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
       "n": 13,
       "first": "06:20",
-      "last": "21:35",
+      "last": "21:20",
       "fastest_min": 170,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
-      "first": "06:40",
-      "last": "22:20",
+      "first": "06:20",
+      "last": "22:35",
       "fastest_min": 170,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -3517,7 +3522,7 @@
       "last": "20:55",
       "fastest_min": 169,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
@@ -3526,25 +3531,24 @@
       "last": "20:55",
       "fastest_min": 165,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
       "first": "05:40",
-      "last": "21:10",
+      "last": "20:55",
       "fastest_min": 165,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 170,
    "services": [
-    "Mainline"
-   ],
-   "fastest_min_both": 165
+    "Brightline"
+   ]
   },
   "washington-richmond": {
    "from": "Washington",
@@ -3571,7 +3575,7 @@
       "n": 8,
       "first": "07:20",
       "last": "19:24",
-      "fastest_min": 129,
+      "fastest_min": 118,
       "services": [
        "Carolinian",
        "Floridian",
@@ -3584,7 +3588,7 @@
       "n": 8,
       "first": "07:00",
       "last": "19:24",
-      "fastest_min": 123,
+      "fastest_min": 118,
       "services": [
        "Carolinian",
        "Floridian",
@@ -3595,9 +3599,9 @@
      },
      "sunday": {
       "n": 8,
-      "first": "07:20",
+      "first": "07:00",
       "last": "19:24",
-      "fastest_min": 128,
+      "fastest_min": 118,
       "services": [
        "Carolinian",
        "Floridian",
@@ -3649,7 +3653,7 @@
      }
     }
    },
-   "fastest_min": 123,
+   "fastest_min": 118,
    "services": [
     "Carolinian",
     "Floridian",
@@ -3683,7 +3687,7 @@
       "n": 7,
       "first": "04:45",
       "last": "16:15",
-      "fastest_min": 281,
+      "fastest_min": 284,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -3705,7 +3709,7 @@
      },
      "sunday": {
       "n": 7,
-      "first": "04:45",
+      "first": "04:20",
       "last": "16:36",
       "fastest_min": 273,
       "services": [
@@ -3721,7 +3725,7 @@
       "n": 7,
       "first": "03:52",
       "last": "17:35",
-      "fastest_min": 290,
+      "fastest_min": 284,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -4125,8 +4129,7 @@
    "services": [
     "Floridian",
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1400
+   ]
   },
   "new-york-richmond": {
    "from": "New York",
@@ -4151,9 +4154,9 @@
     "ab": {
      "weekday": {
       "n": 7,
-      "first": "06:03",
+      "first": "07:38",
       "last": "23:23",
-      "fastest_min": 368,
+      "fastest_min": 372,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -4163,7 +4166,7 @@
      },
      "saturday": {
       "n": 7,
-      "first": "06:03",
+      "first": "07:45",
       "last": "23:23",
       "fastest_min": 361,
       "services": [
@@ -4175,7 +4178,7 @@
      },
      "sunday": {
       "n": 7,
-      "first": "06:03",
+      "first": "07:45",
       "last": "23:23",
       "fastest_min": 361,
       "services": [
@@ -4191,7 +4194,7 @@
       "n": 6,
       "first": "03:52",
       "last": "16:41",
-      "fastest_min": 378,
+      "fastest_min": 368,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -4257,7 +4260,7 @@
      "weekday": {
       "n": 38,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 123,
       "services": [
        "Acela",
@@ -4271,8 +4274,8 @@
      "saturday": {
       "n": 35,
       "first": "05:23",
-      "last": "23:01",
-      "fastest_min": 123,
+      "last": "22:51",
+      "fastest_min": 122,
       "services": [
        "Acela",
        "Carolinian",
@@ -4284,26 +4287,27 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 123,
+      "n": 34,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 122,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     },
     "ba": {
      "weekday": {
-      "n": 37,
+      "n": 38,
       "first": "05:06",
       "last": "23:41",
-      "fastest_min": 123,
+      "fastest_min": 115,
       "services": [
        "Acela",
        "Carolinian",
@@ -4330,10 +4334,10 @@
       ]
      },
      "sunday": {
-      "n": 38,
-      "first": "06:19",
-      "last": "23:41",
-      "fastest_min": 124,
+      "n": 34,
+      "first": "05:55",
+      "last": "23:42",
+      "fastest_min": 122,
       "services": [
        "Acela",
        "Cardinal",
@@ -4347,7 +4351,7 @@
      }
     }
    },
-   "fastest_min": 123,
+   "fastest_min": 122,
    "services": [
     "Acela",
     "Cardinal",
@@ -4357,8 +4361,7 @@
     "Palmetto",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 122
+   ]
   },
   "fort-lauderdale-west-palm-beach": {
    "from": "Fort Lauderdale",
@@ -4387,25 +4390,25 @@
       "last": "23:35",
       "fastest_min": 36,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
-      "first": "00:20",
-      "last": "22:20",
-      "fastest_min": 36,
-      "services": [
-       "Mainline"
-      ]
-     },
-     "sunday": {
-      "n": 19,
-      "first": "00:20",
+      "n": 18,
+      "first": "06:20",
       "last": "23:35",
       "fastest_min": 36,
       "services": [
-       "Mainline"
+       "Brightline"
+      ]
+     },
+     "sunday": {
+      "n": 18,
+      "first": "06:20",
+      "last": "23:35",
+      "fastest_min": 36,
+      "services": [
+       "Brightline"
       ]
      }
     },
@@ -4416,34 +4419,33 @@
       "last": "23:09",
       "fastest_min": 35,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:50",
       "last": "23:09",
       "fastest_min": 35,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
       "first": "05:50",
-      "last": "23:24",
+      "last": "23:09",
       "fastest_min": 35,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 36,
    "services": [
-    "Mainline"
-   ],
-   "fastest_min_both": 35
+    "Brightline"
+   ]
   },
   "newark-stamford": {
    "from": "Newark",
@@ -4489,9 +4491,9 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 18,
       "first": "04:48",
-      "last": "20:27",
+      "last": "19:26",
       "fastest_min": 71,
       "services": [
        "Acela",
@@ -4505,7 +4507,7 @@
       "n": 20,
       "first": "07:04",
       "last": "23:00",
-      "fastest_min": 72,
+      "fastest_min": 76,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -4524,7 +4526,7 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 17,
       "first": "08:25",
       "last": "23:08",
       "fastest_min": 76,
@@ -4589,7 +4591,7 @@
      "sunday": {
       "n": 18,
       "first": "04:48",
-      "last": "20:27",
+      "last": "19:26",
       "fastest_min": 121,
       "services": [
        "Acela",
@@ -4603,7 +4605,7 @@
       "n": 20,
       "first": "06:12",
       "last": "22:12",
-      "fastest_min": 117,
+      "fastest_min": 124,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -4622,7 +4624,7 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 17,
       "first": "07:35",
       "last": "22:20",
       "fastest_min": 123,
@@ -4639,8 +4641,7 @@
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 117
+   ]
   },
   "stamford-new-haven": {
    "from": "Stamford",
@@ -4688,7 +4689,7 @@
      "sunday": {
       "n": 17,
       "first": "06:34",
-      "last": "21:57",
+      "last": "20:48",
       "fastest_min": 49,
       "services": [
        "Acela",
@@ -4721,7 +4722,7 @@
       ]
      },
      "sunday": {
-      "n": 20,
+      "n": 18,
       "first": "07:35",
       "last": "22:20",
       "fastest_min": 40,
@@ -4738,8 +4739,7 @@
     "Acela",
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 40
+   ]
   },
   "chicago-st-louis": {
    "from": "Chicago",
@@ -4863,7 +4863,7 @@
      "weekday": {
       "n": 5,
       "first": "08:50",
-      "last": "21:00",
+      "last": "22:30",
       "fastest_min": 146,
       "services": [
        "Downeaster"
@@ -4881,7 +4881,7 @@
      "sunday": {
       "n": 5,
       "first": "08:50",
-      "last": "23:25",
+      "last": "22:30",
       "fastest_min": 150,
       "services": [
        "Downeaster"
@@ -5156,13 +5156,12 @@
     },
     "ba": {
      "weekday": {
-      "n": 16,
+      "n": 15,
       "first": "05:28",
-      "last": "21:21",
+      "last": "20:05",
       "fastest_min": 114,
       "services": [
-       "Capitol Corridor",
-       "Coast Starlight"
+       "Capitol Corridor"
       ]
      },
      "saturday": {
@@ -5215,13 +5214,12 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 16,
+      "n": 15,
       "first": "05:28",
-      "last": "21:21",
+      "last": "20:05",
       "fastest_min": 8,
       "services": [
-       "Capitol Corridor",
-       "Coast Starlight"
+       "Capitol Corridor"
       ]
      },
      "saturday": {
@@ -5308,7 +5306,7 @@
      "weekday": {
       "n": 16,
       "first": "04:48",
-      "last": "19:04",
+      "last": "19:06",
       "fastest_min": 213,
       "services": [
        "Acela",
@@ -5326,10 +5324,10 @@
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 16,
       "first": "04:48",
-      "last": "20:27",
-      "fastest_min": 215,
+      "last": "18:28",
+      "fastest_min": 213,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5358,10 +5356,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 14,
       "first": "07:15",
       "last": "20:31",
-      "fastest_min": 213,
+      "fastest_min": 222,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5417,10 +5415,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "07:15",
       "last": "20:31",
-      "fastest_min": 133,
+      "fastest_min": 135,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5451,8 +5449,8 @@
      "sunday": {
       "n": 15,
       "first": "06:34",
-      "last": "21:57",
-      "fastest_min": 144,
+      "last": "19:52",
+      "fastest_min": 136,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5508,7 +5506,7 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 15,
       "first": "07:15",
       "last": "20:31",
       "fastest_min": 88,
@@ -5523,7 +5521,7 @@
       "n": 16,
       "first": "07:13",
       "last": "21:42",
-      "fastest_min": 83,
+      "fastest_min": 86,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5540,9 +5538,9 @@
       ]
      },
      "sunday": {
-      "n": 16,
+      "n": 15,
       "first": "07:39",
-      "last": "22:56",
+      "last": "20:44",
       "fastest_min": 85,
       "services": [
        "Acela",
@@ -5555,8 +5553,7 @@
    "services": [
     "Acela",
     "Northeast Regional"
-   ],
-   "fastest_min_both": 83
+   ]
   },
   "baltimore-stamford": {
    "from": "Baltimore",
@@ -5582,7 +5579,7 @@
      "weekday": {
       "n": 14,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 197,
       "services": [
        "Acela",
@@ -5593,8 +5590,8 @@
      "saturday": {
       "n": 18,
       "first": "05:23",
-      "last": "23:01",
-      "fastest_min": 198,
+      "last": "22:51",
+      "fastest_min": 197,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5602,10 +5599,10 @@
       ]
      },
      "sunday": {
-      "n": 16,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 198,
+      "n": 17,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 197,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5618,7 +5615,7 @@
       "n": 17,
       "first": "07:04",
       "last": "21:55",
-      "fastest_min": 205,
+      "fastest_min": 202,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5629,7 +5626,7 @@
       "n": 16,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 207,
+      "fastest_min": 205,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5637,10 +5634,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 14,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 207,
+      "fastest_min": 205,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5680,7 +5677,7 @@
      "weekday": {
       "n": 14,
       "first": "05:44",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 251,
       "services": [
        "Acela",
@@ -5691,7 +5688,7 @@
      "saturday": {
       "n": 18,
       "first": "06:03",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 250,
       "services": [
        "Acela",
@@ -5700,10 +5697,10 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 17,
       "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 248,
+      "last": "22:51",
+      "fastest_min": 250,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5716,7 +5713,7 @@
       "n": 17,
       "first": "06:12",
       "last": "21:10",
-      "fastest_min": 250,
+      "fastest_min": 248,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5727,7 +5724,7 @@
       "n": 16,
       "first": "07:35",
       "last": "21:10",
-      "fastest_min": 255,
+      "fastest_min": 252,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5735,10 +5732,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 14,
       "first": "07:35",
       "last": "21:10",
-      "fastest_min": 255,
+      "fastest_min": 252,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -5747,7 +5744,7 @@
      }
     }
    },
-   "fastest_min": 248,
+   "fastest_min": 250,
    "services": [
     "Acela",
     "Northeast Regional",
@@ -5850,8 +5847,7 @@
     "Empire Service",
     "Lake Shore Limited",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 480
+   ]
   },
   "baltimore-providence": {
    "from": "Baltimore",
@@ -5877,7 +5873,7 @@
      "weekday": {
       "n": 13,
       "first": "05:25",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 337,
       "services": [
        "Acela",
@@ -5887,7 +5883,7 @@
      "saturday": {
       "n": 16,
       "first": "05:23",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 340,
       "services": [
        "Acela",
@@ -5896,9 +5892,9 @@
      },
      "sunday": {
       "n": 15,
-      "first": "06:03",
-      "last": "23:01",
-      "fastest_min": 337,
+      "first": "05:23",
+      "last": "22:51",
+      "fastest_min": 340,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -5920,17 +5916,17 @@
       "n": 13,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 346,
+      "fastest_min": 345,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 14,
+      "n": 11,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 346,
+      "fastest_min": 351,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -6026,8 +6022,7 @@
    "fastest_min": 1354,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1324
+   ]
   },
   "new-york-miami": {
    "from": "New York",
@@ -6111,8 +6106,7 @@
    "fastest_min": 1709,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1655
+   ]
   },
   "philadelphia-orlando": {
    "from": "Philadelphia",
@@ -6196,8 +6190,7 @@
    "fastest_min": 1249,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1232
+   ]
   },
   "philadelphia-miami": {
    "from": "Philadelphia",
@@ -6281,8 +6274,7 @@
    "fastest_min": 1604,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1563
+   ]
   },
   "chicago-washington": {
    "from": "Chicago",
@@ -6413,7 +6405,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "06:40",
+      "first": "07:12",
       "last": "15:40",
       "fastest_min": 1172,
       "services": [
@@ -6542,8 +6534,7 @@
    "fastest_min": 1136,
    "services": [
     "California Zephyr"
-   ],
-   "fastest_min_both": 1120
+   ]
   },
   "chicago-miami": {
    "from": "Chicago",
@@ -6883,8 +6874,7 @@
    "services": [
     "Southwest Chief",
     "Texas Eagle"
-   ],
-   "fastest_min_both": 2629
+   ]
   },
   "new-york-atlanta": {
    "from": "New York",
@@ -6938,8 +6928,8 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 1153,
       "services": [
        "Crescent"
@@ -6958,7 +6948,7 @@
       "n": 1,
       "first": "23:29",
       "last": "23:29",
-      "fastest_min": 1153,
+      "fastest_min": 1099,
       "services": [
        "Crescent"
       ]
@@ -6968,8 +6958,7 @@
    "fastest_min": 1123,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 1099
+   ]
   },
   "new-york-new-orleans": {
    "from": "New York",
@@ -7023,9 +7012,9 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
-      "fastest_min": 1952,
+      "first": "09:10",
+      "last": "09:10",
+      "fastest_min": 1898,
       "services": [
        "Crescent"
       ]
@@ -7043,7 +7032,7 @@
       "n": 1,
       "first": "09:10",
       "last": "09:10",
-      "fastest_min": 1952,
+      "fastest_min": 1898,
       "services": [
        "Crescent"
       ]
@@ -7053,8 +7042,7 @@
    "fastest_min": 1932,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 1898
+   ]
   },
   "philadelphia-atlanta": {
    "from": "Philadelphia",
@@ -7108,8 +7096,8 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 1033,
       "services": [
        "Crescent"
@@ -7128,7 +7116,7 @@
       "n": 1,
       "first": "23:29",
       "last": "23:29",
-      "fastest_min": 1033,
+      "fastest_min": 999,
       "services": [
        "Crescent"
       ]
@@ -7138,8 +7126,7 @@
    "fastest_min": 1025,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 999
+   ]
   },
   "philadelphia-new-orleans": {
    "from": "Philadelphia",
@@ -7193,9 +7180,9 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
-      "fastest_min": 1832,
+      "first": "09:10",
+      "last": "09:10",
+      "fastest_min": 1798,
       "services": [
        "Crescent"
       ]
@@ -7213,7 +7200,7 @@
       "n": 1,
       "first": "09:10",
       "last": "09:10",
-      "fastest_min": 1832,
+      "fastest_min": 1798,
       "services": [
        "Crescent"
       ]
@@ -7223,8 +7210,7 @@
    "fastest_min": 1834,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 1798
+   ]
   },
   "washington-atlanta": {
    "from": "Washington",
@@ -7278,8 +7264,8 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 858,
       "services": [
        "Crescent"
@@ -7362,8 +7348,8 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
+      "first": "09:10",
+      "last": "09:10",
       "fastest_min": 1657,
       "services": [
        "Crescent"
@@ -7392,8 +7378,7 @@
    "fastest_min": 1662,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 1657
+   ]
   },
   "atlanta-new-orleans": {
    "from": "Atlanta",
@@ -7447,8 +7432,8 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
+      "first": "09:10",
+      "last": "09:10",
       "fastest_min": 770,
       "services": [
        "Crescent"
@@ -7477,8 +7462,7 @@
    "fastest_min": 784,
    "services": [
     "Crescent"
-   ],
-   "fastest_min_both": 770
+   ]
   },
   "chicago-new-orleans": {
    "from": "Chicago",
@@ -7562,8 +7546,7 @@
    "fastest_min": 1182,
    "services": [
     "City of New Orleans"
-   ],
-   "fastest_min_both": 1170
+   ]
   },
   "chicago-boston": {
    "from": "Chicago",
@@ -7672,7 +7655,7 @@
     "ab": {
      "weekday": {
       "n": 3,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 679,
       "services": [
@@ -7683,7 +7666,7 @@
      },
      "saturday": {
       "n": 3,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 679,
       "services": [
@@ -7694,7 +7677,7 @@
      },
      "sunday": {
       "n": 3,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 679,
       "services": [
@@ -7836,8 +7819,7 @@
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 533
+   ]
   },
   "chicago-st-paul": {
    "from": "Chicago",
@@ -7955,7 +7937,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 320,
+      "fastest_min": 325,
       "services": [
        "Wolverine"
       ]
@@ -7964,7 +7946,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 320,
+      "fastest_min": 325,
       "services": [
        "Wolverine"
       ]
@@ -7973,7 +7955,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 320,
+      "fastest_min": 325,
       "services": [
        "Wolverine"
       ]
@@ -7984,7 +7966,7 @@
       "n": 3,
       "first": "06:26",
       "last": "18:11",
-      "fastest_min": 306,
+      "fastest_min": 316,
       "services": [
        "Wolverine"
       ]
@@ -7993,7 +7975,7 @@
       "n": 3,
       "first": "06:26",
       "last": "18:11",
-      "fastest_min": 306,
+      "fastest_min": 316,
       "services": [
        "Wolverine"
       ]
@@ -8002,18 +7984,17 @@
       "n": 3,
       "first": "06:26",
       "last": "18:11",
-      "fastest_min": 306,
+      "fastest_min": 316,
       "services": [
        "Wolverine"
       ]
      }
     }
    },
-   "fastest_min": 320,
+   "fastest_min": 325,
    "services": [
     "Wolverine"
-   ],
-   "fastest_min_both": 306
+   ]
   },
   "new-york-trenton": {
    "from": "New York",
@@ -8054,7 +8035,7 @@
      },
      "saturday": {
       "n": 29,
-      "first": "00:20",
+      "first": "00:11",
       "last": "23:58",
       "fastest_min": 50,
       "services": [
@@ -8088,7 +8069,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 31,
+      "n": 30,
       "first": "06:27",
       "last": "23:45",
       "fastest_min": 51,
@@ -8117,12 +8098,13 @@
       ]
      },
      "sunday": {
-      "n": 27,
+      "n": 29,
       "first": "05:45",
       "last": "23:47",
       "fastest_min": 53,
       "services": [
        "Carolinian",
+       "Crescent",
        "Keystone Service",
        "Northeast Regional",
        "Palmetto",
@@ -8185,7 +8167,7 @@
       "n": 35,
       "first": "05:35",
       "last": "23:23",
-      "fastest_min": 87,
+      "fastest_min": 91,
       "services": [
        "Acela",
        "Carolinian",
@@ -8197,8 +8179,8 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:03",
+      "n": 35,
+      "first": "05:35",
       "last": "23:23",
       "fastest_min": 91,
       "services": [
@@ -8217,8 +8199,8 @@
      "weekday": {
       "n": 39,
       "first": "06:33",
-      "last": "23:59",
-      "fastest_min": 97,
+      "last": "23:40",
+      "fastest_min": 96,
       "services": [
        "Acela",
        "Carolinian",
@@ -8231,8 +8213,8 @@
      "saturday": {
       "n": 34,
       "first": "06:07",
-      "last": "23:59",
-      "fastest_min": 98,
+      "last": "23:40",
+      "fastest_min": 96,
       "services": [
        "Acela",
        "Carolinian",
@@ -8244,22 +8226,23 @@
       ]
      },
      "sunday": {
-      "n": 38,
-      "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 97,
+      "n": 33,
+      "first": "06:07",
+      "last": "23:40",
+      "fastest_min": 96,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 87,
+   "fastest_min": 90,
    "services": [
     "Acela",
     "Cardinal",
@@ -8293,9 +8276,9 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 32,
+      "n": 31,
       "first": "05:58",
-      "last": "23:17",
+      "last": "23:15",
       "fastest_min": 25,
       "services": [
        "Carolinian",
@@ -8310,7 +8293,7 @@
      "saturday": {
       "n": 30,
       "first": "05:15",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 25,
       "services": [
        "Carolinian",
@@ -8324,9 +8307,9 @@
       ]
      },
      "sunday": {
-      "n": 28,
+      "n": 30,
       "first": "05:15",
-      "last": "23:20",
+      "last": "23:18",
       "fastest_min": 25,
       "services": [
        "Carolinian",
@@ -8335,6 +8318,7 @@
        "Northeast Regional",
        "Palmetto",
        "Pennsylvanian",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -8344,7 +8328,7 @@
       "n": 33,
       "first": "00:22",
       "last": "23:09",
-      "fastest_min": 27,
+      "fastest_min": 25,
       "services": [
        "Carolinian",
        "Crescent",
@@ -8360,7 +8344,7 @@
       "n": 28,
       "first": "00:22",
       "last": "22:18",
-      "fastest_min": 26,
+      "fastest_min": 25,
       "services": [
        "Carolinian",
        "Crescent",
@@ -8375,7 +8359,7 @@
      "sunday": {
       "n": 30,
       "first": "00:22",
-      "last": "22:41",
+      "last": "22:18",
       "fastest_min": 25,
       "services": [
        "Cardinal",
@@ -8428,8 +8412,8 @@
      "weekday": {
       "n": 41,
       "first": "04:45",
-      "last": "21:23",
-      "fastest_min": 17,
+      "last": "21:31",
+      "fastest_min": 18,
       "services": [
        "Acela",
        "Carolinian",
@@ -8456,9 +8440,9 @@
       ]
      },
      "sunday": {
-      "n": 41,
-      "first": "04:45",
-      "last": "22:48",
+      "n": 36,
+      "first": "04:20",
+      "last": "21:38",
       "fastest_min": 18,
       "services": [
        "Acela",
@@ -8476,7 +8460,7 @@
      "weekday": {
       "n": 40,
       "first": "06:33",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 20,
       "services": [
        "Acela",
@@ -8490,7 +8474,7 @@
      "saturday": {
       "n": 35,
       "first": "06:07",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 19,
       "services": [
        "Acela",
@@ -8503,9 +8487,9 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:51",
-      "last": "23:59",
+      "n": 34,
+      "first": "06:07",
+      "last": "23:40",
       "fastest_min": 19,
       "services": [
        "Acela",
@@ -8513,12 +8497,13 @@
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 17,
+   "fastest_min": 18,
    "services": [
     "Acela",
     "Cardinal",
@@ -8581,8 +8566,8 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "05:20",
+      "n": 34,
+      "first": "04:48",
       "last": "22:00",
       "fastest_min": 74,
       "services": [
@@ -8591,6 +8576,7 @@
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -8599,8 +8585,8 @@
      "weekday": {
       "n": 41,
       "first": "05:11",
-      "last": "21:44",
-      "fastest_min": 82,
+      "last": "21:52",
+      "fastest_min": 81,
       "services": [
        "Acela",
        "Carolinian",
@@ -8615,7 +8601,7 @@
       "n": 36,
       "first": "04:45",
       "last": "22:00",
-      "fastest_min": 83,
+      "fastest_min": 81,
       "services": [
        "Acela",
        "Carolinian",
@@ -8627,10 +8613,10 @@
       ]
      },
      "sunday": {
-      "n": 41,
-      "first": "05:11",
-      "last": "23:08",
-      "fastest_min": 83,
+      "n": 36,
+      "first": "04:45",
+      "last": "22:00",
+      "fastest_min": 81,
       "services": [
        "Acela",
        "Cardinal",
@@ -8745,8 +8731,7 @@
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ],
-   "fastest_min_both": 183
+   ]
   },
   "san-jose-emeryville": {
    "from": "San Jose",
@@ -8928,8 +8913,7 @@
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ],
-   "fastest_min_both": 64
+   ]
   },
   "washington-trenton": {
    "from": "Washington",
@@ -8953,10 +8937,10 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 19,
+      "n": 18,
       "first": "05:05",
       "last": "21:15",
-      "fastest_min": 137,
+      "fastest_min": 136,
       "services": [
        "Carolinian",
        "Crescent",
@@ -8968,7 +8952,7 @@
      "saturday": {
       "n": 20,
       "first": "05:20",
-      "last": "21:21",
+      "last": "21:25",
       "fastest_min": 137,
       "services": [
        "Carolinian",
@@ -8980,15 +8964,16 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 20,
       "first": "05:20",
-      "last": "21:21",
+      "last": "21:25",
       "fastest_min": 137,
       "services": [
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -8997,8 +8982,8 @@
      "weekday": {
       "n": 20,
       "first": "00:22",
-      "last": "20:49",
-      "fastest_min": 147,
+      "last": "20:58",
+      "fastest_min": 141,
       "services": [
        "Carolinian",
        "Crescent",
@@ -9012,7 +8997,7 @@
       "n": 19,
       "first": "00:22",
       "last": "21:08",
-      "fastest_min": 147,
+      "fastest_min": 146,
       "services": [
        "Carolinian",
        "Crescent",
@@ -9023,10 +9008,10 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 20,
       "first": "00:22",
-      "last": "22:18",
-      "fastest_min": 147,
+      "last": "21:08",
+      "fastest_min": 146,
       "services": [
        "Cardinal",
        "Carolinian",
@@ -9039,7 +9024,7 @@
      }
     }
    },
-   "fastest_min": 137,
+   "fastest_min": 136,
    "services": [
     "Cardinal",
     "Carolinian",
@@ -9077,25 +9062,25 @@
       "last": "23:00",
       "fastest_min": 17,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:45",
-      "last": "23:45",
+      "last": "23:00",
       "fastest_min": 17,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
-      "first": "06:05",
+      "first": "05:45",
       "last": "23:00",
       "fastest_min": 17,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -9106,32 +9091,32 @@
       "last": "21:34",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "00:09",
       "last": "21:34",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
-      "first": "00:24",
+      "first": "00:09",
       "last": "21:34",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 17,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "baltimore-richmond": {
@@ -9158,8 +9143,8 @@
      "weekday": {
       "n": 7,
       "first": "06:04",
-      "last": "17:38",
-      "fastest_min": 200,
+      "last": "17:32",
+      "fastest_min": 205,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -9181,7 +9166,7 @@
      },
      "sunday": {
       "n": 7,
-      "first": "06:04",
+      "first": "05:39",
       "last": "17:46",
       "fastest_min": 202,
       "services": [
@@ -9197,7 +9182,7 @@
       "n": 7,
       "first": "03:52",
       "last": "17:35",
-      "fastest_min": 217,
+      "fastest_min": 214,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -9231,7 +9216,7 @@
      }
     }
    },
-   "fastest_min": 200,
+   "fastest_min": 202,
    "services": [
     "Carolinian",
     "Northeast Regional",
@@ -9321,8 +9306,7 @@
    "fastest_min": 126,
    "services": [
     "Gold Runner"
-   ],
-   "fastest_min_both": 118
+   ]
   },
   "new-york-charleston": {
    "from": "New York",
@@ -9347,9 +9331,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:38",
       "last": "14:30",
-      "fastest_min": 807,
+      "fastest_min": 858,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9357,9 +9341,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:45",
       "last": "14:30",
-      "fastest_min": 807,
+      "fastest_min": 858,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9367,9 +9351,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:45",
       "last": "14:30",
-      "fastest_min": 807,
+      "fastest_min": 858,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9409,7 +9393,7 @@
      }
     }
    },
-   "fastest_min": 807,
+   "fastest_min": 858,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -9438,9 +9422,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:38",
       "last": "14:30",
-      "fastest_min": 922,
+      "fastest_min": 973,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9448,9 +9432,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:45",
       "last": "14:30",
-      "fastest_min": 922,
+      "fastest_min": 973,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9458,9 +9442,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "06:03",
+      "first": "07:45",
       "last": "14:30",
-      "fastest_min": 922,
+      "fastest_min": 973,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9500,7 +9484,7 @@
      }
     }
    },
-   "fastest_min": 922,
+   "fastest_min": 973,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -9529,9 +9513,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 720,
+      "fastest_min": 753,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9539,9 +9523,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 720,
+      "fastest_min": 753,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9549,9 +9533,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 720,
+      "fastest_min": 753,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9591,7 +9575,7 @@
      }
     }
    },
-   "fastest_min": 720,
+   "fastest_min": 753,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -9620,9 +9604,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 835,
+      "fastest_min": 868,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9630,9 +9614,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 835,
+      "fastest_min": 868,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9640,9 +9624,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "07:30",
+      "first": "09:09",
       "last": "16:15",
-      "fastest_min": 835,
+      "fastest_min": 868,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -9682,7 +9666,7 @@
      }
     }
    },
-   "fastest_min": 835,
+   "fastest_min": 868,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -9711,7 +9695,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 564,
       "services": [
@@ -9721,7 +9705,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 564,
       "services": [
@@ -9731,7 +9715,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "09:59",
+      "first": "12:55",
       "last": "19:24",
       "fastest_min": 564,
       "services": [
@@ -10141,8 +10125,7 @@
    "services": [
     "Floridian",
     "Silver Meteor"
-   ],
-   "fastest_min_both": 187
+   ]
   },
   "miami-jacksonville": {
    "from": "Miami",
@@ -10510,7 +10493,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "13:48",
       "fastest_min": 353,
       "services": [
@@ -10520,7 +10503,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "13:48",
       "fastest_min": 353,
       "services": [
@@ -10530,7 +10513,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "13:48",
       "fastest_min": 353,
       "services": [
@@ -10692,7 +10675,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "07:05",
+      "first": "08:32",
       "last": "14:00",
       "fastest_min": 750,
       "services": [
@@ -10702,7 +10685,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "07:05",
+      "first": "08:52",
       "last": "14:00",
       "fastest_min": 750,
       "services": [
@@ -10712,7 +10695,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "07:05",
+      "first": "08:52",
       "last": "14:00",
       "fastest_min": 750,
       "services": [
@@ -10724,8 +10707,8 @@
     "ba": {
      "weekday": {
       "n": 2,
-      "first": "06:15",
-      "last": "08:01",
+      "first": "05:31",
+      "last": "06:45",
       "fastest_min": 791,
       "services": [
        "Carolinian",
@@ -10746,7 +10729,7 @@
       "n": 2,
       "first": "05:31",
       "last": "06:45",
-      "fastest_min": 791,
+      "fastest_min": 737,
       "services": [
        "Carolinian",
        "Crescent"
@@ -10758,8 +10741,7 @@
    "services": [
     "Carolinian",
     "Crescent"
-   ],
-   "fastest_min_both": 737
+   ]
   },
   "philadelphia-charlotte": {
    "from": "Philadelphia",
@@ -10784,7 +10766,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "08:36",
+      "first": "10:16",
       "last": "15:38",
       "fastest_min": 652,
       "services": [
@@ -10794,7 +10776,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "08:36",
+      "first": "10:31",
       "last": "15:38",
       "fastest_min": 652,
       "services": [
@@ -10804,7 +10786,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "08:36",
+      "first": "10:31",
       "last": "15:38",
       "fastest_min": 652,
       "services": [
@@ -10816,8 +10798,8 @@
     "ba": {
      "weekday": {
       "n": 2,
-      "first": "06:15",
-      "last": "08:01",
+      "first": "05:31",
+      "last": "06:45",
       "fastest_min": 671,
       "services": [
        "Carolinian",
@@ -10838,7 +10820,7 @@
       "n": 2,
       "first": "05:31",
       "last": "06:45",
-      "fastest_min": 671,
+      "fastest_min": 637,
       "services": [
        "Carolinian",
        "Crescent"
@@ -10850,8 +10832,7 @@
    "services": [
     "Carolinian",
     "Crescent"
-   ],
-   "fastest_min_both": 637
+   ]
   },
   "washington-charlotte": {
    "from": "Washington",
@@ -10876,7 +10857,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "18:30",
       "fastest_min": 480,
       "services": [
@@ -10886,7 +10867,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "18:30",
       "fastest_min": 480,
       "services": [
@@ -10896,7 +10877,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "11:08",
+      "first": "13:05",
       "last": "18:30",
       "fastest_min": 480,
       "services": [
@@ -10908,8 +10889,8 @@
     "ba": {
      "weekday": {
       "n": 2,
-      "first": "06:15",
-      "last": "08:01",
+      "first": "05:31",
+      "last": "06:45",
       "fastest_min": 496,
       "services": [
        "Carolinian",
@@ -10995,10 +10976,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 2,
-      "first": "05:54",
+      "n": 1,
+      "first": "11:06",
       "last": "11:06",
-      "fastest_min": 658,
+      "fastest_min": 660,
       "services": [
        "Northeast Regional"
       ]
@@ -11069,7 +11050,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "04:45",
+      "first": "04:20",
       "last": "14:45",
       "fastest_min": 355,
       "services": [
@@ -11153,7 +11134,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "07:20",
+      "first": "07:00",
       "last": "17:10",
       "fastest_min": 210,
       "services": [
@@ -11223,25 +11204,25 @@
       "last": "23:00",
       "fastest_min": 51,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 14,
       "first": "05:45",
-      "last": "23:45",
-      "fastest_min": 51,
-      "services": [
-       "Mainline"
-      ]
-     },
-     "sunday": {
-      "n": 12,
-      "first": "06:05",
       "last": "23:00",
       "fastest_min": 51,
       "services": [
-       "Mainline"
+       "Brightline"
+      ]
+     },
+     "sunday": {
+      "n": 13,
+      "first": "05:45",
+      "last": "23:00",
+      "fastest_min": 51,
+      "services": [
+       "Brightline"
       ]
      }
     },
@@ -11252,32 +11233,32 @@
       "last": "23:33",
       "fastest_min": 56,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 15,
       "first": "06:14",
       "last": "23:33",
       "fastest_min": 56,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 14,
+      "n": 15,
       "first": "06:14",
-      "last": "23:48",
+      "last": "23:33",
       "fastest_min": 56,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 51,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "newark-richmond": {
@@ -11303,9 +11284,9 @@
     "ab": {
      "weekday": {
       "n": 7,
-      "first": "06:19",
+      "first": "07:55",
       "last": "23:41",
-      "fastest_min": 352,
+      "fastest_min": 354,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -11315,7 +11296,7 @@
      },
      "saturday": {
       "n": 7,
-      "first": "06:19",
+      "first": "08:01",
       "last": "23:42",
       "fastest_min": 343,
       "services": [
@@ -11327,8 +11308,8 @@
      },
      "sunday": {
       "n": 7,
-      "first": "06:19",
-      "last": "23:41",
+      "first": "08:01",
+      "last": "23:42",
       "fastest_min": 343,
       "services": [
        "Carolinian",
@@ -11343,7 +11324,7 @@
       "n": 6,
       "first": "03:52",
       "last": "16:41",
-      "fastest_min": 357,
+      "fastest_min": 347,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -11409,7 +11390,7 @@
      "weekday": {
       "n": 14,
       "first": "05:10",
-      "last": "22:05",
+      "last": "22:09",
       "fastest_min": 102,
       "services": [
        "Keystone Service",
@@ -11427,8 +11408,8 @@
       ]
      },
      "sunday": {
-      "n": 9,
-      "first": "07:40",
+      "n": 8,
+      "first": "07:25",
       "last": "21:35",
       "fastest_min": 103,
       "services": [
@@ -11459,9 +11440,9 @@
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 8,
       "first": "06:00",
-      "last": "20:20",
+      "last": "18:35",
       "fastest_min": 104,
       "services": [
        "Keystone Service",
@@ -11474,8 +11455,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 95
+   ]
   },
   "philadelphia-lancaster": {
    "from": "Philadelphia",
@@ -11501,7 +11481,7 @@
      "weekday": {
       "n": 14,
       "first": "05:10",
-      "last": "22:05",
+      "last": "22:09",
       "fastest_min": 65,
       "services": [
        "Keystone Service",
@@ -11519,8 +11499,8 @@
       ]
      },
      "sunday": {
-      "n": 9,
-      "first": "07:40",
+      "n": 8,
+      "first": "07:25",
       "last": "21:35",
       "fastest_min": 69,
       "services": [
@@ -11551,9 +11531,9 @@
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 8,
       "first": "06:35",
-      "last": "20:55",
+      "last": "19:15",
       "fastest_min": 69,
       "services": [
        "Keystone Service",
@@ -11566,8 +11546,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 63
+   ]
   },
   "boston-wilmington": {
    "from": "Boston",
@@ -11594,7 +11573,7 @@
       "n": 14,
       "first": "06:10",
       "last": "18:45",
-      "fastest_min": 331,
+      "fastest_min": 332,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -11604,17 +11583,17 @@
       "n": 14,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 327,
+      "fastest_min": 332,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 12,
       "first": "06:35",
       "last": "18:45",
-      "fastest_min": 327,
+      "fastest_min": 338,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -11625,7 +11604,7 @@
      "weekday": {
       "n": 13,
       "first": "06:33",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 351,
       "services": [
        "Acela",
@@ -11635,7 +11614,7 @@
      "saturday": {
       "n": 15,
       "first": "06:07",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 341,
       "services": [
        "Acela",
@@ -11644,9 +11623,9 @@
      },
      "sunday": {
       "n": 14,
-      "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 336,
+      "first": "06:07",
+      "last": "23:40",
+      "fastest_min": 341,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -11654,7 +11633,7 @@
      }
     }
    },
-   "fastest_min": 327,
+   "fastest_min": 332,
    "services": [
     "Acela",
     "Northeast Regional"
@@ -12199,17 +12178,17 @@
       "n": 7,
       "first": "05:50",
       "last": "19:53",
-      "fastest_min": 202,
+      "fastest_min": 205,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "05:50",
       "last": "19:53",
-      "fastest_min": 202,
+      "fastest_min": 205,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
@@ -12253,8 +12232,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 190
+   ]
   },
   "new-york-lancaster": {
    "from": "New York",
@@ -12291,17 +12269,17 @@
       "n": 7,
       "first": "05:50",
       "last": "19:53",
-      "fastest_min": 166,
+      "fastest_min": 170,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "05:50",
       "last": "19:53",
-      "fastest_min": 166,
+      "fastest_min": 170,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
@@ -12345,8 +12323,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 158
+   ]
   },
   "albany-buffalo": {
    "from": "Albany",
@@ -12444,8 +12421,7 @@
     "Empire Service",
     "Lake Shore Limited",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 297
+   ]
   },
   "santa-barbara-anaheim": {
    "from": "Santa Barbara",
@@ -12529,8 +12505,7 @@
    "fastest_min": 224,
    "services": [
     "Pacific Surfliner"
-   ],
-   "fastest_min_both": 212
+   ]
   },
   "emeryville-bakersfield": {
    "from": "Emeryville",
@@ -12614,8 +12589,7 @@
    "fastest_min": 365,
    "services": [
     "Gold Runner"
-   ],
-   "fastest_min_both": 357
+   ]
   },
   "oakland-bakersfield": {
    "from": "Oakland",
@@ -12699,8 +12673,7 @@
    "fastest_min": 377,
    "services": [
     "Gold Runner"
-   ],
-   "fastest_min_both": 375
+   ]
   },
   "emeryville-fresno": {
    "from": "Emeryville",
@@ -12914,7 +12887,7 @@
      "sunday": {
       "n": 12,
       "first": "03:25",
-      "last": "19:19",
+      "last": "17:18",
       "fastest_min": 174,
       "services": [
        "Northeast Regional",
@@ -12924,10 +12897,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 11,
+      "n": 10,
       "first": "06:32",
       "last": "22:33",
-      "fastest_min": 179,
+      "fastest_min": 183,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13005,8 +12978,8 @@
      "sunday": {
       "n": 12,
       "first": "05:44",
-      "last": "21:05",
-      "fastest_min": 72,
+      "last": "19:00",
+      "fastest_min": 75,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13015,10 +12988,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 11,
+      "n": 10,
       "first": "06:32",
       "last": "22:33",
-      "fastest_min": 76,
+      "fastest_min": 77,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13188,7 +13161,7 @@
       "last": "20:55",
       "fastest_min": 186,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
@@ -13197,16 +13170,16 @@
       "last": "20:55",
       "fastest_min": 181,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
       "first": "05:40",
-      "last": "21:10",
+      "last": "20:55",
       "fastest_min": 181,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -13217,32 +13190,32 @@
       "last": "21:04",
       "fastest_min": 190,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
       "n": 13,
       "first": "06:04",
-      "last": "21:19",
+      "last": "21:04",
       "fastest_min": 186,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 14,
-      "first": "06:24",
-      "last": "22:04",
+      "first": "06:04",
+      "last": "22:19",
       "fastest_min": 186,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 181,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "washington-alexandria": {
@@ -13296,7 +13269,7 @@
      },
      "sunday": {
       "n": 11,
-      "first": "07:20",
+      "first": "07:00",
       "last": "19:24",
       "fastest_min": 14,
       "services": [
@@ -13383,7 +13356,7 @@
       "n": 12,
       "first": "05:05",
       "last": "22:00",
-      "fastest_min": 277,
+      "fastest_min": 275,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13412,10 +13385,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 9,
+      "n": 8,
       "first": "06:32",
       "last": "21:27",
-      "fastest_min": 305,
+      "fastest_min": 300,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13425,17 +13398,17 @@
       "n": 11,
       "first": "07:56",
       "last": "21:27",
-      "fastest_min": 301,
+      "fastest_min": 297,
       "services": [
        "Northeast Regional",
        "Vermonter"
       ]
      },
      "sunday": {
-      "n": 12,
+      "n": 11,
       "first": "07:56",
       "last": "21:27",
-      "fastest_min": 301,
+      "fastest_min": 297,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -13443,7 +13416,7 @@
      }
     }
    },
-   "fastest_min": 277,
+   "fastest_min": 275,
    "services": [
     "Northeast Regional",
     "Vermonter"
@@ -13474,7 +13447,7 @@
       "n": 9,
       "first": "03:25",
       "last": "17:59",
-      "fastest_min": 254,
+      "fastest_min": 246,
       "services": [
        "Northeast Regional"
       ]
@@ -13489,9 +13462,9 @@
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 10,
       "first": "03:25",
-      "last": "19:19",
+      "last": "17:18",
       "fastest_min": 252,
       "services": [
        "Northeast Regional"
@@ -13503,7 +13476,7 @@
       "n": 9,
       "first": "07:45",
       "last": "21:13",
-      "fastest_min": 249,
+      "fastest_min": 251,
       "services": [
        "Northeast Regional"
       ]
@@ -13528,11 +13501,10 @@
      }
     }
    },
-   "fastest_min": 252,
+   "fastest_min": 246,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 249
+   ]
   },
   "new-york-new-london": {
    "from": "New York",
@@ -13574,9 +13546,9 @@
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 10,
       "first": "05:44",
-      "last": "21:05",
+      "last": "19:00",
       "fastest_min": 148,
       "services": [
        "Northeast Regional"
@@ -13687,10 +13659,10 @@
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 10,
       "first": "08:30",
-      "last": "23:46",
-      "fastest_min": 99,
+      "last": "21:35",
+      "fastest_min": 100,
       "services": [
        "Northeast Regional"
       ]
@@ -13729,25 +13701,25 @@
       "last": "20:55",
       "fastest_min": 152,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 9,
+      "n": 10,
       "first": "05:40",
       "last": "20:55",
       "fastest_min": 152,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 11,
       "first": "05:40",
-      "last": "21:10",
+      "last": "20:55",
       "fastest_min": 152,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -13758,32 +13730,32 @@
       "last": "21:38",
       "fastest_min": 157,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 9,
+      "n": 10,
       "first": "06:38",
-      "last": "21:53",
+      "last": "21:38",
       "fastest_min": 157,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 9,
-      "first": "06:58",
-      "last": "22:38",
+      "n": 10,
+      "first": "06:38",
+      "last": "22:53",
       "fastest_min": 157,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 152,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "new-york-jacksonville": {
@@ -13868,8 +13840,7 @@
    "fastest_min": 1134,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1109
+   ]
   },
   "orlando-newark": {
    "from": "Orlando",
@@ -13950,7 +13921,7 @@
      }
     }
    },
-   "fastest_min": 1302,
+   "fastest_min": 1321,
    "services": [
     "Silver Meteor"
    ]
@@ -14034,7 +14005,7 @@
      }
     }
    },
-   "fastest_min": 1633,
+   "fastest_min": 1652,
    "services": [
     "Silver Meteor"
    ]
@@ -14064,7 +14035,7 @@
       "n": 10,
       "first": "04:45",
       "last": "16:15",
-      "fastest_min": 164,
+      "fastest_min": 165,
       "services": [
        "Carolinian",
        "Crescent",
@@ -14088,7 +14059,7 @@
      },
      "sunday": {
       "n": 10,
-      "first": "04:45",
+      "first": "04:20",
       "last": "16:36",
       "fastest_min": 158,
       "services": [
@@ -14227,8 +14198,7 @@
    "fastest_min": 1029,
    "services": [
     "Silver Meteor"
-   ],
-   "fastest_min_both": 1017
+   ]
   },
   "orlando-baltimore": {
    "from": "Orlando",
@@ -14282,34 +14252,34 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1166,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1172,
       "services": [
        "Silver Meteor"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1166,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1172,
       "services": [
        "Silver Meteor"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1166,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1172,
       "services": [
        "Silver Meteor"
       ]
      }
     }
    },
-   "fastest_min": 1154,
+   "fastest_min": 1171,
    "services": [
     "Silver Meteor"
    ]
@@ -14366,34 +14336,34 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1521,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1527,
       "services": [
        "Silver Meteor"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1521,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1527,
       "services": [
        "Silver Meteor"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "17:38",
-      "last": "17:38",
-      "fastest_min": 1521,
+      "first": "17:32",
+      "last": "17:32",
+      "fastest_min": 1527,
       "services": [
        "Silver Meteor"
       ]
      }
     }
    },
-   "fastest_min": 1485,
+   "fastest_min": 1502,
    "services": [
     "Silver Meteor"
    ]
@@ -14648,8 +14618,7 @@
    "fastest_min": 721,
    "services": [
     "Adirondack"
-   ],
-   "fastest_min_both": 665
+   ]
   },
   "denver-emeryville": {
    "from": "Denver",
@@ -14733,8 +14702,7 @@
    "fastest_min": 2008,
    "services": [
     "California Zephyr"
-   ],
-   "fastest_min_both": 1999
+   ]
   },
   "chicago-emeryville": {
    "from": "Chicago",
@@ -14818,8 +14786,7 @@
    "fastest_min": 3194,
    "services": [
     "California Zephyr"
-   ],
-   "fastest_min_both": 3151
+   ]
   },
   "denver-salt-lake-city": {
    "from": "Denver",
@@ -14987,8 +14954,7 @@
    "fastest_min": 2068,
    "services": [
     "California Zephyr"
-   ],
-   "fastest_min_both": 2059
+   ]
   },
   "miami-tampa": {
    "from": "Miami",
@@ -15240,8 +15206,7 @@
    "fastest_min": 128,
    "services": [
     "Floridian"
-   ],
-   "fastest_min_both": 105
+   ]
   },
   "washington-tampa": {
    "from": "Washington",
@@ -15325,8 +15290,7 @@
    "fastest_min": 1359,
    "services": [
     "Floridian"
-   ],
-   "fastest_min_both": 1343
+   ]
   },
   "orlando-raleigh": {
    "from": "Orlando",
@@ -15410,8 +15374,7 @@
    "fastest_min": 856,
    "services": [
     "Floridian"
-   ],
-   "fastest_min_both": 851
+   ]
   },
   "orlando-pittsburgh": {
    "from": "Orlando",
@@ -15495,8 +15458,7 @@
    "fastest_min": 1730,
    "services": [
     "Floridian"
-   ],
-   "fastest_min_both": 1720
+   ]
   },
   "chicago-raleigh": {
    "from": "Chicago",
@@ -15856,7 +15818,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 8,
+      "n": 7,
       "first": "08:12",
       "last": "19:38",
       "fastest_min": 162,
@@ -15888,7 +15850,7 @@
       "n": 10,
       "first": "07:05",
       "last": "21:13",
-      "fastest_min": 177,
+      "fastest_min": 178,
       "services": [
        "Northeast Regional"
       ]
@@ -15905,8 +15867,8 @@
      "sunday": {
       "n": 10,
       "first": "07:05",
-      "last": "22:25",
-      "fastest_min": 178,
+      "last": "20:16",
+      "fastest_min": 176,
       "services": [
        "Northeast Regional"
       ]
@@ -16000,8 +15962,7 @@
    "fastest_min": 608,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 515
+   ]
   },
   "chicago-san-antonio": {
    "from": "Chicago",
@@ -16085,8 +16046,7 @@
    "fastest_min": 1956,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 1861
+   ]
   },
   "dallas-austin": {
    "from": "Dallas",
@@ -16170,8 +16130,7 @@
    "fastest_min": 389,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 357
+   ]
   },
   "chicago-austin": {
    "from": "Chicago",
@@ -16255,8 +16214,7 @@
    "fastest_min": 1737,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 1703
+   ]
   },
   "dallas-fort-worth": {
    "from": "Dallas",
@@ -16340,8 +16298,7 @@
    "fastest_min": 67,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 60
+   ]
   },
   "chicago-fort-worth": {
    "from": "Chicago",
@@ -16425,8 +16382,7 @@
    "fastest_min": 1415,
    "services": [
     "Texas Eagle"
-   ],
-   "fastest_min_both": 1406
+   ]
   },
   "dallas-st-louis": {
    "from": "Dallas",
@@ -17123,8 +17079,8 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 1128,
       "services": [
        "Crescent"
@@ -17143,7 +17099,7 @@
       "n": 1,
       "first": "23:29",
       "last": "23:29",
-      "fastest_min": 1128,
+      "fastest_min": 1074,
       "services": [
        "Crescent"
       ]
@@ -17179,7 +17135,7 @@
      }
     }
    },
-   "fastest_min": 1074,
+   "fastest_min": 1128,
    "services": [
     "Crescent"
    ]
@@ -17207,8 +17163,8 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 948,
       "services": [
        "Crescent"
@@ -17227,7 +17183,7 @@
       "n": 1,
       "first": "23:29",
       "last": "23:29",
-      "fastest_min": 948,
+      "fastest_min": 924,
       "services": [
        "Crescent"
       ]
@@ -17236,34 +17192,34 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 943,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 946,
       "services": [
        "Crescent"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 943,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 946,
       "services": [
        "Crescent"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 943,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 946,
       "services": [
        "Crescent"
       ]
      }
     }
    },
-   "fastest_min": 924,
+   "fastest_min": 948,
    "services": [
     "Crescent"
    ]
@@ -17291,9 +17247,9 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
-      "fastest_min": 1747,
+      "first": "09:10",
+      "last": "09:10",
+      "fastest_min": 1723,
       "services": [
        "Crescent"
       ]
@@ -17311,7 +17267,7 @@
       "n": 1,
       "first": "09:10",
       "last": "09:10",
-      "fastest_min": 1747,
+      "fastest_min": 1723,
       "services": [
        "Crescent"
       ]
@@ -17320,27 +17276,27 @@
     "ba": {
      "weekday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 1752,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 1755,
       "services": [
        "Crescent"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 1752,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 1755,
       "services": [
        "Crescent"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "17:00",
-      "last": "17:00",
-      "fastest_min": 1752,
+      "first": "16:57",
+      "last": "16:57",
+      "fastest_min": 1755,
       "services": [
        "Crescent"
       ]
@@ -17375,8 +17331,8 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "01:59",
-      "last": "01:59",
+      "first": "23:29",
+      "last": "23:29",
       "fastest_min": 337,
       "services": [
        "Crescent"
@@ -17459,8 +17415,8 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "11:40",
-      "last": "11:40",
+      "first": "09:10",
+      "last": "09:10",
       "fastest_min": 1136,
       "services": [
        "Crescent"
@@ -17542,7 +17498,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 8,
+      "n": 9,
       "first": "06:10",
       "last": "19:38",
       "fastest_min": 318,
@@ -17571,10 +17527,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 8,
+      "n": 6,
       "first": "06:27",
-      "last": "18:27",
-      "fastest_min": 334,
+      "last": "18:29",
+      "fastest_min": 339,
       "services": [
        "Northeast Regional"
       ]
@@ -17591,7 +17547,7 @@
      "sunday": {
       "n": 9,
       "first": "05:45",
-      "last": "19:48",
+      "last": "17:48",
       "fastest_min": 331,
       "services": [
        "Northeast Regional"
@@ -17655,13 +17611,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 1,
-      "first": "04:24",
-      "last": "04:24",
-      "fastest_min": 748,
-      "services": [
-       "Northeast Regional"
-      ]
+      "n": 0
      },
      "saturday": {
       "n": 1,
@@ -17683,7 +17633,7 @@
      }
     }
    },
-   "fastest_min": 720,
+   "fastest_min": 974,
    "services": [
     "Northeast Regional"
    ]
@@ -17751,7 +17701,7 @@
       "n": 1,
       "first": "04:36",
       "last": "04:36",
-      "fastest_min": 492,
+      "fastest_min": 490,
       "services": [
        "Northeast Regional"
       ]
@@ -17760,7 +17710,7 @@
       "n": 1,
       "first": "04:36",
       "last": "04:36",
-      "fastest_min": 492,
+      "fastest_min": 490,
       "services": [
        "Northeast Regional"
       ]
@@ -17938,8 +17888,7 @@
    "fastest_min": 637,
    "services": [
     "City of New Orleans"
-   ],
-   "fastest_min_both": 630
+   ]
   },
   "new-york-raleigh": {
    "from": "New York",
@@ -17964,27 +17913,27 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "07:05",
-      "last": "07:05",
-      "fastest_min": 617,
+      "first": "08:32",
+      "last": "08:32",
+      "fastest_min": 635,
       "services": [
        "Carolinian"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "07:05",
-      "last": "07:05",
-      "fastest_min": 617,
+      "first": "08:52",
+      "last": "08:52",
+      "fastest_min": 615,
       "services": [
        "Carolinian"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "07:05",
-      "last": "07:05",
-      "fastest_min": 617,
+      "first": "08:52",
+      "last": "08:52",
+      "fastest_min": 615,
       "services": [
        "Carolinian"
       ]
@@ -17995,7 +17944,7 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 622,
+      "fastest_min": 624,
       "services": [
        "Carolinian"
       ]
@@ -18004,7 +17953,7 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 622,
+      "fastest_min": 624,
       "services": [
        "Carolinian"
       ]
@@ -18013,14 +17962,14 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 622,
+      "fastest_min": 624,
       "services": [
        "Carolinian"
       ]
      }
     }
    },
-   "fastest_min": 617,
+   "fastest_min": 635,
    "services": [
     "Carolinian"
    ]
@@ -18048,27 +17997,27 @@
     "ab": {
      "weekday": {
       "n": 1,
-      "first": "08:36",
-      "last": "08:36",
-      "fastest_min": 526,
+      "first": "10:16",
+      "last": "10:16",
+      "fastest_min": 531,
       "services": [
        "Carolinian"
       ]
      },
      "saturday": {
       "n": 1,
-      "first": "08:36",
-      "last": "08:36",
-      "fastest_min": 526,
+      "first": "10:31",
+      "last": "10:31",
+      "fastest_min": 516,
       "services": [
        "Carolinian"
       ]
      },
      "sunday": {
       "n": 1,
-      "first": "08:36",
-      "last": "08:36",
-      "fastest_min": 526,
+      "first": "10:31",
+      "last": "10:31",
+      "fastest_min": 516,
       "services": [
        "Carolinian"
       ]
@@ -18079,7 +18028,7 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 527,
+      "fastest_min": 528,
       "services": [
        "Carolinian"
       ]
@@ -18088,7 +18037,7 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 527,
+      "fastest_min": 528,
       "services": [
        "Carolinian"
       ]
@@ -18097,14 +18046,14 @@
       "n": 1,
       "first": "10:13",
       "last": "10:13",
-      "fastest_min": 527,
+      "fastest_min": 528,
       "services": [
        "Carolinian"
       ]
      }
     }
    },
-   "fastest_min": 526,
+   "fastest_min": 531,
    "services": [
     "Carolinian"
    ]
@@ -18191,8 +18140,7 @@
    "fastest_min": 699,
    "services": [
     "Lake Shore Limited"
-   ],
-   "fastest_min_both": 687
+   ]
   },
   "boston-albany": {
    "from": "Boston",
@@ -18276,8 +18224,7 @@
    "fastest_min": 320,
    "services": [
     "Lake Shore Limited"
-   ],
-   "fastest_min_both": 305
+   ]
   },
   "richmond-savannah": {
    "from": "Richmond",
@@ -18302,7 +18249,7 @@
     "ab": {
      "weekday": {
       "n": 3,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 534,
       "services": [
@@ -18313,7 +18260,7 @@
      },
      "saturday": {
       "n": 3,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 534,
       "services": [
@@ -18324,7 +18271,7 @@
      },
      "sunday": {
       "n": 3,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 534,
       "services": [
@@ -18466,8 +18413,7 @@
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 350
+   ]
   },
   "buffalo-niagara-falls": {
    "from": "Buffalo",
@@ -18558,8 +18504,7 @@
    "services": [
     "Empire Service",
     "Maple Leaf"
-   ],
-   "fastest_min_both": 46
+   ]
   },
   "milwaukee-st-paul": {
    "from": "Milwaukee",
@@ -18650,8 +18595,7 @@
    "services": [
     "Borealis",
     "Empire Builder"
-   ],
-   "fastest_min_both": 348
+   ]
   },
   "raleigh-charlotte": {
    "from": "Raleigh",
@@ -18675,9 +18619,9 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 3,
-      "first": "06:15",
-      "last": "17:30",
+      "n": 5,
+      "first": "06:30",
+      "last": "19:15",
       "fastest_min": 178,
       "services": [
        "Carolinian",
@@ -18687,7 +18631,7 @@
      "saturday": {
       "n": 5,
       "first": "06:30",
-      "last": "17:30",
+      "last": "19:15",
       "fastest_min": 178,
       "services": [
        "Carolinian",
@@ -18697,7 +18641,7 @@
      "sunday": {
       "n": 5,
       "first": "06:30",
-      "last": "17:30",
+      "last": "19:15",
       "fastest_min": 178,
       "services": [
        "Carolinian",
@@ -18707,8 +18651,8 @@
     },
     "ba": {
      "weekday": {
-      "n": 3,
-      "first": "06:15",
+      "n": 5,
+      "first": "06:45",
       "last": "19:45",
       "fastest_min": 179,
       "services": [
@@ -18767,9 +18711,9 @@
     "ab": {
      "weekday": {
       "n": 9,
-      "first": "06:03",
+      "first": "07:38",
       "last": "23:23",
-      "fastest_min": 251,
+      "fastest_min": 247,
       "services": [
        "Carolinian",
        "Crescent",
@@ -18780,7 +18724,7 @@
      },
      "saturday": {
       "n": 9,
-      "first": "06:03",
+      "first": "07:45",
       "last": "23:23",
       "fastest_min": 248,
       "services": [
@@ -18793,7 +18737,7 @@
      },
      "sunday": {
       "n": 9,
-      "first": "06:03",
+      "first": "07:45",
       "last": "23:23",
       "fastest_min": 248,
       "services": [
@@ -18810,7 +18754,7 @@
       "n": 7,
       "first": "07:52",
       "last": "21:12",
-      "fastest_min": 257,
+      "fastest_min": 252,
       "services": [
        "Carolinian",
        "Northeast Regional",
@@ -18841,7 +18785,7 @@
      }
     }
    },
-   "fastest_min": 248,
+   "fastest_min": 247,
    "services": [
     "Carolinian",
     "Crescent",
@@ -18875,7 +18819,7 @@
       "n": 8,
       "first": "05:05",
       "last": "22:00",
-      "fastest_min": 368,
+      "fastest_min": 365,
       "services": [
        "Northeast Regional"
       ]
@@ -18890,10 +18834,10 @@
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 9,
       "first": "05:20",
       "last": "22:00",
-      "fastest_min": 369,
+      "fastest_min": 368,
       "services": [
        "Northeast Regional"
       ]
@@ -18904,7 +18848,7 @@
       "n": 7,
       "first": "07:45",
       "last": "20:20",
-      "fastest_min": 378,
+      "fastest_min": 375,
       "services": [
        "Northeast Regional"
       ]
@@ -18913,23 +18857,23 @@
       "n": 8,
       "first": "08:12",
       "last": "20:17",
-      "fastest_min": 374,
+      "fastest_min": 373,
       "services": [
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 9,
+      "n": 8,
       "first": "08:12",
-      "last": "20:20",
-      "fastest_min": 377,
+      "last": "20:17",
+      "fastest_min": 373,
       "services": [
        "Northeast Regional"
       ]
      }
     }
    },
-   "fastest_min": 368,
+   "fastest_min": 365,
    "services": [
     "Northeast Regional"
    ]
@@ -19129,7 +19073,7 @@
     "ab": {
      "weekday": {
       "n": 33,
-      "first": "00:28",
+      "first": "00:31",
       "last": "23:41",
       "fastest_min": 32,
       "services": [
@@ -19145,7 +19089,7 @@
      },
      "saturday": {
       "n": 28,
-      "first": "00:28",
+      "first": "00:31",
       "last": "23:42",
       "fastest_min": 33,
       "services": [
@@ -19162,7 +19106,7 @@
      "sunday": {
       "n": 30,
       "first": "00:14",
-      "last": "23:41",
+      "last": "23:42",
       "fastest_min": 33,
       "services": [
        "Cardinal",
@@ -19179,7 +19123,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 31,
+      "n": 30,
       "first": "06:27",
       "last": "23:45",
       "fastest_min": 31,
@@ -19208,12 +19152,13 @@
       ]
      },
      "sunday": {
-      "n": 27,
+      "n": 29,
       "first": "05:45",
       "last": "23:47",
       "fastest_min": 33,
       "services": [
        "Carolinian",
+       "Crescent",
        "Keystone Service",
        "Northeast Regional",
        "Palmetto",
@@ -19234,8 +19179,7 @@
     "Pennsylvanian",
     "Silver Meteor",
     "Vermonter"
-   ],
-   "fastest_min_both": 31
+   ]
   },
   "newark-wilmington": {
    "from": "Newark",
@@ -19277,7 +19221,7 @@
       "n": 35,
       "first": "05:55",
       "last": "23:42",
-      "fastest_min": 73,
+      "fastest_min": 75,
       "services": [
        "Acela",
        "Carolinian",
@@ -19289,10 +19233,10 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:19",
-      "last": "23:41",
-      "fastest_min": 76,
+      "n": 35,
+      "first": "05:55",
+      "last": "23:42",
+      "fastest_min": 75,
       "services": [
        "Acela",
        "Cardinal",
@@ -19309,8 +19253,8 @@
      "weekday": {
       "n": 37,
       "first": "06:33",
-      "last": "23:59",
-      "fastest_min": 79,
+      "last": "23:40",
+      "fastest_min": 77,
       "services": [
        "Acela",
        "Carolinian",
@@ -19323,8 +19267,8 @@
      "saturday": {
       "n": 34,
       "first": "06:07",
-      "last": "23:59",
-      "fastest_min": 79,
+      "last": "23:40",
+      "fastest_min": 77,
       "services": [
        "Acela",
        "Carolinian",
@@ -19336,22 +19280,23 @@
       ]
      },
      "sunday": {
-      "n": 38,
-      "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 78,
+      "n": 33,
+      "first": "06:07",
+      "last": "23:40",
+      "fastest_min": 77,
       "services": [
        "Acela",
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     }
    },
-   "fastest_min": 73,
+   "fastest_min": 75,
    "services": [
     "Acela",
     "Cardinal",
@@ -19387,7 +19332,7 @@
      "weekday": {
       "n": 37,
       "first": "05:44",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 42,
       "services": [
        "Acela",
@@ -19401,7 +19346,7 @@
      "saturday": {
       "n": 35,
       "first": "05:23",
-      "last": "23:01",
+      "last": "22:51",
       "fastest_min": 42,
       "services": [
        "Acela",
@@ -19414,9 +19359,9 @@
       ]
      },
      "sunday": {
-      "n": 39,
-      "first": "06:03",
-      "last": "23:01",
+      "n": 34,
+      "first": "05:23",
+      "last": "22:51",
       "fastest_min": 42,
       "services": [
        "Acela",
@@ -19424,16 +19369,17 @@
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
     },
     "ba": {
      "weekday": {
-      "n": 38,
+      "n": 39,
       "first": "05:11",
-      "last": "21:44",
-      "fastest_min": 44,
+      "last": "21:52",
+      "fastest_min": 40,
       "services": [
        "Acela",
        "Carolinian",
@@ -19448,7 +19394,7 @@
       "n": 35,
       "first": "04:45",
       "last": "22:00",
-      "fastest_min": 44,
+      "fastest_min": 40,
       "services": [
        "Acela",
        "Carolinian",
@@ -19460,10 +19406,10 @@
       ]
      },
      "sunday": {
-      "n": 40,
-      "first": "05:11",
-      "last": "23:08",
-      "fastest_min": 44,
+      "n": 35,
+      "first": "04:45",
+      "last": "22:00",
+      "fastest_min": 40,
       "services": [
        "Acela",
        "Cardinal",
@@ -19511,10 +19457,10 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 19,
+      "n": 18,
       "first": "05:44",
       "last": "21:59",
-      "fastest_min": 98,
+      "fastest_min": 94,
       "services": [
        "Carolinian",
        "Crescent",
@@ -19526,7 +19472,7 @@
      "saturday": {
       "n": 20,
       "first": "06:03",
-      "last": "22:03",
+      "last": "22:07",
       "fastest_min": 96,
       "services": [
        "Carolinian",
@@ -19538,15 +19484,16 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 20,
       "first": "06:03",
-      "last": "22:03",
+      "last": "22:07",
       "fastest_min": 96,
       "services": [
        "Carolinian",
        "Crescent",
        "Northeast Regional",
        "Palmetto",
+       "Silver Meteor",
        "Vermonter"
       ]
      }
@@ -19555,8 +19502,8 @@
      "weekday": {
       "n": 20,
       "first": "00:22",
-      "last": "20:49",
-      "fastest_min": 100,
+      "last": "20:58",
+      "fastest_min": 95,
       "services": [
        "Carolinian",
        "Crescent",
@@ -19570,7 +19517,7 @@
       "n": 19,
       "first": "00:22",
       "last": "21:08",
-      "fastest_min": 99,
+      "fastest_min": 91,
       "services": [
        "Carolinian",
        "Crescent",
@@ -19581,10 +19528,10 @@
       ]
      },
      "sunday": {
-      "n": 19,
+      "n": 20,
       "first": "00:22",
-      "last": "22:18",
-      "fastest_min": 100,
+      "last": "21:08",
+      "fastest_min": 91,
       "services": [
        "Cardinal",
        "Carolinian",
@@ -19597,7 +19544,7 @@
      }
     }
    },
-   "fastest_min": 96,
+   "fastest_min": 94,
    "services": [
     "Cardinal",
     "Carolinian",
@@ -19635,25 +19582,25 @@
       "last": "23:09",
       "fastest_min": 51,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "05:50",
       "last": "23:09",
       "fastest_min": 51,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 18,
       "first": "05:50",
-      "last": "23:24",
+      "last": "23:09",
       "fastest_min": 51,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -19664,32 +19611,32 @@
       "last": "23:19",
       "fastest_min": 52,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
-      "first": "00:04",
-      "last": "22:04",
-      "fastest_min": 52,
-      "services": [
-       "Mainline"
-      ]
-     },
-     "sunday": {
-      "n": 19,
-      "first": "00:04",
+      "n": 18,
+      "first": "06:04",
       "last": "23:19",
       "fastest_min": 52,
       "services": [
-       "Mainline"
+       "Brightline"
+      ]
+     },
+     "sunday": {
+      "n": 18,
+      "first": "06:04",
+      "last": "23:19",
+      "fastest_min": 52,
+      "services": [
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 51,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "fort-lauderdale-aventura": {
@@ -19719,25 +19666,25 @@
       "last": "23:53",
       "fastest_min": 14,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
+      "n": 18,
       "first": "06:34",
       "last": "23:53",
       "fastest_min": 14,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 18,
       "first": "06:34",
-      "last": "21:18",
+      "last": "23:53",
       "fastest_min": 14,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -19748,32 +19695,32 @@
       "last": "23:19",
       "fastest_min": 14,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 17,
-      "first": "00:04",
-      "last": "22:04",
-      "fastest_min": 14,
-      "services": [
-       "Mainline"
-      ]
-     },
-     "sunday": {
-      "n": 19,
-      "first": "00:04",
+      "n": 18,
+      "first": "06:04",
       "last": "23:19",
       "fastest_min": 14,
       "services": [
-       "Mainline"
+       "Brightline"
+      ]
+     },
+     "sunday": {
+      "n": 18,
+      "first": "06:04",
+      "last": "23:19",
+      "fastest_min": 14,
+      "services": [
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 14,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "chicago-bloomington-normal": {
@@ -19994,34 +19941,31 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
+      "n": 5,
       "first": "04:45",
       "last": "16:15",
       "fastest_min": 218,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "saturday": {
-      "n": 6,
+      "n": 5,
       "first": "04:20",
       "last": "16:36",
       "fastest_min": 210,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "sunday": {
-      "n": 6,
-      "first": "04:45",
+      "n": 5,
+      "first": "04:20",
       "last": "16:36",
       "fastest_min": 210,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
@@ -20032,7 +19976,7 @@
       "n": 5,
       "first": "06:53",
       "last": "18:35",
-      "fastest_min": 229,
+      "fastest_min": 223,
       "services": [
        "Carolinian",
        "Northeast Regional"
@@ -20089,34 +20033,31 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
+      "n": 5,
       "first": "07:20",
       "last": "19:24",
       "fastest_min": 63,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "saturday": {
-      "n": 6,
+      "n": 5,
       "first": "07:00",
       "last": "19:24",
       "fastest_min": 64,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "sunday": {
-      "n": 6,
-      "first": "07:20",
+      "n": 5,
+      "first": "07:00",
       "last": "19:24",
-      "fastest_min": 63,
+      "fastest_min": 64,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
@@ -20704,8 +20645,7 @@
     "California Zephyr",
     "Capitol Corridor",
     "Coast Starlight"
-   ],
-   "fastest_min_both": 81
+   ]
   },
   "oakland-davis": {
    "from": "Oakland",
@@ -20729,13 +20669,12 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 16,
+      "n": 15,
       "first": "05:28",
-      "last": "21:21",
+      "last": "20:05",
       "fastest_min": 95,
       "services": [
-       "Capitol Corridor",
-       "Coast Starlight"
+       "Capitol Corridor"
       ]
      },
      "saturday": {
@@ -20796,8 +20735,7 @@
    "services": [
     "Capitol Corridor",
     "Coast Starlight"
-   ],
-   "fastest_min_both": 94
+   ]
   },
   "emeryville-martinez": {
    "from": "Emeryville",
@@ -20916,13 +20854,12 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 16,
+      "n": 15,
       "first": "05:28",
-      "last": "21:21",
+      "last": "20:05",
       "fastest_min": 47,
       "services": [
-       "Capitol Corridor",
-       "Coast Starlight"
+       "Capitol Corridor"
       ]
      },
      "saturday": {
@@ -21008,9 +20945,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "06:19",
+      "first": "07:55",
       "last": "14:53",
-      "fastest_min": 791,
+      "fastest_min": 835,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21018,9 +20955,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "06:19",
+      "first": "08:01",
       "last": "14:53",
-      "fastest_min": 791,
+      "fastest_min": 835,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21028,9 +20965,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "06:19",
+      "first": "08:01",
       "last": "14:53",
-      "fastest_min": 791,
+      "fastest_min": 835,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21070,7 +21007,7 @@
      }
     }
    },
-   "fastest_min": 791,
+   "fastest_min": 835,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -21099,9 +21036,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 649,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 676,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21109,9 +21046,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 649,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 676,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21119,9 +21056,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 649,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 676,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21161,7 +21098,7 @@
      }
     }
    },
-   "fastest_min": 649,
+   "fastest_min": 676,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -21190,9 +21127,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 764,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 791,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21200,9 +21137,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 764,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 791,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21210,9 +21147,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "08:41",
-      "last": "17:38",
-      "fastest_min": 764,
+      "first": "10:23",
+      "last": "17:32",
+      "fastest_min": 791,
       "services": [
        "Palmetto",
        "Silver Meteor"
@@ -21252,7 +21189,7 @@
      }
     }
    },
-   "fastest_min": 764,
+   "fastest_min": 791,
    "services": [
     "Palmetto",
     "Silver Meteor"
@@ -21281,7 +21218,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 419,
       "services": [
@@ -21291,7 +21228,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 419,
       "services": [
@@ -21301,7 +21238,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "12:19",
+      "first": "15:01",
       "last": "21:49",
       "fastest_min": 419,
       "services": [
@@ -21438,8 +21375,7 @@
    "services": [
     "Floridian",
     "Silver Meteor"
-   ],
-   "fastest_min_both": 691
+   ]
   },
   "savannah-charleston": {
    "from": "Savannah",
@@ -21497,7 +21433,7 @@
      "weekday": {
       "n": 2,
       "first": "04:56",
-      "last": "19:37",
+      "last": "22:28",
       "fastest_min": 107,
       "services": [
        "Palmetto",
@@ -21507,7 +21443,7 @@
      "saturday": {
       "n": 2,
       "first": "04:56",
-      "last": "19:37",
+      "last": "22:28",
       "fastest_min": 107,
       "services": [
        "Palmetto",
@@ -21517,7 +21453,7 @@
      "sunday": {
       "n": 2,
       "first": "04:56",
-      "last": "19:37",
+      "last": "22:28",
       "fastest_min": 107,
       "services": [
        "Palmetto",
@@ -21705,8 +21641,7 @@
    "fastest_min": 547,
    "services": [
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 541
+   ]
   },
   "richmond-raleigh": {
    "from": "Richmond",
@@ -21731,7 +21666,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "13:36",
+      "first": "15:24",
       "last": "16:07",
       "fastest_min": 214,
       "services": [
@@ -21741,7 +21676,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "13:36",
+      "first": "15:24",
       "last": "16:07",
       "fastest_min": 214,
       "services": [
@@ -21751,7 +21686,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "13:36",
+      "first": "15:24",
       "last": "16:07",
       "fastest_min": 214,
       "services": [
@@ -21797,8 +21732,7 @@
    "services": [
     "Carolinian",
     "Floridian"
-   ],
-   "fastest_min_both": 206
+   ]
   },
   "new-haven-wilmington": {
    "from": "New Haven",
@@ -21825,7 +21759,7 @@
       "n": 17,
       "first": "06:12",
       "last": "21:10",
-      "fastest_min": 195,
+      "fastest_min": 201,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -21844,7 +21778,7 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 15,
       "first": "07:35",
       "last": "21:10",
       "fastest_min": 202,
@@ -21859,7 +21793,7 @@
      "weekday": {
       "n": 16,
       "first": "06:33",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 210,
       "services": [
        "Acela",
@@ -21870,7 +21804,7 @@
      "saturday": {
       "n": 17,
       "first": "06:51",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 206,
       "services": [
        "Acela",
@@ -21879,10 +21813,10 @@
       ]
      },
      "sunday": {
-      "n": 17,
+      "n": 16,
       "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 204,
+      "last": "23:40",
+      "fastest_min": 206,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -21891,7 +21825,7 @@
      }
     }
    },
-   "fastest_min": 195,
+   "fastest_min": 201,
    "services": [
     "Acela",
     "Northeast Regional",
@@ -21921,7 +21855,7 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "07:24",
+      "first": "08:50",
       "last": "14:20",
       "fastest_min": 730,
       "services": [
@@ -21931,7 +21865,7 @@
      },
      "saturday": {
       "n": 2,
-      "first": "07:24",
+      "first": "09:11",
       "last": "14:20",
       "fastest_min": 730,
       "services": [
@@ -21941,7 +21875,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "07:24",
+      "first": "09:11",
       "last": "14:20",
       "fastest_min": 730,
       "services": [
@@ -21953,8 +21887,8 @@
     "ba": {
      "weekday": {
       "n": 2,
-      "first": "06:15",
-      "last": "08:01",
+      "first": "05:31",
+      "last": "06:45",
       "fastest_min": 766,
       "services": [
        "Carolinian",
@@ -21975,7 +21909,7 @@
       "n": 2,
       "first": "05:31",
       "last": "06:45",
-      "fastest_min": 766,
+      "fastest_min": 712,
       "services": [
        "Carolinian",
        "Crescent"
@@ -21987,8 +21921,7 @@
    "services": [
     "Carolinian",
     "Crescent"
-   ],
-   "fastest_min_both": 712
+   ]
   },
   "baltimore-charlotte": {
    "from": "Baltimore",
@@ -22013,9 +21946,9 @@
     "ab": {
      "weekday": {
       "n": 2,
-      "first": "09:53",
-      "last": "17:00",
-      "fastest_min": 570,
+      "first": "11:26",
+      "last": "16:57",
+      "fastest_min": 573,
       "services": [
        "Carolinian",
        "Crescent"
@@ -22023,9 +21956,9 @@
      },
      "saturday": {
       "n": 2,
-      "first": "09:53",
-      "last": "17:00",
-      "fastest_min": 570,
+      "first": "11:46",
+      "last": "16:57",
+      "fastest_min": 573,
       "services": [
        "Carolinian",
        "Crescent"
@@ -22033,9 +21966,9 @@
      },
      "sunday": {
       "n": 2,
-      "first": "09:53",
-      "last": "17:00",
-      "fastest_min": 570,
+      "first": "11:46",
+      "last": "16:57",
+      "fastest_min": 573,
       "services": [
        "Carolinian",
        "Crescent"
@@ -22045,8 +21978,8 @@
     "ba": {
      "weekday": {
       "n": 2,
-      "first": "06:15",
-      "last": "08:01",
+      "first": "05:31",
+      "last": "06:45",
       "fastest_min": 586,
       "services": [
        "Carolinian",
@@ -22067,7 +22000,7 @@
       "n": 2,
       "first": "05:31",
       "last": "06:45",
-      "fastest_min": 586,
+      "fastest_min": 562,
       "services": [
        "Carolinian",
        "Crescent"
@@ -22075,12 +22008,11 @@
      }
     }
    },
-   "fastest_min": 570,
+   "fastest_min": 573,
    "services": [
     "Carolinian",
     "Crescent"
-   ],
-   "fastest_min_both": 562
+   ]
   },
   "richmond-providence": {
    "from": "Richmond",
@@ -22104,8 +22036,8 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
-      "first": "05:54",
+      "n": 1,
+      "first": "11:06",
       "last": "11:06",
       "fastest_min": 606,
       "services": [
@@ -22164,8 +22096,7 @@
    "fastest_min": 606,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 597
+   ]
   },
   "richmond-new-haven": {
    "from": "Richmond",
@@ -22189,8 +22120,8 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
-      "first": "05:54",
+      "n": 1,
+      "first": "11:06",
       "last": "11:06",
       "fastest_min": 499,
       "services": [
@@ -22249,8 +22180,7 @@
    "fastest_min": 499,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 484
+   ]
   },
   "richmond-stamford": {
    "from": "Richmond",
@@ -22274,8 +22204,8 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 2,
-      "first": "05:54",
+      "n": 1,
+      "first": "11:06",
       "last": "11:06",
       "fastest_min": 442,
       "services": [
@@ -22334,8 +22264,7 @@
    "fastest_min": 442,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 437
+   ]
   },
   "baltimore-williamsburg": {
    "from": "Baltimore",
@@ -22361,7 +22290,7 @@
      "weekday": {
       "n": 2,
       "first": "06:04",
-      "last": "14:34",
+      "last": "14:28",
       "fastest_min": 295,
       "services": [
        "Northeast Regional"
@@ -22378,7 +22307,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "06:04",
+      "first": "05:39",
       "last": "15:56",
       "fastest_min": 284,
       "services": [
@@ -22462,7 +22391,7 @@
      },
      "sunday": {
       "n": 2,
-      "first": "09:34",
+      "first": "09:08",
       "last": "19:23",
       "fastest_min": 77,
       "services": [
@@ -22671,8 +22600,7 @@
    "fastest_min": 331,
    "services": [
     "Gold Runner"
-   ],
-   "fastest_min_both": 328
+   ]
   },
   "fort-lauderdale-boca-raton": {
    "from": "Fort Lauderdale",
@@ -22701,25 +22629,25 @@
       "last": "23:35",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
-      "first": "00:20",
-      "last": "22:20",
+      "n": 14,
+      "first": "06:20",
+      "last": "23:35",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 13,
-      "first": "00:20",
+      "first": "06:20",
       "last": "23:35",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -22730,32 +22658,32 @@
       "last": "23:33",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 15,
       "first": "06:14",
       "last": "23:33",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 14,
+      "n": 15,
       "first": "06:14",
-      "last": "23:48",
+      "last": "23:33",
       "fastest_min": 16,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 16,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "west-palm-beach-boca-raton": {
@@ -22785,25 +22713,25 @@
       "last": "23:09",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
+      "n": 15,
       "first": "05:50",
       "last": "23:09",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
-      "n": 14,
+      "n": 15,
       "first": "05:50",
-      "last": "23:24",
+      "last": "23:09",
       "fastest_min": 22,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     },
@@ -22814,32 +22742,32 @@
       "last": "23:53",
       "fastest_min": 23,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "saturday": {
-      "n": 13,
-      "first": "00:38",
-      "last": "22:38",
+      "n": 14,
+      "first": "06:38",
+      "last": "23:53",
       "fastest_min": 23,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      },
      "sunday": {
       "n": 13,
-      "first": "00:38",
+      "first": "06:38",
       "last": "23:53",
       "fastest_min": 23,
       "services": [
-       "Mainline"
+       "Brightline"
       ]
      }
     }
    },
    "fastest_min": 22,
    "services": [
-    "Mainline"
+    "Brightline"
    ]
   },
   "stamford-wilmington": {
@@ -22867,7 +22795,7 @@
       "n": 17,
       "first": "07:04",
       "last": "21:55",
-      "fastest_min": 150,
+      "fastest_min": 153,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22878,7 +22806,7 @@
       "n": 17,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 157,
+      "fastest_min": 154,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22886,10 +22814,10 @@
       ]
      },
      "sunday": {
-      "n": 18,
+      "n": 15,
       "first": "08:25",
       "last": "21:55",
-      "fastest_min": 157,
+      "fastest_min": 154,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22901,8 +22829,8 @@
      "weekday": {
       "n": 14,
       "first": "08:02",
-      "last": "23:59",
-      "fastest_min": 161,
+      "last": "23:40",
+      "fastest_min": 160,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22912,8 +22840,8 @@
      "saturday": {
       "n": 17,
       "first": "06:07",
-      "last": "23:59",
-      "fastest_min": 156,
+      "last": "23:40",
+      "fastest_min": 152,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22921,10 +22849,10 @@
       ]
      },
      "sunday": {
-      "n": 15,
-      "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 156,
+      "n": 16,
+      "first": "06:07",
+      "last": "23:40",
+      "fastest_min": 152,
       "services": [
        "Acela",
        "Northeast Regional",
@@ -22933,7 +22861,7 @@
      }
     }
    },
-   "fastest_min": 150,
+   "fastest_min": 153,
    "services": [
     "Acela",
     "Northeast Regional",
@@ -22962,34 +22890,31 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 6,
-      "first": "07:05",
+      "n": 5,
+      "first": "10:35",
       "last": "23:23",
-      "fastest_min": 307,
+      "fastest_min": 302,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "saturday": {
-      "n": 6,
-      "first": "07:05",
+      "n": 5,
+      "first": "09:05",
       "last": "23:23",
       "fastest_min": 298,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
      },
      "sunday": {
-      "n": 6,
-      "first": "07:05",
+      "n": 5,
+      "first": "09:05",
       "last": "23:23",
       "fastest_min": 298,
       "services": [
-       "Carolinian",
        "Northeast Regional",
        "Silver Meteor"
       ]
@@ -23000,7 +22925,7 @@
       "n": 4,
       "first": "06:53",
       "last": "16:09",
-      "fastest_min": 317,
+      "fastest_min": 307,
       "services": [
        "Carolinian",
        "Northeast Regional"
@@ -23286,8 +23211,8 @@
     "ba": {
      "weekday": {
       "n": 4,
-      "first": "09:16",
-      "last": "21:00",
+      "first": "09:26",
+      "last": "21:10",
       "fastest_min": 136,
       "services": [
        "Blue Water",
@@ -23296,8 +23221,8 @@
      },
      "saturday": {
       "n": 4,
-      "first": "09:16",
-      "last": "21:00",
+      "first": "09:26",
+      "last": "21:10",
       "fastest_min": 136,
       "services": [
        "Blue Water",
@@ -23306,8 +23231,8 @@
      },
      "sunday": {
       "n": 4,
-      "first": "09:16",
-      "last": "21:00",
+      "first": "09:26",
+      "last": "21:10",
       "fastest_min": 136,
       "services": [
        "Blue Water",
@@ -23373,10 +23298,10 @@
     },
     "ba": {
      "weekday": {
-      "n": 4,
-      "first": "07:52",
+      "n": 3,
+      "first": "13:02",
       "last": "21:12",
-      "fastest_min": 540,
+      "fastest_min": 544,
       "services": [
        "Northeast Regional"
       ]
@@ -23522,7 +23447,7 @@
       "n": 14,
       "first": "06:50",
       "last": "19:25",
-      "fastest_min": 294,
+      "fastest_min": 295,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -23532,17 +23457,17 @@
       "n": 14,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 292,
+      "fastest_min": 297,
       "services": [
        "Acela",
        "Northeast Regional"
       ]
      },
      "sunday": {
-      "n": 15,
+      "n": 12,
       "first": "07:15",
       "last": "19:25",
-      "fastest_min": 292,
+      "fastest_min": 300,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -23553,7 +23478,7 @@
      "weekday": {
       "n": 13,
       "first": "06:33",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 299,
       "services": [
        "Acela",
@@ -23563,7 +23488,7 @@
      "saturday": {
       "n": 15,
       "first": "06:07",
-      "last": "23:59",
+      "last": "23:40",
       "fastest_min": 296,
       "services": [
        "Acela",
@@ -23572,9 +23497,9 @@
      },
      "sunday": {
       "n": 14,
-      "first": "06:51",
-      "last": "23:59",
-      "fastest_min": 293,
+      "first": "06:07",
+      "last": "23:40",
+      "fastest_min": 296,
       "services": [
        "Acela",
        "Northeast Regional"
@@ -23582,7 +23507,7 @@
      }
     }
    },
-   "fastest_min": 292,
+   "fastest_min": 295,
    "services": [
     "Acela",
     "Northeast Regional"
@@ -23754,8 +23679,7 @@
    "fastest_min": 11,
    "services": [
     "Pacific Surfliner"
-   ],
-   "fastest_min_both": 7
+   ]
   },
   "anaheim-oceanside": {
    "from": "Anaheim",
@@ -23839,8 +23763,7 @@
    "fastest_min": 75,
    "services": [
     "Pacific Surfliner"
-   ],
-   "fastest_min_both": 71
+   ]
   },
   "newark-harrisburg": {
    "from": "Newark",
@@ -23877,17 +23800,17 @@
       "n": 7,
       "first": "06:07",
       "last": "20:09",
-      "fastest_min": 185,
+      "fastest_min": 188,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "06:07",
       "last": "20:09",
-      "fastest_min": 185,
+      "fastest_min": 188,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
@@ -23931,8 +23854,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 171
+   ]
   },
   "newark-lancaster": {
    "from": "Newark",
@@ -23969,17 +23891,17 @@
       "n": 7,
       "first": "06:07",
       "last": "20:09",
-      "fastest_min": 149,
+      "fastest_min": 153,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "06:07",
       "last": "20:09",
-      "fastest_min": 149,
+      "fastest_min": 153,
       "services": [
        "Keystone Service",
        "Pennsylvanian"
@@ -24023,8 +23945,7 @@
    "services": [
     "Keystone Service",
     "Pennsylvanian"
-   ],
-   "fastest_min_both": 139
+   ]
   },
   "albany-poughkeepsie": {
    "from": "Albany",
@@ -24173,7 +24094,7 @@
       "n": 12,
       "first": "04:48",
       "last": "18:28",
-      "fastest_min": 105,
+      "fastest_min": 106,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -24182,8 +24103,8 @@
      "sunday": {
       "n": 12,
       "first": "04:48",
-      "last": "20:27",
-      "fastest_min": 104,
+      "last": "18:28",
+      "fastest_min": 106,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -24192,7 +24113,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 11,
+      "n": 10,
       "first": "06:32",
       "last": "22:33",
       "fastest_min": 106,
@@ -24273,8 +24194,8 @@
      "sunday": {
       "n": 12,
       "first": "06:34",
-      "last": "21:57",
-      "fastest_min": 24,
+      "last": "19:52",
+      "fastest_min": 23,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -24283,7 +24204,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 11,
+      "n": 10,
       "first": "06:32",
       "last": "22:33",
       "fastest_min": 24,
@@ -24306,7 +24227,7 @@
       "n": 13,
       "first": "07:56",
       "last": "22:41",
-      "fastest_min": 23,
+      "fastest_min": 25,
       "services": [
        "Northeast Regional",
        "Vermonter"
@@ -24342,7 +24263,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 11,
+      "n": 10,
       "first": "06:12",
       "last": "22:12",
       "fastest_min": 17,
@@ -24396,7 +24317,7 @@
      "sunday": {
       "n": 12,
       "first": "07:05",
-      "last": "22:25",
+      "last": "20:16",
       "fastest_min": 19,
       "services": [
        "Northeast Regional",
@@ -24433,7 +24354,7 @@
    "dirs": {
     "ab": {
      "weekday": {
-      "n": 11,
+      "n": 12,
       "first": "06:12",
       "last": "22:12",
       "fastest_min": 165,
@@ -24465,7 +24386,7 @@
     },
     "ba": {
      "weekday": {
-      "n": 11,
+      "n": 9,
       "first": "06:27",
       "last": "19:30",
       "fastest_min": 163,
@@ -24487,7 +24408,7 @@
      "sunday": {
       "n": 12,
       "first": "05:45",
-      "last": "19:48",
+      "last": "18:49",
       "fastest_min": 170,
       "services": [
        "Northeast Regional",
@@ -24500,8 +24421,7 @@
    "services": [
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 163
+   ]
   },
   "chicago-champaign": {
    "from": "Chicago",
@@ -24657,11 +24577,10 @@
     "ba": {
      "weekday": {
       "n": 3,
-      "first": "13:00",
+      "first": "10:59",
       "last": "19:01",
-      "fastest_min": 146,
+      "fastest_min": 147,
       "services": [
-       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24672,7 +24591,6 @@
       "last": "19:01",
       "fastest_min": 147,
       "services": [
-       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24683,6 +24601,7 @@
       "last": "19:01",
       "fastest_min": 147,
       "services": [
+       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24752,11 +24671,10 @@
     "ba": {
      "weekday": {
       "n": 3,
-      "first": "13:00",
+      "first": "10:59",
       "last": "19:01",
-      "fastest_min": 296,
+      "fastest_min": 305,
       "services": [
-       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24765,9 +24683,8 @@
       "n": 3,
       "first": "10:59",
       "last": "19:01",
-      "fastest_min": 309,
+      "fastest_min": 305,
       "services": [
-       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24776,8 +24693,9 @@
       "n": 4,
       "first": "10:59",
       "last": "19:01",
-      "fastest_min": 314,
+      "fastest_min": 305,
       "services": [
+       "Cardinal",
        "Crescent",
        "Northeast Regional"
       ]
@@ -24789,8 +24707,7 @@
     "Cardinal",
     "Crescent",
     "Northeast Regional"
-   ],
-   "fastest_min_both": 296
+   ]
   },
   "philadelphia-lynchburg": {
    "from": "Philadelphia",
@@ -24847,9 +24764,9 @@
     "ba": {
      "weekday": {
       "n": 3,
-      "first": "11:39",
+      "first": "09:41",
       "last": "17:40",
-      "fastest_min": 377,
+      "fastest_min": 386,
       "services": [
        "Crescent",
        "Northeast Regional"
@@ -24859,7 +24776,7 @@
       "n": 3,
       "first": "09:41",
       "last": "17:40",
-      "fastest_min": 387,
+      "fastest_min": 386,
       "services": [
        "Crescent",
        "Northeast Regional"
@@ -24869,7 +24786,7 @@
       "n": 3,
       "first": "09:41",
       "last": "17:40",
-      "fastest_min": 397,
+      "fastest_min": 386,
       "services": [
        "Crescent",
        "Northeast Regional"
@@ -24881,8 +24798,7 @@
    "services": [
     "Crescent",
     "Northeast Regional"
-   ],
-   "fastest_min_both": 377
+   ]
   },
   "washington-lynchburg": {
    "from": "Washington",
@@ -24939,9 +24855,9 @@
     "ba": {
      "weekday": {
       "n": 3,
-      "first": "11:39",
+      "first": "09:41",
       "last": "17:40",
-      "fastest_min": 227,
+      "fastest_min": 228,
       "services": [
        "Crescent",
        "Northeast Regional"
@@ -25000,7 +24916,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 254,
+      "fastest_min": 259,
       "services": [
        "Wolverine"
       ]
@@ -25009,7 +24925,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 254,
+      "fastest_min": 259,
       "services": [
        "Wolverine"
       ]
@@ -25018,7 +24934,7 @@
       "n": 3,
       "first": "06:45",
       "last": "17:50",
-      "fastest_min": 254,
+      "fastest_min": 259,
       "services": [
        "Wolverine"
       ]
@@ -25029,7 +24945,7 @@
       "n": 3,
       "first": "07:14",
       "last": "19:00",
-      "fastest_min": 258,
+      "fastest_min": 268,
       "services": [
        "Wolverine"
       ]
@@ -25038,7 +24954,7 @@
       "n": 3,
       "first": "07:14",
       "last": "19:00",
-      "fastest_min": 258,
+      "fastest_min": 268,
       "services": [
        "Wolverine"
       ]
@@ -25047,14 +24963,14 @@
       "n": 3,
       "first": "07:14",
       "last": "19:00",
-      "fastest_min": 258,
+      "fastest_min": 268,
       "services": [
        "Wolverine"
       ]
      }
     }
    },
-   "fastest_min": 254,
+   "fastest_min": 259,
    "services": [
     "Wolverine"
    ]
@@ -25148,8 +25064,7 @@
    "services": [
     "Northeast Regional",
     "Vermonter"
-   ],
-   "fastest_min_both": 201
+   ]
   },
   "new-york-hartford": {
    "from": "New York",
@@ -25288,7 +25203,7 @@
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "08:55",
       "last": "22:09",
       "fastest_min": 83,
@@ -25304,7 +25219,7 @@
      "weekday": {
       "n": 9,
       "first": "04:10",
-      "last": "19:40",
+      "last": "20:16",
       "fastest_min": 78,
       "services": [
        "Amtrak Hartford Line",
@@ -25326,9 +25241,9 @@
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "05:50",
-      "last": "19:18",
+      "last": "17:30",
       "fastest_min": 79,
       "services": [
        "Amtrak Hartford Line",
@@ -25345,8 +25260,7 @@
     "Northeast Regional",
     "Valley Flyer",
     "Vermonter"
-   ],
-   "fastest_min_both": 78
+   ]
   },
   "new-haven-hartford": {
    "from": "New Haven",
@@ -25394,7 +25308,7 @@
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "08:55",
       "last": "22:09",
       "fastest_min": 38,
@@ -25410,7 +25324,7 @@
      "weekday": {
       "n": 9,
       "first": "04:51",
-      "last": "20:14",
+      "last": "20:53",
       "fastest_min": 41,
       "services": [
        "Amtrak Hartford Line",
@@ -25432,9 +25346,9 @@
       ]
      },
      "sunday": {
-      "n": 8,
+      "n": 7,
       "first": "06:24",
-      "last": "19:52",
+      "last": "18:07",
       "fastest_min": 45,
       "services": [
        "Amtrak Hartford Line",
@@ -25535,8 +25449,7 @@
    "fastest_min": 511,
    "services": [
     "Adirondack"
-   ],
-   "fastest_min_both": 470
+   ]
   },
   "emeryville-salt-lake-city": {
    "from": "Emeryville",
@@ -25760,7 +25673,7 @@
       "n": 1,
       "first": "14:25",
       "last": "14:25",
-      "fastest_min": 498,
+      "fastest_min": 501,
       "services": [
        "Texas Eagle"
       ]
@@ -25769,7 +25682,7 @@
       "n": 2,
       "first": "14:25",
       "last": "14:28",
-      "fastest_min": 501,
+      "fastest_min": 498,
       "services": [
        "Texas Eagle"
       ]
@@ -25778,7 +25691,7 @@
       "n": 1,
       "first": "14:25",
       "last": "14:25",
-      "fastest_min": 498,
+      "fastest_min": 501,
       "services": [
        "Texas Eagle"
       ]
@@ -25844,7 +25757,7 @@
       "n": 1,
       "first": "14:25",
       "last": "14:25",
-      "fastest_min": 279,
+      "fastest_min": 282,
       "services": [
        "Texas Eagle"
       ]
@@ -25853,7 +25766,7 @@
       "n": 2,
       "first": "14:25",
       "last": "14:28",
-      "fastest_min": 282,
+      "fastest_min": 279,
       "services": [
        "Texas Eagle"
       ]
@@ -25862,7 +25775,7 @@
       "n": 1,
       "first": "14:25",
       "last": "14:25",
-      "fastest_min": 279,
+      "fastest_min": 282,
       "services": [
        "Texas Eagle"
       ]
@@ -25956,8 +25869,7 @@
    "fastest_min": 362,
    "services": [
     "Southwest Chief"
-   ],
-   "fastest_min_both": 335
+   ]
   },
   "kansas-city-albuquerque": {
    "from": "Kansas City",
@@ -26067,7 +25979,7 @@
      "weekday": {
       "n": 2,
       "first": "10:35",
-      "last": "14:02",
+      "last": "14:07",
       "fastest_min": 514,
       "services": [
        "Northeast Regional"
@@ -26097,7 +26009,7 @@
       "n": 2,
       "first": "08:59",
       "last": "12:59",
-      "fastest_min": 505,
+      "fastest_min": 495,
       "services": [
        "Northeast Regional"
       ]
@@ -26125,8 +26037,7 @@
    "fastest_min": 514,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 505
+   ]
   },
   "washington-norfolk": {
    "from": "Washington",
@@ -26210,8 +26121,7 @@
    "fastest_min": 274,
    "services": [
     "Northeast Regional"
-   ],
-   "fastest_min_both": 269
+   ]
   },
   "san-diego-san-luis-obispo": {
    "from": "San Diego",

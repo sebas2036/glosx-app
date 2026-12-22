@@ -19,7 +19,7 @@ def mod(name, path):
 
 gen = mod('gen', 'scripts/generate-us-routes.py')
 dep = mod('dep', 'scripts/us-departures.py')
-DAYS = {'weekday': '20261208', 'saturday': '20261212', 'sunday': '20261213'}
+DAYS = {'weekday': '20270112', 'saturday': '20270116', 'sunday': '20270117'}
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
 
 

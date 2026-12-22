@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from us_gtfs_lib import load, active, secs, local, segment_times, repair  # noqa: E402
 
 GT = '/Volumes/X9 Pro/gtfs-data'
-FEEDS = {'Amtrak': f'{GT}/amtrak/amtrak_gtfs.zip', 'Brightline': f'{GT}/brightline/bl_gtfs.zip', 'Gold Runner': f'{GT}/sanjoaquins/sanjoaquins.zip'}
+FEEDS = {'Amtrak': f'{GT}/amtrak2027/amtrak_gtfs.zip', 'Brightline': f'{GT}/brightline2027/bl_gtfs.zip', 'Gold Runner': f'{GT}/sanjoaquins2027/sanjoaquins.zip'}
 PREFIX = {'Brightline': 'BL:', 'Gold Runner': 'GR:'}
 _cache = {}
 

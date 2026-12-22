@@ -13,10 +13,10 @@ from us_gtfs_lib import load, pairs  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 GT = '/Volumes/X9 Pro/gtfs-data'
-DAYS = {'weekday': '20261208', 'saturday': '20261212', 'sunday': '20261213'}
+DAYS = {'weekday': '20270112', 'saturday': '20270116', 'sunday': '20270117'}
 SEL = json.load(open(os.path.join(ROOT, 'scripts/data/us-routes-selection.json'), encoding='utf8'))
 
-A = load(f'{GT}/amtrak/amtrak_gtfs.zip'); B = load(f'{GT}/brightline/bl_gtfs.zip'); S = load(f'{GT}/sanjoaquins/sanjoaquins.zip')
+A = load(f'{GT}/amtrak2027/amtrak_gtfs.zip'); B = load(f'{GT}/brightline2027/bl_gtfs.zip'); S = load(f'{GT}/sanjoaquins2027/sanjoaquins.zip')
 coords = {}
 for g, px in ((A, ''), (B, 'BL:'), (S, 'GR:')):
     coords.update({px + s['stop_id']: (float(s['stop_lat']), float(s['stop_lon'])) for s in g['stops']})
@@ -27,7 +27,7 @@ for kind, day in DAYS.items():
 
 out = {'source': {'amtrak': 'https://content.amtrak.com/content/gtfs/GTFS.zip', 'brightline': 'http://feed.gobrightline.com/bl_gtfs.zip',
                   'gold_runner': 'https://data.trilliumtransit.com/gtfs/sanjoaquins-ca-us/sanjoaquins-ca-us.zip',
-                  'reference_days': DAYS, 'checked': '2026-11-27'}, 'routes': {}}
+                  'reference_days': DAYS, 'checked': '2026-12-21'}, 'routes': {}}
 flagged = []
 for o in SEL:
     a, b = o['a'], o['b']

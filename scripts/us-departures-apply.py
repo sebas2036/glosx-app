@@ -14,33 +14,33 @@ spec = importlib.util.spec_from_file_location('dep', os.path.join(HERE, 'us-depa
 spec2 = importlib.util.spec_from_file_location('blk', os.path.join(HERE, 'us-departures-block.py')); blk = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(blk)
 
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
-DAY = '20261208'  # martes de la semana de referencia con la que se armaron las páginas (8 al 13-dic-2026)
+DAY = '20270112'  # martes de la semana de referencia con la que se armaron las páginas (8 al 13-dic-2026)
 DRY = '--dry' in sys.argv
 ONLY = set(sys.argv[sys.argv.index('--rutas') + 1].split(',')) if '--rutas' in sys.argv else None
 
 T = {
- 'en': dict(h2='Departures on a weekday', date='Tuesday, 8 December 2026 (the reference week of this page)', lead='{n} direct trains from {a} to {b} on {date}, from the official {op} timetable (GTFS). Times are local.',
+ 'en': dict(h2='Departures on a weekday', date='Tuesday, 12 January 2027 (the reference week of this page)', lead='{n} direct trains from {a} to {b} on {date}, from the official {op} timetable (GTFS). Times are local.',
             sum=['Direct trains', 'Fastest that day', 'First', 'Last'], cols=['Departs', 'Arrives', 'Train', 'Time', 'Stops'], keys='Most trains stop at',
             back='Return: {b} to {a} ({n} trains)', note='Timetables change on holidays and by season: check your date when you book.', nonstop='nonstop'),
- 'es': dict(h2='Salidas de un día laborable', date='martes 8 de diciembre de 2026 (semana de referencia de esta página)', lead='{n} trenes directos de {a} a {b} el {date}, según el horario oficial de {op} (GTFS). Horas locales.',
+ 'es': dict(h2='Salidas de un día laborable', date='martes 12 de enero de 2027 (semana de referencia de esta página)', lead='{n} trenes directos de {a} a {b} el {date}, según el horario oficial de {op} (GTFS). Horas locales.',
             sum=['Trenes directos', 'El más rápido ese día', 'Primero', 'Último'], cols=['Sale', 'Llega', 'Tren', 'Duración', 'Paradas'], keys='La mayoría de los trenes para en',
             back='Vuelta: de {b} a {a} ({n} trenes)', note='Los horarios cambian en feriados y según la temporada: confirma tu fecha al reservar.', nonstop='sin paradas'),
- 'de': dict(h2='Abfahrten an einem Werktag', date='Dienstag, 8. Dezember 2026 (Referenzwoche dieser Seite)', lead='{n} Direktzüge von {a} nach {b} am {date}, laut offiziellem {op}-Fahrplan (GTFS). Ortszeit.',
+ 'de': dict(h2='Abfahrten an einem Werktag', date='Dienstag, 12. Januar 2027 (Referenzwoche dieser Seite)', lead='{n} Direktzüge von {a} nach {b} am {date}, laut offiziellem {op}-Fahrplan (GTFS). Ortszeit.',
             sum=['Direktzüge', 'Schnellster an dem Tag', 'Erster', 'Letzter'], cols=['Ab', 'An', 'Zug', 'Dauer', 'Halte'], keys='Die meisten Züge halten in',
             back='Rückfahrt: {b} nach {a} ({n} Züge)', note='Fahrpläne ändern sich an Feiertagen und je nach Saison: prüfe dein Datum bei der Buchung.', nonstop='ohne Halt'),
- 'fr': dict(h2='Départs un jour de semaine', date='mardi 8 décembre 2026 (semaine de référence de cette page)', lead='{n} trains directs de {a} à {b} le {date}, d’après l’horaire officiel {op} (GTFS). Heures locales.',
+ 'fr': dict(h2='Départs un jour de semaine', date='mardi 12 janvier 2027 (semaine de référence de cette page)', lead='{n} trains directs de {a} à {b} le {date}, d’après l’horaire officiel {op} (GTFS). Heures locales.',
             sum=['Trains directs', 'Le plus rapide ce jour-là', 'Premier', 'Dernier'], cols=['Départ', 'Arrivée', 'Train', 'Durée', 'Arrêts'], keys='La plupart des trains s’arrêtent à',
             back='Retour : de {b} à {a} ({n} trains)', note='Les horaires changent les jours fériés et selon la saison : vérifiez votre date au moment de réserver.', nonstop='sans arrêt'),
- 'it': dict(h2='Partenze in un giorno feriale', date='martedì 8 dicembre 2026 (settimana di riferimento di questa pagina)', lead='{n} treni diretti da {a} a {b} {date}, secondo l’orario ufficiale {op} (GTFS). Orari locali.',
+ 'it': dict(h2='Partenze in un giorno feriale', date='martedì 12 gennaio 2027 (settimana di riferimento di questa pagina)', lead='{n} treni diretti da {a} a {b} {date}, secondo l’orario ufficiale {op} (GTFS). Orari locali.',
             sum=['Treni diretti', 'Il più veloce quel giorno', 'Primo', 'Ultimo'], cols=['Partenza', 'Arrivo', 'Treno', 'Durata', 'Fermate'], keys='La maggior parte dei treni ferma a',
             back='Ritorno: da {b} a {a} ({n} treni)', note='Gli orari cambiano nei festivi e secondo la stagione: controlla la tua data quando prenoti.', nonstop='senza fermate'),
- 'pt': dict(h2='Partidas num dia útil', date='terça-feira, 8 de dezembro de 2026 (semana de referência desta página)', lead='{n} comboios diretos de {a} a {b} na {date}, segundo o horário oficial da {op} (GTFS). Horas locais.',
+ 'pt': dict(h2='Partidas num dia útil', date='terça-feira, 12 de janeiro de 2027 (semana de referência desta página)', lead='{n} comboios diretos de {a} a {b} na {date}, segundo o horário oficial da {op} (GTFS). Horas locais.',
             sum=['Comboios diretos', 'O mais rápido nesse dia', 'Primeiro', 'Último'], cols=['Partida', 'Chegada', 'Comboio', 'Duração', 'Paragens'], keys='A maioria dos comboios para em',
             back='Volta: de {b} a {a} ({n} comboios)', note='Os horários mudam nos feriados e conforme a época do ano: confirme a sua data ao reservar.', nonstop='sem paragens'),
- 'ja': dict(h2='平日の発車時刻', date='2026年12月8日（火・このページの基準週）', lead='{date}、{a}から{b}への直通列車は{n}本です（{op}公式時刻表・GTFS）。時刻は現地時間です。',
+ 'ja': dict(h2='平日の発車時刻', date='2027年1月12日（火・このページの基準週）', lead='{date}、{a}から{b}への直通列車は{n}本です（{op}公式時刻表・GTFS）。時刻は現地時間です。',
             sum=['直通列車', 'この日の最速', '始発', '最終'], cols=['発', '着', '列車', '所要時間', '停車駅数'], keys='多くの列車が停車する駅',
             back='復路：{b}から{a}へ（{n}本）', note='祝日や季節によって時刻が変わります。予約時にご希望の日付をご確認ください。', nonstop='ノンストップ'),
- 'zh': dict(h2='工作日发车时刻', date='2026年12月8日（星期二，本页参考周）', lead='{date}，从{a}到{b}共有{n}班直达列车（{op}官方时刻表，GTFS）。时间为当地时间。',
+ 'zh': dict(h2='工作日发车时刻', date='2027年1月12日（星期二，本页参考周）', lead='{date}，从{a}到{b}共有{n}班直达列车（{op}官方时刻表，GTFS）。时间为当地时间。',
             sum=['直达列车', '当天最快', '首班', '末班'], cols=['出发', '到达', '车次', '用时', '经停'], keys='多数列车停靠',
             back='返程：从{b}到{a}（{n}班）', note='节假日和不同季节时刻会有变化，预订时请确认你的日期。', nonstop='直达'),
 }
