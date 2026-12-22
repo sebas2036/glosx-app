@@ -1,5 +1,5 @@
 """Actualiza en las rutas de China (8 idiomas) la cantidad de trenes directos, la fecha consultada y el primer/último
-tren con los datos depurados de Klook (scripts/data/klook-departures-cn.json, lunes 22-dic-2026, consultado 19-dic):
+tren con los datos depurados de Klook (scripts/data/klook-departures-cn.json, martes 12-ene-2027, consultado 22-dic-2026):
 un tren por número (no una vez por estación), sin ciudades satélite ni filas sin duración.
 Solo toca los fragmentos que hablan de esa cantidad (título, metas, JSON-LD, lista de datos, FAQ, texto) y además
 japan.js (modo China de la portada), assets/data/route-cards.json y los posts del blog que citan la ruta.
@@ -8,12 +8,12 @@ import glob, json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 DRY = '--dry' in sys.argv
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
-NEWDATE = {'en': '22 December 2026', 'es': '22 de diciembre de 2026', 'de': '22. Dezember 2026', 'fr': '22 décembre 2026',
-           'it': '22 dicembre 2026', 'pt': '22 de dezembro de 2026', 'ja': '2026年12月22日', 'zh': '2026 年 12 月 22 日'}
-DATERX = {'en': r'\d{1,2} (?:October|November|December) 2026', 'es': r'\d{1,2} de (?:octubre|noviembre|diciembre) de 2026',
-          'de': r'\d{1,2}\. (?:Oktober|November|Dezember) 2026', 'fr': r'\d{1,2} (?:octobre|novembre|décembre) 2026',
-          'it': r'\d{1,2} (?:ottobre|novembre|dicembre) 2026', 'pt': r'\d{1,2} de (?:outubro|novembro|dezembro) de 2026',
-          'ja': r'2026年1[0-2]月\d{1,2}日', 'zh': r'2026 年 1[0-2] 月 \d{1,2} 日'}
+NEWDATE = {'en': '12 January 2027', 'es': '12 de enero de 2027', 'de': '12. Januar 2027', 'fr': '12 janvier 2027',
+           'it': '12 gennaio 2027', 'pt': '12 de janeiro de 2027', 'ja': '2027年1月12日', 'zh': '2027 年 1 月 12 日'}
+DATERX = {'en': r'\d{1,2} (?:October|November|December) 2026|\d{1,2} January 2027', 'es': r'\d{1,2} de (?:octubre|noviembre|diciembre) de 2026|\d{1,2} de enero de 2027',
+          'de': r'\d{1,2}\. (?:Oktober|November|Dezember) 2026|\d{1,2}\. Januar 2027', 'fr': r'\d{1,2} (?:octobre|novembre|décembre) 2026|\d{1,2} janvier 2027',
+          'it': r'\d{1,2} (?:ottobre|novembre|dicembre) 2026|\d{1,2} gennaio 2027', 'pt': r'\d{1,2} de (?:outubro|novembro|dezembro) de 2026|\d{1,2} de janeiro de 2027',
+          'ja': r'2026年1[0-2]月\d{1,2}日|2027年1月\d{1,2}日', 'zh': r'2026 年 1[0-2] 月 \d{1,2} 日|2027 年 1 月 \d{1,2} 日'}
 # posición exacta de la cantidad en cada idioma
 def count_rx(l, n):
     n = str(n)
@@ -67,8 +67,8 @@ def main():
             if (int(m.group(1)), g.group(1), g.group(1)) != new: print('REVISAR A MANO', s, new)
             continue
         old = (int(m.group(1)), f.group(1), f.group(2))
-        if old == new: continue
-        routes += 1; report.append((s, old, new))
+        routes += 1
+        if old != new: report.append((s, old, new))
         for l in LANGS:
             p = os.path.join(ROOT, 'rutas', s, '' if l == 'en' else l, 'index.html')
             h = open(p, encoding='utf8').read(); h2, hit = fix_page(h, l, old, new)

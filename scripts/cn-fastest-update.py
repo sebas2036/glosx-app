@@ -1,4 +1,4 @@
-"""Actualiza el tren más rápido de 16 rutas de China al mínimo real de Klook (lunes 22-dic-2026, consultado 19-dic):
+"""Actualiza el tren más rápido de las rutas de China al mínimo real de Klook (martes 12-ene-2027, consultado 22-dic-2026):
 título, metas, JSON-LD, texto y FAQ de las 8 versiones de cada ruta; en índices, blogs y «qué hacer» solo el tiempo
 que sigue al enlace de la ruta; japan.js (modo China) y route-data.json. Uso: python3 scripts/cn-fastest-update.py [--dry]"""
 import glob, json, os, re, sys
@@ -56,15 +56,17 @@ def lang_of(path):
 
 def main():
     d = json.load(open('scripts/data/klook-departures-cn.json', encoding='utf8'))
-    hold = json.load(open('scripts/data/klook-departures-cn-hold.json'))['hold_titulo_vs_klook']
+    hold = [s for s in d if s != 'beijing-chengde']
     plan = {}
     for s in hold:
         rows = [r for r in (d[s]['rows'] or d[s].get('hold', [])) if r[1] > 0]
         en = open(f'rutas/{s}/index.html', encoding='utf8').read()
-        old = re.search(r'Fastest journey: about ([^.<]+)\.', en).group(1)
+        m0 = re.search(r'Fastest journey: about ([^.<(]+)', en)
+        if not m0: print('SIN DATO', s); continue
+        old = m0.group(1).strip()
         mm = re.fullmatch(r'(?:(\d+)h)?(\d+)?(?: min)?', old.replace(' ', ''))
         o = (int(mm.group(1) or 0) * 60 + int(mm.group(2) or 0)) if 'h' in old else int(re.match(r'\d+', old).group(0))
-        plan[s] = (o, min(r[1] for r in rows))
+        if o != min(r[1] for r in rows): plan[s] = (o, min(r[1] for r in rows))
     pages = 0; left = []
     for s, (o, n) in plan.items():
         for l in LANGS:

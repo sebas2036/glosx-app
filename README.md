@@ -9,12 +9,12 @@ Free AI-powered rail trip planner and open-data timetable explorer covering **30
 
 ## Official Showcases & Open-Data Publications
 
-- **Open Transport Data Switzerland (SBB) Official Showcase:** [WoW Train on opentransportdata.swiss](https://data.opentransportdata.swiss/en/showcase/wow-train) — using official GTFS timetable data (`Timetable 2026`) for [Swiss train connections](https://glosx.app/swiss-trains/).
-- **Zenodo Open Dataset (Europe — 6-Country GTFS Subset):** [European Train Timetable Summaries (DOI: 10.5281/zenodo.23827431)](https://doi.org/10.5281/zenodo.23827431)
+- **Open Transport Data Switzerland (SBB) Official Showcase:** [WoW Train on opentransportdata.swiss](https://data.opentransportdata.swiss/en/showcase/wow-train) — using official GTFS timetable data (`Timetable 2027`) for [Swiss train connections](https://glosx.app/swiss-trains/).
+- **Zenodo Open Dataset (Europe — 6-Country GTFS Subset):** [European Train Timetable Summaries (DOI: 10.5281/zenodo.23827430)](https://doi.org/10.5281/zenodo.23827430)
 - **Zenodo Open Dataset (United States — Amtrak, Brightline, Gold Runner):** [US Intercity Train Timetable Summaries (DOI: 10.5281/zenodo.24755716)](https://doi.org/10.5281/zenodo.24755716)
 - **Zenodo Open Dataset (China — 167 High-Speed Corridors):** [China High-Speed Rail Timetable Summaries (DOI: 10.5281/zenodo.24758100)](https://doi.org/10.5281/zenodo.24758100)
 - **Zenodo Open Dataset (Japan — 196 Shinkansen & Limited Express Corridors):** [Japan Shinkansen & Limited Express Train Timetable Summaries (DOI: 10.5281/zenodo.24758440)](https://doi.org/10.5281/zenodo.24758440)
 - **Kaggle Open Dataset (Europe):** [European Train Timetables: 6 Countries](https://www.kaggle.com/datasets/sebastianjasinsky/european-train-timetables-6-countries)
-- **Kaggle Open Dataset (United States):** [US Intercity Train Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/1-us-intercity-train-timetables-2026)
+- **Kaggle Open Dataset (United States):** [US Intercity Train Timetables (2027)](https://www.kaggle.com/datasets/sebastianjasinsky/1-us-intercity-train-timetables-2026)
 - **Kaggle Open Dataset (China):** [China High-Speed Rail Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/china-high-speed-rail-timetables-2026)
 - **Kaggle Open Dataset (Japan):** [Japan Shinkansen & Limited Express Timetables (2026)](https://www.kaggle.com/datasets/sebastianjasinsky/japan-shinkansen-and-limited-express-timetables-2026)

@@ -1,7 +1,7 @@
 """Bloque «Salidas de un día laborable» en las rutas de Japón y China (8 idiomas), con datos de la búsqueda real de Klook.
 
 Datos: scripts/data/klook-departures-<jp|cn>.json  {slug: {"o": ..., "d": ..., "rows": [[salida, minutos, tren, clases], ...]}}
-(lunes 2026-12-22, consultado el 19-dic-2026; solo trenes directos de Klook, sin precios).
+(martes 2027-01-12, consultado el 22-dic-2026; solo trenes directos de Klook, sin precios).
 
 En el HTML inicial: resumen, tabla por tipo de tren, clases de asiento que vende Klook, salidas por hora y hasta 15 salidas
 clave (primeras, más rápidas y últimas). Si hay más de 25 salidas, la lista completa va en assets/data/deps/<slug>.json y se
@@ -12,10 +12,10 @@ import argparse, collections, html as H, json, os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
-DATE = {'en': 'Monday, 22 December 2026', 'es': 'lunes 22 de diciembre de 2026', 'de': 'Montag, 22. Dezember 2026', 'fr': 'lundi 22 décembre 2026',
-        'it': 'lunedì 22 dicembre 2026', 'pt': 'segunda-feira, 22 de dezembro de 2026', 'ja': '2026年12月22日（月）', 'zh': '2026年12月22日（星期一）'}
-CHK = {'en': '19 December 2026', 'es': '19 de diciembre de 2026', 'de': '19. Dezember 2026', 'fr': '19 décembre 2026', 'it': '19 dicembre 2026',
-       'pt': '19 de dezembro de 2026', 'ja': '2026年12月19日', 'zh': '2026年12月19日'}
+DATE = {'en': 'Tuesday, 12 January 2027', 'es': 'martes 12 de enero de 2027', 'de': 'Dienstag, 12. Januar 2027', 'fr': 'mardi 12 janvier 2027',
+        'it': 'martedì 12 gennaio 2027', 'pt': 'terça-feira, 12 de janeiro de 2027', 'ja': '2027年1月12日（火）', 'zh': '2027年1月12日（星期二）'}
+CHK = {'en': '22 December 2026', 'es': '22 de diciembre de 2026', 'de': '22. Dezember 2026', 'fr': '22 décembre 2026', 'it': '22 dicembre 2026',
+       'pt': '22 de dezembro de 2026', 'ja': '2026年12月22日', 'zh': '2026年12月22日'}
 T = {
  'en': dict(h2='Departures on a weekday', lead='{n} direct trains on {date}, according to the Klook search results (checked on {chk}).',
             sum=['Direct trains', 'Fastest', 'First', 'Last'], by=['Train', 'Per day', 'Fastest', 'First', 'Last'], hours='Departures per hour',
@@ -72,6 +72,11 @@ CLASS_NAMES = {
  'high_speed_sleeper': {'en': 'High-speed sleeper', 'es': 'Cama en tren de alta velocidad', 'de': 'Schlafwagen im Hochgeschwindigkeitszug', 'fr': 'Couchette en train à grande vitesse', 'it': "Cuccetta sull'alta velocità", 'pt': 'Cama em comboio de alta velocidade', 'ja': '動臥', 'zh': '动卧'},
  'deluxe_high_speed_sleeper': {'en': 'Deluxe high-speed sleeper', 'es': 'Cama de lujo en alta velocidad', 'de': 'Luxus-Schlafwagen im Hochgeschwindigkeitszug', 'fr': 'Couchette de luxe en grande vitesse', 'it': "Cuccetta deluxe sull'alta velocità", 'pt': 'Cama de luxo em alta velocidade', 'ja': '高級動臥', 'zh': '高级动卧'},
 }
+# Nota propia de Japón: revisión de horarios del grupo JR del 13-mar-2027 (JR Central, 11-dic-2026)
+NOTE_JP = {'en': 'Japan Railways changes its timetable on 13 March 2027 and trains also vary on holidays: check your date when you book.', 'es': 'JR cambia sus horarios el 13 de marzo de 2027 y los trenes también varían en feriados: confirma tu fecha al reservar.', 'de': 'JR ändert den Fahrplan am 13. März 2027, und an Feiertagen fahren die Züge anders: prüfe dein Datum bei der Buchung.', 'fr': 'JR change ses horaires le 13 mars 2027 et les trains varient aussi les jours fériés : vérifiez votre date au moment de réserver.', 'it': 'JR cambia gli orari il 13 marzo 2027 e i treni variano anche nei festivi: controlla la tua data quando prenoti.', 'pt': 'A JR muda os horários a 13 de março de 2027 e os comboios também variam nos feriados: confirme a sua data ao reservar.', 'ja': 'JRは2027年3月13日にダイヤを改正し、祝日も時刻が変わります。予約時にご希望の日付をご確認ください。', 'zh': 'JR 将于2027年3月13日调整时刻表，节假日班次也会变化，预订时请确认你的日期。'}
+# Letras de China Railway desde el 28-dic-2026 (thepaper.cn 34660437); convencionales Z/N/V desde el 25-nov-2026
+NOTE_CN = {'en': 'Train numbers use the letters China Railway introduced on 28 December 2026: G runs up to 350 km/h, T 300 km/h, K 200–250 km/h, D up to 200 km/h, C is intercity and S suburban; Z, N and V are conventional trains. Sources: Klook search and the China Railway timetable for the first quarter of 2027. Times change on holidays and around Chinese New Year: check your date when you book.', 'es': 'Los números usan las letras que China Railway estrenó el 28 de diciembre de 2026: G llega a 350 km/h, T a 300 km/h, K a 200–250 km/h, D hasta 200 km/h, C es interurbano y S suburbano; Z, N y V son trenes convencionales. Fuentes: búsqueda de Klook y horario de China Railway del primer trimestre de 2027. Los horarios cambian en feriados y alrededor del Año Nuevo chino: confirma tu fecha al reservar.', 'de': 'Die Zugnummern folgen den Buchstaben, die China Railway am 28. Dezember 2026 eingeführt hat: G fährt bis 350 km/h, T 300 km/h, K 200–250 km/h, D bis 200 km/h, C ist Intercity und S Vorortverkehr; Z, N und V sind konventionelle Züge. Quellen: Klook-Suche und Fahrplan der China Railway für das erste Quartal 2027. An Feiertagen und rund um das chinesische Neujahr ändern sich die Zeiten: prüfe dein Datum bei der Buchung.', 'fr': 'Les numéros suivent les lettres introduites par China Railway le 28 décembre 2026 : G jusqu’à 350 km/h, T 300 km/h, K 200–250 km/h, D jusqu’à 200 km/h, C interurbain et S suburbain ; Z, N et V sont des trains classiques. Sources : recherche Klook et horaire de China Railway du premier trimestre 2027. Les horaires changent les jours fériés et autour du Nouvel An chinois : vérifiez votre date au moment de réserver.', 'it': 'I numeri usano le lettere introdotte da China Railway il 28 dicembre 2026: G fino a 350 km/h, T 300 km/h, K 200–250 km/h, D fino a 200 km/h, C interurbano e S suburbano; Z, N e V sono treni convenzionali. Fonti: ricerca su Klook e orario di China Railway del primo trimestre 2027. Gli orari cambiano nei festivi e intorno al Capodanno cinese: controlla la tua data quando prenoti.', 'pt': 'Os números usam as letras que a China Railway introduziu a 28 de dezembro de 2026: G até 350 km/h, T 300 km/h, K 200–250 km/h, D até 200 km/h, C é interurbano e S suburbano; Z, N e V são comboios convencionais. Fontes: pesquisa da Klook e horário da China Railway do primeiro trimestre de 2027. Os horários mudam nos feriados e perto do Ano Novo chinês: confirme a sua data ao reservar.', 'ja': '列車番号は、中国国家鉄路が2026年12月28日に導入した記号です。Gは最高350km/h、Tは300km/h、Kは200〜250km/h、Dは200km/h以下、Cは都市間、Sは近郊、Z・N・Vは在来線列車です。出典：Klookの検索結果と中国国家鉄路の2027年第1四半期ダイヤ。祝日や春節の前後は時刻が変わるため、予約時にご希望の日付をご確認ください。', 'zh': '车次字母采用国铁集团2026年12月28日启用的新规则：G字头最高350公里/小时，T字头300公里/小时，K字头200–250公里/小时，D字头不超过200公里/小时，C为城际，S为市域（郊），Z、N、V为普速列车。来源：Klook 搜索结果与国铁集团2027年一季度运行图。节假日和春节前后时刻会有变化，预订时请确认你的日期。'}
+LETRA = {'G': '350 km/h', 'T': '300 km/h', 'K': '200–250 km/h', 'D': '≤ 200 km/h', 'C': '≤ 200 km/h', 'S': '≤ 160 km/h', 'Z': '160 km/h', 'N': '140 km/h', 'V': '120 km/h'}
 CN = False
 SING = {'en': ('1 direct trains', '1 direct train'), 'es': ('1 trenes directos', '1 tren directo'), 'de': ('1 Direktzüge', '1 Direktzug'), 'fr': ('1 trains directs', '1 train direct'), 'it': ('1 treni diretti', '1 treno diretto'), 'pt': ('1 comboios diretos', '1 comboio direto')}
 ORDER = ['U', 'R', 'G', 'X', 'P', 'second', 'first', 'premium_first', 'business', 'special', 'hard_seat', 'soft_seat', 'hard_sleeper', 'soft_sleeper', 'deluxe_soft_sleeper', 'second_sleeper', 'first_sleeper', 'high_speed_sleeper', 'deluxe_high_speed_sleeper', 'standing_ticket']
@@ -81,8 +86,7 @@ CONV = {'en': 'Conventional train', 'es': 'Tren convencional', 'de': 'Regulärer
 
 
 def tname(r, l):
-    # Klook muestra los trenes convencionales (K, T...) con un código propio que no coincide con el de China Railway: no se publica el número
-    return r[2] if (r[2] and r[2][0] in 'GDCZ') or not CN else CONV[l]
+    return r[2]
 
 
 def cls(code):
@@ -137,8 +141,8 @@ def block(slug, l, d, multi_st):
     L = T[l]; rows = sorted(d['rows'], key=lambda r: r[0]); n = len(rows)
     fast = min(r[1] for r in rows)
     summ = ''.join(f'<div><b>{v}</b><span>{k}</span></div>' for k, v in zip(L['sum'], [str(n), dur(fast, l), rows[0][0], rows[-1][0]]))
-    # por tipo de tren (palabra antes del número; en China, la letra del número de tren: G, D, C, Z, T, K)
-    def typ(r): return (r[2][0] if r[2][0] in 'GDCZ' else CONV[l]) if d.get('cn') else (re.sub(r'\s*\d+$', '', r[2]) or r[2])
+    # por tipo de tren (palabra antes del número; en China, la letra del número de tren)
+    def typ(r): return (f'{r[2][0]} · {LETRA[r[2][0]]}' if r[2][0] in LETRA else CONV[l]) if d.get('cn') else (re.sub(r'\s*\d+$', '', r[2]) or r[2])
     by = collections.OrderedDict()
     for r in sorted(rows, key=lambda r: r[1]): by.setdefault(typ(r), [])
     for r in rows: by[typ(r)].append(r)
@@ -162,7 +166,7 @@ def block(slug, l, d, multi_st):
         seen = []; [seen.append(r) for r in sorted(keyr, key=lambda r: r[0]) if r not in seen]
         out += (f'<h3>{L["key"]}</h3><div class="dep-wrap"><table>{head}<tbody>{"".join(rowhtml(r, l, fast, multi_st) for r in seen)}</tbody></table></div>'
                 f'<details data-deps="/assets/data/deps/{slug}.json" data-l="{l}" data-conv="{CONV[l]}"><summary>{L["all"].format(n=n)}</summary><div class="dep-wrap"><table>{head}<tbody><tr><td colspan="4">{L["load"]}</td></tr></tbody></table></div></details>')
-    return out + f'<p class="dep-note">{L["note"]}</p></section>\n    '
+    return out + f'<p class="dep-note">{(NOTE_CN if d.get("cn") else NOTE_JP)[l]}</p></section>\n    '
 
 
 def main():
@@ -180,7 +184,7 @@ def main():
         multi = d['cn'] and len({r[4] for r in d['rows'] if len(r) > 4}) > 1
         if len(d['rows']) > 25 and not a.dry:
             rows = sorted(d['rows'], key=lambda r: r[0])
-            json.dump({'fast': min(r[1] for r in rows), 'rows': [[r[0], r[1], r[2] if (not d['cn'] or r[2][0] in 'GDCZ') else ''] + ([r[4]] if multi and len(r) > 4 else []) for r in rows]},
+            json.dump({'fast': min(r[1] for r in rows), 'rows': [[r[0], r[1], r[2]] + ([r[4]] if multi and len(r) > 4 else []) for r in rows]},
                       open(os.path.join(ROOT, 'assets/data/deps', slug + '.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
             files += 1
         for l in a.langs.split(','):
