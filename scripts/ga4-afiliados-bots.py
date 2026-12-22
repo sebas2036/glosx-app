@@ -18,7 +18,8 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 DRY = '--dry' in sys.argv
-MARCA = '/* glosx-aff v1 */'
+MARCA = '/* glosx-aff v2 */'  # v2 (21-dic-2026): Tiqets, Radical Storage, Klook Laponia, rentacar y booking
+VIEJO = re.compile(r'/\* glosx-aff v\d+ \*/.*?(?=/\* GA4 se carga|</script>)', re.S)  # bloque de una versión anterior
 
 # Robots + evento de afiliado. Va antes del cargador de GA4; gtag() se define más abajo en la página y se
 # usa recién al hacer clic. Las colas (dataLayer) de un robot nunca se envían porque gtag.js no se carga.
@@ -28,7 +29,8 @@ TRACK = (
     'var P={"europe-train":["omio","train"],"redirect":["omio","train"],"klook-train":["klook","train"],"klook-china-train":["klook","train"],'
     '"klook-jrpass":["klook","pass"],"klook-hotel":["klook","hotel"],"klook-experiences":["klook","tour"],"klook-activity":["klook","tour"],'
     '"trip-hotel":["trip","hotel"],"booking-hotel":["booking","hotel"],"rakuten-hotel":["rakuten","hotel"],"yesim":["yesim","esim"],'
-    '"kiwitaxi":["kiwitaxi","taxi"],"getyourguide":["getyourguide","tour"]};'
+    '"kiwitaxi":["kiwitaxi","taxi"],"getyourguide":["getyourguide","tour"],"tiqets":["tiqets","tickets"],"storage":["radicalstorage","storage"],'
+    '"klook-lapland":["klook","tour"],"rentacar":["economybookings","car"],"booking":["booking","hotel"]};'
     'function id(){return Math.random().toString(36).slice(2,8)+Date.now().toString(36).slice(-4)}'
     'window.glosxAff=function(h){try{var x=new URL(h,location.href),m=x.pathname.match(/\\/affiliate\\/([a-z0-9-]+)/);'
     'if(!m||x.searchParams.get("cid"))return h;var c=id();x.searchParams.set("cid",c);var p=P[m[1]]||[m[1],"other"],'
@@ -57,7 +59,7 @@ HOME_ANCLA = '  <script>\n    (function () {\n      var done = false, evs ='
 
 def main():
     assert LAZY_NUEVO != LAZY_VIEJO and LAZY_NUEVO.count(MARCA) == 1
-    cambiadas = ya = sin = 0
+    cambiadas = ya = sin = actualizadas = 0
     portadas = []
     for d, dirs, fs in os.walk(ROOT):
         rel = os.path.relpath(d, ROOT)
@@ -74,7 +76,10 @@ def main():
             if MARCA in t:
                 ya += 1
                 continue
-            if LAZY_VIEJO in t:
+            if VIEJO.search(t):  # ya tenía el bloque de una versión anterior: se cambia solo el bloque
+                n = VIEJO.sub(lambda m: TRACK, t, count=1)
+                actualizadas += 1
+            elif LAZY_VIEJO in t:
                 n = t.replace(LAZY_VIEJO, LAZY_NUEVO, 1)
             elif HOME_GO in t and HOME_ANCLA in t:
                 n = t.replace(HOME_GO, HOME_GO_NUEVO, 1).replace(HOME_ANCLA, '  <script>' + TRACK + '</script>\n' + HOME_ANCLA, 1)
@@ -86,7 +91,7 @@ def main():
             cambiadas += 1
             if not DRY:
                 open(p, 'w', encoding='utf8').write(n)
-    print(f'cambiadas {cambiadas} (portadas: {len(portadas)} {portadas}) · ya estaban {ya} · sin cargador conocido {sin}' + (' [prueba, sin escribir]' if DRY else ''))
+    print(f'cambiadas {cambiadas} (de versión anterior: {actualizadas}; portadas: {len(portadas)} {portadas}) · ya estaban {ya} · sin cargador conocido {sin}' + (' [prueba, sin escribir]' if DRY else ''))
 
 
 if __name__ == '__main__':
