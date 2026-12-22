@@ -21,5 +21,5 @@ CHINA = dict(
   more=[('blog-china-train-guide.html', '中国火车指南'), ('blog-china-day-trips-by-train.html', '中国火车一日游'), ('blog-china-scenic-train-rides.html', '中国风景火车之旅')],
   all_guides='全部线路指南：欧洲、日本和中国',
   h_data='开放数据集与引用',
-  data='中国 {n} 条高铁线路（G、D 和 C 字头列车，2026 年）的时刻表摘要和主要车站，已作为开放的 CSV 数据集发布在 Zenodo：<a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI：10.5281/zenodo.24758100</a>（CC BY 4.0）。',
+  data='中国 {n} 条高铁线路（2027 年时刻表）的时刻表摘要和主要车站，已作为开放的 CSV 数据集发布在 Zenodo：<a href="https://doi.org/10.5281/zenodo.24758097" rel="noopener">DOI：10.5281/zenodo.24758097</a>（CC BY 4.0）。',
 )

@@ -21,5 +21,5 @@ CHINA = dict(
   more=[('blog-china-train-guide.html', 'Guide du train en Chine'), ('blog-china-day-trips-by-train.html', 'Excursions d&rsquo;une journée en train en Chine'), ('blog-china-scenic-train-rides.html', 'Trajets en train panoramiques en Chine')],
   all_guides='Tous les guides d&rsquo;itinéraires : Europe, Japon et Chine',
   h_data='Jeu de données ouvert et citation',
-  data='Les résumés d&rsquo;horaires et les gares principales de {n} corridors ferroviaires à grande vitesse en Chine (trains G, D et C, 2026) sont publiés sous forme de jeu de données CSV ouvert sur Zenodo : <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI : 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+  data='Les résumés d&rsquo;horaires et les gares principales de {n} corridors ferroviaires à grande vitesse en Chine (horaires 2027) sont publiés sous forme de jeu de données CSV ouvert sur Zenodo : <a href="https://doi.org/10.5281/zenodo.24758097" rel="noopener">DOI : 10.5281/zenodo.24758097</a> (CC BY 4.0).',
 )

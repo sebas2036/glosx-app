@@ -21,5 +21,5 @@ CHINA = dict(
   more=[('blog-china-train-guide.html', 'Guida ai treni in Cina'), ('blog-china-day-trips-by-train.html', 'Gite di un giorno in treno in Cina'), ('blog-china-scenic-train-rides.html', 'Viaggi in treno panoramici in Cina')],
   all_guides='Tutte le guide alle tratte: Europa, Giappone e Cina',
   h_data='Dataset aperto e citazione',
-  data='I riepiloghi degli orari e le stazioni principali di {n} corridoi ferroviari ad alta velocità in Cina (treni G, D e C, 2026) sono pubblicati come dataset CSV aperto su Zenodo: <a href="https://doi.org/10.5281/zenodo.24758100" rel="noopener">DOI: 10.5281/zenodo.24758100</a> (CC BY 4.0).',
+  data='I riepiloghi degli orari e le stazioni principali di {n} corridoi ferroviari ad alta velocità in Cina (orario 2027) sono pubblicati come dataset CSV aperto su Zenodo: <a href="https://doi.org/10.5281/zenodo.24758097" rel="noopener">DOI: 10.5281/zenodo.24758097</a> (CC BY 4.0).',
 )
