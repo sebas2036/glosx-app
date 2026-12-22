@@ -9,7 +9,7 @@ El zip (~290 MB) no va al repositorio.
 import csv, io, json, sys, zipfile, unicodedata, datetime, statistics, collections, itertools
 
 ZIP, OUT = sys.argv[1], sys.argv[2]
-REF = {'weekday': datetime.date(2026, 12, 1), 'saturday': datetime.date(2026, 12, 5), 'sunday': datetime.date(2026, 12, 6)}   # semana normal: a fines de octubre hay obras (p. ej. sin trenes Visp–Zermatt)
+REF = {'weekday': datetime.date(2027, 1, 12), 'saturday': datetime.date(2027, 1, 16), 'sunday': datetime.date(2027, 1, 17)}   # semana normal: a fines de octubre hay obras (p. ej. sin trenes Visp–Zermatt)
 norm = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn').strip()
 # nombre de estación en el GTFS (normalizado) -> nombre que mostramos
 STATIONS = {
@@ -92,6 +92,6 @@ for (a, b), byk in sorted(res.items()):
         rec[k] = {'n': len(deps), 'first': fmt(deps[0]), 'last': fmt(deps[-1]), 'fastest_min': min(durs), 'median_min': int(statistics.median(durs))}
     if 'weekday' in rec and rec['weekday']['n'] >= 1: out.append(rec)
 dates = [r['start_date'] for r in cal.values()] + [d for v in cd.values() for d in v]
-json.dump({'source': {'name': 'SBB / opentransportdata.swiss', 'url': 'https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020', 'file': ZIP.rsplit('/', 1)[-1]},
+json.dump({'source': {'name': 'SBB / opentransportdata.swiss', 'url': 'https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020', 'file': ZIP.rsplit('/', 1)[-1]},
            'reference_week': {k: v.isoformat() for k, v in REF.items()}, 'pairs': out}, open(OUT, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print('pares con tren directo:', len(out))

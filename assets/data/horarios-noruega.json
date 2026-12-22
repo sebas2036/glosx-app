@@ -6,27 +6,27 @@
   "file": "entur_gtfs.zip"
  },
  "reference_week": {
-  "weekday": "2026-12-01",
-  "saturday": "2026-12-05",
-  "sunday": "2026-12-06"
+  "weekday": "2027-02-16",
+  "saturday": "2027-02-20",
+  "sunday": "2027-02-21"
  },
  "pairs": [
   {
    "from": "Bergen",
    "to": "Drammen",
    "weekday": {
-    "n": 5,
-    "first": "08:08",
+    "n": 6,
+    "first": "06:19",
     "last": "23:01",
-    "fastest_min": 373,
-    "median_min": 399
+    "fastest_min": 369,
+    "median_min": 389
    },
    "saturday": {
-    "n": 3,
-    "first": "08:08",
+    "n": 4,
+    "first": "06:19",
     "last": "15:38",
-    "fastest_min": 373,
-    "median_min": 379
+    "fastest_min": 369,
+    "median_min": 376
    },
    "sunday": {
     "n": 5,
@@ -40,18 +40,18 @@
    "from": "Bergen",
    "to": "Finse",
    "weekday": {
-    "n": 5,
-    "first": "08:08",
+    "n": 6,
+    "first": "06:19",
     "last": "23:01",
-    "fastest_min": 141,
-    "median_min": 149
+    "fastest_min": 137,
+    "median_min": 147
    },
    "saturday": {
-    "n": 3,
-    "first": "08:08",
+    "n": 4,
+    "first": "06:19",
     "last": "15:38",
-    "fastest_min": 141,
-    "median_min": 146
+    "fastest_min": 137,
+    "median_min": 143
    },
    "sunday": {
     "n": 5,
@@ -65,18 +65,18 @@
    "from": "Bergen",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
-    "first": "08:08",
+    "n": 6,
+    "first": "06:19",
     "last": "23:01",
-    "fastest_min": 179,
-    "median_min": 191
+    "fastest_min": 174,
+    "median_min": 189
    },
    "saturday": {
-    "n": 3,
-    "first": "08:08",
+    "n": 4,
+    "first": "06:19",
     "last": "15:38",
-    "fastest_min": 179,
-    "median_min": 187
+    "fastest_min": 174,
+    "median_min": 183
    },
    "sunday": {
     "n": 5,
@@ -90,18 +90,18 @@
    "from": "Bergen",
    "to": "Myrdal",
    "weekday": {
-    "n": 9,
-    "first": "08:08",
+    "n": 10,
+    "first": "06:19",
     "last": "23:01",
-    "fastest_min": 112,
-    "median_min": 131
+    "fastest_min": 111,
+    "median_min": 126
    },
    "saturday": {
-    "n": 7,
-    "first": "08:08",
+    "n": 8,
+    "first": "06:19",
     "last": "16:19",
-    "fastest_min": 112,
-    "median_min": 134
+    "fastest_min": 111,
+    "median_min": 127
    },
    "sunday": {
     "n": 9,
@@ -115,43 +115,43 @@
    "from": "Bergen",
    "to": "Oslo S",
    "weekday": {
-    "n": 5,
-    "first": "08:08",
+    "n": 6,
+    "first": "06:19",
     "last": "23:01",
-    "fastest_min": 409,
-    "median_min": 436
+    "fastest_min": 405,
+    "median_min": 425
    },
    "saturday": {
-    "n": 3,
-    "first": "08:08",
+    "n": 4,
+    "first": "06:19",
     "last": "15:38",
-    "fastest_min": 409,
-    "median_min": 417
+    "fastest_min": 405,
+    "median_min": 412
    },
    "sunday": {
     "n": 5,
     "first": "08:08",
     "last": "23:01",
-    "fastest_min": 409,
-    "median_min": 436
+    "fastest_min": 408,
+    "median_min": 435
    }
   },
   {
    "from": "Bergen",
    "to": "Voss",
    "weekday": {
-    "n": 23,
+    "n": 24,
     "first": "05:45",
     "last": "00:37",
-    "fastest_min": 69,
-    "median_min": 79
+    "fastest_min": 65,
+    "median_min": 78
    },
    "saturday": {
-    "n": 15,
-    "first": "07:04",
+    "n": 16,
+    "first": "06:19",
     "last": "00:37",
-    "fastest_min": 69,
-    "median_min": 78
+    "fastest_min": 65,
+    "median_min": 77
    },
    "sunday": {
     "n": 17,
@@ -165,74 +165,74 @@
    "from": "Bodø",
    "to": "Fauske",
    "weekday": {
-    "n": 9,
+    "n": 10,
     "first": "07:36",
-    "last": "23:15",
-    "fastest_min": 41,
-    "median_min": 42
+    "last": "23:14",
+    "fastest_min": 42,
+    "median_min": 44
    },
    "saturday": {
-    "n": 3,
-    "first": "12:27",
-    "last": "00:55",
-    "fastest_min": 42,
-    "median_min": 42
+    "n": 4,
+    "first": "12:34",
+    "last": "00:54",
+    "fastest_min": 43,
+    "median_min": 46
    },
    "sunday": {
-    "n": 3,
-    "first": "12:27",
-    "last": "23:15",
-    "fastest_min": 42,
-    "median_min": 43
+    "n": 4,
+    "first": "12:34",
+    "last": "23:14",
+    "fastest_min": 43,
+    "median_min": 46
    }
   },
   {
    "from": "Bodø",
    "to": "Mo i Rana",
    "weekday": {
-    "n": 3,
+    "n": 4,
     "first": "07:36",
-    "last": "17:46",
-    "fastest_min": 168,
-    "median_min": 169
+    "last": "21:10",
+    "fastest_min": 169,
+    "median_min": 180
    },
    "saturday": {
-    "n": 2,
-    "first": "12:27",
-    "last": "17:46",
+    "n": 3,
+    "first": "12:34",
+    "last": "21:10",
     "fastest_min": 169,
-    "median_min": 182
+    "median_min": 189
    },
    "sunday": {
-    "n": 2,
-    "first": "12:27",
-    "last": "17:46",
+    "n": 3,
+    "first": "12:34",
+    "last": "21:10",
     "fastest_min": 169,
-    "median_min": 182
+    "median_min": 189
    }
   },
   {
    "from": "Bodø",
    "to": "Steinkjer",
    "weekday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 474,
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 467,
     "median_min": 474
    },
    "saturday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 474,
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 467,
     "median_min": 474
    },
    "sunday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 474,
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 467,
     "median_min": 474
    }
   },
@@ -240,56 +240,63 @@
    "from": "Bodø",
    "to": "Trondheim Airport",
    "weekday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 560,
-    "median_min": 560
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 553,
+    "median_min": 562
    },
    "saturday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 560,
-    "median_min": 560
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 553,
+    "median_min": 562
    },
    "sunday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 560,
-    "median_min": 560
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 553,
+    "median_min": 562
    }
   },
   {
    "from": "Bodø",
    "to": "Trondheim S",
    "weekday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 586,
-    "median_min": 586
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 579,
+    "median_min": 591
    },
    "saturday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 586,
-    "median_min": 586
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 579,
+    "median_min": 591
    },
    "sunday": {
-    "n": 1,
-    "first": "12:27",
-    "last": "12:27",
-    "fastest_min": 586,
-    "median_min": 586
+    "n": 2,
+    "first": "12:34",
+    "last": "21:10",
+    "fastest_min": 579,
+    "median_min": 591
    }
   },
   {
    "from": "Dombås",
    "to": "Drammen",
    "weekday": {
+    "n": 1,
+    "first": "05:23",
+    "last": "05:23",
+    "fastest_min": 279,
+    "median_min": 279
+   },
+   "saturday": {
     "n": 1,
     "first": "05:23",
     "last": "05:23",
@@ -303,23 +310,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
-    "fastest_min": 157,
-    "median_min": 164
+    "last": "02:17",
+    "fastest_min": 156,
+    "median_min": 162
    },
    "saturday": {
-    "n": 1,
+    "n": 3,
     "first": "05:23",
-    "last": "05:23",
-    "fastest_min": 166,
+    "last": "18:12",
+    "fastest_min": 156,
     "median_min": 166
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 194,
-    "median_min": 194
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 156,
+    "median_min": 162
    }
   },
   {
@@ -328,23 +335,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
+    "last": "02:17",
     "fastest_min": 109,
-    "median_min": 117
+    "median_min": 116
    },
    "saturday": {
-    "n": 1,
+    "n": 3,
     "first": "05:23",
-    "last": "05:23",
+    "last": "18:12",
     "fastest_min": 109,
     "median_min": 109
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 139,
-    "median_min": 139
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 109,
+    "median_min": 116
    }
   },
   {
@@ -353,16 +360,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
+    "last": "02:17",
     "fastest_min": 216,
-    "median_min": 228
+    "median_min": 229
+   },
+   "saturday": {
+    "n": 3,
+    "first": "05:23",
+    "last": "18:12",
+    "fastest_min": 216,
+    "median_min": 231
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 257,
-    "median_min": 257
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 216,
+    "median_min": 229
    }
   },
   {
@@ -371,16 +385,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
+    "last": "02:17",
     "fastest_min": 200,
-    "median_min": 210
+    "median_min": 213
+   },
+   "saturday": {
+    "n": 3,
+    "first": "05:23",
+    "last": "18:12",
+    "fastest_min": 200,
+    "median_min": 214
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 239,
-    "median_min": 239
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 200,
+    "median_min": 213
    }
   },
   {
@@ -389,16 +410,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
+    "last": "02:17",
     "fastest_min": 230,
-    "median_min": 241
+    "median_min": 243
+   },
+   "saturday": {
+    "n": 3,
+    "first": "05:23",
+    "last": "18:12",
+    "fastest_min": 230,
+    "median_min": 243
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 271,
-    "median_min": 271
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 230,
+    "median_min": 245
    }
   },
   {
@@ -407,23 +435,23 @@
    "weekday": {
     "n": 7,
     "first": "05:23",
-    "last": "02:18",
+    "last": "02:17",
     "fastest_min": 28,
     "median_min": 29
    },
    "saturday": {
-    "n": 1,
+    "n": 3,
     "first": "05:23",
-    "last": "05:23",
-    "fastest_min": 31,
-    "median_min": 31
+    "last": "18:12",
+    "fastest_min": 29,
+    "median_min": 30
    },
    "sunday": {
-    "n": 1,
-    "first": "02:18",
-    "last": "02:18",
-    "fastest_min": 36,
-    "median_min": 36
+    "n": 5,
+    "first": "10:54",
+    "last": "02:17",
+    "fastest_min": 28,
+    "median_min": 29
    }
   },
   {
@@ -431,17 +459,24 @@
    "to": "Trondheim S",
    "weekday": {
     "n": 6,
-    "first": "12:02",
+    "first": "12:01",
     "last": "03:36",
-    "fastest_min": 157,
-    "median_min": 161
+    "fastest_min": 155,
+    "median_min": 162
+   },
+   "saturday": {
+    "n": 2,
+    "first": "12:01",
+    "last": "18:14",
+    "fastest_min": 159,
+    "median_min": 160
    },
    "sunday": {
-    "n": 2,
-    "first": "21:58",
+    "n": 5,
+    "first": "12:01",
     "last": "03:36",
-    "fastest_min": 162,
-    "median_min": 173
+    "fastest_min": 155,
+    "median_min": 161
    }
   },
   {
@@ -449,21 +484,21 @@
    "to": "Åndalsnes",
    "weekday": {
     "n": 4,
-    "first": "12:08",
+    "first": "12:05",
     "last": "20:15",
     "fastest_min": 82,
     "median_min": 82
    },
    "saturday": {
     "n": 2,
-    "first": "12:08",
+    "first": "12:05",
     "last": "18:24",
     "fastest_min": 82,
     "median_min": 82
    },
    "sunday": {
     "n": 3,
-    "first": "12:08",
+    "first": "12:05",
     "last": "20:15",
     "fastest_min": 82,
     "median_min": 82
@@ -473,11 +508,11 @@
    "from": "Drammen",
    "to": "Bergen",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "07:00",
     "last": "23:38",
     "fastest_min": 360,
-    "median_min": 378
+    "median_min": 384
    },
    "saturday": {
     "n": 4,
@@ -487,11 +522,11 @@
     "median_min": 375
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "09:00",
     "last": "23:38",
     "fastest_min": 360,
-    "median_min": 384
+    "median_min": 390
    }
   },
   {
@@ -541,49 +576,49 @@
    "from": "Drammen",
    "to": "Finse",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "07:00",
     "last": "23:38",
-    "fastest_min": 214,
-    "median_min": 227
+    "fastest_min": 216,
+    "median_min": 226
    },
    "saturday": {
     "n": 4,
     "first": "07:00",
     "last": "17:00",
-    "fastest_min": 214,
+    "fastest_min": 216,
     "median_min": 226
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "09:00",
     "last": "23:38",
-    "fastest_min": 214,
-    "median_min": 230
+    "fastest_min": 216,
+    "median_min": 227
    }
   },
   {
    "from": "Drammen",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "07:00",
     "last": "23:38",
-    "fastest_min": 173,
-    "median_min": 186
+    "fastest_min": 175,
+    "median_min": 182
    },
    "saturday": {
     "n": 4,
     "first": "07:00",
     "last": "17:00",
-    "fastest_min": 173,
-    "median_min": 181
+    "fastest_min": 175,
+    "median_min": 182
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "09:00",
     "last": "23:38",
-    "fastest_min": 173,
+    "fastest_min": 175,
     "median_min": 186
    }
   },
@@ -597,10 +632,17 @@
     "fastest_min": 106,
     "median_min": 107
    },
+   "saturday": {
+    "n": 17,
+    "first": "06:57",
+    "last": "22:57",
+    "fastest_min": 106,
+    "median_min": 107
+   },
    "sunday": {
-    "n": 7,
-    "first": "17:57",
-    "last": "00:17",
+    "n": 18,
+    "first": "06:57",
+    "last": "23:47",
     "fastest_min": 106,
     "median_min": 107
    }
@@ -659,11 +701,25 @@
    "from": "Drammen",
    "to": "Larvik",
    "weekday": {
-    "n": 22,
+    "n": 23,
+    "first": "05:13",
+    "last": "00:14",
+    "fastest_min": 65,
+    "median_min": 69
+   },
+   "saturday": {
+    "n": 19,
     "first": "06:14",
     "last": "00:14",
-    "fastest_min": 70,
-    "median_min": 77
+    "fastest_min": 65,
+    "median_min": 69
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:14",
+    "last": "00:14",
+    "fastest_min": 65,
+    "median_min": 69
    }
   },
   {
@@ -676,12 +732,19 @@
     "fastest_min": 153,
     "median_min": 164
    },
-   "sunday": {
-    "n": 6,
-    "first": "17:57",
+   "saturday": {
+    "n": 17,
+    "first": "06:57",
     "last": "22:57",
     "fastest_min": 153,
-    "median_min": 156
+    "median_min": 164
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:57",
+    "last": "22:57",
+    "fastest_min": 153,
+    "median_min": 164
    }
   },
   {
@@ -697,14 +760,14 @@
    "saturday": {
     "n": 148,
     "first": "04:02",
-    "last": "00:12",
+    "last": "00:05",
     "fastest_min": 47,
     "median_min": 48
    },
    "sunday": {
-    "n": 147,
+    "n": 146,
     "first": "04:02",
-    "last": "00:17",
+    "last": "00:05",
     "fastest_min": 47,
     "median_min": 48
    }
@@ -713,25 +776,25 @@
    "from": "Drammen",
    "to": "Myrdal",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "07:00",
     "last": "23:38",
-    "fastest_min": 244,
-    "median_min": 255
+    "fastest_min": 243,
+    "median_min": 258
    },
    "saturday": {
     "n": 4,
     "first": "07:00",
     "last": "17:00",
-    "fastest_min": 244,
+    "fastest_min": 243,
     "median_min": 255
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "09:00",
     "last": "23:38",
-    "fastest_min": 244,
-    "median_min": 259
+    "fastest_min": 243,
+    "median_min": 262
    }
   },
   {
@@ -741,20 +804,20 @@
     "n": 118,
     "first": "04:02",
     "last": "23:47",
-    "fastest_min": 58,
+    "fastest_min": 57,
     "median_min": 60
    },
    "saturday": {
     "n": 112,
     "first": "04:02",
-    "last": "00:12",
+    "last": "23:47",
     "fastest_min": 60,
     "median_min": 60
    },
    "sunday": {
-    "n": 112,
+    "n": 111,
     "first": "04:02",
-    "last": "00:17",
+    "last": "23:47",
     "fastest_min": 60,
     "median_min": 60
    }
@@ -763,23 +826,23 @@
    "from": "Drammen",
    "to": "Oslo S",
    "weekday": {
-    "n": 169,
+    "n": 170,
     "first": "04:02",
     "last": "00:05",
     "fastest_min": 31,
     "median_min": 36
    },
    "saturday": {
-    "n": 156,
+    "n": 157,
     "first": "04:02",
-    "last": "00:12",
+    "last": "00:05",
     "fastest_min": 32,
     "median_min": 36
    },
    "sunday": {
-    "n": 157,
+    "n": 156,
     "first": "04:02",
-    "last": "00:17",
+    "last": "00:05",
     "fastest_min": 31,
     "median_min": 36
    }
@@ -807,10 +870,24 @@
    "to": "Sandefjord",
    "weekday": {
     "n": 23,
-    "first": "04:28",
+    "first": "05:13",
     "last": "00:14",
-    "fastest_min": 57,
-    "median_min": 62
+    "fastest_min": 50,
+    "median_min": 55
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:14",
+    "last": "00:14",
+    "fastest_min": 52,
+    "median_min": 55
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:14",
+    "last": "00:14",
+    "fastest_min": 52,
+    "median_min": 55
    }
   },
   {
@@ -842,11 +919,25 @@
    "from": "Drammen",
    "to": "Skien",
    "weekday": {
-    "n": 22,
+    "n": 23,
+    "first": "05:13",
+    "last": "00:14",
+    "fastest_min": 86,
+    "median_min": 91
+   },
+   "saturday": {
+    "n": 19,
     "first": "06:14",
     "last": "00:14",
-    "fastest_min": 91,
-    "median_min": 99
+    "fastest_min": 86,
+    "median_min": 91
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:14",
+    "last": "00:14",
+    "fastest_min": 86,
+    "median_min": 91
    }
   },
   {
@@ -879,21 +970,35 @@
    "to": "Tønsberg",
    "weekday": {
     "n": 23,
-    "first": "04:28",
+    "first": "05:13",
     "last": "00:14",
-    "fastest_min": 35,
-    "median_min": 36
+    "fastest_min": 29,
+    "median_min": 30
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:14",
+    "last": "00:14",
+    "fastest_min": 29,
+    "median_min": 30
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:14",
+    "last": "00:14",
+    "fastest_min": 30,
+    "median_min": 30
    }
   },
   {
    "from": "Drammen",
    "to": "Voss",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "07:00",
     "last": "23:38",
     "fastest_min": 288,
-    "median_min": 303
+    "median_min": 305
    },
    "saturday": {
     "n": 4,
@@ -903,11 +1008,11 @@
     "median_min": 302
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "09:00",
     "last": "23:38",
     "fastest_min": 288,
-    "median_min": 307
+    "median_min": 308
    }
   },
   {
@@ -1066,134 +1171,134 @@
    "weekday": {
     "n": 10,
     "first": "05:55",
-    "last": "21:15",
-    "fastest_min": 39,
-    "median_min": 41
+    "last": "21:08",
+    "fastest_min": 41,
+    "median_min": 42
    },
    "saturday": {
     "n": 3,
     "first": "10:09",
     "last": "02:25",
-    "fastest_min": 40,
+    "fastest_min": 41,
     "median_min": 42
    },
    "sunday": {
     "n": 2,
-    "first": "16:53",
+    "first": "16:56",
     "last": "20:22",
-    "fastest_min": 39,
-    "median_min": 42
+    "fastest_min": 43,
+    "median_min": 44
    }
   },
   {
    "from": "Fauske",
    "to": "Mo i Rana",
    "weekday": {
-    "n": 3,
-    "first": "08:21",
-    "last": "18:28",
-    "fastest_min": 123,
-    "median_min": 127
+    "n": 4,
+    "first": "08:23",
+    "last": "22:02",
+    "fastest_min": 124,
+    "median_min": 133
    },
    "saturday": {
-    "n": 2,
-    "first": "13:16",
-    "last": "18:28",
-    "fastest_min": 127,
-    "median_min": 136
+    "n": 3,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 126,
+    "median_min": 140
    },
    "sunday": {
-    "n": 2,
-    "first": "13:16",
-    "last": "18:28",
-    "fastest_min": 127,
-    "median_min": 136
+    "n": 3,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 126,
+    "median_min": 140
    }
   },
   {
    "from": "Fauske",
    "to": "Steinkjer",
    "weekday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 425,
-    "median_min": 425
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 418,
+    "median_min": 424
    },
    "saturday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 425,
-    "median_min": 425
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 418,
+    "median_min": 424
    },
    "sunday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 425,
-    "median_min": 425
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 418,
+    "median_min": 424
    }
   },
   {
    "from": "Fauske",
    "to": "Trondheim Airport",
    "weekday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 511,
-    "median_min": 511
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 504,
+    "median_min": 512
    },
    "saturday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 511,
-    "median_min": 511
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 504,
+    "median_min": 512
    },
    "sunday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 511,
-    "median_min": 511
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 504,
+    "median_min": 512
    }
   },
   {
    "from": "Fauske",
    "to": "Trondheim S",
    "weekday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 537,
-    "median_min": 537
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 530,
+    "median_min": 541
    },
    "saturday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 537,
-    "median_min": 537
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 530,
+    "median_min": 541
    },
    "sunday": {
-    "n": 1,
-    "first": "13:16",
-    "last": "13:16",
-    "fastest_min": 537,
-    "median_min": 537
+    "n": 2,
+    "first": "13:23",
+    "last": "22:02",
+    "fastest_min": 530,
+    "median_min": 541
    }
   },
   {
    "from": "Finse",
    "to": "Bergen",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "10:50",
     "last": "03:49",
     "fastest_min": 142,
-    "median_min": 149
+    "median_min": 151
    },
    "saturday": {
     "n": 4,
@@ -1203,34 +1308,34 @@
     "median_min": 146
    },
    "sunday": {
-    "n": 5,
+    "n": 6,
     "first": "12:37",
     "last": "03:49",
     "fastest_min": 143,
-    "median_min": 153
+    "median_min": 154
    }
   },
   {
    "from": "Finse",
    "to": "Drammen",
    "weekday": {
-    "n": 5,
-    "first": "10:31",
-    "last": "02:00",
+    "n": 6,
+    "first": "08:38",
+    "last": "01:59",
     "fastest_min": 225,
-    "median_min": 236
+    "median_min": 234
    },
    "saturday": {
-    "n": 3,
-    "first": "10:31",
+    "n": 4,
+    "first": "08:38",
     "last": "18:06",
     "fastest_min": 225,
-    "median_min": 236
+    "median_min": 233
    },
    "sunday": {
     "n": 5,
     "first": "10:31",
-    "last": "02:00",
+    "last": "01:59",
     "fastest_min": 225,
     "median_min": 236
    }
@@ -1239,23 +1344,23 @@
    "from": "Finse",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
-    "first": "10:31",
-    "last": "02:00",
-    "fastest_min": 36,
-    "median_min": 40
+    "n": 6,
+    "first": "08:38",
+    "last": "01:59",
+    "fastest_min": 35,
+    "median_min": 39
    },
    "saturday": {
-    "n": 3,
-    "first": "10:31",
+    "n": 4,
+    "first": "08:38",
     "last": "18:06",
-    "fastest_min": 36,
-    "median_min": 39
+    "fastest_min": 35,
+    "median_min": 37
    },
    "sunday": {
     "n": 5,
     "first": "10:31",
-    "last": "02:00",
+    "last": "01:59",
     "fastest_min": 36,
     "median_min": 40
    }
@@ -1264,7 +1369,7 @@
    "from": "Finse",
    "to": "Myrdal",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "10:50",
     "last": "03:49",
     "fastest_min": 25,
@@ -1278,7 +1383,7 @@
     "median_min": 26
    },
    "sunday": {
-    "n": 5,
+    "n": 6,
     "first": "12:37",
     "last": "03:49",
     "fastest_min": 25,
@@ -1289,50 +1394,50 @@
    "from": "Finse",
    "to": "Oslo S",
    "weekday": {
-    "n": 5,
-    "first": "10:31",
-    "last": "02:00",
-    "fastest_min": 261,
-    "median_min": 274
+    "n": 6,
+    "first": "08:38",
+    "last": "01:59",
+    "fastest_min": 260,
+    "median_min": 270
    },
    "saturday": {
-    "n": 3,
-    "first": "10:31",
+    "n": 4,
+    "first": "08:38",
     "last": "18:06",
-    "fastest_min": 261,
-    "median_min": 274
+    "fastest_min": 260,
+    "median_min": 269
    },
    "sunday": {
     "n": 5,
     "first": "10:31",
-    "last": "02:00",
-    "fastest_min": 261,
-    "median_min": 274
+    "last": "01:59",
+    "fastest_min": 260,
+    "median_min": 273
    }
   },
   {
    "from": "Finse",
    "to": "Voss",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "10:50",
     "last": "03:49",
     "fastest_min": 71,
-    "median_min": 73
+    "median_min": 74
    },
    "saturday": {
     "n": 4,
     "first": "10:50",
     "last": "20:49",
     "fastest_min": 71,
-    "median_min": 72
+    "median_min": 73
    },
    "sunday": {
-    "n": 5,
+    "n": 6,
     "first": "12:37",
     "last": "03:49",
     "fastest_min": 71,
-    "median_min": 72
+    "median_min": 74
    }
   },
   {
@@ -1367,22 +1472,22 @@
     "n": 7,
     "first": "07:09",
     "last": "19:14",
-    "fastest_min": 146,
-    "median_min": 151
+    "fastest_min": 147,
+    "median_min": 152
    },
    "saturday": {
     "n": 6,
     "first": "09:14",
     "last": "19:14",
-    "fastest_min": 146,
-    "median_min": 151
+    "fastest_min": 147,
+    "median_min": 152
    },
    "sunday": {
     "n": 6,
     "first": "09:14",
     "last": "19:14",
-    "fastest_min": 146,
-    "median_min": 151
+    "fastest_min": 147,
+    "median_min": 152
    }
   },
   {
@@ -1414,24 +1519,24 @@
    "from": "Fredrikstad",
    "to": "Moss",
    "weekday": {
-    "n": 23,
+    "n": 24,
     "first": "04:40",
     "last": "22:46",
-    "fastest_min": 22,
+    "fastest_min": 23,
     "median_min": 26
    },
    "saturday": {
-    "n": 19,
+    "n": 20,
     "first": "05:40",
     "last": "22:46",
     "fastest_min": 25,
     "median_min": 26
    },
    "sunday": {
-    "n": 18,
+    "n": 19,
     "first": "06:37",
     "last": "22:46",
-    "fastest_min": 22,
+    "fastest_min": 23,
     "median_min": 26
    }
   },
@@ -1442,7 +1547,7 @@
     "n": 24,
     "first": "04:40",
     "last": "22:46",
-    "fastest_min": 56,
+    "fastest_min": 57,
     "median_min": 60
    },
    "saturday": {
@@ -1456,7 +1561,7 @@
     "n": 19,
     "first": "06:37",
     "last": "22:46",
-    "fastest_min": 56,
+    "fastest_min": 57,
     "median_min": 60
    }
   },
@@ -1464,74 +1569,74 @@
    "from": "Geilo",
    "to": "Bergen",
    "weekday": {
-    "n": 5,
-    "first": "09:59",
+    "n": 6,
+    "first": "10:01",
     "last": "03:07",
-    "fastest_min": 184,
+    "fastest_min": 182,
     "median_min": 193
    },
    "saturday": {
     "n": 4,
-    "first": "09:59",
-    "last": "20:11",
-    "fastest_min": 184,
-    "median_min": 190
+    "first": "10:01",
+    "last": "20:10",
+    "fastest_min": 182,
+    "median_min": 189
    },
    "sunday": {
-    "n": 5,
-    "first": "11:56",
+    "n": 6,
+    "first": "11:58",
     "last": "03:07",
-    "fastest_min": 184,
-    "median_min": 196
+    "fastest_min": 182,
+    "median_min": 197
    }
   },
   {
    "from": "Geilo",
    "to": "Drammen",
    "weekday": {
-    "n": 5,
-    "first": "11:12",
-    "last": "02:42",
+    "n": 6,
+    "first": "09:15",
+    "last": "02:41",
     "fastest_min": 183,
     "median_min": 194
    },
    "saturday": {
-    "n": 3,
-    "first": "11:12",
+    "n": 4,
+    "first": "09:15",
     "last": "18:48",
     "fastest_min": 183,
     "median_min": 195
    },
    "sunday": {
     "n": 5,
-    "first": "11:12",
-    "last": "02:42",
+    "first": "11:09",
+    "last": "02:41",
     "fastest_min": 183,
-    "median_min": 194
+    "median_min": 195
    }
   },
   {
    "from": "Geilo",
    "to": "Finse",
    "weekday": {
-    "n": 5,
-    "first": "09:59",
+    "n": 6,
+    "first": "10:01",
     "last": "03:07",
-    "fastest_min": 36,
+    "fastest_min": 37,
     "median_min": 40
    },
    "saturday": {
     "n": 4,
-    "first": "09:59",
-    "last": "20:11",
-    "fastest_min": 36,
+    "first": "10:01",
+    "last": "20:10",
+    "fastest_min": 37,
     "median_min": 40
    },
    "sunday": {
-    "n": 5,
-    "first": "11:56",
+    "n": 6,
+    "first": "11:58",
     "last": "03:07",
-    "fastest_min": 36,
+    "fastest_min": 37,
     "median_min": 40
    }
   },
@@ -1539,75 +1644,75 @@
    "from": "Geilo",
    "to": "Myrdal",
    "weekday": {
-    "n": 5,
-    "first": "09:59",
+    "n": 6,
+    "first": "10:01",
     "last": "03:07",
-    "fastest_min": 64,
-    "median_min": 72
+    "fastest_min": 65,
+    "median_min": 71
    },
    "saturday": {
     "n": 4,
-    "first": "09:59",
-    "last": "20:11",
-    "fastest_min": 64,
-    "median_min": 70
+    "first": "10:01",
+    "last": "20:10",
+    "fastest_min": 65,
+    "median_min": 68
    },
    "sunday": {
-    "n": 5,
-    "first": "11:56",
+    "n": 6,
+    "first": "11:58",
     "last": "03:07",
-    "fastest_min": 64,
-    "median_min": 72
+    "fastest_min": 65,
+    "median_min": 71
    }
   },
   {
    "from": "Geilo",
    "to": "Oslo S",
    "weekday": {
-    "n": 5,
-    "first": "11:12",
-    "last": "02:42",
-    "fastest_min": 219,
-    "median_min": 232
+    "n": 6,
+    "first": "09:15",
+    "last": "02:41",
+    "fastest_min": 218,
+    "median_min": 231
    },
    "saturday": {
-    "n": 3,
-    "first": "11:12",
+    "n": 4,
+    "first": "09:15",
     "last": "18:48",
-    "fastest_min": 219,
-    "median_min": 233
+    "fastest_min": 218,
+    "median_min": 232
    },
    "sunday": {
     "n": 5,
-    "first": "11:12",
-    "last": "02:42",
-    "fastest_min": 219,
-    "median_min": 232
+    "first": "11:09",
+    "last": "02:41",
+    "fastest_min": 218,
+    "median_min": 233
    }
   },
   {
    "from": "Geilo",
    "to": "Voss",
    "weekday": {
-    "n": 5,
-    "first": "09:59",
+    "n": 6,
+    "first": "10:01",
     "last": "03:07",
     "fastest_min": 110,
-    "median_min": 118
+    "median_min": 120
    },
    "saturday": {
     "n": 4,
-    "first": "09:59",
-    "last": "20:11",
+    "first": "10:01",
+    "last": "20:10",
     "fastest_min": 110,
     "median_min": 117
    },
    "sunday": {
-    "n": 5,
-    "first": "11:56",
+    "n": 6,
+    "first": "11:58",
     "last": "03:07",
     "fastest_min": 110,
-    "median_min": 118
+    "median_min": 119
    }
   },
   {
@@ -1640,24 +1745,24 @@
    "to": "Fredrikstad",
    "weekday": {
     "n": 8,
-    "first": "06:14",
-    "last": "20:10",
-    "fastest_min": 147,
-    "median_min": 151
+    "first": "06:08",
+    "last": "20:08",
+    "fastest_min": 153,
+    "median_min": 155
    },
    "saturday": {
     "n": 7,
-    "first": "08:10",
-    "last": "20:10",
-    "fastest_min": 146,
-    "median_min": 152
+    "first": "08:08",
+    "last": "20:08",
+    "fastest_min": 153,
+    "median_min": 155
    },
    "sunday": {
     "n": 6,
-    "first": "10:14",
-    "last": "20:10",
-    "fastest_min": 147,
-    "median_min": 151
+    "first": "10:08",
+    "last": "20:08",
+    "fastest_min": 153,
+    "median_min": 155
    }
   },
   {
@@ -1665,24 +1770,24 @@
    "to": "Halden",
    "weekday": {
     "n": 8,
-    "first": "06:14",
-    "last": "20:10",
-    "fastest_min": 115,
-    "median_min": 117
+    "first": "06:08",
+    "last": "20:08",
+    "fastest_min": 121,
+    "median_min": 121
    },
    "saturday": {
     "n": 7,
-    "first": "08:10",
-    "last": "20:10",
-    "fastest_min": 114,
-    "median_min": 119
+    "first": "08:08",
+    "last": "20:08",
+    "fastest_min": 121,
+    "median_min": 121
    },
    "sunday": {
     "n": 6,
-    "first": "10:14",
-    "last": "20:10",
-    "fastest_min": 115,
-    "median_min": 117
+    "first": "10:08",
+    "last": "20:08",
+    "fastest_min": 121,
+    "median_min": 121
    }
   },
   {
@@ -1690,24 +1795,24 @@
    "to": "Moss",
    "weekday": {
     "n": 8,
-    "first": "06:14",
-    "last": "20:10",
-    "fastest_min": 174,
-    "median_min": 180
+    "first": "06:08",
+    "last": "20:08",
+    "fastest_min": 180,
+    "median_min": 184
    },
    "saturday": {
     "n": 7,
-    "first": "08:10",
-    "last": "20:10",
-    "fastest_min": 173,
-    "median_min": 181
+    "first": "08:08",
+    "last": "20:08",
+    "fastest_min": 180,
+    "median_min": 184
    },
    "sunday": {
     "n": 6,
-    "first": "10:14",
-    "last": "20:10",
-    "fastest_min": 174,
-    "median_min": 180
+    "first": "10:08",
+    "last": "20:08",
+    "fastest_min": 180,
+    "median_min": 184
    }
   },
   {
@@ -1715,24 +1820,24 @@
    "to": "Oslo S",
    "weekday": {
     "n": 8,
-    "first": "06:14",
-    "last": "20:10",
-    "fastest_min": 210,
-    "median_min": 213
+    "first": "06:08",
+    "last": "20:08",
+    "fastest_min": 216,
+    "median_min": 217
    },
    "saturday": {
     "n": 7,
-    "first": "08:10",
-    "last": "20:10",
-    "fastest_min": 209,
-    "median_min": 214
+    "first": "08:08",
+    "last": "20:08",
+    "fastest_min": 216,
+    "median_min": 217
    },
    "sunday": {
     "n": 6,
-    "first": "10:14",
-    "last": "20:10",
-    "fastest_min": 210,
-    "median_min": 213
+    "first": "10:08",
+    "last": "20:08",
+    "fastest_min": 216,
+    "median_min": 217
    }
   },
   {
@@ -1767,22 +1872,22 @@
     "n": 7,
     "first": "07:47",
     "last": "19:47",
-    "fastest_min": 113,
-    "median_min": 118
+    "fastest_min": 114,
+    "median_min": 119
    },
    "saturday": {
     "n": 6,
     "first": "09:47",
     "last": "19:47",
-    "fastest_min": 113,
-    "median_min": 118
+    "fastest_min": 114,
+    "median_min": 119
    },
    "sunday": {
     "n": 6,
     "first": "09:47",
     "last": "19:47",
-    "fastest_min": 113,
-    "median_min": 118
+    "fastest_min": 114,
+    "median_min": 119
    }
   },
   {
@@ -1841,16 +1946,23 @@
    "weekday": {
     "n": 7,
     "first": "09:12",
-    "last": "00:25",
+    "last": "00:28",
     "fastest_min": 162,
-    "median_min": 173
+    "median_min": 172
+   },
+   "saturday": {
+    "n": 2,
+    "first": "09:12",
+    "last": "15:14",
+    "fastest_min": 166,
+    "median_min": 171
    },
    "sunday": {
-    "n": 3,
-    "first": "19:13",
-    "last": "00:25",
+    "n": 6,
+    "first": "09:12",
+    "last": "00:28",
     "fastest_min": 162,
-    "median_min": 162
+    "median_min": 171
    }
   },
   {
@@ -1863,11 +1975,18 @@
     "fastest_min": 104,
     "median_min": 111
    },
-   "sunday": {
-    "n": 4,
-    "first": "19:09",
+   "saturday": {
+    "n": 17,
+    "first": "06:18",
     "last": "22:11",
-    "fastest_min": 111,
+    "fastest_min": 104,
+    "median_min": 111
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:18",
+    "last": "22:11",
+    "fastest_min": 104,
     "median_min": 111
    }
   },
@@ -1878,8 +1997,8 @@
     "n": 1,
     "first": "04:24",
     "last": "04:24",
-    "fastest_min": 201,
-    "median_min": 201
+    "fastest_min": 182,
+    "median_min": 182
    }
   },
   {
@@ -1893,14 +2012,14 @@
     "median_min": 49
    },
    "saturday": {
-    "n": 17,
+    "n": 19,
     "first": "08:52",
     "last": "00:45",
     "fastest_min": 45,
     "median_min": 49
    },
    "sunday": {
-    "n": 19,
+    "n": 22,
     "first": "08:52",
     "last": "00:45",
     "fastest_min": 45,
@@ -1917,11 +2036,18 @@
     "fastest_min": 51,
     "median_min": 64
    },
-   "sunday": {
-    "n": 4,
-    "first": "19:09",
+   "saturday": {
+    "n": 19,
+    "first": "06:18",
     "last": "22:11",
-    "fastest_min": 64,
+    "fastest_min": 57,
+    "median_min": 64
+   },
+   "sunday": {
+    "n": 21,
+    "first": "06:18",
+    "last": "22:11",
+    "fastest_min": 51,
     "median_min": 64
    }
   },
@@ -1933,13 +2059,20 @@
     "first": "04:24",
     "last": "22:11",
     "fastest_min": 37,
+    "median_min": 49
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:18",
+    "last": "22:11",
+    "fastest_min": 42,
     "median_min": 50
    },
    "sunday": {
-    "n": 4,
-    "first": "19:09",
+    "n": 21,
+    "first": "06:18",
     "last": "22:11",
-    "fastest_min": 50,
+    "fastest_min": 37,
     "median_min": 50
    }
   },
@@ -1953,11 +2086,18 @@
     "fastest_min": 64,
     "median_min": 75
    },
-   "sunday": {
-    "n": 4,
-    "first": "19:09",
+   "saturday": {
+    "n": 19,
+    "first": "06:18",
     "last": "22:11",
-    "fastest_min": 75,
+    "fastest_min": 68,
+    "median_min": 75
+   },
+   "sunday": {
+    "n": 21,
+    "first": "06:18",
+    "last": "22:11",
+    "fastest_min": 64,
     "median_min": 75
    }
   },
@@ -1967,16 +2107,23 @@
    "weekday": {
     "n": 7,
     "first": "09:12",
-    "last": "00:25",
+    "last": "00:28",
     "fastest_min": 130,
-    "median_min": 142
+    "median_min": 141
+   },
+   "saturday": {
+    "n": 2,
+    "first": "09:12",
+    "last": "15:14",
+    "fastest_min": 133,
+    "median_min": 137
    },
    "sunday": {
-    "n": 3,
-    "first": "19:13",
-    "last": "00:25",
+    "n": 6,
+    "first": "09:12",
+    "last": "00:28",
     "fastest_min": 130,
-    "median_min": 131
+    "median_min": 137
    }
   },
   {
@@ -1987,7 +2134,7 @@
     "first": "08:11",
     "last": "20:11",
     "fastest_min": 206,
-    "median_min": 208
+    "median_min": 209
    },
    "saturday": {
     "n": 2,
@@ -2001,7 +2148,7 @@
     "first": "12:11",
     "last": "20:11",
     "fastest_min": 206,
-    "median_min": 208
+    "median_min": 209
    }
   },
   {
@@ -2011,8 +2158,8 @@
     "n": 1,
     "first": "04:24",
     "last": "04:24",
-    "fastest_min": 180,
-    "median_min": 180
+    "fastest_min": 164,
+    "median_min": 164
    }
   },
   {
@@ -2022,8 +2169,8 @@
     "n": 1,
     "first": "04:24",
     "last": "04:24",
-    "fastest_min": 223,
-    "median_min": 223
+    "fastest_min": 207,
+    "median_min": 207
    }
   },
   {
@@ -2032,23 +2179,23 @@
    "weekday": {
     "n": 8,
     "first": "09:12",
-    "last": "00:25",
-    "fastest_min": 327,
-    "median_min": 343
+    "last": "00:28",
+    "fastest_min": 328,
+    "median_min": 341
    },
    "saturday": {
-    "n": 1,
-    "first": "16:08",
+    "n": 3,
+    "first": "09:12",
     "last": "16:08",
-    "fastest_min": 378,
-    "median_min": 378
+    "fastest_min": 328,
+    "median_min": 341
    },
    "sunday": {
-    "n": 4,
-    "first": "12:11",
-    "last": "00:25",
-    "fastest_min": 327,
-    "median_min": 376
+    "n": 7,
+    "first": "09:12",
+    "last": "00:28",
+    "fastest_min": 328,
+    "median_min": 341
    }
   },
   {
@@ -2058,8 +2205,8 @@
     "n": 1,
     "first": "04:24",
     "last": "04:24",
-    "fastest_min": 153,
-    "median_min": 153
+    "fastest_min": 139,
+    "median_min": 139
    }
   },
   {
@@ -2417,10 +2564,24 @@
    "to": "Drammen",
    "weekday": {
     "n": 23,
-    "first": "04:31",
-    "last": "23:32",
-    "fastest_min": 73,
-    "median_min": 73
+    "first": "04:37",
+    "last": "23:37",
+    "fastest_min": 68,
+    "median_min": 68
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:34",
+    "last": "22:37",
+    "fastest_min": 68,
+    "median_min": 68
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:36",
+    "last": "23:37",
+    "fastest_min": 68,
+    "median_min": 68
    }
   },
   {
@@ -2428,10 +2589,17 @@
    "to": "Hamar",
    "weekday": {
     "n": 1,
-    "first": "22:32",
-    "last": "22:32",
-    "fastest_min": 185,
-    "median_min": 185
+    "first": "22:37",
+    "last": "22:37",
+    "fastest_min": 180,
+    "median_min": 180
+   },
+   "sunday": {
+    "n": 1,
+    "first": "22:37",
+    "last": "22:37",
+    "fastest_min": 180,
+    "median_min": 180
    }
   },
   {
@@ -2439,10 +2607,10 @@
    "to": "Lillehammer",
    "weekday": {
     "n": 1,
-    "first": "22:32",
-    "last": "22:32",
-    "fastest_min": 232,
-    "median_min": 232
+    "first": "22:37",
+    "last": "22:37",
+    "fastest_min": 227,
+    "median_min": 227
    }
   },
   {
@@ -2450,10 +2618,24 @@
    "to": "Lillestrøm",
    "weekday": {
     "n": 20,
-    "first": "04:31",
-    "last": "22:32",
-    "fastest_min": 122,
-    "median_min": 122
+    "first": "04:37",
+    "last": "22:37",
+    "fastest_min": 110,
+    "median_min": 117
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:34",
+    "last": "22:37",
+    "fastest_min": 117,
+    "median_min": 117
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:36",
+    "last": "22:37",
+    "fastest_min": 117,
+    "median_min": 117
    }
   },
   {
@@ -2461,10 +2643,24 @@
    "to": "Oslo Airport",
    "weekday": {
     "n": 20,
-    "first": "04:31",
-    "last": "22:32",
-    "fastest_min": 135,
-    "median_min": 135
+    "first": "04:37",
+    "last": "22:37",
+    "fastest_min": 128,
+    "median_min": 130
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:34",
+    "last": "22:37",
+    "fastest_min": 130,
+    "median_min": 130
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:36",
+    "last": "22:37",
+    "fastest_min": 130,
+    "median_min": 130
    }
   },
   {
@@ -2472,10 +2668,24 @@
    "to": "Oslo S",
    "weekday": {
     "n": 24,
-    "first": "04:31",
-    "last": "22:32",
-    "fastest_min": 106,
-    "median_min": 109
+    "first": "04:37",
+    "last": "22:37",
+    "fastest_min": 94,
+    "median_min": 104
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:34",
+    "last": "22:37",
+    "fastest_min": 104,
+    "median_min": 104
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:36",
+    "last": "22:37",
+    "fastest_min": 104,
+    "median_min": 104
    }
   },
   {
@@ -2483,23 +2693,23 @@
    "to": "Sandefjord",
    "weekday": {
     "n": 25,
-    "first": "04:31",
-    "last": "23:32",
-    "fastest_min": 12,
+    "first": "04:37",
+    "last": "23:37",
+    "fastest_min": 13,
     "median_min": 13
    },
    "saturday": {
     "n": 18,
-    "first": "05:32",
-    "last": "23:02",
-    "fastest_min": 12,
+    "first": "05:34",
+    "last": "22:37",
+    "fastest_min": 13,
     "median_min": 13
    },
    "sunday": {
     "n": 18,
-    "first": "06:29",
-    "last": "00:02",
-    "fastest_min": 12,
+    "first": "06:36",
+    "last": "23:37",
+    "fastest_min": 13,
     "median_min": 13
    }
   },
@@ -2508,23 +2718,23 @@
    "to": "Skien",
    "weekday": {
     "n": 25,
-    "first": "07:16",
-    "last": "01:25",
-    "fastest_min": 19,
+    "first": "06:27",
+    "last": "01:20",
+    "fastest_min": 20,
     "median_min": 20
    },
    "saturday": {
     "n": 19,
-    "first": "08:03",
-    "last": "01:55",
-    "fastest_min": 19,
+    "first": "07:27",
+    "last": "01:20",
+    "fastest_min": 20,
     "median_min": 20
    },
    "sunday": {
     "n": 17,
-    "first": "10:03",
-    "last": "01:55",
-    "fastest_min": 19,
+    "first": "09:25",
+    "last": "01:20",
+    "fastest_min": 20,
     "median_min": 20
    }
   },
@@ -2533,10 +2743,24 @@
    "to": "Tønsberg",
    "weekday": {
     "n": 25,
-    "first": "04:31",
-    "last": "23:32",
+    "first": "04:37",
+    "last": "23:37",
+    "fastest_min": 33,
+    "median_min": 34
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:34",
+    "last": "22:37",
     "fastest_min": 34,
-    "median_min": 35
+    "median_min": 34
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:36",
+    "last": "23:37",
+    "fastest_min": 34,
+    "median_min": 34
    }
   },
   {
@@ -2544,17 +2768,24 @@
    "to": "Dombås",
    "weekday": {
     "n": 7,
-    "first": "10:01",
-    "last": "01:19",
+    "first": "10:00",
+    "last": "01:23",
     "fastest_min": 109,
-    "median_min": 119
+    "median_min": 123
+   },
+   "saturday": {
+    "n": 2,
+    "first": "10:00",
+    "last": "16:02",
+    "fastest_min": 118,
+    "median_min": 123
    },
    "sunday": {
-    "n": 3,
-    "first": "20:03",
-    "last": "01:19",
+    "n": 6,
+    "first": "10:00",
+    "last": "01:23",
     "fastest_min": 109,
-    "median_min": 112
+    "median_min": 121
    }
   },
   {
@@ -2567,11 +2798,18 @@
     "fastest_min": 151,
     "median_min": 167
    },
-   "sunday": {
-    "n": 4,
-    "first": "18:15",
+   "saturday": {
+    "n": 17,
+    "first": "05:31",
     "last": "21:15",
-    "fastest_min": 167,
+    "fastest_min": 151,
+    "median_min": 167
+   },
+   "sunday": {
+    "n": 17,
+    "first": "05:31",
+    "last": "21:15",
+    "fastest_min": 151,
     "median_min": 167
    }
   },
@@ -2582,21 +2820,21 @@
     "n": 24,
     "first": "03:36",
     "last": "21:15",
-    "fastest_min": 44,
+    "fastest_min": 43,
     "median_min": 50
    },
    "saturday": {
-    "n": 17,
+    "n": 19,
     "first": "05:31",
     "last": "21:15",
     "fastest_min": 45,
     "median_min": 50
    },
    "sunday": {
-    "n": 17,
+    "n": 21,
     "first": "05:31",
     "last": "21:15",
-    "fastest_min": 45,
+    "fastest_min": 43,
     "median_min": 50
    }
   },
@@ -2607,8 +2845,8 @@
     "n": 1,
     "first": "03:36",
     "last": "03:36",
-    "fastest_min": 249,
-    "median_min": 249
+    "fastest_min": 230,
+    "median_min": 230
    }
   },
   {
@@ -2618,14 +2856,21 @@
     "n": 24,
     "first": "03:36",
     "last": "21:15",
-    "fastest_min": 103,
+    "fastest_min": 104,
+    "median_min": 120
+   },
+   "saturday": {
+    "n": 19,
+    "first": "05:31",
+    "last": "21:15",
+    "fastest_min": 104,
     "median_min": 120
    },
    "sunday": {
-    "n": 4,
-    "first": "18:15",
+    "n": 21,
+    "first": "05:31",
     "last": "21:15",
-    "fastest_min": 120,
+    "fastest_min": 104,
     "median_min": 120
    }
   },
@@ -2636,14 +2881,21 @@
     "n": 24,
     "first": "03:36",
     "last": "21:15",
-    "fastest_min": 87,
+    "fastest_min": 89,
+    "median_min": 106
+   },
+   "saturday": {
+    "n": 19,
+    "first": "05:31",
+    "last": "21:15",
+    "fastest_min": 89,
     "median_min": 106
    },
    "sunday": {
-    "n": 4,
-    "first": "18:15",
+    "n": 21,
+    "first": "05:31",
     "last": "21:15",
-    "fastest_min": 106,
+    "fastest_min": 89,
     "median_min": 106
    }
   },
@@ -2657,11 +2909,18 @@
     "fastest_min": 115,
     "median_min": 131
    },
-   "sunday": {
-    "n": 4,
-    "first": "18:15",
+   "saturday": {
+    "n": 19,
+    "first": "05:31",
     "last": "21:15",
-    "fastest_min": 131,
+    "fastest_min": 115,
+    "median_min": 131
+   },
+   "sunday": {
+    "n": 21,
+    "first": "05:31",
+    "last": "21:15",
+    "fastest_min": 115,
     "median_min": 131
    }
   },
@@ -2670,17 +2929,24 @@
    "to": "Otta",
    "weekday": {
     "n": 7,
-    "first": "10:01",
-    "last": "01:19",
+    "first": "10:00",
+    "last": "01:23",
     "fastest_min": 77,
     "median_min": 88
    },
+   "saturday": {
+    "n": 2,
+    "first": "10:00",
+    "last": "16:02",
+    "fastest_min": 85,
+    "median_min": 89
+   },
    "sunday": {
-    "n": 3,
-    "first": "20:03",
-    "last": "01:19",
+    "n": 6,
+    "first": "10:00",
+    "last": "01:23",
     "fastest_min": 77,
-    "median_min": 81
+    "median_min": 86
    }
   },
   {
@@ -2690,8 +2956,8 @@
     "n": 1,
     "first": "03:36",
     "last": "03:36",
-    "fastest_min": 228,
-    "median_min": 228
+    "fastest_min": 212,
+    "median_min": 212
    }
   },
   {
@@ -2701,8 +2967,8 @@
     "n": 1,
     "first": "03:36",
     "last": "03:36",
-    "fastest_min": 271,
-    "median_min": 271
+    "fastest_min": 255,
+    "median_min": 255
    }
   },
   {
@@ -2710,17 +2976,24 @@
    "to": "Trondheim S",
    "weekday": {
     "n": 6,
-    "first": "10:01",
-    "last": "01:19",
-    "fastest_min": 277,
+    "first": "10:00",
+    "last": "01:23",
+    "fastest_min": 278,
+    "median_min": 286
+   },
+   "saturday": {
+    "n": 2,
+    "first": "10:00",
+    "last": "16:02",
+    "fastest_min": 280,
     "median_min": 286
    },
    "sunday": {
-    "n": 2,
-    "first": "20:03",
-    "last": "01:19",
-    "fastest_min": 277,
-    "median_min": 299
+    "n": 5,
+    "first": "10:00",
+    "last": "01:23",
+    "fastest_min": 278,
+    "median_min": 281
    }
   },
   {
@@ -2730,8 +3003,8 @@
     "n": 1,
     "first": "03:36",
     "last": "03:36",
-    "fastest_min": 201,
-    "median_min": 201
+    "fastest_min": 187,
+    "median_min": 187
    }
   },
   {
@@ -2741,15 +3014,22 @@
     "n": 7,
     "first": "08:13",
     "last": "23:20",
-    "fastest_min": 222,
+    "fastest_min": 221,
+    "median_min": 230
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:13",
+    "last": "14:13",
+    "fastest_min": 225,
     "median_min": 231
    },
    "sunday": {
-    "n": 3,
-    "first": "18:13",
+    "n": 6,
+    "first": "08:13",
     "last": "23:20",
-    "fastest_min": 222,
-    "median_min": 229
+    "fastest_min": 221,
+    "median_min": 232
    }
   },
   {
@@ -2787,10 +3067,17 @@
     "fastest_min": 56,
     "median_min": 59
    },
+   "saturday": {
+    "n": 19,
+    "first": "07:45",
+    "last": "23:45",
+    "fastest_min": 57,
+    "median_min": 59
+   },
    "sunday": {
-    "n": 9,
-    "first": "18:13",
-    "last": "01:05",
+    "n": 23,
+    "first": "07:45",
+    "last": "00:35",
     "fastest_min": 56,
     "median_min": 59
    }
@@ -2803,21 +3090,21 @@
     "first": "05:56",
     "last": "23:56",
     "fastest_min": 89,
-    "median_min": 91
+    "median_min": 90
    },
    "saturday": {
     "n": 18,
     "first": "06:56",
     "last": "23:56",
     "fastest_min": 89,
-    "median_min": 90
+    "median_min": 89
    },
    "sunday": {
     "n": 18,
     "first": "06:56",
     "last": "23:56",
     "fastest_min": 89,
-    "median_min": 90
+    "median_min": 89
    }
   },
   {
@@ -2827,8 +3114,22 @@
     "n": 19,
     "first": "05:26",
     "last": "23:26",
-    "fastest_min": 118,
-    "median_min": 125
+    "fastest_min": 113,
+    "median_min": 117
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:26",
+    "last": "23:26",
+    "fastest_min": 113,
+    "median_min": 117
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:26",
+    "last": "23:26",
+    "fastest_min": 113,
+    "median_min": 117
    }
   },
   {
@@ -2841,12 +3142,19 @@
     "fastest_min": 105,
     "median_min": 116
    },
-   "sunday": {
-    "n": 8,
-    "first": "18:13",
+   "saturday": {
+    "n": 19,
+    "first": "07:45",
     "last": "23:45",
     "fastest_min": 105,
-    "median_min": 109
+    "median_min": 116
+   },
+   "sunday": {
+    "n": 22,
+    "first": "07:45",
+    "last": "23:45",
+    "fastest_min": 105,
+    "median_min": 116
    }
   },
   {
@@ -2860,16 +3168,16 @@
     "median_min": 12
    },
    "saturday": {
-    "n": 112,
+    "n": 114,
     "first": "04:50",
-    "last": "01:06",
+    "last": "00:35",
     "fastest_min": 12,
     "median_min": 12
    },
    "sunday": {
-    "n": 114,
-    "first": "04:50",
-    "last": "01:06",
+    "n": 116,
+    "first": "04:57",
+    "last": "00:35",
     "fastest_min": 12,
     "median_min": 12
    }
@@ -2881,18 +3189,18 @@
     "n": 258,
     "first": "05:10",
     "last": "01:04",
-    "fastest_min": 9,
+    "fastest_min": 10,
     "median_min": 10
    },
    "saturday": {
-    "n": 206,
+    "n": 208,
     "first": "05:40",
     "last": "01:04",
     "fastest_min": 10,
     "median_min": 10
    },
    "sunday": {
-    "n": 202,
+    "n": 205,
     "first": "05:42",
     "last": "01:04",
     "fastest_min": 10,
@@ -2906,15 +3214,22 @@
     "n": 7,
     "first": "08:13",
     "last": "23:20",
-    "fastest_min": 191,
-    "median_min": 200
+    "fastest_min": 190,
+    "median_min": 199
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:13",
+    "last": "14:13",
+    "fastest_min": 192,
+    "median_min": 197
    },
    "sunday": {
-    "n": 3,
-    "first": "18:13",
+    "n": 6,
+    "first": "08:13",
     "last": "23:20",
-    "fastest_min": 191,
-    "median_min": 197
+    "fastest_min": 190,
+    "median_min": 200
    }
   },
   {
@@ -2924,8 +3239,22 @@
     "n": 19,
     "first": "05:26",
     "last": "23:26",
-    "fastest_min": 105,
-    "median_min": 110
+    "fastest_min": 100,
+    "median_min": 103
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:26",
+    "last": "23:26",
+    "fastest_min": 100,
+    "median_min": 103
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:26",
+    "last": "23:26",
+    "fastest_min": 100,
+    "median_min": 103
    }
   },
   {
@@ -2935,8 +3264,22 @@
     "n": 19,
     "first": "05:26",
     "last": "23:26",
-    "fastest_min": 139,
-    "median_min": 147
+    "fastest_min": 134,
+    "median_min": 139
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:26",
+    "last": "23:26",
+    "fastest_min": 134,
+    "median_min": 139
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:26",
+    "last": "23:26",
+    "fastest_min": 134,
+    "median_min": 139
    }
   },
   {
@@ -2947,14 +3290,21 @@
     "first": "08:13",
     "last": "23:20",
     "fastest_min": 387,
-    "median_min": 397
+    "median_min": 395
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:13",
+    "last": "14:13",
+    "fastest_min": 387,
+    "median_min": 394
    },
    "sunday": {
-    "n": 2,
-    "first": "18:13",
+    "n": 5,
+    "first": "08:13",
     "last": "23:20",
     "fastest_min": 387,
-    "median_min": 413
+    "median_min": 392
    }
   },
   {
@@ -2964,8 +3314,22 @@
     "n": 19,
     "first": "05:26",
     "last": "23:26",
-    "fastest_min": 84,
-    "median_min": 84
+    "fastest_min": 77,
+    "median_min": 78
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:26",
+    "last": "23:26",
+    "fastest_min": 78,
+    "median_min": 78
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:26",
+    "last": "23:26",
+    "fastest_min": 78,
+    "median_min": 78
    }
   },
   {
@@ -2974,23 +3338,23 @@
    "weekday": {
     "n": 3,
     "first": "07:56",
-    "last": "18:06",
+    "last": "18:05",
     "fastest_min": 175,
-    "median_min": 175
+    "median_min": 180
    },
    "saturday": {
     "n": 2,
     "first": "07:56",
-    "last": "14:31",
+    "last": "14:30",
     "fastest_min": 175,
-    "median_min": 181
+    "median_min": 183
    },
    "sunday": {
     "n": 2,
-    "first": "14:31",
-    "last": "18:06",
-    "fastest_min": 175,
-    "median_min": 181
+    "first": "14:30",
+    "last": "18:05",
+    "fastest_min": 180,
+    "median_min": 186
    }
   },
   {
@@ -2999,119 +3363,119 @@
    "weekday": {
     "n": 3,
     "first": "07:56",
-    "last": "18:06",
+    "last": "18:05",
     "fastest_min": 131,
-    "median_min": 134
+    "median_min": 135
    },
    "saturday": {
     "n": 2,
     "first": "07:56",
-    "last": "14:31",
+    "last": "14:30",
     "fastest_min": 131,
-    "median_min": 132
+    "median_min": 133
    },
    "sunday": {
     "n": 2,
-    "first": "14:31",
-    "last": "18:06",
-    "fastest_min": 134,
-    "median_min": 135
+    "first": "14:30",
+    "last": "18:05",
+    "fastest_min": 135,
+    "median_min": 136
    }
   },
   {
    "from": "Mo i Rana",
    "to": "Steinkjer",
    "weekday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 260,
-    "median_min": 268
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 262,
+    "median_min": 276
    },
    "saturday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 260,
-    "median_min": 268
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 262,
+    "median_min": 276
    },
    "sunday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 260,
-    "median_min": 268
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 262,
+    "median_min": 276
    }
   },
   {
    "from": "Mo i Rana",
    "to": "Trondheim Airport",
    "weekday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 333,
-    "median_min": 347
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 335,
+    "median_min": 362
    },
    "saturday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 333,
-    "median_min": 347
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 335,
+    "median_min": 362
    },
    "sunday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 333,
-    "median_min": 347
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 335,
+    "median_min": 362
    }
   },
   {
    "from": "Mo i Rana",
    "to": "Trondheim S",
    "weekday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 362,
-    "median_min": 375
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 364,
+    "median_min": 388
    },
    "saturday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 362,
-    "median_min": 375
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 364,
+    "median_min": 388
    },
    "sunday": {
-    "n": 2,
-    "first": "08:11",
-    "last": "15:45",
-    "fastest_min": 362,
-    "median_min": 375
+    "n": 3,
+    "first": "08:09",
+    "last": "00:25",
+    "fastest_min": 364,
+    "median_min": 388
    }
   },
   {
    "from": "Moss",
    "to": "Fredrikstad",
    "weekday": {
-    "n": 23,
+    "n": 24,
     "first": "06:43",
     "last": "01:03",
     "fastest_min": 23,
     "median_min": 26
    },
    "saturday": {
-    "n": 18,
+    "n": 19,
     "first": "07:50",
     "last": "01:03",
-    "fastest_min": 25,
+    "fastest_min": 24,
     "median_min": 26
    },
    "sunday": {
-    "n": 18,
+    "n": 19,
     "first": "08:46",
     "last": "01:03",
     "fastest_min": 23,
@@ -3125,21 +3489,21 @@
     "n": 7,
     "first": "06:43",
     "last": "18:44",
-    "fastest_min": 173,
-    "median_min": 179
+    "fastest_min": 177,
+    "median_min": 180
    },
    "saturday": {
     "n": 6,
     "first": "08:46",
     "last": "18:44",
-    "fastest_min": 173,
+    "fastest_min": 177,
     "median_min": 179
    },
    "sunday": {
     "n": 6,
     "first": "08:46",
     "last": "18:44",
-    "fastest_min": 173,
+    "fastest_min": 177,
     "median_min": 179
    }
   },
@@ -3179,14 +3543,14 @@
     "median_min": 40
    },
    "saturday": {
-    "n": 56,
+    "n": 57,
     "first": "05:24",
     "last": "23:24",
     "fastest_min": 32,
     "median_min": 40
    },
    "sunday": {
-    "n": 53,
+    "n": 54,
     "first": "06:23",
     "last": "23:24",
     "fastest_min": 32,
@@ -3197,43 +3561,43 @@
    "from": "Myrdal",
    "to": "Bergen",
    "weekday": {
-    "n": 8,
+    "n": 9,
     "first": "11:21",
-    "last": "21:19",
+    "last": "21:18",
     "fastest_min": 111,
-    "median_min": 127
+    "median_min": 128
    },
    "saturday": {
     "n": 8,
     "first": "11:21",
-    "last": "21:19",
+    "last": "21:18",
     "fastest_min": 111,
-    "median_min": 127
+    "median_min": 128
    },
    "sunday": {
-    "n": 8,
+    "n": 9,
     "first": "11:53",
-    "last": "21:19",
-    "fastest_min": 114,
-    "median_min": 136
+    "last": "21:18",
+    "fastest_min": 115,
+    "median_min": 131
    }
   },
   {
    "from": "Myrdal",
    "to": "Drammen",
    "weekday": {
-    "n": 5,
-    "first": "10:02",
+    "n": 6,
+    "first": "08:12",
     "last": "01:20",
     "fastest_min": 251,
-    "median_min": 271
+    "median_min": 268
    },
    "saturday": {
-    "n": 3,
-    "first": "10:02",
+    "n": 4,
+    "first": "08:12",
     "last": "17:40",
     "fastest_min": 251,
-    "median_min": 265
+    "median_min": 260
    },
    "sunday": {
     "n": 5,
@@ -3247,25 +3611,25 @@
    "from": "Myrdal",
    "to": "Finse",
    "weekday": {
-    "n": 5,
-    "first": "10:02",
+    "n": 6,
+    "first": "08:12",
     "last": "01:20",
     "fastest_min": 24,
     "median_min": 26
    },
    "saturday": {
-    "n": 3,
-    "first": "10:02",
+    "n": 4,
+    "first": "08:12",
     "last": "17:40",
     "fastest_min": 24,
-    "median_min": 26
+    "median_min": 25
    },
    "sunday": {
     "n": 5,
     "first": "10:02",
     "last": "01:20",
     "fastest_min": 24,
-    "median_min": 26
+    "median_min": 27
    }
   },
   {
@@ -3297,17 +3661,17 @@
    "from": "Myrdal",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
-    "first": "10:02",
+    "n": 6,
+    "first": "08:12",
     "last": "01:20",
-    "fastest_min": 65,
-    "median_min": 68
+    "fastest_min": 61,
+    "median_min": 66
    },
    "saturday": {
-    "n": 3,
-    "first": "10:02",
+    "n": 4,
+    "first": "08:12",
     "last": "17:40",
-    "fastest_min": 65,
+    "fastest_min": 61,
     "median_min": 65
    },
    "sunday": {
@@ -3322,24 +3686,24 @@
    "from": "Myrdal",
    "to": "Oslo S",
    "weekday": {
-    "n": 5,
-    "first": "10:02",
+    "n": 6,
+    "first": "08:12",
     "last": "01:20",
-    "fastest_min": 287,
-    "median_min": 307
+    "fastest_min": 286,
+    "median_min": 304
    },
    "saturday": {
-    "n": 3,
-    "first": "10:02",
+    "n": 4,
+    "first": "08:12",
     "last": "17:40",
-    "fastest_min": 287,
-    "median_min": 303
+    "fastest_min": 286,
+    "median_min": 297
    },
    "sunday": {
     "n": 5,
     "first": "10:02",
     "last": "01:20",
-    "fastest_min": 287,
+    "fastest_min": 286,
     "median_min": 307
    }
   },
@@ -3347,23 +3711,23 @@
    "from": "Myrdal",
    "to": "Voss",
    "weekday": {
-    "n": 8,
+    "n": 9,
     "first": "11:21",
-    "last": "21:19",
+    "last": "21:18",
     "fastest_min": 42,
     "median_min": 48
    },
    "saturday": {
     "n": 8,
     "first": "11:21",
-    "last": "21:19",
+    "last": "21:18",
     "fastest_min": 42,
-    "median_min": 48
+    "median_min": 49
    },
    "sunday": {
-    "n": 8,
+    "n": 9,
     "first": "11:53",
-    "last": "21:19",
+    "last": "21:18",
     "fastest_min": 42,
     "median_min": 48
    }
@@ -3373,17 +3737,24 @@
    "to": "Dombås",
    "weekday": {
     "n": 7,
-    "first": "08:29",
+    "first": "08:28",
     "last": "23:38",
-    "fastest_min": 207,
+    "fastest_min": 206,
+    "median_min": 215
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:28",
+    "last": "14:29",
+    "fastest_min": 210,
     "median_min": 216
    },
    "sunday": {
-    "n": 3,
-    "first": "18:28",
+    "n": 6,
+    "first": "08:28",
     "last": "23:38",
-    "fastest_min": 207,
-    "median_min": 215
+    "fastest_min": 206,
+    "median_min": 217
    }
   },
   {
@@ -3421,10 +3792,17 @@
     "fastest_min": 41,
     "median_min": 45
    },
+   "saturday": {
+    "n": 19,
+    "first": "07:59",
+    "last": "23:59",
+    "fastest_min": 42,
+    "median_min": 45
+   },
    "sunday": {
-    "n": 9,
-    "first": "18:28",
-    "last": "01:19",
+    "n": 23,
+    "first": "07:59",
+    "last": "00:49",
     "fastest_min": 41,
     "median_min": 45
    }
@@ -3437,21 +3815,21 @@
     "first": "05:43",
     "last": "23:43",
     "fastest_min": 102,
-    "median_min": 103
+    "median_min": 102
    },
    "saturday": {
     "n": 18,
     "first": "06:43",
     "last": "23:43",
     "fastest_min": 102,
-    "median_min": 103
+    "median_min": 102
    },
    "sunday": {
     "n": 18,
     "first": "06:43",
     "last": "23:43",
     "fastest_min": 102,
-    "median_min": 103
+    "median_min": 102
    }
   },
   {
@@ -3461,8 +3839,22 @@
     "n": 19,
     "first": "05:13",
     "last": "23:13",
-    "fastest_min": 131,
-    "median_min": 138
+    "fastest_min": 126,
+    "median_min": 130
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 126,
+    "median_min": 130
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 126,
+    "median_min": 130
    }
   },
   {
@@ -3473,14 +3865,21 @@
     "first": "06:59",
     "last": "00:49",
     "fastest_min": 90,
-    "median_min": 99
+    "median_min": 102
+   },
+   "saturday": {
+    "n": 19,
+    "first": "07:59",
+    "last": "23:59",
+    "fastest_min": 90,
+    "median_min": 102
    },
    "sunday": {
-    "n": 8,
-    "first": "18:28",
+    "n": 22,
+    "first": "07:59",
     "last": "23:59",
-    "fastest_min": 91,
-    "median_min": 94
+    "fastest_min": 90,
+    "median_min": 102
    }
   },
   {
@@ -3494,14 +3893,14 @@
     "median_min": 12
    },
    "saturday": {
-    "n": 112,
+    "n": 114,
     "first": "05:30",
     "last": "00:50",
     "fastest_min": 12,
     "median_min": 12
    },
    "sunday": {
-    "n": 111,
+    "n": 115,
     "first": "05:30",
     "last": "00:50",
     "fastest_min": 12,
@@ -3519,14 +3918,14 @@
     "median_min": 22
    },
    "saturday": {
-    "n": 112,
+    "n": 114,
     "first": "05:30",
     "last": "00:50",
     "fastest_min": 22,
     "median_min": 22
    },
    "sunday": {
-    "n": 147,
+    "n": 151,
     "first": "05:30",
     "last": "00:50",
     "fastest_min": 19,
@@ -3538,17 +3937,24 @@
    "to": "Otta",
    "weekday": {
     "n": 7,
-    "first": "08:29",
+    "first": "08:28",
     "last": "23:38",
-    "fastest_min": 176,
-    "median_min": 185
+    "fastest_min": 175,
+    "median_min": 184
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:28",
+    "last": "14:29",
+    "fastest_min": 177,
+    "median_min": 182
    },
    "sunday": {
-    "n": 3,
-    "first": "18:28",
+    "n": 6,
+    "first": "08:28",
     "last": "23:38",
-    "fastest_min": 176,
-    "median_min": 183
+    "fastest_min": 175,
+    "median_min": 185
    }
   },
   {
@@ -3558,8 +3964,22 @@
     "n": 19,
     "first": "05:13",
     "last": "23:13",
-    "fastest_min": 118,
-    "median_min": 123
+    "fastest_min": 113,
+    "median_min": 116
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 113,
+    "median_min": 116
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 113,
+    "median_min": 116
    }
   },
   {
@@ -3569,8 +3989,22 @@
     "n": 19,
     "first": "05:13",
     "last": "23:13",
-    "fastest_min": 152,
-    "median_min": 160
+    "fastest_min": 147,
+    "median_min": 152
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 147,
+    "median_min": 152
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 147,
+    "median_min": 152
    }
   },
   {
@@ -3578,17 +4012,24 @@
    "to": "Trondheim S",
    "weekday": {
     "n": 6,
-    "first": "08:29",
-    "last": "23:38",
-    "fastest_min": 371,
-    "median_min": 382
-   },
-   "sunday": {
-    "n": 2,
-    "first": "18:28",
+    "first": "08:28",
     "last": "23:38",
     "fastest_min": 372,
-    "median_min": 397
+    "median_min": 380
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:28",
+    "last": "14:29",
+    "fastest_min": 372,
+    "median_min": 379
+   },
+   "sunday": {
+    "n": 5,
+    "first": "08:28",
+    "last": "23:38",
+    "fastest_min": 372,
+    "median_min": 377
    }
   },
   {
@@ -3598,19 +4039,33 @@
     "n": 19,
     "first": "05:13",
     "last": "23:13",
-    "fastest_min": 97,
-    "median_min": 97
+    "fastest_min": 90,
+    "median_min": 91
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 91,
+    "median_min": 91
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 91,
+    "median_min": 91
    }
   },
   {
    "from": "Oslo S",
    "to": "Bergen",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "06:25",
     "last": "23:03",
     "fastest_min": 395,
-    "median_min": 415
+    "median_min": 420
    },
    "saturday": {
     "n": 4,
@@ -3620,11 +4075,11 @@
     "median_min": 411
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "08:25",
     "last": "23:03",
     "fastest_min": 395,
-    "median_min": 420
+    "median_min": 425
    }
   },
   {
@@ -3634,22 +4089,29 @@
     "n": 7,
     "first": "08:02",
     "last": "22:50",
-    "fastest_min": 233,
+    "fastest_min": 232,
     "median_min": 241
    },
+   "saturday": {
+    "n": 2,
+    "first": "08:02",
+    "last": "14:02",
+    "fastest_min": 236,
+    "median_min": 242
+   },
    "sunday": {
-    "n": 3,
-    "first": "18:02",
+    "n": 6,
+    "first": "08:02",
     "last": "22:50",
-    "fastest_min": 233,
-    "median_min": 240
+    "fastest_min": 232,
+    "median_min": 243
    }
   },
   {
    "from": "Oslo S",
    "to": "Drammen",
    "weekday": {
-    "n": 170,
+    "n": 171,
     "first": "04:19",
     "last": "01:20",
     "fastest_min": 32,
@@ -3663,7 +4125,7 @@
     "median_min": 35
    },
    "sunday": {
-    "n": 158,
+    "n": 159,
     "first": "05:52",
     "last": "01:20",
     "fastest_min": 32,
@@ -3699,25 +4161,25 @@
    "from": "Oslo S",
    "to": "Finse",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "06:25",
     "last": "23:03",
-    "fastest_min": 249,
-    "median_min": 264
+    "fastest_min": 251,
+    "median_min": 262
    },
    "saturday": {
     "n": 4,
     "first": "06:25",
     "last": "16:23",
-    "fastest_min": 249,
+    "fastest_min": 251,
     "median_min": 262
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "08:25",
     "last": "23:03",
-    "fastest_min": 249,
-    "median_min": 266
+    "fastest_min": 251,
+    "median_min": 264
    }
   },
   {
@@ -3749,25 +4211,25 @@
    "from": "Oslo S",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "06:25",
     "last": "23:03",
-    "fastest_min": 208,
-    "median_min": 221
+    "fastest_min": 210,
+    "median_min": 217
    },
    "saturday": {
     "n": 4,
     "first": "06:25",
     "last": "16:23",
-    "fastest_min": 208,
-    "median_min": 216
+    "fastest_min": 210,
+    "median_min": 217
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "08:25",
     "last": "23:03",
-    "fastest_min": 208,
-    "median_min": 222
+    "fastest_min": 210,
+    "median_min": 221
    }
   },
   {
@@ -3802,22 +4264,22 @@
     "n": 7,
     "first": "06:11",
     "last": "18:10",
-    "fastest_min": 206,
-    "median_min": 211
+    "fastest_min": 211,
+    "median_min": 212
    },
    "saturday": {
     "n": 6,
     "first": "08:14",
     "last": "18:10",
-    "fastest_min": 206,
-    "median_min": 211
+    "fastest_min": 211,
+    "median_min": 212
    },
    "sunday": {
     "n": 6,
     "first": "08:14",
     "last": "18:10",
-    "fastest_min": 206,
-    "median_min": 211
+    "fastest_min": 211,
+    "median_min": 212
    }
   },
   {
@@ -3852,13 +4314,20 @@
     "n": 27,
     "first": "06:34",
     "last": "00:24",
-    "fastest_min": 66,
+    "fastest_min": 67,
+    "median_min": 70
+   },
+   "saturday": {
+    "n": 19,
+    "first": "07:34",
+    "last": "23:34",
+    "fastest_min": 68,
     "median_min": 70
    },
    "sunday": {
-    "n": 9,
-    "first": "18:02",
-    "last": "00:54",
+    "n": 23,
+    "first": "07:34",
+    "last": "00:24",
     "fastest_min": 67,
     "median_min": 70
    }
@@ -3920,8 +4389,22 @@
     "n": 24,
     "first": "05:39",
     "last": "23:39",
-    "fastest_min": 105,
-    "median_min": 112
+    "fastest_min": 92,
+    "median_min": 104
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:39",
+    "last": "23:39",
+    "fastest_min": 100,
+    "median_min": 104
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:39",
+    "last": "23:39",
+    "fastest_min": 100,
+    "median_min": 104
    }
   },
   {
@@ -3934,12 +4417,19 @@
     "fastest_min": 116,
     "median_min": 127
    },
-   "sunday": {
-    "n": 8,
-    "first": "18:02",
+   "saturday": {
+    "n": 19,
+    "first": "07:34",
     "last": "23:34",
     "fastest_min": 116,
-    "median_min": 120
+    "median_min": 127
+   },
+   "sunday": {
+    "n": 22,
+    "first": "07:34",
+    "last": "23:34",
+    "fastest_min": 116,
+    "median_min": 127
    }
   },
   {
@@ -3949,18 +4439,18 @@
     "n": 261,
     "first": "04:40",
     "last": "01:11",
-    "fastest_min": 9,
+    "fastest_min": 10,
     "median_min": 10
    },
    "saturday": {
-    "n": 206,
+    "n": 208,
     "first": "04:40",
     "last": "01:11",
     "fastest_min": 10,
     "median_min": 10
    },
    "sunday": {
-    "n": 205,
+    "n": 207,
     "first": "04:40",
     "last": "01:11",
     "fastest_min": 10,
@@ -3971,24 +4461,24 @@
    "from": "Oslo S",
    "to": "Moss",
    "weekday": {
-    "n": 62,
+    "n": 63,
     "first": "05:52",
     "last": "00:52",
-    "fastest_min": 29,
+    "fastest_min": 30,
     "median_min": 40
    },
    "saturday": {
-    "n": 55,
+    "n": 56,
     "first": "06:22",
     "last": "00:52",
-    "fastest_min": 29,
+    "fastest_min": 30,
     "median_min": 40
    },
    "sunday": {
-    "n": 52,
+    "n": 53,
     "first": "07:52",
     "last": "00:52",
-    "fastest_min": 29,
+    "fastest_min": 30,
     "median_min": 40
    }
   },
@@ -3996,25 +4486,25 @@
    "from": "Oslo S",
    "to": "Myrdal",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "06:25",
     "last": "23:03",
-    "fastest_min": 279,
-    "median_min": 292
+    "fastest_min": 278,
+    "median_min": 294
    },
    "saturday": {
     "n": 4,
     "first": "06:25",
     "last": "16:23",
-    "fastest_min": 279,
+    "fastest_min": 278,
     "median_min": 291
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "08:25",
     "last": "23:03",
-    "fastest_min": 279,
-    "median_min": 295
+    "fastest_min": 278,
+    "median_min": 297
    }
   },
   {
@@ -4028,16 +4518,16 @@
     "median_min": 22
    },
    "saturday": {
-    "n": 112,
+    "n": 114,
     "first": "04:40",
-    "last": "00:49",
+    "last": "00:24",
     "fastest_min": 22,
     "median_min": 22
    },
    "sunday": {
-    "n": 150,
+    "n": 152,
     "first": "04:40",
-    "last": "00:54",
+    "last": "00:24",
     "fastest_min": 19,
     "median_min": 22
    }
@@ -4049,15 +4539,22 @@
     "n": 7,
     "first": "08:02",
     "last": "22:50",
-    "fastest_min": 202,
+    "fastest_min": 201,
     "median_min": 210
    },
-   "sunday": {
-    "n": 3,
-    "first": "18:02",
-    "last": "22:50",
-    "fastest_min": 202,
+   "saturday": {
+    "n": 2,
+    "first": "08:02",
+    "last": "14:02",
+    "fastest_min": 203,
     "median_min": 208
+   },
+   "sunday": {
+    "n": 6,
+    "first": "08:02",
+    "last": "22:50",
+    "fastest_min": 201,
+    "median_min": 211
    }
   },
   {
@@ -4067,8 +4564,22 @@
     "n": 24,
     "first": "05:39",
     "last": "23:39",
-    "fastest_min": 91,
-    "median_min": 97
+    "fastest_min": 77,
+    "median_min": 90
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:39",
+    "last": "23:39",
+    "fastest_min": 87,
+    "median_min": 90
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:39",
+    "last": "23:39",
+    "fastest_min": 87,
+    "median_min": 90
    }
   },
   {
@@ -4103,8 +4614,22 @@
     "n": 24,
     "first": "05:39",
     "last": "23:39",
-    "fastest_min": 126,
-    "median_min": 134
+    "fastest_min": 118,
+    "median_min": 126
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:39",
+    "last": "23:39",
+    "fastest_min": 121,
+    "median_min": 126
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:39",
+    "last": "23:39",
+    "fastest_min": 121,
+    "median_min": 126
    }
   },
   {
@@ -4137,24 +4662,24 @@
    "to": "Stockholm C",
    "weekday": {
     "n": 5,
-    "first": "05:47",
+    "first": "05:56",
     "last": "16:52",
-    "fastest_min": 330,
-    "median_min": 332
+    "fastest_min": 328,
+    "median_min": 336
    },
    "saturday": {
     "n": 4,
     "first": "07:16",
     "last": "16:52",
-    "fastest_min": 330,
-    "median_min": 348
+    "fastest_min": 328,
+    "median_min": 350
    },
    "sunday": {
-    "n": 6,
+    "n": 5,
     "first": "07:16",
     "last": "16:52",
-    "fastest_min": 330,
-    "median_min": 356
+    "fastest_min": 328,
+    "median_min": 341
    }
   },
   {
@@ -4165,14 +4690,21 @@
     "first": "08:02",
     "last": "22:50",
     "fastest_min": 398,
-    "median_min": 408
+    "median_min": 406
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:02",
+    "last": "14:02",
+    "fastest_min": 398,
+    "median_min": 405
    },
    "sunday": {
-    "n": 2,
-    "first": "18:02",
+    "n": 5,
+    "first": "08:02",
     "last": "22:50",
     "fastest_min": 398,
-    "median_min": 434
+    "median_min": 403
    }
   },
   {
@@ -4182,19 +4714,33 @@
     "n": 24,
     "first": "05:39",
     "last": "23:39",
-    "fastest_min": 67,
-    "median_min": 71
+    "fastest_min": 57,
+    "median_min": 65
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:39",
+    "last": "23:39",
+    "fastest_min": 65,
+    "median_min": 65
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:39",
+    "last": "23:39",
+    "fastest_min": 65,
+    "median_min": 65
    }
   },
   {
    "from": "Oslo S",
    "to": "Voss",
    "weekday": {
-    "n": 5,
+    "n": 6,
     "first": "06:25",
     "last": "23:03",
     "fastest_min": 323,
-    "median_min": 338
+    "median_min": 341
    },
    "saturday": {
     "n": 4,
@@ -4204,7 +4750,7 @@
     "median_min": 338
    },
    "sunday": {
-    "n": 4,
+    "n": 5,
     "first": "08:25",
     "last": "23:03",
     "fastest_min": 323,
@@ -4217,22 +4763,36 @@
    "weekday": {
     "n": 7,
     "first": "11:29",
-    "last": "02:57",
+    "last": "02:58",
     "fastest_min": 29,
     "median_min": 29
    },
-   "sunday": {
-    "n": 3,
-    "first": "21:26",
-    "last": "02:57",
+   "saturday": {
+    "n": 2,
+    "first": "11:29",
+    "last": "17:38",
     "fastest_min": 29,
     "median_min": 31
+   },
+   "sunday": {
+    "n": 6,
+    "first": "11:29",
+    "last": "02:58",
+    "fastest_min": 29,
+    "median_min": 30
    }
   },
   {
    "from": "Otta",
    "to": "Drammen",
    "weekday": {
+    "n": 1,
+    "first": "05:54",
+    "last": "05:54",
+    "fastest_min": 248,
+    "median_min": 248
+   },
+   "saturday": {
     "n": 1,
     "first": "05:54",
     "last": "05:54",
@@ -4247,22 +4807,22 @@
     "n": 7,
     "first": "05:54",
     "last": "03:11",
-    "fastest_min": 127,
-    "median_min": 133
+    "fastest_min": 126,
+    "median_min": 131
    },
    "saturday": {
-    "n": 1,
+    "n": 3,
     "first": "05:54",
-    "last": "05:54",
-    "fastest_min": 135,
+    "last": "18:42",
+    "fastest_min": 126,
     "median_min": 135
    },
    "sunday": {
-    "n": 1,
-    "first": "03:11",
+    "n": 5,
+    "first": "11:27",
     "last": "03:11",
-    "fastest_min": 141,
-    "median_min": 141
+    "fastest_min": 126,
+    "median_min": 129
    }
   },
   {
@@ -4273,21 +4833,21 @@
     "first": "05:54",
     "last": "03:11",
     "fastest_min": 78,
-    "median_min": 85
+    "median_min": 84
    },
    "saturday": {
-    "n": 1,
+    "n": 3,
     "first": "05:54",
-    "last": "05:54",
+    "last": "18:42",
     "fastest_min": 78,
-    "median_min": 78
+    "median_min": 79
    },
    "sunday": {
-    "n": 1,
-    "first": "03:11",
+    "n": 5,
+    "first": "11:27",
     "last": "03:11",
-    "fastest_min": 86,
-    "median_min": 86
+    "fastest_min": 79,
+    "median_min": 84
    }
   },
   {
@@ -4300,12 +4860,19 @@
     "fastest_min": 186,
     "median_min": 197
    },
+   "saturday": {
+    "n": 3,
+    "first": "05:54",
+    "last": "18:42",
+    "fastest_min": 186,
+    "median_min": 198
+   },
    "sunday": {
-    "n": 1,
-    "first": "03:11",
+    "n": 5,
+    "first": "11:27",
     "last": "03:11",
-    "fastest_min": 204,
-    "median_min": 204
+    "fastest_min": 186,
+    "median_min": 197
    }
   },
   {
@@ -4316,14 +4883,21 @@
     "first": "05:54",
     "last": "03:11",
     "fastest_min": 170,
-    "median_min": 179
+    "median_min": 181
+   },
+   "saturday": {
+    "n": 3,
+    "first": "05:54",
+    "last": "18:42",
+    "fastest_min": 170,
+    "median_min": 181
    },
    "sunday": {
-    "n": 1,
-    "first": "03:11",
+    "n": 5,
+    "first": "11:27",
     "last": "03:11",
-    "fastest_min": 186,
-    "median_min": 186
+    "fastest_min": 170,
+    "median_min": 181
    }
   },
   {
@@ -4334,14 +4908,21 @@
     "first": "05:54",
     "last": "03:11",
     "fastest_min": 200,
-    "median_min": 210
+    "median_min": 212
+   },
+   "saturday": {
+    "n": 3,
+    "first": "05:54",
+    "last": "18:42",
+    "fastest_min": 200,
+    "median_min": 211
    },
    "sunday": {
-    "n": 1,
-    "first": "03:11",
+    "n": 5,
+    "first": "11:27",
     "last": "03:11",
-    "fastest_min": 218,
-    "median_min": 218
+    "fastest_min": 200,
+    "median_min": 213
    }
   },
   {
@@ -4350,16 +4931,23 @@
    "weekday": {
     "n": 6,
     "first": "11:29",
-    "last": "02:57",
-    "fastest_min": 188,
+    "last": "02:58",
+    "fastest_min": 186,
     "median_min": 196
    },
-   "sunday": {
+   "saturday": {
     "n": 2,
-    "first": "21:26",
-    "last": "02:57",
-    "fastest_min": 194,
-    "median_min": 208
+    "first": "11:29",
+    "last": "17:38",
+    "fastest_min": 191,
+    "median_min": 194
+   },
+   "sunday": {
+    "n": 5,
+    "first": "11:29",
+    "last": "02:58",
+    "fastest_min": 186,
+    "median_min": 195
    }
   },
   {
@@ -4394,8 +4982,8 @@
     "n": 3,
     "first": "05:00",
     "last": "19:45",
-    "fastest_min": 161,
-    "median_min": 161
+    "fastest_min": 162,
+    "median_min": 162
    },
    "saturday": {
     "n": 3,
@@ -4406,10 +4994,10 @@
    },
    "sunday": {
     "n": 2,
-    "first": "16:10",
+    "first": "15:50",
     "last": "19:45",
-    "fastest_min": 150,
-    "median_min": 155
+    "fastest_min": 159,
+    "median_min": 160
    }
   },
   {
@@ -4417,10 +5005,24 @@
    "to": "Drammen",
    "weekday": {
     "n": 23,
-    "first": "04:46",
-    "last": "23:47",
-    "fastest_min": 58,
-    "median_min": 58
+    "first": "04:52",
+    "last": "23:52",
+    "fastest_min": 51,
+    "median_min": 53
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:49",
+    "last": "22:52",
+    "fastest_min": 53,
+    "median_min": 53
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:51",
+    "last": "23:52",
+    "fastest_min": 53,
+    "median_min": 53
    }
   },
   {
@@ -4428,10 +5030,17 @@
    "to": "Hamar",
    "weekday": {
     "n": 1,
-    "first": "22:47",
-    "last": "22:47",
-    "fastest_min": 170,
-    "median_min": 170
+    "first": "22:52",
+    "last": "22:52",
+    "fastest_min": 165,
+    "median_min": 165
+   },
+   "sunday": {
+    "n": 1,
+    "first": "22:52",
+    "last": "22:52",
+    "fastest_min": 165,
+    "median_min": 165
    }
   },
   {
@@ -4439,24 +5048,24 @@
    "to": "Larvik",
    "weekday": {
     "n": 25,
-    "first": "07:03",
-    "last": "01:12",
+    "first": "06:09",
+    "last": "01:07",
     "fastest_min": 12,
-    "median_min": 13
+    "median_min": 12
    },
    "saturday": {
     "n": 19,
-    "first": "07:45",
-    "last": "01:42",
+    "first": "07:14",
+    "last": "01:07",
     "fastest_min": 12,
-    "median_min": 13
+    "median_min": 12
    },
    "sunday": {
     "n": 17,
-    "first": "09:48",
-    "last": "01:42",
+    "first": "09:11",
+    "last": "01:07",
     "fastest_min": 12,
-    "median_min": 13
+    "median_min": 12
    }
   },
   {
@@ -4464,10 +5073,10 @@
    "to": "Lillehammer",
    "weekday": {
     "n": 1,
-    "first": "22:47",
-    "last": "22:47",
-    "fastest_min": 217,
-    "median_min": 217
+    "first": "22:52",
+    "last": "22:52",
+    "fastest_min": 212,
+    "median_min": 212
    }
   },
   {
@@ -4475,10 +5084,24 @@
    "to": "Lillestrøm",
    "weekday": {
     "n": 20,
-    "first": "04:46",
-    "last": "22:47",
-    "fastest_min": 107,
-    "median_min": 107
+    "first": "04:52",
+    "last": "22:52",
+    "fastest_min": 95,
+    "median_min": 102
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:49",
+    "last": "22:52",
+    "fastest_min": 102,
+    "median_min": 102
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:51",
+    "last": "22:52",
+    "fastest_min": 102,
+    "median_min": 102
    }
   },
   {
@@ -4486,10 +5109,24 @@
    "to": "Oslo Airport",
    "weekday": {
     "n": 20,
-    "first": "04:46",
-    "last": "22:47",
-    "fastest_min": 120,
-    "median_min": 120
+    "first": "04:52",
+    "last": "22:52",
+    "fastest_min": 112,
+    "median_min": 115
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:49",
+    "last": "22:52",
+    "fastest_min": 115,
+    "median_min": 115
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:51",
+    "last": "22:52",
+    "fastest_min": 115,
+    "median_min": 115
    }
   },
   {
@@ -4497,10 +5134,24 @@
    "to": "Oslo S",
    "weekday": {
     "n": 24,
-    "first": "04:46",
-    "last": "22:47",
-    "fastest_min": 92,
-    "median_min": 94
+    "first": "04:52",
+    "last": "22:52",
+    "fastest_min": 77,
+    "median_min": 89
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:49",
+    "last": "22:52",
+    "fastest_min": 89,
+    "median_min": 89
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:51",
+    "last": "22:52",
+    "fastest_min": 89,
+    "median_min": 89
    }
   },
   {
@@ -4508,35 +5159,49 @@
    "to": "Skien",
    "weekday": {
     "n": 25,
-    "first": "07:03",
-    "last": "01:12",
+    "first": "06:09",
+    "last": "01:07",
     "fastest_min": 33,
-    "median_min": 35
+    "median_min": 34
    },
    "saturday": {
     "n": 19,
-    "first": "07:45",
-    "last": "01:42",
+    "first": "07:14",
+    "last": "01:07",
     "fastest_min": 33,
-    "median_min": 35
+    "median_min": 34
    },
    "sunday": {
     "n": 17,
-    "first": "09:48",
-    "last": "01:42",
+    "first": "09:11",
+    "last": "01:07",
     "fastest_min": 33,
-    "median_min": 35
+    "median_min": 34
    }
   },
   {
    "from": "Sandefjord",
    "to": "Tønsberg",
    "weekday": {
-    "n": 26,
-    "first": "04:46",
-    "last": "23:47",
+    "n": 25,
+    "first": "04:52",
+    "last": "23:52",
+    "fastest_min": 17,
+    "median_min": 19
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:49",
+    "last": "22:52",
     "fastest_min": 19,
-    "median_min": 20
+    "median_min": 19
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:51",
+    "last": "23:52",
+    "fastest_min": 19,
+    "median_min": 19
    }
   },
   {
@@ -4694,10 +5359,24 @@
    "to": "Drammen",
    "weekday": {
     "n": 23,
-    "first": "04:10",
-    "last": "23:09",
-    "fastest_min": 94,
-    "median_min": 96
+    "first": "04:14",
+    "last": "23:14",
+    "fastest_min": 90,
+    "median_min": 91
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:11",
+    "last": "22:14",
+    "fastest_min": 90,
+    "median_min": 91
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:14",
+    "fastest_min": 90,
+    "median_min": 91
    }
   },
   {
@@ -4705,10 +5384,17 @@
    "to": "Hamar",
    "weekday": {
     "n": 1,
-    "first": "22:09",
-    "last": "22:09",
-    "fastest_min": 208,
-    "median_min": 208
+    "first": "22:14",
+    "last": "22:14",
+    "fastest_min": 203,
+    "median_min": 203
+   },
+   "sunday": {
+    "n": 1,
+    "first": "22:14",
+    "last": "22:14",
+    "fastest_min": 203,
+    "median_min": 203
    }
   },
   {
@@ -4716,24 +5402,24 @@
    "to": "Larvik",
    "weekday": {
     "n": 25,
-    "first": "04:10",
-    "last": "23:09",
-    "fastest_min": 20,
-    "median_min": 20
+    "first": "04:14",
+    "last": "23:14",
+    "fastest_min": 21,
+    "median_min": 21
    },
    "saturday": {
     "n": 18,
     "first": "05:11",
-    "last": "22:39",
-    "fastest_min": 20,
-    "median_min": 20
+    "last": "22:14",
+    "fastest_min": 21,
+    "median_min": 21
    },
    "sunday": {
     "n": 18,
-    "first": "06:07",
-    "last": "23:39",
-    "fastest_min": 20,
-    "median_min": 20
+    "first": "06:13",
+    "last": "23:14",
+    "fastest_min": 21,
+    "median_min": 21
    }
   },
   {
@@ -4741,10 +5427,10 @@
    "to": "Lillehammer",
    "weekday": {
     "n": 1,
-    "first": "22:09",
-    "last": "22:09",
-    "fastest_min": 255,
-    "median_min": 255
+    "first": "22:14",
+    "last": "22:14",
+    "fastest_min": 250,
+    "median_min": 250
    }
   },
   {
@@ -4752,10 +5438,24 @@
    "to": "Lillestrøm",
    "weekday": {
     "n": 20,
-    "first": "04:10",
-    "last": "22:09",
-    "fastest_min": 143,
-    "median_min": 145
+    "first": "04:14",
+    "last": "22:14",
+    "fastest_min": 133,
+    "median_min": 140
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:11",
+    "last": "22:14",
+    "fastest_min": 139,
+    "median_min": 140
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:13",
+    "last": "22:14",
+    "fastest_min": 139,
+    "median_min": 140
    }
   },
   {
@@ -4763,10 +5463,24 @@
    "to": "Oslo Airport",
    "weekday": {
     "n": 20,
-    "first": "04:10",
-    "last": "22:09",
-    "fastest_min": 156,
-    "median_min": 158
+    "first": "04:14",
+    "last": "22:14",
+    "fastest_min": 150,
+    "median_min": 153
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:11",
+    "last": "22:14",
+    "fastest_min": 152,
+    "median_min": 153
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:13",
+    "last": "22:14",
+    "fastest_min": 152,
+    "median_min": 153
    }
   },
   {
@@ -4774,10 +5488,24 @@
    "to": "Oslo S",
    "weekday": {
     "n": 24,
-    "first": "04:10",
-    "last": "22:09",
-    "fastest_min": 129,
-    "median_min": 132
+    "first": "04:14",
+    "last": "22:14",
+    "fastest_min": 118,
+    "median_min": 127
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:11",
+    "last": "22:14",
+    "fastest_min": 126,
+    "median_min": 127
+   },
+   "sunday": {
+    "n": 17,
+    "first": "06:13",
+    "last": "22:14",
+    "fastest_min": 126,
+    "median_min": 127
    }
   },
   {
@@ -4785,22 +5513,22 @@
    "to": "Sandefjord",
    "weekday": {
     "n": 25,
-    "first": "04:10",
-    "last": "23:09",
-    "fastest_min": 34,
+    "first": "04:14",
+    "last": "23:14",
+    "fastest_min": 35,
     "median_min": 36
    },
    "saturday": {
     "n": 18,
     "first": "05:11",
-    "last": "22:39",
-    "fastest_min": 34,
+    "last": "22:14",
+    "fastest_min": 35,
     "median_min": 36
    },
    "sunday": {
     "n": 18,
-    "first": "06:07",
-    "last": "23:39",
+    "first": "06:13",
+    "last": "23:14",
     "fastest_min": 35,
     "median_min": 36
    }
@@ -4810,10 +5538,24 @@
    "to": "Tønsberg",
    "weekday": {
     "n": 25,
-    "first": "04:10",
-    "last": "23:09",
-    "fastest_min": 55,
-    "median_min": 58
+    "first": "04:14",
+    "last": "23:14",
+    "fastest_min": 56,
+    "median_min": 57
+   },
+   "saturday": {
+    "n": 18,
+    "first": "05:11",
+    "last": "22:14",
+    "fastest_min": 56,
+    "median_min": 57
+   },
+   "sunday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:14",
+    "fastest_min": 56,
+    "median_min": 57
    }
   },
   {
@@ -4853,7 +5595,7 @@
    },
    "saturday": {
     "n": 26,
-    "first": "05:47",
+    "first": "05:46",
     "last": "01:53",
     "fastest_min": 55,
     "median_min": 72
@@ -4949,11 +5691,11 @@
     "first": "04:20",
     "last": "23:53",
     "fastest_min": 13,
-    "median_min": 15
+    "median_min": 16
    },
    "saturday": {
     "n": 38,
-    "first": "05:47",
+    "first": "05:46",
     "last": "01:53",
     "fastest_min": 13,
     "median_min": 16
@@ -4970,83 +5712,83 @@
    "from": "Steinkjer",
    "to": "Bodø",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
-    "fastest_min": 467,
-    "median_min": 467
+    "last": "00:55",
+    "fastest_min": 471,
+    "median_min": 482
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
-    "fastest_min": 467,
-    "median_min": 467
+    "last": "00:55",
+    "fastest_min": 471,
+    "median_min": 482
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
-    "fastest_min": 467,
-    "median_min": 467
+    "last": "00:55",
+    "fastest_min": 471,
+    "median_min": 482
    }
   },
   {
    "from": "Steinkjer",
    "to": "Fauske",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
+    "last": "00:55",
     "fastest_min": 414,
-    "median_min": 414
+    "median_min": 425
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
+    "last": "00:55",
     "fastest_min": 414,
-    "median_min": 414
+    "median_min": 425
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "09:51",
-    "last": "09:51",
+    "last": "00:55",
     "fastest_min": 414,
-    "median_min": 414
+    "median_min": 425
    }
   },
   {
    "from": "Steinkjer",
    "to": "Mo i Rana",
    "weekday": {
-    "n": 2,
+    "n": 3,
     "first": "09:51",
-    "last": "18:07",
-    "fastest_min": 277,
-    "median_min": 279
+    "last": "00:55",
+    "fastest_min": 276,
+    "median_min": 281
    },
    "saturday": {
-    "n": 1,
-    "first": "09:51",
-    "last": "09:51",
-    "fastest_min": 277,
-    "median_min": 277
-   },
-   "sunday": {
     "n": 2,
     "first": "09:51",
-    "last": "18:07",
-    "fastest_min": 277,
-    "median_min": 279
+    "last": "00:55",
+    "fastest_min": 276,
+    "median_min": 286
+   },
+   "sunday": {
+    "n": 3,
+    "first": "09:51",
+    "last": "00:55",
+    "fastest_min": 276,
+    "median_min": 281
    }
   },
   {
    "from": "Steinkjer",
    "to": "Trondheim Airport",
    "weekday": {
-    "n": 22,
-    "first": "04:32",
+    "n": 21,
+    "first": "04:31",
     "last": "21:34",
     "fastest_min": 73,
     "median_min": 85
@@ -5070,11 +5812,11 @@
    "from": "Steinkjer",
    "to": "Trondheim S",
    "weekday": {
-    "n": 22,
-    "first": "04:32",
+    "n": 21,
+    "first": "04:31",
     "last": "21:34",
     "fastest_min": 102,
-    "median_min": 124
+    "median_min": 125
    },
    "saturday": {
     "n": 14,
@@ -5088,7 +5830,7 @@
     "first": "07:34",
     "last": "21:34",
     "fastest_min": 102,
-    "median_min": 124
+    "median_min": 125
    }
   },
   {
@@ -5096,99 +5838,99 @@
    "to": "Oslo S",
    "weekday": {
     "n": 5,
-    "first": "05:38",
-    "last": "18:15",
-    "fastest_min": 337,
-    "median_min": 356
+    "first": "05:51",
+    "last": "18:19",
+    "fastest_min": 319,
+    "median_min": 340
    },
    "saturday": {
     "n": 4,
-    "first": "07:23",
-    "last": "15:23",
-    "fastest_min": 351,
-    "median_min": 358
+    "first": "07:33",
+    "last": "15:32",
+    "fastest_min": 337,
+    "median_min": 345
    },
    "sunday": {
     "n": 5,
-    "first": "07:23",
-    "last": "18:15",
-    "fastest_min": 351,
-    "median_min": 359
+    "first": "07:33",
+    "last": "18:19",
+    "fastest_min": 339,
+    "median_min": 343
    }
   },
   {
    "from": "Trondheim Airport",
    "to": "Bodø",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
-    "fastest_min": 554,
-    "median_min": 554
+    "last": "23:37",
+    "fastest_min": 558,
+    "median_min": 565
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
-    "fastest_min": 554,
-    "median_min": 554
+    "last": "23:37",
+    "fastest_min": 558,
+    "median_min": 565
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
-    "fastest_min": 554,
-    "median_min": 554
+    "last": "23:37",
+    "fastest_min": 558,
+    "median_min": 565
    }
   },
   {
    "from": "Trondheim Airport",
    "to": "Fauske",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
+    "last": "23:37",
     "fastest_min": 501,
-    "median_min": 501
+    "median_min": 507
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
+    "last": "23:37",
     "fastest_min": 501,
-    "median_min": 501
+    "median_min": 507
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "08:24",
-    "last": "08:24",
+    "last": "23:37",
     "fastest_min": 501,
-    "median_min": 501
+    "median_min": 507
    }
   },
   {
    "from": "Trondheim Airport",
    "to": "Mo i Rana",
    "weekday": {
-    "n": 2,
+    "n": 3,
     "first": "08:24",
-    "last": "16:36",
-    "fastest_min": 364,
-    "median_min": 368
+    "last": "23:37",
+    "fastest_min": 363,
+    "median_min": 372
    },
    "saturday": {
-    "n": 1,
-    "first": "08:24",
-    "last": "08:24",
-    "fastest_min": 364,
-    "median_min": 364
-   },
-   "sunday": {
     "n": 2,
     "first": "08:24",
-    "last": "16:36",
-    "fastest_min": 364,
-    "median_min": 368
+    "last": "23:37",
+    "fastest_min": 363,
+    "median_min": 369
+   },
+   "sunday": {
+    "n": 3,
+    "first": "08:24",
+    "last": "23:37",
+    "fastest_min": 363,
+    "median_min": 372
    }
   },
   {
@@ -5206,24 +5948,24 @@
    "from": "Trondheim Airport",
    "to": "Steinkjer",
    "weekday": {
-    "n": 23,
+    "n": 22,
     "first": "05:45",
     "last": "23:53",
-    "fastest_min": 84,
+    "fastest_min": 77,
     "median_min": 92
    },
    "saturday": {
-    "n": 13,
+    "n": 14,
     "first": "07:53",
-    "last": "21:53",
-    "fastest_min": 85,
+    "last": "23:37",
+    "fastest_min": 77,
     "median_min": 92
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "08:24",
     "last": "23:53",
-    "fastest_min": 84,
+    "fastest_min": 77,
     "median_min": 92
    }
   },
@@ -5231,7 +5973,7 @@
    "from": "Trondheim Airport",
    "to": "Trondheim S",
    "weekday": {
-    "n": 24,
+    "n": 22,
     "first": "05:54",
     "last": "23:03",
     "fastest_min": 25,
@@ -5256,25 +5998,25 @@
    "from": "Trondheim S",
    "to": "Bodø",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
-    "fastest_min": 589,
-    "median_min": 589
+    "last": "23:05",
+    "fastest_min": 593,
+    "median_min": 598
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
-    "fastest_min": 589,
-    "median_min": 589
+    "last": "23:05",
+    "fastest_min": 593,
+    "median_min": 598
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
-    "fastest_min": 589,
-    "median_min": 589
+    "last": "23:05",
+    "fastest_min": 593,
+    "median_min": 598
    }
   },
   {
@@ -5284,40 +6026,47 @@
     "n": 6,
     "first": "05:55",
     "last": "23:17",
-    "fastest_min": 154,
-    "median_min": 163
+    "fastest_min": 153,
+    "median_min": 164
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 158,
+    "median_min": 159
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 177,
-    "median_min": 177
+    "fastest_min": 153,
+    "median_min": 163
    }
   },
   {
    "from": "Trondheim S",
    "to": "Fauske",
    "weekday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
+    "last": "23:05",
     "fastest_min": 536,
-    "median_min": 536
+    "median_min": 541
    },
    "saturday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
+    "last": "23:05",
     "fastest_min": 536,
-    "median_min": 536
+    "median_min": 541
    },
    "sunday": {
-    "n": 1,
+    "n": 2,
     "first": "07:49",
-    "last": "07:49",
+    "last": "23:05",
     "fastest_min": 536,
-    "median_min": 536
+    "median_min": 541
    }
   },
   {
@@ -5328,21 +6077,21 @@
     "first": "05:37",
     "last": "23:17",
     "fastest_min": 319,
-    "median_min": 336
+    "median_min": 350
    },
    "saturday": {
-    "n": 1,
-    "first": "09:34",
-    "last": "09:34",
-    "fastest_min": 379,
-    "median_min": 379
+    "n": 3,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 321,
+    "median_min": 331
    },
    "sunday": {
-    "n": 3,
-    "first": "09:34",
+    "n": 7,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 375,
-    "median_min": 379
+    "fastest_min": 319,
+    "median_min": 363
    }
   },
   {
@@ -5353,14 +6102,21 @@
     "first": "05:55",
     "last": "23:17",
     "fastest_min": 271,
-    "median_min": 285
+    "median_min": 286
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 274,
+    "median_min": 276
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 320,
-    "median_min": 320
+    "fastest_min": 271,
+    "median_min": 284
    }
   },
   {
@@ -5371,39 +6127,46 @@
     "first": "05:55",
     "last": "23:17",
     "fastest_min": 378,
-    "median_min": 395
+    "median_min": 398
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 381,
+    "median_min": 386
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 438,
-    "median_min": 438
+    "fastest_min": 378,
+    "median_min": 397
    }
   },
   {
    "from": "Trondheim S",
    "to": "Mo i Rana",
    "weekday": {
-    "n": 2,
+    "n": 3,
     "first": "07:49",
-    "last": "16:00",
-    "fastest_min": 399,
-    "median_min": 403
+    "last": "23:05",
+    "fastest_min": 398,
+    "median_min": 407
    },
    "saturday": {
-    "n": 1,
-    "first": "07:49",
-    "last": "07:49",
-    "fastest_min": 399,
-    "median_min": 399
-   },
-   "sunday": {
     "n": 2,
     "first": "07:49",
-    "last": "16:00",
-    "fastest_min": 399,
-    "median_min": 403
+    "last": "23:05",
+    "fastest_min": 398,
+    "median_min": 402
+   },
+   "sunday": {
+    "n": 3,
+    "first": "07:49",
+    "last": "23:05",
+    "fastest_min": 398,
+    "median_min": 407
    }
   },
   {
@@ -5414,14 +6177,21 @@
     "first": "05:55",
     "last": "23:17",
     "fastest_min": 364,
-    "median_min": 379
+    "median_min": 381
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 365,
+    "median_min": 370
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 420,
-    "median_min": 420
+    "fastest_min": 364,
+    "median_min": 381
    }
   },
   {
@@ -5432,14 +6202,21 @@
     "first": "05:55",
     "last": "23:17",
     "fastest_min": 391,
-    "median_min": 407
+    "median_min": 413
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 395,
+    "median_min": 400
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 452,
-    "median_min": 452
+    "fastest_min": 391,
+    "median_min": 413
    }
   },
   {
@@ -5450,14 +6227,21 @@
     "first": "05:55",
     "last": "23:17",
     "fastest_min": 185,
-    "median_min": 198
+    "median_min": 199
+   },
+   "saturday": {
+    "n": 2,
+    "first": "08:17",
+    "last": "15:27",
+    "fastest_min": 191,
+    "median_min": 192
    },
    "sunday": {
-    "n": 1,
-    "first": "23:17",
+    "n": 5,
+    "first": "08:17",
     "last": "23:17",
-    "fastest_min": 217,
-    "median_min": 217
+    "fastest_min": 185,
+    "median_min": 198
    }
   },
   {
@@ -5467,7 +6251,7 @@
     "n": 3,
     "first": "05:37",
     "last": "16:21",
-    "fastest_min": 154,
+    "fastest_min": 156,
     "median_min": 160
    },
    "saturday": {
@@ -5482,31 +6266,31 @@
     "first": "09:34",
     "last": "20:20",
     "fastest_min": 154,
-    "median_min": 157
+    "median_min": 165
    }
   },
   {
    "from": "Trondheim S",
    "to": "Steinkjer",
    "weekday": {
-    "n": 23,
+    "n": 22,
     "first": "05:09",
     "last": "23:16",
-    "fastest_min": 120,
+    "fastest_min": 109,
     "median_min": 129
    },
    "saturday": {
-    "n": 13,
+    "n": 14,
     "first": "07:14",
-    "last": "21:17",
-    "fastest_min": 120,
+    "last": "23:05",
+    "fastest_min": 109,
     "median_min": 129
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "07:49",
     "last": "23:16",
-    "fastest_min": 120,
+    "fastest_min": 109,
     "median_min": 129
    }
   },
@@ -5517,21 +6301,21 @@
     "n": 23,
     "first": "05:09",
     "last": "23:16",
-    "fastest_min": 34,
+    "fastest_min": 31,
     "median_min": 36
    },
    "saturday": {
-    "n": 13,
+    "n": 14,
     "first": "07:14",
-    "last": "21:17",
-    "fastest_min": 34,
+    "last": "23:05",
+    "fastest_min": 31,
     "median_min": 36
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "07:49",
     "last": "23:16",
-    "fastest_min": 34,
+    "fastest_min": 31,
     "median_min": 36
    }
   },
@@ -5540,10 +6324,24 @@
    "to": "Drammen",
    "weekday": {
     "n": 23,
-    "first": "05:09",
-    "last": "00:08",
-    "fastest_min": 36,
-    "median_min": 36
+    "first": "05:13",
+    "last": "00:13",
+    "fastest_min": 30,
+    "median_min": 32
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 32,
+    "median_min": 32
+   },
+   "sunday": {
+    "n": 18,
+    "first": "07:13",
+    "last": "00:13",
+    "fastest_min": 32,
+    "median_min": 32
    }
   },
   {
@@ -5551,10 +6349,17 @@
    "to": "Hamar",
    "weekday": {
     "n": 1,
-    "first": "23:09",
-    "last": "23:09",
-    "fastest_min": 148,
-    "median_min": 148
+    "first": "23:13",
+    "last": "23:13",
+    "fastest_min": 144,
+    "median_min": 144
+   },
+   "sunday": {
+    "n": 1,
+    "first": "23:13",
+    "last": "23:13",
+    "fastest_min": 144,
+    "median_min": 144
    }
   },
   {
@@ -5562,10 +6367,24 @@
    "to": "Larvik",
    "weekday": {
     "n": 25,
-    "first": "06:25",
-    "last": "00:52",
-    "fastest_min": 32,
-    "median_min": 39
+    "first": "05:44",
+    "last": "00:46",
+    "fastest_min": 33,
+    "median_min": 37
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:45",
+    "last": "00:46",
+    "fastest_min": 33,
+    "median_min": 37
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:46",
+    "last": "00:46",
+    "fastest_min": 33,
+    "median_min": 37
    }
   },
   {
@@ -5573,10 +6392,10 @@
    "to": "Lillehammer",
    "weekday": {
     "n": 1,
-    "first": "23:09",
-    "last": "23:09",
-    "fastest_min": 195,
-    "median_min": 195
+    "first": "23:13",
+    "last": "23:13",
+    "fastest_min": 191,
+    "median_min": 191
    }
   },
   {
@@ -5584,10 +6403,24 @@
    "to": "Lillestrøm",
    "weekday": {
     "n": 20,
-    "first": "05:09",
-    "last": "23:09",
-    "fastest_min": 84,
-    "median_min": 85
+    "first": "05:13",
+    "last": "23:13",
+    "fastest_min": 72,
+    "median_min": 81
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 81,
+    "median_min": 81
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 81,
+    "median_min": 81
    }
   },
   {
@@ -5595,10 +6428,24 @@
    "to": "Oslo Airport",
    "weekday": {
     "n": 20,
-    "first": "05:09",
-    "last": "23:09",
-    "fastest_min": 98,
-    "median_min": 98
+    "first": "05:13",
+    "last": "23:13",
+    "fastest_min": 89,
+    "median_min": 94
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
+    "fastest_min": 94,
+    "median_min": 94
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 94,
+    "median_min": 94
    }
   },
   {
@@ -5606,21 +6453,49 @@
    "to": "Oslo S",
    "weekday": {
     "n": 24,
-    "first": "05:09",
-    "last": "23:09",
+    "first": "05:13",
+    "last": "23:13",
+    "fastest_min": 56,
+    "median_min": 68
+   },
+   "saturday": {
+    "n": 18,
+    "first": "06:13",
+    "last": "23:13",
     "fastest_min": 68,
-    "median_min": 72
+    "median_min": 68
+   },
+   "sunday": {
+    "n": 17,
+    "first": "07:13",
+    "last": "23:13",
+    "fastest_min": 68,
+    "median_min": 68
    }
   },
   {
    "from": "Tønsberg",
    "to": "Sandefjord",
    "weekday": {
-    "n": 26,
-    "first": "05:06",
-    "last": "00:52",
+    "n": 25,
+    "first": "05:44",
+    "last": "00:46",
     "fastest_min": 17,
-    "median_min": 24
+    "median_min": 23
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:45",
+    "last": "00:46",
+    "fastest_min": 20,
+    "median_min": 23
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:46",
+    "last": "00:46",
+    "fastest_min": 20,
+    "median_min": 23
    }
   },
   {
@@ -5628,21 +6503,35 @@
    "to": "Skien",
    "weekday": {
     "n": 25,
-    "first": "06:25",
-    "last": "00:52",
-    "fastest_min": 53,
-    "median_min": 61
+    "first": "05:44",
+    "last": "00:46",
+    "fastest_min": 54,
+    "median_min": 59
+   },
+   "saturday": {
+    "n": 19,
+    "first": "06:45",
+    "last": "00:46",
+    "fastest_min": 54,
+    "median_min": 59
+   },
+   "sunday": {
+    "n": 17,
+    "first": "08:46",
+    "last": "00:46",
+    "fastest_min": 54,
+    "median_min": 59
    }
   },
   {
    "from": "Voss",
    "to": "Bergen",
    "weekday": {
-    "n": 22,
+    "n": 23,
     "first": "04:49",
     "last": "23:03",
     "fastest_min": 67,
-    "median_min": 80
+    "median_min": 81
    },
    "saturday": {
     "n": 17,
@@ -5652,7 +6541,7 @@
     "median_min": 78
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "05:52",
     "last": "23:03",
     "fastest_min": 68,
@@ -5663,24 +6552,24 @@
    "from": "Voss",
    "to": "Drammen",
    "weekday": {
-    "n": 5,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 295,
-    "median_min": 321
+    "n": 6,
+    "first": "07:28",
+    "last": "00:27",
+    "fastest_min": 296,
+    "median_min": 314
    },
    "saturday": {
-    "n": 3,
-    "first": "09:20",
-    "last": "16:56",
-    "fastest_min": 295,
-    "median_min": 307
+    "n": 4,
+    "first": "07:28",
+    "last": "16:55",
+    "fastest_min": 296,
+    "median_min": 304
    },
    "sunday": {
     "n": 5,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 295,
+    "first": "09:19",
+    "last": "00:27",
+    "fastest_min": 296,
     "median_min": 321
    }
   },
@@ -5688,24 +6577,24 @@
    "from": "Voss",
    "to": "Finse",
    "weekday": {
-    "n": 5,
-    "first": "09:20",
-    "last": "00:28",
+    "n": 6,
+    "first": "07:28",
+    "last": "00:27",
     "fastest_min": 68,
-    "median_min": 75
+    "median_min": 72
    },
    "saturday": {
-    "n": 3,
-    "first": "09:20",
-    "last": "16:56",
+    "n": 4,
+    "first": "07:28",
+    "last": "16:55",
     "fastest_min": 68,
     "median_min": 69
    },
    "sunday": {
     "n": 5,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 68,
+    "first": "09:19",
+    "last": "00:27",
+    "fastest_min": 69,
     "median_min": 75
    }
   },
@@ -5713,24 +6602,24 @@
    "from": "Voss",
    "to": "Geilo",
    "weekday": {
-    "n": 5,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 107,
-    "median_min": 117
+    "n": 6,
+    "first": "07:28",
+    "last": "00:27",
+    "fastest_min": 105,
+    "median_min": 113
    },
    "saturday": {
-    "n": 3,
-    "first": "09:20",
-    "last": "16:56",
-    "fastest_min": 107,
+    "n": 4,
+    "first": "07:28",
+    "last": "16:55",
+    "fastest_min": 105,
     "median_min": 109
    },
    "sunday": {
     "n": 5,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 107,
+    "first": "09:19",
+    "last": "00:27",
+    "fastest_min": 108,
     "median_min": 117
    }
   },
@@ -5738,24 +6627,24 @@
    "from": "Voss",
    "to": "Myrdal",
    "weekday": {
-    "n": 9,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 40,
-    "median_min": 47
+    "n": 10,
+    "first": "07:28",
+    "last": "00:27",
+    "fastest_min": 41,
+    "median_min": 46
    },
    "saturday": {
-    "n": 7,
-    "first": "09:20",
+    "n": 8,
+    "first": "07:28",
     "last": "17:52",
-    "fastest_min": 40,
-    "median_min": 49
+    "fastest_min": 41,
+    "median_min": 48
    },
    "sunday": {
     "n": 9,
-    "first": "09:20",
-    "last": "00:28",
-    "fastest_min": 40,
+    "first": "09:19",
+    "last": "00:27",
+    "fastest_min": 41,
     "median_min": 47
    }
   },
@@ -5763,23 +6652,23 @@
    "from": "Voss",
    "to": "Oslo S",
    "weekday": {
-    "n": 5,
-    "first": "09:20",
-    "last": "00:28",
+    "n": 6,
+    "first": "07:28",
+    "last": "00:27",
     "fastest_min": 331,
-    "median_min": 359
+    "median_min": 352
    },
    "saturday": {
-    "n": 3,
-    "first": "09:20",
-    "last": "16:56",
+    "n": 4,
+    "first": "07:28",
+    "last": "16:55",
     "fastest_min": 331,
-    "median_min": 345
+    "median_min": 340
    },
    "sunday": {
     "n": 5,
-    "first": "09:20",
-    "last": "00:28",
+    "first": "09:19",
+    "last": "00:27",
     "fastest_min": 331,
     "median_min": 359
    }

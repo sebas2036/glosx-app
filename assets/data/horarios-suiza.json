@@ -1,38 +1,38 @@
 {
  "source": {
   "name": "SBB / opentransportdata.swiss",
-  "url": "https://data.opentransportdata.swiss/dataset/timetable-2026-gtfs2020",
-  "file": "sbb_gtfs.zip"
+  "url": "https://data.opentransportdata.swiss/dataset/timetable-2027-gtfs2020",
+  "file": "gtfs_fp2027_20261215.zip"
  },
  "reference_week": {
-  "weekday": "2026-12-01",
-  "saturday": "2026-12-05",
-  "sunday": "2026-12-06"
+  "weekday": "2027-01-12",
+  "saturday": "2027-01-16",
+  "sunday": "2027-01-17"
  },
  "pairs": [
   {
    "from": "Basel SBB",
    "to": "Bellinzona",
    "weekday": {
-    "n": 17,
+    "n": 16,
     "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 158,
-    "median_min": 158
+    "last": "19:04",
+    "fastest_min": 165,
+    "median_min": 210
    },
    "saturday": {
-    "n": 17,
-    "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 158,
-    "median_min": 158
+    "n": 2,
+    "first": "04:57",
+    "last": "11:04",
+    "fastest_min": 172,
+    "median_min": 180
    },
    "sunday": {
-    "n": 17,
-    "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 158,
-    "median_min": 158
+    "n": 2,
+    "first": "04:57",
+    "last": "11:04",
+    "fastest_min": 172,
+    "median_min": 180
    }
   },
   {
@@ -47,42 +47,42 @@
    },
    "saturday": {
     "n": 35,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 56,
-    "median_min": 58
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 71,
+    "median_min": 73
    },
    "sunday": {
     "n": 35,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 56,
-    "median_min": 58
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 71,
+    "median_min": 73
    }
   },
   {
    "from": "Basel SBB",
    "to": "Brig",
    "weekday": {
-    "n": 10,
+    "n": 17,
     "first": "06:30",
     "last": "22:28",
     "fastest_min": 130,
     "median_min": 131
    },
    "saturday": {
-    "n": 10,
-    "first": "06:30",
-    "last": "22:28",
-    "fastest_min": 130,
-    "median_min": 131
+    "n": 15,
+    "first": "06:13",
+    "last": "22:13",
+    "fastest_min": 147,
+    "median_min": 148
    },
    "sunday": {
-    "n": 9,
-    "first": "06:30",
-    "last": "20:30",
-    "fastest_min": 130,
-    "median_min": 131
+    "n": 14,
+    "first": "06:13",
+    "last": "19:13",
+    "fastest_min": 147,
+    "median_min": 148
    }
   },
   {
@@ -96,17 +96,42 @@
     "median_min": 135
    },
    "saturday": {
+    "n": 11,
+    "first": "06:04",
+    "last": "18:04",
+    "fastest_min": 138,
+    "median_min": 138
+   },
+   "sunday": {
+    "n": 11,
+    "first": "06:04",
+    "last": "18:04",
+    "fastest_min": 138,
+    "median_min": 138
+   }
+  },
+  {
+   "from": "Basel SBB",
+   "to": "Interlaken Ost",
+   "weekday": {
     "n": 17,
-    "first": "06:07",
-    "last": "20:33",
-    "fastest_min": 135,
+    "first": "05:24",
+    "last": "21:58",
+    "fastest_min": 118,
+    "median_min": 121
+   },
+   "saturday": {
+    "n": 17,
+    "first": "05:12",
+    "last": "21:45",
+    "fastest_min": 134,
     "median_min": 135
    },
    "sunday": {
-    "n": 17,
-    "first": "06:07",
-    "last": "20:33",
-    "fastest_min": 135,
+    "n": 15,
+    "first": "05:12",
+    "last": "19:45",
+    "fastest_min": 134,
     "median_min": 135
    }
   },
@@ -114,9 +139,9 @@
    "from": "Basel SBB",
    "to": "Lausanne",
    "weekday": {
-    "n": 15,
+    "n": 16,
     "first": "06:32",
-    "last": "20:32",
+    "last": "21:32",
     "fastest_min": 144,
     "median_min": 144
    },
@@ -128,9 +153,9 @@
     "median_min": 144
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "06:32",
-    "last": "20:32",
+    "last": "21:32",
     "fastest_min": 144,
     "median_min": 144
    }
@@ -144,79 +169,65 @@
     "last": "16:04",
     "fastest_min": 263,
     "median_min": 263
-   },
-   "saturday": {
-    "n": 6,
-    "first": "06:04",
-    "last": "16:04",
-    "fastest_min": 263,
-    "median_min": 263
-   },
-   "sunday": {
-    "n": 6,
-    "first": "06:04",
-    "last": "16:04",
-    "fastest_min": 263,
-    "median_min": 263
    }
   },
   {
    "from": "Basel SBB",
    "to": "Lugano",
    "weekday": {
-    "n": 10,
+    "n": 9,
     "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 174,
-    "median_min": 174
+    "last": "19:04",
+    "fastest_min": 184,
+    "median_min": 224
    },
    "saturday": {
-    "n": 10,
-    "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 174,
-    "median_min": 174
+    "n": 2,
+    "first": "04:57",
+    "last": "11:04",
+    "fastest_min": 191,
+    "median_min": 197
    },
    "sunday": {
-    "n": 10,
-    "first": "05:04",
-    "last": "21:04",
-    "fastest_min": 174,
-    "median_min": 174
+    "n": 2,
+    "first": "04:57",
+    "last": "11:04",
+    "fastest_min": 191,
+    "median_min": 197
    }
   },
   {
    "from": "Basel SBB",
    "to": "Luzern",
    "weekday": {
-    "n": 35,
-    "first": "05:04",
-    "last": "22:58",
-    "fastest_min": 61,
-    "median_min": 61
-   },
-   "saturday": {
-    "n": 36,
-    "first": "05:04",
-    "last": "01:00",
-    "fastest_min": 63,
-    "median_min": 66
-   },
-   "sunday": {
     "n": 36,
     "first": "05:04",
     "last": "00:04",
-    "fastest_min": 63,
-    "median_min": 66
+    "fastest_min": 61,
+    "median_min": 64
+   },
+   "saturday": {
+    "n": 4,
+    "first": "04:57",
+    "last": "00:54",
+    "fastest_min": 68,
+    "median_min": 81
+   },
+   "sunday": {
+    "n": 3,
+    "first": "04:57",
+    "last": "23:45",
+    "fastest_min": 68,
+    "median_min": 80
    }
   },
   {
    "from": "Basel SBB",
    "to": "Neuchâtel",
    "weekday": {
-    "n": 15,
+    "n": 16,
     "first": "06:32",
-    "last": "20:32",
+    "last": "21:32",
     "fastest_min": 95,
     "median_min": 95
    },
@@ -228,9 +239,9 @@
     "median_min": 95
    },
    "sunday": {
-    "n": 15,
+    "n": 16,
     "first": "06:32",
-    "last": "20:32",
+    "last": "21:32",
     "fastest_min": 95,
     "median_min": 95
    }
@@ -246,18 +257,18 @@
     "median_min": 96
    },
    "saturday": {
-    "n": 17,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 93,
-    "median_min": 93
+    "n": 32,
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 109,
+    "median_min": 111
    },
    "sunday": {
-    "n": 17,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 93,
-    "median_min": 93
+    "n": 32,
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 109,
+    "median_min": 111
    }
   },
   {
@@ -271,43 +282,43 @@
     "median_min": 85
    },
    "saturday": {
-    "n": 17,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 83,
-    "median_min": 83
+    "n": 32,
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 98,
+    "median_min": 100
    },
    "sunday": {
-    "n": 17,
-    "first": "05:24",
-    "last": "22:28",
-    "fastest_min": 83,
-    "median_min": 83
+    "n": 32,
+    "first": "05:12",
+    "last": "22:13",
+    "fastest_min": 98,
+    "median_min": 100
    }
   },
   {
    "from": "Basel SBB",
    "to": "Visp",
    "weekday": {
-    "n": 10,
+    "n": 17,
     "first": "06:30",
     "last": "22:28",
     "fastest_min": 121,
     "median_min": 121
    },
    "saturday": {
-    "n": 10,
-    "first": "06:30",
-    "last": "22:28",
-    "fastest_min": 121,
-    "median_min": 121
+    "n": 15,
+    "first": "06:13",
+    "last": "22:13",
+    "fastest_min": 138,
+    "median_min": 139
    },
    "sunday": {
-    "n": 8,
-    "first": "06:30",
-    "last": "19:30",
-    "fastest_min": 121,
-    "median_min": 121
+    "n": 14,
+    "first": "06:13",
+    "last": "19:13",
+    "fastest_min": 138,
+    "median_min": 138
    }
   },
   {
@@ -317,22 +328,22 @@
     "n": 16,
     "first": "04:36",
     "last": "19:36",
-    "fastest_min": 88,
-    "median_min": 88
+    "fastest_min": 87,
+    "median_min": 87
    },
    "saturday": {
     "n": 16,
     "first": "04:36",
     "last": "19:36",
-    "fastest_min": 88,
-    "median_min": 88
+    "fastest_min": 87,
+    "median_min": 87
    },
    "sunday": {
     "n": 16,
     "first": "04:36",
     "last": "19:36",
-    "fastest_min": 88,
-    "median_min": 88
+    "fastest_min": 87,
+    "median_min": 87
    }
   },
   {
@@ -346,18 +357,18 @@
     "median_min": 69
    },
    "saturday": {
-    "n": 91,
+    "n": 57,
     "first": "04:36",
     "last": "00:07",
-    "fastest_min": 53,
-    "median_min": 69
+    "fastest_min": 56,
+    "median_min": 73
    },
    "sunday": {
-    "n": 90,
+    "n": 55,
     "first": "04:36",
     "last": "00:07",
-    "fastest_min": 53,
-    "median_min": 69
+    "fastest_min": 56,
+    "median_min": 73
    }
   },
   {
@@ -366,46 +377,46 @@
    "weekday": {
     "n": 18,
     "first": "05:59",
-    "last": "22:17",
+    "last": "21:17",
     "fastest_min": 158,
-    "median_min": 164
+    "median_min": 224
    },
    "saturday": {
-    "n": 18,
-    "first": "05:59",
-    "last": "22:17",
-    "fastest_min": 158,
-    "median_min": 164
+    "n": 4,
+    "first": "12:47",
+    "last": "21:17",
+    "fastest_min": 165,
+    "median_min": 231
    },
    "sunday": {
-    "n": 18,
-    "first": "05:59",
-    "last": "22:17",
-    "fastest_min": 158,
-    "median_min": 164
+    "n": 4,
+    "first": "12:47",
+    "last": "21:17",
+    "fastest_min": 165,
+    "median_min": 233
    }
   },
   {
    "from": "Bellinzona",
    "to": "Locarno",
    "weekday": {
-    "n": 50,
+    "n": 55,
     "first": "04:49",
-    "last": "22:19",
+    "last": "00:51",
     "fastest_min": 23,
     "median_min": 26
    },
    "saturday": {
-    "n": 57,
-    "first": "03:32",
+    "n": 56,
+    "first": "03:20",
     "last": "00:59",
-    "fastest_min": 19,
+    "fastest_min": 23,
     "median_min": 26
    },
    "sunday": {
-    "n": 51,
-    "first": "03:32",
-    "last": "22:19",
+    "n": 55,
+    "first": "03:20",
+    "last": "00:21",
     "fastest_min": 23,
     "median_min": 26
    }
@@ -414,22 +425,22 @@
    "from": "Bellinzona",
    "to": "Lugano",
    "weekday": {
-    "n": 77,
+    "n": 75,
     "first": "04:33",
     "last": "00:53",
     "fastest_min": 14,
     "median_min": 19
    },
    "saturday": {
-    "n": 78,
-    "first": "03:33",
+    "n": 76,
+    "first": "03:23",
     "last": "01:06",
     "fastest_min": 14,
     "median_min": 19
    },
    "sunday": {
-    "n": 75,
-    "first": "03:33",
+    "n": 72,
+    "first": "03:23",
     "last": "23:46",
     "fastest_min": 14,
     "median_min": 19
@@ -441,48 +452,48 @@
    "weekday": {
     "n": 17,
     "first": "05:59",
-    "last": "22:17",
+    "last": "21:17",
     "fastest_min": 84,
-    "median_min": 84
+    "median_min": 144
    },
    "saturday": {
     "n": 17,
     "first": "05:59",
-    "last": "22:17",
+    "last": "21:17",
     "fastest_min": 84,
-    "median_min": 84
+    "median_min": 144
    },
    "sunday": {
-    "n": 18,
+    "n": 17,
     "first": "05:59",
-    "last": "22:17",
-    "fastest_min": 78,
-    "median_min": 84
+    "last": "21:17",
+    "fastest_min": 84,
+    "median_min": 144
    }
   },
   {
    "from": "Bellinzona",
    "to": "Zurich HB",
    "weekday": {
-    "n": 33,
-    "first": "05:07",
+    "n": 30,
+    "first": "06:47",
     "last": "21:47",
-    "fastest_min": 98,
-    "median_min": 100
+    "fastest_min": 100,
+    "median_min": 160
    },
    "saturday": {
-    "n": 32,
-    "first": "05:07",
+    "n": 30,
+    "first": "06:47",
     "last": "21:47",
-    "fastest_min": 98,
-    "median_min": 100
+    "fastest_min": 100,
+    "median_min": 160
    },
    "sunday": {
-    "n": 31,
-    "first": "06:59",
+    "n": 30,
+    "first": "06:47",
     "last": "21:47",
-    "fastest_min": 98,
-    "median_min": 100
+    "fastest_min": 100,
+    "median_min": 160
    }
   },
   {
@@ -499,15 +510,15 @@
     "n": 34,
     "first": "06:04",
     "last": "23:36",
-    "fastest_min": 53,
-    "median_min": 56
+    "fastest_min": 65,
+    "median_min": 69
    },
    "sunday": {
     "n": 34,
     "first": "06:04",
     "last": "23:36",
-    "fastest_min": 53,
-    "median_min": 56
+    "fastest_min": 65,
+    "median_min": 69
    }
   },
   {
@@ -521,14 +532,14 @@
     "median_min": 66
    },
    "saturday": {
-    "n": 28,
+    "n": 27,
     "first": "06:07",
     "last": "23:37",
     "fastest_min": 66,
     "median_min": 66
    },
    "sunday": {
-    "n": 26,
+    "n": 25,
     "first": "06:07",
     "last": "22:34",
     "fastest_min": 66,
@@ -564,25 +575,25 @@
    "from": "Bern",
    "to": "Fribourg",
    "weekday": {
-    "n": 86,
+    "n": 91,
     "first": "05:04",
-    "last": "00:09",
+    "last": "00:18",
     "fastest_min": 22,
-    "median_min": 23
+    "median_min": 24
    },
    "saturday": {
-    "n": 92,
+    "n": 91,
     "first": "05:04",
-    "last": "00:25",
+    "last": "00:18",
     "fastest_min": 22,
-    "median_min": 23
+    "median_min": 24
    },
    "sunday": {
-    "n": 92,
+    "n": 91,
     "first": "05:04",
-    "last": "00:25",
+    "last": "00:18",
     "fastest_min": 22,
-    "median_min": 23
+    "median_min": 24
    }
   },
   {
@@ -596,18 +607,18 @@
     "median_min": 116
    },
    "saturday": {
-    "n": 16,
-    "first": "05:34",
+    "n": 32,
+    "first": "05:04",
     "last": "21:34",
-    "fastest_min": 120,
-    "median_min": 121
+    "fastest_min": 111,
+    "median_min": 116
    },
    "sunday": {
-    "n": 15,
-    "first": "05:34",
+    "n": 30,
+    "first": "05:04",
     "last": "19:34",
-    "fastest_min": 121,
-    "median_min": 121
+    "fastest_min": 111,
+    "median_min": 116
    }
   },
   {
@@ -621,18 +632,43 @@
     "median_min": 127
    },
    "saturday": {
-    "n": 16,
-    "first": "05:34",
+    "n": 32,
+    "first": "05:04",
     "last": "21:34",
-    "fastest_min": 130,
-    "median_min": 130
+    "fastest_min": 123,
+    "median_min": 127
    },
    "sunday": {
-    "n": 15,
-    "first": "05:34",
+    "n": 30,
+    "first": "05:04",
     "last": "19:34",
-    "fastest_min": 130,
-    "median_min": 130
+    "fastest_min": 123,
+    "median_min": 127
+   }
+  },
+  {
+   "from": "Bern",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 26,
+    "first": "06:04",
+    "last": "00:08",
+    "fastest_min": 52,
+    "median_min": 55
+   },
+   "saturday": {
+    "n": 28,
+    "first": "06:04",
+    "last": "01:09",
+    "fastest_min": 52,
+    "median_min": 55
+   },
+   "sunday": {
+    "n": 23,
+    "first": "06:04",
+    "last": "21:07",
+    "fastest_min": 53,
+    "median_min": 55
    }
   },
   {
@@ -696,16 +732,9 @@
     "median_min": 35
    },
    "saturday": {
-    "n": 17,
+    "n": 6,
     "first": "05:53",
-    "last": "20:53",
-    "fastest_min": 35,
-    "median_min": 35
-   },
-   "sunday": {
-    "n": 19,
-    "first": "05:53",
-    "last": "22:53",
+    "last": "09:53",
     "fastest_min": 35,
     "median_min": 35
    }
@@ -721,7 +750,7 @@
     "median_min": 30
    },
    "saturday": {
-    "n": 69,
+    "n": 70,
     "first": "06:04",
     "last": "01:09",
     "fastest_min": 29,
@@ -771,18 +800,18 @@
     "median_min": 30
    },
    "saturday": {
-    "n": 110,
+    "n": 133,
     "first": "05:02",
     "last": "01:09",
     "fastest_min": 19,
     "median_min": 23
    },
    "sunday": {
-    "n": 106,
+    "n": 124,
     "first": "05:02",
     "last": "00:16",
     "fastest_min": 19,
-    "median_min": 22
+    "median_min": 21
    }
   },
   {
@@ -792,21 +821,21 @@
     "n": 26,
     "first": "06:07",
     "last": "23:40",
-    "fastest_min": 56,
+    "fastest_min": 57,
     "median_min": 57
    },
    "saturday": {
-    "n": 28,
+    "n": 27,
     "first": "06:07",
     "last": "23:37",
     "fastest_min": 56,
     "median_min": 57
    },
    "sunday": {
-    "n": 24,
+    "n": 23,
     "first": "06:07",
     "last": "20:34",
-    "fastest_min": 56,
+    "fastest_min": 57,
     "median_min": 57
    }
   },
@@ -817,19 +846,19 @@
     "n": 33,
     "first": "05:29",
     "last": "22:02",
-    "fastest_min": 85,
+    "fastest_min": 87,
     "median_min": 95
    },
    "saturday": {
-    "n": 29,
-    "first": "03:00",
+    "n": 28,
+    "first": "05:29",
     "last": "22:02",
     "fastest_min": 87,
     "median_min": 87
    },
    "sunday": {
-    "n": 29,
-    "first": "03:00",
+    "n": 28,
+    "first": "05:29",
     "last": "22:02",
     "fastest_min": 87,
     "median_min": 87
@@ -842,7 +871,7 @@
     "n": 34,
     "first": "04:18",
     "last": "22:02",
-    "fastest_min": 71,
+    "fastest_min": 72,
     "median_min": 78
    },
    "saturday": {
@@ -868,46 +897,46 @@
     "first": "04:18",
     "last": "00:02",
     "fastest_min": 56,
-    "median_min": 60
+    "median_min": 61
    },
    "saturday": {
     "n": 72,
     "first": "03:00",
     "last": "01:06",
     "fastest_min": 56,
-    "median_min": 61
+    "median_min": 60
    },
    "sunday": {
     "n": 70,
     "first": "03:00",
     "last": "00:04",
     "fastest_min": 56,
-    "median_min": 60
+    "median_min": 65
    }
   },
   {
    "from": "Brig",
    "to": "Basel SBB",
    "weekday": {
-    "n": 9,
+    "n": 17,
     "first": "05:16",
     "last": "20:18",
     "fastest_min": 131,
-    "median_min": 131
+    "median_min": 135
    },
    "saturday": {
-    "n": 9,
+    "n": 15,
     "first": "05:16",
-    "last": "20:18",
-    "fastest_min": 130,
-    "median_min": 131
+    "last": "19:45",
+    "fastest_min": 144,
+    "median_min": 144
    },
    "sunday": {
-    "n": 9,
+    "n": 15,
     "first": "05:16",
-    "last": "20:20",
-    "fastest_min": 130,
-    "median_min": 131
+    "last": "19:45",
+    "fastest_min": 144,
+    "median_min": 144
    }
   },
   {
@@ -928,7 +957,7 @@
     "median_min": 68
    },
    "sunday": {
-    "n": 28,
+    "n": 31,
     "first": "05:16",
     "last": "22:25",
     "fastest_min": 67,
@@ -941,23 +970,23 @@
    "weekday": {
     "n": 36,
     "first": "04:18",
-    "last": "21:52",
+    "last": "21:57",
     "fastest_min": 131,
     "median_min": 157
    },
    "saturday": {
-    "n": 24,
+    "n": 40,
     "first": "04:18",
-    "last": "21:26",
+    "last": "22:26",
     "fastest_min": 131,
-    "median_min": 159
+    "median_min": 151
    },
    "sunday": {
-    "n": 23,
+    "n": 36,
     "first": "04:18",
-    "last": "21:52",
+    "last": "21:57",
     "fastest_min": 131,
-    "median_min": 159
+    "median_min": 157
    }
   },
   {
@@ -967,21 +996,21 @@
     "n": 31,
     "first": "04:18",
     "last": "20:57",
-    "fastest_min": 159,
+    "fastest_min": 158,
     "median_min": 168
    },
    "saturday": {
-    "n": 20,
+    "n": 34,
     "first": "04:18",
     "last": "21:26",
-    "fastest_min": 168,
-    "median_min": 168
+    "fastest_min": 158,
+    "median_min": 165
    },
    "sunday": {
-    "n": 18,
+    "n": 31,
     "first": "04:18",
     "last": "20:57",
-    "fastest_min": 168,
+    "fastest_min": 158,
     "median_min": 168
    }
   },
@@ -989,9 +1018,9 @@
    "from": "Brig",
    "to": "Lausanne",
    "weekday": {
-    "n": 38,
+    "n": 39,
     "first": "04:18",
-    "last": "21:52",
+    "last": "22:26",
     "fastest_min": 88,
     "median_min": 106
    },
@@ -1003,9 +1032,9 @@
     "median_min": 106
    },
    "sunday": {
-    "n": 38,
+    "n": 39,
     "first": "04:18",
-    "last": "21:52",
+    "last": "22:26",
     "fastest_min": 88,
     "median_min": 106
    }
@@ -1014,11 +1043,11 @@
    "from": "Brig",
    "to": "Montreux",
    "weekday": {
-    "n": 35,
+    "n": 36,
     "first": "04:18",
-    "last": "21:52",
+    "last": "22:26",
     "fastest_min": 67,
-    "median_min": 84
+    "median_min": 85
    },
    "saturday": {
     "n": 36,
@@ -1028,11 +1057,11 @@
     "median_min": 82
    },
    "sunday": {
-    "n": 35,
+    "n": 36,
     "first": "04:18",
-    "last": "21:52",
+    "last": "22:26",
     "fastest_min": 67,
-    "median_min": 84
+    "median_min": 85
    }
   },
   {
@@ -1041,7 +1070,7 @@
    "weekday": {
     "n": 75,
     "first": "04:18",
-    "last": "00:40",
+    "last": "00:26",
     "fastest_min": 29,
     "median_min": 41
    },
@@ -1055,7 +1084,7 @@
    "sunday": {
     "n": 60,
     "first": "04:18",
-    "last": "00:40",
+    "last": "00:26",
     "fastest_min": 29,
     "median_min": 40
    }
@@ -1065,21 +1094,21 @@
    "to": "Spiez",
    "weekday": {
     "n": 43,
-    "first": "05:11",
+    "first": "05:10",
     "last": "22:18",
     "fastest_min": 35,
     "median_min": 36
    },
    "saturday": {
-    "n": 44,
-    "first": "05:11",
+    "n": 45,
+    "first": "05:10",
     "last": "22:18",
     "fastest_min": 35,
     "median_min": 36
    },
    "sunday": {
-    "n": 46,
-    "first": "05:11",
+    "n": 50,
+    "first": "05:10",
     "last": "22:25",
     "fastest_min": 35,
     "median_min": 36
@@ -1096,14 +1125,14 @@
     "median_min": 46
    },
    "saturday": {
-    "n": 27,
+    "n": 28,
     "first": "05:16",
     "last": "22:18",
     "fastest_min": 45,
     "median_min": 46
    },
    "sunday": {
-    "n": 29,
+    "n": 33,
     "first": "05:16",
     "last": "22:25",
     "fastest_min": 45,
@@ -1116,7 +1145,7 @@
    "weekday": {
     "n": 99,
     "first": "04:18",
-    "last": "00:40",
+    "last": "00:26",
     "fastest_min": 6,
     "median_min": 7
    },
@@ -1128,9 +1157,9 @@
     "median_min": 7
    },
    "sunday": {
-    "n": 85,
+    "n": 88,
     "first": "04:18",
-    "last": "00:40",
+    "last": "00:26",
     "fastest_min": 6,
     "median_min": 7
    }
@@ -1139,23 +1168,23 @@
    "from": "Brig",
    "to": "Winterthur",
    "weekday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
+    "last": "16:45",
     "fastest_min": 164,
     "median_min": 164
    },
    "saturday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
+    "last": "16:45",
     "fastest_min": 164,
     "median_min": 164
    },
    "sunday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
+    "last": "16:45",
     "fastest_min": 164,
     "median_min": 164
    }
@@ -1164,23 +1193,23 @@
    "from": "Brig",
    "to": "Zurich Airport",
    "weekday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
-    "fastest_min": 148,
+    "last": "16:45",
+    "fastest_min": 149,
     "median_min": 149
    },
    "saturday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
+    "last": "16:45",
     "fastest_min": 149,
     "median_min": 149
    },
    "sunday": {
-    "n": 14,
+    "n": 6,
     "first": "05:42",
-    "last": "19:45",
+    "last": "16:45",
     "fastest_min": 149,
     "median_min": 149
    }
@@ -1189,23 +1218,23 @@
    "from": "Brig",
    "to": "Zurich HB",
    "weekday": {
-    "n": 15,
+    "n": 7,
     "first": "05:42",
-    "last": "19:45",
+    "last": "18:45",
     "fastest_min": 133,
     "median_min": 133
    },
    "saturday": {
-    "n": 15,
+    "n": 7,
     "first": "05:42",
-    "last": "19:45",
+    "last": "18:45",
     "fastest_min": 133,
     "median_min": 133
    },
    "sunday": {
-    "n": 16,
+    "n": 8,
     "first": "05:42",
-    "last": "19:45",
+    "last": "18:45",
     "fastest_min": 133,
     "median_min": 133
    }
@@ -1214,25 +1243,25 @@
    "from": "Chur",
    "to": "Basel SBB",
    "weekday": {
-    "n": 18,
+    "n": 17,
     "first": "05:08",
     "last": "19:08",
     "fastest_min": 134,
-    "median_min": 136
+    "median_min": 138
    },
    "saturday": {
-    "n": 15,
-    "first": "05:08",
-    "last": "19:08",
-    "fastest_min": 134,
-    "median_min": 134
+    "n": 9,
+    "first": "08:38",
+    "last": "17:38",
+    "fastest_min": 140,
+    "median_min": 140
    },
    "sunday": {
-    "n": 14,
-    "first": "07:08",
-    "last": "19:08",
-    "fastest_min": 134,
-    "median_min": 134
+    "n": 9,
+    "first": "08:38",
+    "last": "17:38",
+    "fastest_min": 140,
+    "median_min": 140
    }
   },
   {
@@ -1289,15 +1318,15 @@
    "from": "Chur",
    "to": "St. Moritz",
    "weekday": {
-    "n": 16,
-    "first": "05:08",
+    "n": 17,
+    "first": "05:09",
     "last": "20:55",
     "fastest_min": 117,
     "median_min": 117
    },
    "saturday": {
     "n": 17,
-    "first": "05:08",
+    "first": "05:09",
     "last": "20:55",
     "fastest_min": 117,
     "median_min": 117
@@ -1321,15 +1350,15 @@
     "median_min": 75
    },
    "saturday": {
-    "n": 49,
-    "first": "04:11",
+    "n": 50,
+    "first": "02:54",
     "last": "23:11",
     "fastest_min": 74,
     "median_min": 75
    },
    "sunday": {
-    "n": 49,
-    "first": "04:11",
+    "n": 53,
+    "first": "02:54",
     "last": "23:11",
     "fastest_min": 74,
     "median_min": 75
@@ -1339,23 +1368,23 @@
    "from": "Fribourg",
    "to": "Bern",
    "weekday": {
-    "n": 86,
+    "n": 91,
     "first": "05:09",
-    "last": "00:34",
+    "last": "00:36",
     "fastest_min": 23,
-    "median_min": 25
+    "median_min": 26
    },
    "saturday": {
-    "n": 92,
-    "first": "04:59",
-    "last": "00:34",
+    "n": 91,
+    "first": "05:09",
+    "last": "00:36",
     "fastest_min": 23,
     "median_min": 26
    },
    "sunday": {
-    "n": 92,
-    "first": "04:59",
-    "last": "00:34",
+    "n": 91,
+    "first": "05:09",
+    "last": "00:36",
     "fastest_min": 23,
     "median_min": 26
    }
@@ -1371,18 +1400,18 @@
     "median_min": 93
    },
    "saturday": {
-    "n": 16,
-    "first": "05:57",
+    "n": 32,
+    "first": "05:27",
     "last": "21:57",
-    "fastest_min": 97,
-    "median_min": 98
+    "fastest_min": 88,
+    "median_min": 93
    },
    "sunday": {
-    "n": 15,
-    "first": "05:57",
+    "n": 30,
+    "first": "05:27",
     "last": "19:57",
-    "fastest_min": 98,
-    "median_min": 98
+    "fastest_min": 88,
+    "median_min": 93
    }
   },
   {
@@ -1396,42 +1425,42 @@
     "median_min": 104
    },
    "saturday": {
-    "n": 16,
-    "first": "05:57",
+    "n": 32,
+    "first": "05:27",
     "last": "21:57",
-    "fastest_min": 107,
-    "median_min": 107
+    "fastest_min": 100,
+    "median_min": 104
    },
    "sunday": {
-    "n": 15,
-    "first": "05:57",
+    "n": 30,
+    "first": "05:27",
     "last": "19:57",
-    "fastest_min": 107,
-    "median_min": 107
+    "fastest_min": 100,
+    "median_min": 104
    }
   },
   {
    "from": "Fribourg",
    "to": "Lausanne",
    "weekday": {
-    "n": 69,
+    "n": 73,
     "first": "05:27",
-    "last": "23:31",
+    "last": "00:07",
     "fastest_min": 46,
-    "median_min": 53
+    "median_min": 62
    },
    "saturday": {
-    "n": 76,
-    "first": "02:26",
+    "n": 77,
+    "first": "00:44",
     "last": "00:36",
-    "fastest_min": 44,
+    "fastest_min": 45,
     "median_min": 53
    },
    "sunday": {
-    "n": 74,
-    "first": "02:26",
+    "n": 77,
+    "first": "00:44",
     "last": "00:36",
-    "fastest_min": 44,
+    "fastest_min": 45,
     "median_min": 53
    }
   },
@@ -1514,25 +1543,25 @@
    "from": "Fribourg",
    "to": "Thun",
    "weekday": {
-    "n": 34,
+    "n": 36,
     "first": "05:09",
-    "last": "21:42",
+    "last": "22:42",
     "fastest_min": 64,
-    "median_min": 65
+    "median_min": 66
    },
    "saturday": {
-    "n": 2,
-    "first": "04:59",
+    "n": 38,
+    "first": "05:09",
     "last": "23:42",
     "fastest_min": 64,
-    "median_min": 71
+    "median_min": 66
    },
    "sunday": {
-    "n": 2,
-    "first": "04:59",
-    "last": "23:42",
+    "n": 36,
+    "first": "05:09",
+    "last": "22:42",
     "fastest_min": 64,
-    "median_min": 71
+    "median_min": 66
    }
   },
   {
@@ -1615,24 +1644,24 @@
    "to": "Bern",
    "weekday": {
     "n": 31,
-    "first": "05:33",
+    "first": "05:35",
     "last": "20:35",
-    "fastest_min": 111,
-    "median_min": 115
+    "fastest_min": 112,
+    "median_min": 112
    },
    "saturday": {
-    "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 122,
-    "median_min": 122
+    "n": 32,
+    "first": "05:35",
+    "last": "20:54",
+    "fastest_min": 112,
+    "median_min": 117
    },
    "sunday": {
-    "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 122,
-    "median_min": 122
+    "n": 31,
+    "first": "05:35",
+    "last": "20:35",
+    "fastest_min": 112,
+    "median_min": 112
    }
   },
   {
@@ -1640,24 +1669,24 @@
    "to": "Brig",
    "weekday": {
     "n": 38,
-    "first": "04:46",
-    "last": "22:19",
+    "first": "04:48",
+    "last": "22:24",
     "fastest_min": 131,
     "median_min": 152
    },
    "saturday": {
-    "n": 24,
-    "first": "04:46",
+    "n": 41,
+    "first": "04:48",
     "last": "23:05",
     "fastest_min": 131,
-    "median_min": 159
+    "median_min": 151
    },
    "sunday": {
-    "n": 22,
-    "first": "04:46",
-    "last": "22:19",
+    "n": 38,
+    "first": "04:48",
+    "last": "22:24",
     "fastest_min": 131,
-    "median_min": 159
+    "median_min": 152
    }
   },
   {
@@ -1665,47 +1694,47 @@
    "to": "Fribourg",
    "weekday": {
     "n": 31,
-    "first": "05:33",
+    "first": "05:35",
     "last": "20:35",
     "fastest_min": 87,
-    "median_min": 91
+    "median_min": 87
    },
    "saturday": {
-    "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 98,
-    "median_min": 98
+    "n": 32,
+    "first": "05:35",
+    "last": "20:54",
+    "fastest_min": 87,
+    "median_min": 92
    },
    "sunday": {
-    "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 98,
-    "median_min": 98
+    "n": 31,
+    "first": "05:35",
+    "last": "20:35",
+    "fastest_min": 87,
+    "median_min": 87
    }
   },
   {
    "from": "Genève",
    "to": "Genève-Aéroport",
    "weekday": {
-    "n": 81,
-    "first": "04:46",
-    "last": "00:34",
+    "n": 82,
+    "first": "04:45",
+    "last": "00:24",
     "fastest_min": 6,
     "median_min": 7
    },
    "saturday": {
-    "n": 79,
-    "first": "04:17",
-    "last": "00:25",
+    "n": 98,
+    "first": "04:23",
+    "last": "03:50",
     "fastest_min": 6,
     "median_min": 7
    },
    "sunday": {
-    "n": 75,
-    "first": "04:45",
-    "last": "00:34",
+    "n": 93,
+    "first": "04:23",
+    "last": "00:24",
     "fastest_min": 6,
     "median_min": 7
    }
@@ -1716,29 +1745,43 @@
    "weekday": {
     "n": 111,
     "first": "04:08",
-    "last": "00:27",
+    "last": "00:33",
     "fastest_min": 39,
     "median_min": 46
    },
    "saturday": {
-    "n": 79,
+    "n": 116,
     "first": "04:08",
-    "last": "23:21",
+    "last": "02:08",
     "fastest_min": 39,
-    "median_min": 50
+    "median_min": 46
    },
    "sunday": {
-    "n": 79,
+    "n": 110,
     "first": "04:08",
-    "last": "00:27",
+    "last": "00:33",
     "fastest_min": 39,
-    "median_min": 50
+    "median_min": 46
    }
   },
   {
    "from": "Genève",
    "to": "Luzern",
    "weekday": {
+    "n": 15,
+    "first": "05:54",
+    "last": "19:54",
+    "fastest_min": 187,
+    "median_min": 187
+   },
+   "saturday": {
+    "n": 16,
+    "first": "05:54",
+    "last": "20:54",
+    "fastest_min": 187,
+    "median_min": 187
+   },
+   "sunday": {
     "n": 15,
     "first": "05:54",
     "last": "19:54",
@@ -1751,24 +1794,24 @@
    "to": "Montreux",
    "weekday": {
     "n": 70,
-    "first": "04:46",
-    "last": "23:15",
+    "first": "04:48",
+    "last": "23:21",
     "fastest_min": 63,
     "median_min": 72
    },
    "saturday": {
-    "n": 60,
-    "first": "04:46",
-    "last": "23:21",
-    "fastest_min": 62,
-    "median_min": 73
+    "n": 80,
+    "first": "04:48",
+    "last": "02:08",
+    "fastest_min": 63,
+    "median_min": 72
    },
    "sunday": {
-    "n": 53,
-    "first": "04:46",
-    "last": "23:15",
-    "fastest_min": 62,
-    "median_min": 73
+    "n": 69,
+    "first": "04:48",
+    "last": "23:21",
+    "fastest_min": 63,
+    "median_min": 72
    }
   },
   {
@@ -1780,31 +1823,45 @@
     "last": "19:15",
     "fastest_min": 87,
     "median_min": 87
+   },
+   "saturday": {
+    "n": 2,
+    "first": "17:15",
+    "last": "19:15",
+    "fastest_min": 87,
+    "median_min": 87
+   },
+   "sunday": {
+    "n": 2,
+    "first": "17:15",
+    "last": "19:15",
+    "fastest_min": 87,
+    "median_min": 87
    }
   },
   {
    "from": "Genève",
    "to": "Sion",
    "weekday": {
-    "n": 39,
-    "first": "04:46",
-    "last": "22:19",
+    "n": 40,
+    "first": "04:48",
+    "last": "23:21",
     "fastest_min": 100,
     "median_min": 115
    },
    "saturday": {
-    "n": 25,
-    "first": "04:46",
+    "n": 42,
+    "first": "04:48",
     "last": "23:21",
     "fastest_min": 100,
-    "median_min": 123
+    "median_min": 111
    },
    "sunday": {
-    "n": 22,
-    "first": "04:46",
-    "last": "22:19",
+    "n": 39,
+    "first": "04:48",
+    "last": "23:21",
     "fastest_min": 100,
-    "median_min": 123
+    "median_min": 115
    }
   },
   {
@@ -1812,24 +1869,24 @@
    "to": "St. Gallen",
    "weekday": {
     "n": 15,
-    "first": "05:33",
+    "first": "05:35",
     "last": "19:35",
     "fastest_min": 257,
     "median_min": 257
    },
    "saturday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 268,
-    "median_min": 268
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 257,
+    "median_min": 257
    },
    "sunday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 268,
-    "median_min": 268
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 257,
+    "median_min": 257
    }
   },
   {
@@ -1837,24 +1894,24 @@
    "to": "Visp",
    "weekday": {
     "n": 34,
-    "first": "04:46",
-    "last": "22:19",
+    "first": "04:48",
+    "last": "22:24",
     "fastest_min": 138,
     "median_min": 146
    },
    "saturday": {
-    "n": 20,
-    "first": "04:46",
+    "n": 37,
+    "first": "04:48",
     "last": "23:05",
-    "fastest_min": 141,
-    "median_min": 150
+    "fastest_min": 138,
+    "median_min": 146
    },
    "sunday": {
-    "n": 18,
-    "first": "04:46",
-    "last": "22:19",
-    "fastest_min": 148,
-    "median_min": 150
+    "n": 34,
+    "first": "04:48",
+    "last": "22:24",
+    "fastest_min": 138,
+    "median_min": 146
    }
   },
   {
@@ -1862,24 +1919,24 @@
    "to": "Winterthur",
    "weekday": {
     "n": 15,
-    "first": "05:33",
+    "first": "05:35",
     "last": "19:35",
     "fastest_min": 211,
     "median_min": 211
    },
    "saturday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 222,
-    "median_min": 222
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 211,
+    "median_min": 211
    },
    "sunday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 222,
-    "median_min": 222
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 211,
+    "median_min": 211
    }
   },
   {
@@ -1887,24 +1944,24 @@
    "to": "Zurich Airport",
    "weekday": {
     "n": 15,
-    "first": "05:33",
+    "first": "05:35",
     "last": "19:35",
     "fastest_min": 194,
     "median_min": 194
    },
    "saturday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 205,
-    "median_min": 205
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 194,
+    "median_min": 194
    },
    "sunday": {
     "n": 10,
-    "first": "06:24",
-    "last": "19:24",
-    "fastest_min": 205,
-    "median_min": 205
+    "first": "06:35",
+    "last": "19:35",
+    "fastest_min": 194,
+    "median_min": 194
    }
   },
   {
@@ -1912,24 +1969,24 @@
    "to": "Zurich HB",
    "weekday": {
     "n": 16,
-    "first": "05:33",
+    "first": "05:35",
     "last": "20:35",
     "fastest_min": 173,
     "median_min": 173
    },
    "saturday": {
     "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 184,
-    "median_min": 184
+    "first": "05:35",
+    "last": "20:35",
+    "fastest_min": 173,
+    "median_min": 173
    },
    "sunday": {
     "n": 16,
-    "first": "05:24",
-    "last": "20:24",
-    "fastest_min": 184,
-    "median_min": 184
+    "first": "05:35",
+    "last": "20:35",
+    "fastest_min": 173,
+    "median_min": 173
    }
   },
   {
@@ -1939,22 +1996,22 @@
     "n": 31,
     "first": "05:25",
     "last": "20:25",
-    "fastest_min": 121,
-    "median_min": 125
+    "fastest_min": 122,
+    "median_min": 124
    },
    "saturday": {
-    "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 132,
-    "median_min": 132
+    "n": 32,
+    "first": "05:25",
+    "last": "20:45",
+    "fastest_min": 122,
+    "median_min": 127
    },
    "sunday": {
-    "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 132,
-    "median_min": 132
+    "n": 31,
+    "first": "05:25",
+    "last": "20:25",
+    "fastest_min": 122,
+    "median_min": 124
    }
   },
   {
@@ -1963,23 +2020,23 @@
    "weekday": {
     "n": 32,
     "first": "05:14",
-    "last": "22:09",
+    "last": "22:14",
     "fastest_min": 157,
     "median_min": 168
    },
    "saturday": {
-    "n": 19,
-    "first": "05:45",
+    "n": 35,
+    "first": "05:14",
     "last": "22:55",
-    "fastest_min": 160,
-    "median_min": 167
+    "fastest_min": 157,
+    "median_min": 168
    },
    "sunday": {
-    "n": 17,
-    "first": "05:45",
-    "last": "22:09",
-    "fastest_min": 167,
-    "median_min": 167
+    "n": 32,
+    "first": "05:14",
+    "last": "22:14",
+    "fastest_min": 157,
+    "median_min": 168
    }
   },
   {
@@ -1990,21 +2047,21 @@
     "first": "05:25",
     "last": "20:25",
     "fastest_min": 97,
-    "median_min": 101
+    "median_min": 99
    },
    "saturday": {
-    "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 108,
-    "median_min": 108
+    "n": 32,
+    "first": "05:25",
+    "last": "20:45",
+    "fastest_min": 97,
+    "median_min": 103
    },
    "sunday": {
-    "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 108,
-    "median_min": 108
+    "n": 31,
+    "first": "05:25",
+    "last": "20:25",
+    "fastest_min": 97,
+    "median_min": 99
    }
   },
   {
@@ -2012,23 +2069,23 @@
    "to": "Genève",
    "weekday": {
     "n": 79,
-    "first": "04:58",
-    "last": "00:19",
-    "fastest_min": 5,
+    "first": "04:59",
+    "last": "00:26",
+    "fastest_min": 6,
     "median_min": 7
    },
    "saturday": {
-    "n": 76,
+    "n": 94,
     "first": "05:14",
     "last": "01:00",
     "fastest_min": 5,
     "median_min": 7
    },
    "sunday": {
-    "n": 73,
+    "n": 90,
     "first": "05:14",
-    "last": "00:19",
-    "fastest_min": 5,
+    "last": "00:26",
+    "fastest_min": 6,
     "median_min": 7
    }
   },
@@ -2037,30 +2094,44 @@
    "to": "Lausanne",
    "weekday": {
     "n": 72,
-    "first": "04:58",
-    "last": "00:19",
+    "first": "04:59",
+    "last": "00:26",
     "fastest_min": 49,
     "median_min": 52
    },
    "saturday": {
-    "n": 72,
+    "n": 91,
     "first": "05:14",
-    "last": "23:11",
+    "last": "01:00",
     "fastest_min": 49,
-    "median_min": 59
+    "median_min": 52
    },
    "sunday": {
-    "n": 72,
+    "n": 87,
     "first": "05:14",
-    "last": "00:19",
-    "fastest_min": 58,
-    "median_min": 59
+    "last": "00:26",
+    "fastest_min": 49,
+    "median_min": 52
    }
   },
   {
    "from": "Genève-Aéroport",
    "to": "Luzern",
    "weekday": {
+    "n": 15,
+    "first": "05:45",
+    "last": "19:45",
+    "fastest_min": 196,
+    "median_min": 196
+   },
+   "saturday": {
+    "n": 16,
+    "first": "05:45",
+    "last": "20:45",
+    "fastest_min": 196,
+    "median_min": 196
+   },
+   "sunday": {
     "n": 15,
     "first": "05:45",
     "last": "19:45",
@@ -2073,24 +2144,24 @@
    "to": "Montreux",
    "weekday": {
     "n": 35,
-    "first": "04:58",
-    "last": "23:06",
+    "first": "04:59",
+    "last": "23:11",
     "fastest_min": 74,
     "median_min": 82
    },
    "saturday": {
-    "n": 54,
-    "first": "05:30",
-    "last": "23:11",
+    "n": 56,
+    "first": "05:14",
+    "last": "01:00",
     "fastest_min": 74,
-    "median_min": 81
+    "median_min": 79
    },
    "sunday": {
-    "n": 47,
-    "first": "05:30",
-    "last": "23:06",
-    "fastest_min": 80,
-    "median_min": 81
+    "n": 49,
+    "first": "05:14",
+    "last": "23:11",
+    "fastest_min": 74,
+    "median_min": 79
    }
   },
   {
@@ -2102,31 +2173,45 @@
     "last": "19:06",
     "fastest_min": 96,
     "median_min": 96
+   },
+   "saturday": {
+    "n": 2,
+    "first": "17:06",
+    "last": "19:06",
+    "fastest_min": 96,
+    "median_min": 96
+   },
+   "sunday": {
+    "n": 2,
+    "first": "17:06",
+    "last": "19:06",
+    "fastest_min": 96,
+    "median_min": 96
    }
   },
   {
    "from": "Genève-Aéroport",
    "to": "Sion",
    "weekday": {
-    "n": 32,
+    "n": 33,
     "first": "05:14",
-    "last": "22:09",
+    "last": "23:11",
     "fastest_min": 121,
     "median_min": 125
    },
    "saturday": {
-    "n": 20,
-    "first": "05:45",
+    "n": 36,
+    "first": "05:14",
     "last": "23:11",
     "fastest_min": 121,
-    "median_min": 131
+    "median_min": 125
    },
    "sunday": {
-    "n": 17,
-    "first": "05:45",
-    "last": "22:09",
-    "fastest_min": 129,
-    "median_min": 131
+    "n": 33,
+    "first": "05:14",
+    "last": "23:11",
+    "fastest_min": 121,
+    "median_min": 125
    }
   },
   {
@@ -2141,17 +2226,17 @@
    },
    "saturday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 278,
-    "median_min": 278
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 267,
+    "median_min": 267
    },
    "sunday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 278,
-    "median_min": 278
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 267,
+    "median_min": 267
    }
   },
   {
@@ -2160,23 +2245,23 @@
    "weekday": {
     "n": 32,
     "first": "05:14",
-    "last": "22:09",
+    "last": "22:14",
     "fastest_min": 148,
     "median_min": 156
    },
    "saturday": {
-    "n": 19,
-    "first": "05:45",
+    "n": 35,
+    "first": "05:14",
     "last": "22:55",
-    "fastest_min": 151,
-    "median_min": 158
+    "fastest_min": 148,
+    "median_min": 156
    },
    "sunday": {
-    "n": 17,
-    "first": "05:45",
-    "last": "22:09",
-    "fastest_min": 158,
-    "median_min": 158
+    "n": 32,
+    "first": "05:14",
+    "last": "22:14",
+    "fastest_min": 148,
+    "median_min": 156
    }
   },
   {
@@ -2191,17 +2276,17 @@
    },
    "saturday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 232,
-    "median_min": 232
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 221,
+    "median_min": 221
    },
    "sunday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 232,
-    "median_min": 232
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 221,
+    "median_min": 221
    }
   },
   {
@@ -2216,17 +2301,17 @@
    },
    "saturday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 215,
-    "median_min": 215
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 204,
+    "median_min": 204
    },
    "sunday": {
     "n": 10,
-    "first": "06:14",
-    "last": "19:14",
-    "fastest_min": 215,
-    "median_min": 215
+    "first": "06:25",
+    "last": "19:25",
+    "fastest_min": 204,
+    "median_min": 204
    }
   },
   {
@@ -2241,65 +2326,115 @@
    },
    "saturday": {
     "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 194,
-    "median_min": 194
+    "first": "05:25",
+    "last": "20:25",
+    "fastest_min": 183,
+    "median_min": 183
    },
    "sunday": {
     "n": 16,
-    "first": "05:14",
-    "last": "20:14",
-    "fastest_min": 194,
-    "median_min": 194
+    "first": "05:25",
+    "last": "20:25",
+    "fastest_min": 183,
+    "median_min": 183
    }
   },
   {
    "from": "Grindelwald",
    "to": "Interlaken Ost",
    "weekday": {
-    "n": 32,
+    "n": 33,
     "first": "05:15",
-    "last": "21:17",
+    "last": "22:17",
     "fastest_min": 36,
     "median_min": 37
    },
    "saturday": {
-    "n": 32,
+    "n": 33,
     "first": "05:15",
-    "last": "21:17",
+    "last": "22:17",
     "fastest_min": 36,
     "median_min": 37
    },
    "sunday": {
-    "n": 32,
+    "n": 33,
     "first": "05:15",
-    "last": "21:17",
+    "last": "22:17",
     "fastest_min": 36,
     "median_min": 37
    }
   },
   {
    "from": "Interlaken Ost",
+   "to": "Basel SBB",
+   "weekday": {
+    "n": 15,
+    "first": "04:56",
+    "last": "18:59",
+    "fastest_min": 120,
+    "median_min": 121
+   },
+   "saturday": {
+    "n": 15,
+    "first": "04:56",
+    "last": "18:59",
+    "fastest_min": 130,
+    "median_min": 133
+   },
+   "sunday": {
+    "n": 15,
+    "first": "04:56",
+    "last": "18:59",
+    "fastest_min": 130,
+    "median_min": 133
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Bern",
+   "weekday": {
+    "n": 26,
+    "first": "04:56",
+    "last": "23:00",
+    "fastest_min": 53,
+    "median_min": 57
+   },
+   "saturday": {
+    "n": 27,
+    "first": "04:56",
+    "last": "00:01",
+    "fastest_min": 53,
+    "median_min": 57
+   },
+   "sunday": {
+    "n": 25,
+    "first": "04:56",
+    "last": "22:00",
+    "fastest_min": 53,
+    "median_min": 57
+   }
+  },
+  {
+   "from": "Interlaken Ost",
    "to": "Grindelwald",
    "weekday": {
-    "n": 32,
+    "n": 33,
     "first": "06:02",
-    "last": "22:05",
+    "last": "23:05",
     "fastest_min": 35,
     "median_min": 36
    },
    "saturday": {
-    "n": 32,
+    "n": 33,
     "first": "06:02",
-    "last": "22:05",
+    "last": "23:05",
     "fastest_min": 35,
     "median_min": 36
    },
    "sunday": {
-    "n": 32,
+    "n": 33,
     "first": "06:02",
-    "last": "22:05",
+    "last": "23:05",
     "fastest_min": 35,
     "median_min": 36
    }
@@ -2308,23 +2443,23 @@
    "from": "Interlaken Ost",
    "to": "Lauterbrunnen",
    "weekday": {
-    "n": 32,
+    "n": 33,
     "first": "06:02",
-    "last": "22:05",
+    "last": "23:05",
     "fastest_min": 22,
     "median_min": 22
    },
    "saturday": {
-    "n": 32,
-    "first": "06:02",
-    "last": "22:05",
+    "n": 42,
+    "first": "00:06",
+    "last": "02:04",
     "fastest_min": 22,
     "median_min": 22
    },
    "sunday": {
-    "n": 32,
-    "first": "06:02",
-    "last": "22:05",
+    "n": 34,
+    "first": "00:06",
+    "last": "23:05",
     "fastest_min": 22,
     "median_min": 22
    }
@@ -2335,32 +2470,157 @@
    "weekday": {
     "n": 14,
     "first": "07:04",
-    "last": "20:09",
-    "fastest_min": 106,
+    "last": "20:04",
+    "fastest_min": 111,
     "median_min": 111
    },
    "saturday": {
     "n": 14,
     "first": "07:04",
-    "last": "20:09",
-    "fastest_min": 106,
+    "last": "20:04",
+    "fastest_min": 111,
     "median_min": 111
    },
    "sunday": {
     "n": 14,
     "first": "07:04",
-    "last": "20:09",
-    "fastest_min": 106,
+    "last": "20:04",
+    "fastest_min": 111,
     "median_min": 111
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Spiez",
+   "weekday": {
+    "n": 40,
+    "first": "04:56",
+    "last": "23:00",
+    "fastest_min": 19,
+    "median_min": 24
+   },
+   "saturday": {
+    "n": 41,
+    "first": "04:56",
+    "last": "00:01",
+    "fastest_min": 19,
+    "median_min": 24
+   },
+   "sunday": {
+    "n": 39,
+    "first": "04:56",
+    "last": "22:00",
+    "fastest_min": 19,
+    "median_min": 24
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Thun",
+   "weekday": {
+    "n": 26,
+    "first": "04:56",
+    "last": "23:00",
+    "fastest_min": 31,
+    "median_min": 35
+   },
+   "saturday": {
+    "n": 27,
+    "first": "04:56",
+    "last": "00:01",
+    "fastest_min": 31,
+    "median_min": 35
+   },
+   "sunday": {
+    "n": 25,
+    "first": "04:56",
+    "last": "22:00",
+    "fastest_min": 31,
+    "median_min": 35
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Winterthur",
+   "weekday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 150,
+    "median_min": 150
+   },
+   "saturday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 150,
+    "median_min": 150
+   },
+   "sunday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 150,
+    "median_min": 150
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Zurich Airport",
+   "weekday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 135,
+    "median_min": 135
+   },
+   "saturday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 135,
+    "median_min": 135
+   },
+   "sunday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 135,
+    "median_min": 135
+   }
+  },
+  {
+   "from": "Interlaken Ost",
+   "to": "Zurich HB",
+   "weekday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 119,
+    "median_min": 119
+   },
+   "saturday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 119,
+    "median_min": 119
+   },
+   "sunday": {
+    "n": 8,
+    "first": "06:59",
+    "last": "19:59",
+    "fastest_min": 119,
+    "median_min": 119
    }
   },
   {
    "from": "Lausanne",
    "to": "Basel SBB",
    "weekday": {
-    "n": 14,
+    "n": 15,
     "first": "06:04",
-    "last": "19:04",
+    "last": "20:04",
     "fastest_min": 142,
     "median_min": 142
    },
@@ -2372,9 +2632,9 @@
     "median_min": 142
    },
    "sunday": {
-    "n": 14,
+    "n": 15,
     "first": "06:04",
-    "last": "19:04",
+    "last": "20:04",
     "fastest_min": 142,
     "median_min": 142
    }
@@ -2386,21 +2646,21 @@
     "n": 36,
     "first": "05:40",
     "last": "23:44",
-    "fastest_min": 69,
+    "fastest_min": 70,
     "median_min": 76
    },
    "saturday": {
     "n": 36,
     "first": "05:40",
     "last": "23:44",
-    "fastest_min": 69,
+    "fastest_min": 70,
     "median_min": 76
    },
    "sunday": {
     "n": 36,
     "first": "05:40",
     "last": "23:44",
-    "fastest_min": 69,
+    "fastest_min": 70,
     "median_min": 76
    }
   },
@@ -2408,9 +2668,9 @@
    "from": "Lausanne",
    "to": "Brig",
    "weekday": {
-    "n": 41,
+    "n": 42,
     "first": "05:04",
-    "last": "23:14",
+    "last": "23:48",
     "fastest_min": 88,
     "median_min": 108
    },
@@ -2418,14 +2678,14 @@
     "n": 42,
     "first": "05:04",
     "last": "23:48",
-    "fastest_min": 87,
-    "median_min": 107
+    "fastest_min": 88,
+    "median_min": 108
    },
    "sunday": {
-    "n": 41,
+    "n": 42,
     "first": "05:04",
-    "last": "23:15",
-    "fastest_min": 87,
+    "last": "23:48",
+    "fastest_min": 88,
     "median_min": 108
    }
   },
@@ -2433,25 +2693,25 @@
    "from": "Lausanne",
    "to": "Fribourg",
    "weekday": {
-    "n": 69,
-    "first": "04:44",
+    "n": 74,
+    "first": "04:41",
     "last": "23:44",
     "fastest_min": 45,
-    "median_min": 52
+    "median_min": 61
    },
    "saturday": {
     "n": 78,
-    "first": "01:21",
+    "first": "01:06",
     "last": "00:42",
     "fastest_min": 45,
     "median_min": 61
    },
    "sunday": {
-    "n": 74,
-    "first": "01:21",
+    "n": 77,
+    "first": "01:06",
     "last": "23:44",
     "fastest_min": 45,
-    "median_min": 56
+    "median_min": 61
    }
   },
   {
@@ -2459,49 +2719,49 @@
    "to": "Genève",
    "weekday": {
     "n": 110,
-    "first": "03:45",
+    "first": "03:50",
     "last": "00:30",
     "fastest_min": 39,
     "median_min": 46
    },
    "saturday": {
-    "n": 80,
-    "first": "03:24",
-    "last": "23:30",
+    "n": 119,
+    "first": "03:30",
+    "last": "03:00",
     "fastest_min": 39,
-    "median_min": 51
+    "median_min": 46
    },
    "sunday": {
-    "n": 79,
-    "first": "03:50",
+    "n": 110,
+    "first": "03:30",
     "last": "00:30",
     "fastest_min": 39,
-    "median_min": 51
+    "median_min": 46
    }
   },
   {
    "from": "Lausanne",
    "to": "Genève-Aéroport",
    "weekday": {
-    "n": 72,
-    "first": "03:45",
+    "n": 73,
+    "first": "03:50",
     "last": "23:30",
-    "fastest_min": 49,
+    "fastest_min": 48,
     "median_min": 52
    },
    "saturday": {
-    "n": 76,
-    "first": "03:24",
-    "last": "23:30",
-    "fastest_min": 56,
-    "median_min": 59
+    "n": 93,
+    "first": "03:30",
+    "last": "03:00",
+    "fastest_min": 48,
+    "median_min": 52
    },
    "sunday": {
-    "n": 72,
-    "first": "03:50",
+    "n": 88,
+    "first": "03:30",
     "last": "23:30",
-    "fastest_min": 56,
-    "median_min": 59
+    "fastest_min": 48,
+    "median_min": 52
    }
   },
   {
@@ -2536,19 +2796,19 @@
     "n": 114,
     "first": "04:55",
     "last": "00:24",
-    "fastest_min": 19,
-    "median_min": 22
-   },
-   "saturday": {
-    "n": 121,
-    "first": "01:35",
-    "last": "01:01",
     "fastest_min": 18,
     "median_min": 22
    },
+   "saturday": {
+    "n": 123,
+    "first": "01:36",
+    "last": "03:01",
+    "fastest_min": 19,
+    "median_min": 21
+   },
    "sunday": {
     "n": 115,
-    "first": "01:35",
+    "first": "01:36",
     "last": "00:24",
     "fastest_min": 18,
     "median_min": 22
@@ -2566,16 +2826,16 @@
    },
    "saturday": {
     "n": 38,
-    "first": "01:07",
+    "first": "01:08",
     "last": "00:04",
-    "fastest_min": 44,
+    "fastest_min": 45,
     "median_min": 47
    },
    "sunday": {
     "n": 38,
-    "first": "01:07",
+    "first": "01:08",
     "last": "00:04",
-    "fastest_min": 44,
+    "fastest_min": 45,
     "median_min": 47
    }
   },
@@ -2583,25 +2843,25 @@
    "from": "Lausanne",
    "to": "Sion",
    "weekday": {
-    "n": 42,
-    "first": "05:04",
-    "last": "23:14",
-    "fastest_min": 57,
-    "median_min": 68
-   },
-   "saturday": {
     "n": 44,
     "first": "05:04",
-    "last": "01:01",
-    "fastest_min": 56,
+    "last": "00:16",
+    "fastest_min": 57,
+    "median_min": 67
+   },
+   "saturday": {
+    "n": 43,
+    "first": "05:04",
+    "last": "00:14",
+    "fastest_min": 57,
     "median_min": 67
    },
    "sunday": {
-    "n": 41,
+    "n": 43,
     "first": "05:04",
-    "last": "23:15",
-    "fastest_min": 56,
-    "median_min": 68
+    "last": "00:16",
+    "fastest_min": 57,
+    "median_min": 67
    }
   },
   {
@@ -2617,14 +2877,14 @@
    "saturday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
+    "last": "20:17",
     "fastest_min": 208,
     "median_min": 208
    },
    "sunday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
+    "last": "20:17",
     "fastest_min": 208,
     "median_min": 208
    }
@@ -2633,9 +2893,9 @@
    "from": "Lausanne",
    "to": "Visp",
    "weekday": {
-    "n": 37,
+    "n": 38,
     "first": "05:04",
-    "last": "23:14",
+    "last": "23:48",
     "fastest_min": 95,
     "median_min": 96
    },
@@ -2643,14 +2903,14 @@
     "n": 38,
     "first": "05:04",
     "last": "23:48",
-    "fastest_min": 96,
+    "fastest_min": 95,
     "median_min": 96
    },
    "sunday": {
-    "n": 37,
+    "n": 38,
     "first": "05:04",
-    "last": "23:15",
-    "fastest_min": 96,
+    "last": "23:48",
+    "fastest_min": 95,
     "median_min": 96
    }
   },
@@ -2667,15 +2927,15 @@
    "saturday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
-    "fastest_min": 170,
+    "last": "20:17",
+    "fastest_min": 169,
     "median_min": 173
    },
    "sunday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
-    "fastest_min": 170,
+    "last": "20:17",
+    "fastest_min": 169,
     "median_min": 173
    }
   },
@@ -2692,15 +2952,15 @@
    "saturday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
-    "fastest_min": 153,
+    "last": "20:17",
+    "fastest_min": 152,
     "median_min": 157
    },
    "sunday": {
     "n": 23,
     "first": "05:34",
-    "last": "20:16",
-    "fastest_min": 153,
+    "last": "20:17",
+    "fastest_min": 152,
     "median_min": 157
    }
   },
@@ -2718,14 +2978,14 @@
     "n": 35,
     "first": "05:34",
     "last": "22:34",
-    "fastest_min": 132,
+    "fastest_min": 131,
     "median_min": 142
    },
    "sunday": {
     "n": 35,
     "first": "05:34",
     "last": "22:34",
-    "fastest_min": 132,
+    "fastest_min": 131,
     "median_min": 142
    }
   },
@@ -2733,23 +2993,23 @@
    "from": "Lauterbrunnen",
    "to": "Interlaken Ost",
    "weekday": {
-    "n": 32,
+    "n": 34,
     "first": "05:29",
-    "last": "21:31",
+    "last": "23:31",
     "fastest_min": 22,
     "median_min": 23
    },
    "saturday": {
-    "n": 32,
-    "first": "05:29",
-    "last": "21:31",
+    "n": 50,
+    "first": "00:32",
+    "last": "02:31",
     "fastest_min": 22,
     "median_min": 23
    },
    "sunday": {
-    "n": 32,
-    "first": "05:29",
-    "last": "21:31",
+    "n": 35,
+    "first": "00:32",
+    "last": "23:31",
     "fastest_min": 22,
     "median_min": 23
    }
@@ -2765,42 +3025,42 @@
     "median_min": 262
    },
    "saturday": {
-    "n": 7,
-    "first": "07:33",
+    "n": 1,
+    "first": "19:33",
     "last": "19:33",
-    "fastest_min": 262,
-    "median_min": 262
+    "fastest_min": 275,
+    "median_min": 275
    },
    "sunday": {
-    "n": 7,
-    "first": "07:33",
+    "n": 1,
+    "first": "19:33",
     "last": "19:33",
-    "fastest_min": 262,
-    "median_min": 262
+    "fastest_min": 275,
+    "median_min": 275
    }
   },
   {
    "from": "Locarno",
    "to": "Bellinzona",
    "weekday": {
-    "n": 51,
+    "n": 56,
     "first": "04:35",
-    "last": "22:45",
+    "last": "01:45",
     "fastest_min": 22,
     "median_min": 26
    },
    "saturday": {
     "n": 57,
-    "first": "03:05",
+    "first": "02:55",
     "last": "01:45",
     "fastest_min": 22,
     "median_min": 26
    },
    "sunday": {
-    "n": 53,
-    "first": "03:05",
-    "last": "22:45",
-    "fastest_min": 20,
+    "n": 55,
+    "first": "02:55",
+    "last": "00:15",
+    "fastest_min": 22,
     "median_min": 26
    }
   },
@@ -2808,9 +3068,9 @@
    "from": "Locarno",
    "to": "Lugano",
    "weekday": {
-    "n": 35,
+    "n": 37,
     "first": "05:52",
-    "last": "22:52",
+    "last": "00:22",
     "fastest_min": 32,
     "median_min": 32
    },
@@ -2822,9 +3082,9 @@
     "median_min": 32
    },
    "sunday": {
-    "n": 35,
+    "n": 36,
     "first": "05:52",
-    "last": "22:52",
+    "last": "23:22",
     "fastest_min": 32,
     "median_min": 32
    }
@@ -2847,10 +3107,10 @@
     "median_min": 188
    },
    "sunday": {
-    "n": 8,
+    "n": 7,
     "first": "07:33",
     "last": "19:33",
-    "fastest_min": 99,
+    "fastest_min": 188,
     "median_min": 188
    }
   },
@@ -2885,46 +3145,46 @@
    "weekday": {
     "n": 10,
     "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 173,
-    "median_min": 173
+    "last": "21:02",
+    "fastest_min": 175,
+    "median_min": 233
    },
    "saturday": {
-    "n": 10,
-    "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 173,
-    "median_min": 173
+    "n": 3,
+    "first": "12:30",
+    "last": "21:02",
+    "fastest_min": 182,
+    "median_min": 245
    },
    "sunday": {
-    "n": 10,
-    "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 173,
-    "median_min": 173
+    "n": 3,
+    "first": "12:30",
+    "last": "21:02",
+    "fastest_min": 182,
+    "median_min": 245
    }
   },
   {
    "from": "Lugano",
    "to": "Bellinzona",
    "weekday": {
-    "n": 79,
+    "n": 77,
     "first": "00:55",
     "last": "00:25",
     "fastest_min": 14,
     "median_min": 18
    },
    "saturday": {
-    "n": 77,
+    "n": 76,
     "first": "00:55",
     "last": "00:25",
     "fastest_min": 14,
     "median_min": 18
    },
    "sunday": {
-    "n": 77,
+    "n": 76,
     "first": "00:55",
-    "last": "00:27",
+    "last": "00:25",
     "fastest_min": 14,
     "median_min": 18
    }
@@ -2933,9 +3193,9 @@
    "from": "Lugano",
    "to": "Locarno",
    "weekday": {
-    "n": 33,
+    "n": 38,
     "first": "06:05",
-    "last": "22:05",
+    "last": "01:05",
     "fastest_min": 32,
     "median_min": 33
    },
@@ -2947,9 +3207,9 @@
     "median_min": 33
    },
    "sunday": {
-    "n": 33,
+    "n": 37,
     "first": "06:05",
-    "last": "22:05",
+    "last": "00:05",
     "fastest_min": 32,
     "median_min": 33
    }
@@ -2960,48 +3220,48 @@
    "weekday": {
     "n": 9,
     "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 99,
-    "median_min": 99
+    "last": "21:02",
+    "fastest_min": 101,
+    "median_min": 159
    },
    "saturday": {
     "n": 9,
     "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 99,
-    "median_min": 99
+    "last": "21:02",
+    "fastest_min": 101,
+    "median_min": 159
    },
    "sunday": {
     "n": 9,
     "first": "06:00",
-    "last": "22:02",
-    "fastest_min": 99,
-    "median_min": 99
+    "last": "21:02",
+    "fastest_min": 101,
+    "median_min": 159
    }
   },
   {
    "from": "Lugano",
    "to": "Zurich HB",
    "weekday": {
-    "n": 24,
+    "n": 22,
     "first": "06:30",
     "last": "21:30",
-    "fastest_min": 113,
-    "median_min": 117
+    "fastest_min": 117,
+    "median_min": 177
    },
    "saturday": {
-    "n": 23,
-    "first": "07:02",
+    "n": 22,
+    "first": "06:30",
     "last": "21:30",
-    "fastest_min": 113,
-    "median_min": 117
+    "fastest_min": 117,
+    "median_min": 177
    },
    "sunday": {
-    "n": 23,
-    "first": "07:02",
+    "n": 22,
+    "first": "06:30",
     "last": "21:30",
-    "fastest_min": 113,
-    "median_min": 117
+    "fastest_min": 117,
+    "median_min": 177
    }
   },
   {
@@ -3015,43 +3275,43 @@
     "median_min": 65
    },
    "saturday": {
-    "n": 36,
-    "first": "04:54",
-    "last": "23:54",
-    "fastest_min": 61,
-    "median_min": 65
+    "n": 4,
+    "first": "21:54",
+    "last": "00:47",
+    "fastest_min": 73,
+    "median_min": 75
    },
    "sunday": {
-    "n": 35,
-    "first": "04:54",
+    "n": 3,
+    "first": "21:54",
     "last": "23:54",
-    "fastest_min": 61,
-    "median_min": 65
+    "fastest_min": 73,
+    "median_min": 74
    }
   },
   {
    "from": "Luzern",
    "to": "Bellinzona",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 84,
-    "median_min": 84
+    "last": "20:18",
+    "fastest_min": 91,
+    "median_min": 136
    },
    "saturday": {
-    "n": 17,
+    "n": 15,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 76,
-    "median_min": 84
+    "last": "20:18",
+    "fastest_min": 91,
+    "median_min": 136
    },
    "sunday": {
-    "n": 16,
+    "n": 15,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 84,
-    "median_min": 84
+    "last": "20:18",
+    "fastest_min": 91,
+    "median_min": 136
    }
   },
   {
@@ -3113,12 +3373,40 @@
     "last": "18:00",
     "fastest_min": 185,
     "median_min": 185
+   },
+   "saturday": {
+    "n": 14,
+    "first": "06:00",
+    "last": "19:00",
+    "fastest_min": 185,
+    "median_min": 185
+   },
+   "sunday": {
+    "n": 13,
+    "first": "06:00",
+    "last": "18:00",
+    "fastest_min": 185,
+    "median_min": 185
    }
   },
   {
    "from": "Luzern",
    "to": "Genève-Aéroport",
    "weekday": {
+    "n": 13,
+    "first": "06:00",
+    "last": "18:00",
+    "fastest_min": 195,
+    "median_min": 195
+   },
+   "saturday": {
+    "n": 14,
+    "first": "06:00",
+    "last": "19:00",
+    "fastest_min": 195,
+    "median_min": 195
+   },
+   "sunday": {
     "n": 13,
     "first": "06:00",
     "last": "18:00",
@@ -3187,10 +3475,10 @@
     "median_min": 189
    },
    "saturday": {
-    "n": 7,
+    "n": 6,
     "first": "07:18",
     "last": "17:18",
-    "fastest_min": 97,
+    "fastest_min": 189,
     "median_min": 189
    },
    "sunday": {
@@ -3205,25 +3493,25 @@
    "from": "Luzern",
    "to": "Lugano",
    "weekday": {
-    "n": 9,
+    "n": 8,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 100,
-    "median_min": 100
+    "last": "20:18",
+    "fastest_min": 110,
+    "median_min": 150
    },
    "saturday": {
-    "n": 9,
+    "n": 8,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 100,
-    "median_min": 100
+    "last": "20:18",
+    "fastest_min": 110,
+    "median_min": 150
    },
    "sunday": {
-    "n": 9,
+    "n": 8,
     "first": "06:18",
-    "last": "22:18",
-    "fastest_min": 100,
-    "median_min": 100
+    "last": "20:18",
+    "fastest_min": 110,
+    "median_min": 150
    }
   },
   {
@@ -3255,21 +3543,21 @@
    "from": "Luzern",
    "to": "Winterthur",
    "weekday": {
-    "n": 11,
-    "first": "05:35",
+    "n": 2,
+    "first": "13:35",
     "last": "19:35",
     "fastest_min": 84,
     "median_min": 84
    },
    "saturday": {
-    "n": 14,
+    "n": 15,
     "first": "05:35",
     "last": "19:35",
     "fastest_min": 84,
     "median_min": 84
    },
    "sunday": {
-    "n": 14,
+    "n": 15,
     "first": "05:35",
     "last": "19:35",
     "fastest_min": 84,
@@ -3280,21 +3568,21 @@
    "from": "Luzern",
    "to": "Zurich Airport",
    "weekday": {
-    "n": 11,
-    "first": "05:35",
+    "n": 2,
+    "first": "13:35",
     "last": "19:35",
     "fastest_min": 69,
     "median_min": 69
    },
    "saturday": {
-    "n": 14,
+    "n": 15,
     "first": "05:35",
     "last": "19:35",
     "fastest_min": 69,
     "median_min": 69
    },
    "sunday": {
-    "n": 14,
+    "n": 15,
     "first": "05:35",
     "last": "19:35",
     "fastest_min": 69,
@@ -3330,23 +3618,23 @@
    "from": "Montreux",
    "to": "Brig",
    "weekday": {
-    "n": 41,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 42,
+    "first": "05:27",
+    "last": "00:10",
     "fastest_min": 67,
     "median_min": 85
    },
    "saturday": {
     "n": 42,
-    "first": "05:26",
+    "first": "05:27",
     "last": "00:10",
     "fastest_min": 67,
     "median_min": 85
    },
    "sunday": {
-    "n": 41,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 42,
+    "first": "05:27",
+    "last": "00:10",
     "fastest_min": 67,
     "median_min": 85
    }
@@ -3357,21 +3645,21 @@
    "weekday": {
     "n": 66,
     "first": "05:23",
-    "last": "23:25",
+    "last": "23:23",
     "fastest_min": 63,
     "median_min": 73
    },
    "saturday": {
-    "n": 58,
-    "first": "05:49",
-    "last": "23:08",
+    "n": 75,
+    "first": "03:37",
+    "last": "02:38",
     "fastest_min": 63,
-    "median_min": 73
+    "median_min": 72
    },
    "sunday": {
-    "n": 53,
-    "first": "05:49",
-    "last": "23:25",
+    "n": 66,
+    "first": "03:37",
+    "last": "23:23",
     "fastest_min": 63,
     "median_min": 73
    }
@@ -3383,21 +3671,21 @@
     "n": 34,
     "first": "05:23",
     "last": "22:23",
-    "fastest_min": 76,
-    "median_min": 82
+    "fastest_min": 75,
+    "median_min": 81
    },
    "saturday": {
-    "n": 54,
-    "first": "05:49",
-    "last": "23:08",
-    "fastest_min": 81,
+    "n": 53,
+    "first": "03:37",
+    "last": "02:38",
+    "fastest_min": 75,
     "median_min": 82
    },
    "sunday": {
-    "n": 48,
-    "first": "05:49",
+    "n": 47,
+    "first": "03:37",
     "last": "22:23",
-    "fastest_min": 81,
+    "fastest_min": 75,
     "median_min": 82
    }
   },
@@ -3406,22 +3694,22 @@
    "to": "Lausanne",
    "weekday": {
     "n": 109,
-    "first": "05:04",
-    "last": "00:56",
+    "first": "05:02",
+    "last": "00:40",
     "fastest_min": 20,
     "median_min": 23
    },
    "saturday": {
-    "n": 115,
-    "first": "01:00",
-    "last": "00:35",
+    "n": 118,
+    "first": "00:57",
+    "last": "02:38",
     "fastest_min": 20,
     "median_min": 23
    },
    "sunday": {
-    "n": 111,
-    "first": "01:00",
-    "last": "00:56",
+    "n": 112,
+    "first": "00:57",
+    "last": "00:40",
     "fastest_min": 20,
     "median_min": 23
    }
@@ -3430,48 +3718,48 @@
    "from": "Montreux",
    "to": "Sion",
    "weekday": {
-    "n": 42,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 44,
+    "first": "05:27",
+    "last": "00:39",
     "fastest_min": 36,
-    "median_min": 46
+    "median_min": 45
    },
    "saturday": {
-    "n": 44,
-    "first": "05:26",
-    "last": "01:20",
+    "n": 43,
+    "first": "05:27",
+    "last": "00:39",
     "fastest_min": 36,
     "median_min": 45
    },
    "sunday": {
-    "n": 41,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 43,
+    "first": "05:27",
+    "last": "00:39",
     "fastest_min": 36,
-    "median_min": 46
+    "median_min": 45
    }
   },
   {
    "from": "Montreux",
    "to": "Visp",
    "weekday": {
-    "n": 37,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 38,
+    "first": "05:27",
+    "last": "00:10",
     "fastest_min": 73,
     "median_min": 73
    },
    "saturday": {
     "n": 38,
-    "first": "05:26",
+    "first": "05:27",
     "last": "00:10",
     "fastest_min": 73,
     "median_min": 73
    },
    "sunday": {
-    "n": 37,
-    "first": "05:26",
-    "last": "23:36",
+    "n": 38,
+    "first": "05:27",
+    "last": "00:10",
     "fastest_min": 73,
     "median_min": 73
    }
@@ -3480,9 +3768,9 @@
    "from": "Neuchâtel",
    "to": "Basel SBB",
    "weekday": {
-    "n": 14,
+    "n": 15,
     "first": "06:53",
-    "last": "19:53",
+    "last": "20:53",
     "fastest_min": 93,
     "median_min": 93
    },
@@ -3494,9 +3782,9 @@
     "median_min": 93
    },
    "sunday": {
-    "n": 14,
+    "n": 15,
     "first": "06:53",
-    "last": "19:53",
+    "last": "20:53",
     "fastest_min": 93,
     "median_min": 93
    }
@@ -3512,17 +3800,10 @@
     "median_min": 36
    },
    "saturday": {
-    "n": 15,
+    "n": 4,
     "first": "05:32",
-    "last": "19:32",
+    "last": "08:32",
     "fastest_min": 36,
-    "median_min": 36
-   },
-   "sunday": {
-    "n": 20,
-    "first": "05:32",
-    "last": "23:32",
-    "fastest_min": 34,
     "median_min": 36
    }
   },
@@ -3560,6 +3841,20 @@
     "last": "18:18",
     "fastest_min": 85,
     "median_min": 85
+   },
+   "saturday": {
+    "n": 2,
+    "first": "10:18",
+    "last": "17:18",
+    "fastest_min": 85,
+    "median_min": 85
+   },
+   "sunday": {
+    "n": 2,
+    "first": "10:18",
+    "last": "17:18",
+    "fastest_min": 85,
+    "median_min": 85
    }
   },
   {
@@ -3569,6 +3864,20 @@
     "n": 6,
     "first": "05:18",
     "last": "18:18",
+    "fastest_min": 98,
+    "median_min": 98
+   },
+   "saturday": {
+    "n": 2,
+    "first": "10:18",
+    "last": "17:18",
+    "fastest_min": 98,
+    "median_min": 98
+   },
+   "sunday": {
+    "n": 2,
+    "first": "10:18",
+    "last": "17:18",
     "fastest_min": 98,
     "median_min": 98
    }
@@ -3587,7 +3896,7 @@
     "n": 39,
     "first": "02:43",
     "last": "00:44",
-    "fastest_min": 45,
+    "fastest_min": 47,
     "median_min": 47
    },
    "sunday": {
@@ -3702,9 +4011,9 @@
    "from": "Sion",
    "to": "Brig",
    "weekday": {
-    "n": 79,
+    "n": 80,
     "first": "04:46",
-    "last": "00:27",
+    "last": "00:57",
     "fastest_min": 29,
     "median_min": 42
    },
@@ -3716,9 +4025,9 @@
     "median_min": 42
    },
    "sunday": {
-    "n": 62,
+    "n": 63,
     "first": "04:46",
-    "last": "00:27",
+    "last": "00:57",
     "fastest_min": 29,
     "median_min": 42
    }
@@ -3729,23 +4038,23 @@
    "weekday": {
     "n": 39,
     "first": "04:33",
-    "last": "22:33",
+    "last": "22:39",
     "fastest_min": 100,
     "median_min": 116
    },
    "saturday": {
-    "n": 24,
-    "first": "04:58",
-    "last": "22:02",
+    "n": 42,
+    "first": "04:33",
+    "last": "23:02",
     "fastest_min": 100,
-    "median_min": 123
+    "median_min": 113
    },
    "sunday": {
-    "n": 23,
-    "first": "04:58",
-    "last": "22:33",
+    "n": 38,
+    "first": "04:33",
+    "last": "22:39",
     "fastest_min": 100,
-    "median_min": 123
+    "median_min": 116
    }
   },
   {
@@ -3754,71 +4063,71 @@
    "weekday": {
     "n": 33,
     "first": "04:33",
-    "last": "21:36",
-    "fastest_min": 123,
+    "last": "21:39",
+    "fastest_min": 122,
     "median_min": 126
    },
    "saturday": {
-    "n": 20,
-    "first": "04:58",
+    "n": 36,
+    "first": "04:33",
     "last": "22:02",
-    "fastest_min": 126,
-    "median_min": 132
+    "fastest_min": 122,
+    "median_min": 126
    },
    "sunday": {
-    "n": 18,
-    "first": "04:58",
-    "last": "21:36",
-    "fastest_min": 126,
-    "median_min": 132
+    "n": 33,
+    "first": "04:33",
+    "last": "21:39",
+    "fastest_min": 122,
+    "median_min": 126
    }
   },
   {
    "from": "Sion",
    "to": "Lausanne",
    "weekday": {
-    "n": 41,
+    "n": 42,
     "first": "04:33",
-    "last": "22:33",
+    "last": "23:02",
     "fastest_min": 57,
     "median_min": 70
    },
    "saturday": {
     "n": 43,
-    "first": "02:09",
+    "first": "02:16",
     "last": "23:02",
     "fastest_min": 57,
     "median_min": 67
    },
    "sunday": {
-    "n": 41,
-    "first": "02:09",
-    "last": "22:33",
+    "n": 42,
+    "first": "02:16",
+    "last": "23:02",
     "fastest_min": 57,
-    "median_min": 70
+    "median_min": 68
    }
   },
   {
    "from": "Sion",
    "to": "Montreux",
    "weekday": {
-    "n": 38,
+    "n": 39,
     "first": "04:33",
-    "last": "22:33",
+    "last": "23:02",
     "fastest_min": 36,
     "median_min": 46
    },
    "saturday": {
     "n": 39,
-    "first": "02:09",
+    "first": "02:16",
     "last": "23:02",
     "fastest_min": 36,
     "median_min": 46
    },
    "sunday": {
-    "n": 38,
-    "first": "02:09",
-    "last": "22:33",
+    "n": 39,
+    "first": "02:16",
+    "last": "23:02",
     "fastest_min": 36,
     "median_min": 46
    }
@@ -3827,9 +4136,9 @@
    "from": "Sion",
    "to": "Visp",
    "weekday": {
-    "n": 75,
+    "n": 76,
     "first": "04:46",
-    "last": "00:27",
+    "last": "00:57",
     "fastest_min": 26,
     "median_min": 30
    },
@@ -3837,14 +4146,14 @@
     "n": 75,
     "first": "04:40",
     "last": "00:57",
-    "fastest_min": 26,
+    "fastest_min": 25,
     "median_min": 30
    },
    "sunday": {
-    "n": 58,
+    "n": 59,
     "first": "04:46",
-    "last": "00:27",
-    "fastest_min": 26,
+    "last": "00:57",
+    "fastest_min": 25,
     "median_min": 30
    }
   },
@@ -3856,21 +4165,21 @@
     "first": "05:18",
     "last": "20:54",
     "fastest_min": 95,
-    "median_min": 95
+    "median_min": 97
    },
    "saturday": {
-    "n": 17,
+    "n": 30,
     "first": "05:18",
-    "last": "20:54",
-    "fastest_min": 94,
-    "median_min": 95
+    "last": "20:22",
+    "fastest_min": 106,
+    "median_min": 109
    },
    "sunday": {
-    "n": 17,
+    "n": 30,
     "first": "05:18",
-    "last": "20:56",
-    "fastest_min": 94,
-    "median_min": 95
+    "last": "20:22",
+    "fastest_min": 106,
+    "median_min": 109
    }
   },
   {
@@ -3880,22 +4189,22 @@
     "n": 66,
     "first": "05:18",
     "last": "23:22",
-    "fastest_min": 28,
+    "fastest_min": 31,
     "median_min": 31
    },
    "saturday": {
-    "n": 68,
+    "n": 69,
     "first": "05:18",
-    "last": "23:54",
+    "last": "00:23",
     "fastest_min": 31,
     "median_min": 31
    },
    "sunday": {
-    "n": 68,
+    "n": 73,
     "first": "05:18",
     "last": "23:24",
     "fastest_min": 31,
-    "median_min": 31
+    "median_min": 32
    }
   },
   {
@@ -3925,6 +4234,31 @@
   },
   {
    "from": "Spiez",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 40,
+    "first": "05:56",
+    "last": "00:46",
+    "fastest_min": 20,
+    "median_min": 23
+   },
+   "saturday": {
+    "n": 42,
+    "first": "05:56",
+    "last": "01:49",
+    "fastest_min": 20,
+    "median_min": 23
+   },
+   "sunday": {
+    "n": 37,
+    "first": "05:56",
+    "last": "21:38",
+    "fastest_min": 20,
+    "median_min": 24
+   }
+  },
+  {
+   "from": "Spiez",
    "to": "Thun",
    "weekday": {
     "n": 66,
@@ -3934,14 +4268,14 @@
     "median_min": 9
    },
    "saturday": {
-    "n": 68,
+    "n": 71,
     "first": "05:18",
-    "last": "23:54",
+    "last": "00:23",
     "fastest_min": 8,
     "median_min": 9
    },
    "sunday": {
-    "n": 69,
+    "n": 76,
     "first": "05:18",
     "last": "23:24",
     "fastest_min": 8,
@@ -3959,17 +4293,17 @@
     "median_min": 26
    },
    "saturday": {
-    "n": 29,
+    "n": 28,
     "first": "06:38",
     "last": "00:08",
     "fastest_min": 25,
     "median_min": 26
    },
    "sunday": {
-    "n": 24,
+    "n": 23,
     "first": "06:38",
     "last": "21:05",
-    "fastest_min": 25,
+    "fastest_min": 26,
     "median_min": 26
    }
   },
@@ -3979,23 +4313,23 @@
    "weekday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 127,
-    "median_min": 127
+    "last": "20:23",
+    "fastest_min": 126,
+    "median_min": 126
    },
    "saturday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 127,
-    "median_min": 127
+    "last": "20:23",
+    "fastest_min": 126,
+    "median_min": 126
    },
    "sunday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 127,
-    "median_min": 127
+    "last": "20:23",
+    "fastest_min": 126,
+    "median_min": 126
    }
   },
   {
@@ -4004,23 +4338,23 @@
    "weekday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
+    "last": "20:23",
     "fastest_min": 111,
-    "median_min": 112
+    "median_min": 111
    },
    "saturday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 112,
-    "median_min": 112
+    "last": "20:23",
+    "fastest_min": 111,
+    "median_min": 111
    },
    "sunday": {
     "n": 14,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 112,
-    "median_min": 112
+    "last": "20:23",
+    "fastest_min": 111,
+    "median_min": 111
    }
   },
   {
@@ -4029,23 +4363,23 @@
    "weekday": {
     "n": 15,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 96,
-    "median_min": 96
+    "last": "20:23",
+    "fastest_min": 95,
+    "median_min": 95
    },
    "saturday": {
     "n": 15,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 96,
-    "median_min": 96
+    "last": "20:23",
+    "fastest_min": 95,
+    "median_min": 95
    },
    "sunday": {
     "n": 16,
     "first": "06:22",
-    "last": "20:22",
-    "fastest_min": 96,
-    "median_min": 96
+    "last": "20:23",
+    "fastest_min": 95,
+    "median_min": 95
    }
   },
   {
@@ -4137,15 +4471,15 @@
     "n": 10,
     "first": "05:07",
     "last": "19:07",
-    "fastest_min": 267,
-    "median_min": 268
+    "fastest_min": 258,
+    "median_min": 258
    },
    "sunday": {
     "n": 9,
     "first": "05:07",
     "last": "17:07",
-    "fastest_min": 268,
-    "median_min": 268
+    "fastest_min": 258,
+    "median_min": 258
    }
   },
   {
@@ -4162,15 +4496,15 @@
     "n": 10,
     "first": "05:07",
     "last": "19:07",
-    "fastest_min": 277,
-    "median_min": 277
+    "fastest_min": 270,
+    "median_min": 270
    },
    "sunday": {
     "n": 9,
     "first": "05:07",
     "last": "17:07",
-    "fastest_min": 277,
-    "median_min": 277
+    "fastest_min": 270,
+    "median_min": 270
    }
   },
   {
@@ -4327,7 +4661,7 @@
    "from": "St. Moritz",
    "to": "Chur",
    "weekday": {
-    "n": 15,
+    "n": 16,
     "first": "05:39",
     "last": "20:05",
     "fastest_min": 117,
@@ -4355,22 +4689,22 @@
     "n": 32,
     "first": "05:29",
     "last": "21:04",
-    "fastest_min": 84,
-    "median_min": 85
+    "fastest_min": 85,
+    "median_min": 86
    },
    "saturday": {
-    "n": 17,
+    "n": 30,
     "first": "05:29",
-    "last": "21:04",
-    "fastest_min": 83,
-    "median_min": 85
+    "last": "20:33",
+    "fastest_min": 95,
+    "median_min": 98
    },
    "sunday": {
-    "n": 17,
+    "n": 30,
     "first": "05:29",
-    "last": "21:07",
-    "fastest_min": 83,
-    "median_min": 85
+    "last": "20:33",
+    "fastest_min": 95,
+    "median_min": 98
    }
   },
   {
@@ -4380,18 +4714,18 @@
     "n": 142,
     "first": "05:02",
     "last": "00:10",
-    "fastest_min": 17,
+    "fastest_min": 20,
     "median_min": 31
    },
    "saturday": {
-    "n": 109,
+    "n": 132,
     "first": "05:02",
-    "last": "00:10",
+    "last": "00:33",
     "fastest_min": 20,
-    "median_min": 25
+    "median_min": 23
    },
    "sunday": {
-    "n": 106,
+    "n": 130,
     "first": "05:02",
     "last": "00:10",
     "fastest_min": 20,
@@ -4427,25 +4761,50 @@
    "from": "Thun",
    "to": "Fribourg",
    "weekday": {
-    "n": 33,
+    "n": 38,
     "first": "05:12",
-    "last": "21:12",
+    "last": "23:43",
     "fastest_min": 66,
     "median_min": 66
    },
    "saturday": {
-    "n": 2,
+    "n": 38,
     "first": "05:12",
     "last": "23:42",
     "fastest_min": 66,
-    "median_min": 72
+    "median_min": 66
    },
    "sunday": {
-    "n": 2,
+    "n": 38,
     "first": "05:12",
-    "last": "23:42",
+    "last": "23:43",
     "fastest_min": 66,
-    "median_min": 72
+    "median_min": 66
+   }
+  },
+  {
+   "from": "Thun",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 26,
+    "first": "06:24",
+    "last": "00:36",
+    "fastest_min": 31,
+    "median_min": 35
+   },
+   "saturday": {
+    "n": 28,
+    "first": "06:24",
+    "last": "01:39",
+    "fastest_min": 31,
+    "median_min": 35
+   },
+   "sunday": {
+    "n": 23,
+    "first": "06:24",
+    "last": "21:27",
+    "fastest_min": 33,
+    "median_min": 35
    }
   },
   {
@@ -4459,14 +4818,14 @@
     "median_min": 10
    },
    "saturday": {
-    "n": 70,
+    "n": 73,
     "first": "06:24",
     "last": "01:39",
     "fastest_min": 9,
     "median_min": 10
    },
    "sunday": {
-    "n": 67,
+    "n": 69,
     "first": "06:24",
     "last": "00:38",
     "fastest_min": 9,
@@ -4484,17 +4843,17 @@
     "median_min": 37
    },
    "saturday": {
-    "n": 29,
+    "n": 28,
     "first": "06:27",
     "last": "23:57",
     "fastest_min": 36,
     "median_min": 37
    },
    "sunday": {
-    "n": 24,
+    "n": 23,
     "first": "06:27",
     "last": "20:54",
-    "fastest_min": 36,
+    "fastest_min": 37,
     "median_min": 37
    }
   },
@@ -4504,23 +4863,23 @@
    "weekday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 116,
-    "median_min": 116
+    "last": "20:34",
+    "fastest_min": 115,
+    "median_min": 115
    },
    "saturday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 116,
-    "median_min": 116
+    "last": "20:34",
+    "fastest_min": 115,
+    "median_min": 115
    },
    "sunday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 116,
-    "median_min": 116
+    "last": "20:34",
+    "fastest_min": 115,
+    "median_min": 115
    }
   },
   {
@@ -4529,23 +4888,23 @@
    "weekday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
+    "last": "20:34",
     "fastest_min": 100,
-    "median_min": 101
+    "median_min": 100
    },
    "saturday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 101,
-    "median_min": 101
+    "last": "20:34",
+    "fastest_min": 100,
+    "median_min": 100
    },
    "sunday": {
     "n": 14,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 101,
-    "median_min": 101
+    "last": "20:34",
+    "fastest_min": 100,
+    "median_min": 100
    }
   },
   {
@@ -4554,48 +4913,48 @@
    "weekday": {
     "n": 15,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 85,
-    "median_min": 85
+    "last": "20:34",
+    "fastest_min": 84,
+    "median_min": 84
    },
    "saturday": {
     "n": 15,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 85,
-    "median_min": 85
+    "last": "20:34",
+    "fastest_min": 84,
+    "median_min": 84
    },
    "sunday": {
     "n": 16,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 85,
-    "median_min": 85
+    "last": "20:34",
+    "fastest_min": 84,
+    "median_min": 84
    }
   },
   {
    "from": "Visp",
    "to": "Basel SBB",
    "weekday": {
-    "n": 9,
+    "n": 17,
     "first": "05:25",
     "last": "20:27",
     "fastest_min": 122,
-    "median_min": 122
+    "median_min": 126
    },
    "saturday": {
-    "n": 9,
+    "n": 15,
     "first": "05:25",
-    "last": "20:27",
-    "fastest_min": 121,
-    "median_min": 122
+    "last": "19:54",
+    "fastest_min": 135,
+    "median_min": 135
    },
    "sunday": {
-    "n": 9,
+    "n": 15,
     "first": "05:25",
-    "last": "20:29",
-    "fastest_min": 121,
-    "median_min": 122
+    "last": "19:54",
+    "fastest_min": 135,
+    "median_min": 135
    }
   },
   {
@@ -4616,7 +4975,7 @@
     "median_min": 59
    },
    "sunday": {
-    "n": 27,
+    "n": 30,
     "first": "05:25",
     "last": "21:27",
     "fastest_min": 58,
@@ -4627,23 +4986,23 @@
    "from": "Visp",
    "to": "Brig",
    "weekday": {
-    "n": 101,
-    "first": "05:19",
-    "last": "00:58",
+    "n": 103,
+    "first": "05:20",
+    "last": "01:28",
     "fastest_min": 7,
     "median_min": 8
    },
    "saturday": {
-    "n": 104,
+    "n": 103,
     "first": "05:16",
-    "last": "01:27",
+    "last": "01:28",
     "fastest_min": 7,
     "median_min": 8
    },
    "sunday": {
     "n": 82,
-    "first": "05:19",
-    "last": "00:58",
+    "first": "05:20",
+    "last": "01:28",
     "fastest_min": 7,
     "median_min": 8
    }
@@ -4654,23 +5013,23 @@
    "weekday": {
     "n": 33,
     "first": "04:27",
-    "last": "22:03",
+    "last": "22:09",
     "fastest_min": 139,
     "median_min": 146
    },
    "saturday": {
-    "n": 20,
+    "n": 36,
     "first": "04:27",
-    "last": "21:36",
-    "fastest_min": 146,
-    "median_min": 149
+    "last": "22:36",
+    "fastest_min": 139,
+    "median_min": 145
    },
    "sunday": {
-    "n": 20,
+    "n": 33,
     "first": "04:27",
-    "last": "22:03",
-    "fastest_min": 146,
-    "median_min": 149
+    "last": "22:09",
+    "fastest_min": 139,
+    "median_min": 146
    }
   },
   {
@@ -4679,32 +5038,32 @@
    "weekday": {
     "n": 31,
     "first": "04:27",
-    "last": "21:07",
-    "fastest_min": 149,
+    "last": "21:09",
+    "fastest_min": 148,
     "median_min": 156
    },
    "saturday": {
-    "n": 20,
+    "n": 34,
     "first": "04:27",
     "last": "21:36",
-    "fastest_min": 156,
-    "median_min": 158
+    "fastest_min": 148,
+    "median_min": 155
    },
    "sunday": {
-    "n": 18,
+    "n": 31,
     "first": "04:27",
-    "last": "21:07",
-    "fastest_min": 156,
-    "median_min": 158
+    "last": "21:09",
+    "fastest_min": 148,
+    "median_min": 156
    }
   },
   {
    "from": "Visp",
    "to": "Lausanne",
    "weekday": {
-    "n": 35,
+    "n": 36,
     "first": "04:27",
-    "last": "22:03",
+    "last": "22:36",
     "fastest_min": 93,
     "median_min": 97
    },
@@ -4716,9 +5075,9 @@
     "median_min": 96
    },
    "sunday": {
-    "n": 35,
+    "n": 36,
     "first": "04:27",
-    "last": "22:03",
+    "last": "22:36",
     "fastest_min": 93,
     "median_min": 97
    }
@@ -4727,9 +5086,9 @@
    "from": "Visp",
    "to": "Montreux",
    "weekday": {
-    "n": 32,
+    "n": 33,
     "first": "04:27",
-    "last": "22:03",
+    "last": "22:36",
     "fastest_min": 72,
     "median_min": 73
    },
@@ -4741,9 +5100,9 @@
     "median_min": 72
    },
    "sunday": {
-    "n": 32,
+    "n": 33,
     "first": "04:27",
-    "last": "22:03",
+    "last": "22:36",
     "fastest_min": 72,
     "median_min": 73
    }
@@ -4754,7 +5113,7 @@
    "weekday": {
     "n": 72,
     "first": "04:27",
-    "last": "00:48",
+    "last": "00:37",
     "fastest_min": 25,
     "median_min": 31
    },
@@ -4763,12 +5122,12 @@
     "first": "04:27",
     "last": "00:37",
     "fastest_min": 25,
-    "median_min": 32
+    "median_min": 31
    },
    "sunday": {
     "n": 57,
     "first": "04:27",
-    "last": "00:48",
+    "last": "00:37",
     "fastest_min": 25,
     "median_min": 29
    }
@@ -4791,10 +5150,10 @@
     "median_min": 27
    },
    "sunday": {
-    "n": 28,
+    "n": 31,
     "first": "05:25",
     "last": "21:27",
-    "fastest_min": 26,
+    "fastest_min": 25,
     "median_min": 27
    }
   },
@@ -4816,7 +5175,7 @@
     "median_min": 37
    },
    "sunday": {
-    "n": 28,
+    "n": 31,
     "first": "05:25",
     "last": "21:27",
     "fastest_min": 36,
@@ -4827,23 +5186,23 @@
    "from": "Visp",
    "to": "Winterthur",
    "weekday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
+    "last": "16:54",
     "fastest_min": 155,
     "median_min": 155
    },
    "saturday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
+    "last": "16:54",
     "fastest_min": 155,
     "median_min": 155
    },
    "sunday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
+    "last": "16:54",
     "fastest_min": 155,
     "median_min": 155
    }
@@ -4852,48 +5211,48 @@
    "from": "Visp",
    "to": "Zermatt",
    "weekday": {
-    "n": 31,
+    "n": 32,
     "first": "05:30",
-    "last": "22:37",
-    "fastest_min": 63,
-    "median_min": 66
+    "last": "22:36",
+    "fastest_min": 60,
+    "median_min": 65
    },
    "saturday": {
-    "n": 31,
+    "n": 32,
     "first": "05:30",
-    "last": "22:37",
-    "fastest_min": 63,
-    "median_min": 66
+    "last": "22:36",
+    "fastest_min": 60,
+    "median_min": 65
    },
    "sunday": {
-    "n": 31,
+    "n": 32,
     "first": "05:30",
     "last": "23:20",
     "fastest_min": 54,
-    "median_min": 66
+    "median_min": 65
    }
   },
   {
    "from": "Visp",
    "to": "Zurich Airport",
    "weekday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
-    "fastest_min": 139,
+    "last": "16:54",
+    "fastest_min": 140,
     "median_min": 140
    },
    "saturday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
+    "last": "16:54",
     "fastest_min": 140,
     "median_min": 140
    },
    "sunday": {
-    "n": 14,
+    "n": 6,
     "first": "05:51",
-    "last": "19:54",
+    "last": "16:54",
     "fastest_min": 140,
     "median_min": 140
    }
@@ -4902,23 +5261,23 @@
    "from": "Visp",
    "to": "Zurich HB",
    "weekday": {
-    "n": 15,
+    "n": 7,
     "first": "05:51",
-    "last": "19:54",
+    "last": "18:54",
     "fastest_min": 124,
     "median_min": 124
    },
    "saturday": {
-    "n": 15,
+    "n": 7,
     "first": "05:51",
-    "last": "19:54",
+    "last": "18:54",
     "fastest_min": 124,
     "median_min": 124
    },
    "sunday": {
-    "n": 16,
+    "n": 8,
     "first": "05:51",
-    "last": "19:54",
+    "last": "18:54",
     "fastest_min": 124,
     "median_min": 124
    }
@@ -4929,48 +5288,48 @@
    "weekday": {
     "n": 34,
     "first": "05:54",
-    "last": "22:31",
-    "fastest_min": 87,
-    "median_min": 92
+    "last": "22:30",
+    "fastest_min": 88,
+    "median_min": 93
    },
    "saturday": {
-    "n": 30,
-    "first": "01:40",
-    "last": "22:31",
-    "fastest_min": 84,
-    "median_min": 87
+    "n": 29,
+    "first": "05:54",
+    "last": "22:30",
+    "fastest_min": 88,
+    "median_min": 88
    },
    "sunday": {
-    "n": 30,
-    "first": "01:40",
-    "last": "22:31",
-    "fastest_min": 84,
-    "median_min": 87
+    "n": 29,
+    "first": "05:54",
+    "last": "22:30",
+    "fastest_min": 88,
+    "median_min": 88
    }
   },
   {
    "from": "Winterthur",
    "to": "Brig",
    "weekday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 162,
-    "median_min": 162
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 163,
+    "median_min": 163
    },
    "saturday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 162,
-    "median_min": 162
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 163,
+    "median_min": 163
    },
    "sunday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 162,
-    "median_min": 162
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 163,
+    "median_min": 163
    }
   },
   {
@@ -5012,15 +5371,15 @@
     "n": 10,
     "first": "05:54",
     "last": "19:54",
-    "fastest_min": 220,
-    "median_min": 221
+    "fastest_min": 211,
+    "median_min": 211
    },
    "sunday": {
     "n": 9,
     "first": "05:54",
     "last": "17:54",
-    "fastest_min": 221,
-    "median_min": 221
+    "fastest_min": 211,
+    "median_min": 211
    }
   },
   {
@@ -5037,15 +5396,40 @@
     "n": 10,
     "first": "05:54",
     "last": "19:54",
-    "fastest_min": 230,
-    "median_min": 230
+    "fastest_min": 223,
+    "median_min": 223
    },
    "sunday": {
     "n": 9,
     "first": "05:54",
     "last": "17:54",
-    "fastest_min": 230,
-    "median_min": 230
+    "fastest_min": 223,
+    "median_min": 223
+   }
+  },
+  {
+   "from": "Winterthur",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 8,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 149,
+    "median_min": 149
+   },
+   "saturday": {
+    "n": 8,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 149,
+    "median_min": 149
+   },
+   "sunday": {
+    "n": 7,
+    "first": "06:30",
+    "last": "18:30",
+    "fastest_min": 149,
+    "median_min": 149
    }
   },
   {
@@ -5077,25 +5461,25 @@
    "from": "Winterthur",
    "to": "Luzern",
    "weekday": {
-    "n": 11,
-    "first": "06:01",
-    "last": "20:01",
-    "fastest_min": 84,
-    "median_min": 84
+    "n": 2,
+    "first": "08:00",
+    "last": "20:00",
+    "fastest_min": 85,
+    "median_min": 85
    },
    "saturday": {
-    "n": 14,
-    "first": "06:01",
-    "last": "20:01",
-    "fastest_min": 84,
-    "median_min": 84
+    "n": 15,
+    "first": "06:00",
+    "last": "20:00",
+    "fastest_min": 85,
+    "median_min": 85
    },
    "sunday": {
-    "n": 14,
-    "first": "06:01",
-    "last": "20:01",
-    "fastest_min": 84,
-    "median_min": 84
+    "n": 15,
+    "first": "06:00",
+    "last": "20:00",
+    "fastest_min": 85,
+    "median_min": 85
    }
   },
   {
@@ -5127,25 +5511,25 @@
    "from": "Winterthur",
    "to": "Spiez",
    "weekday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 126,
-    "median_min": 126
+    "n": 14,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 124,
+    "median_min": 125
    },
    "saturday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 126,
-    "median_min": 126
+    "n": 14,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 124,
+    "median_min": 125
    },
    "sunday": {
     "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 126,
-    "median_min": 126
+    "first": "06:30",
+    "last": "18:30",
+    "fastest_min": 124,
+    "median_min": 124
    }
   },
   {
@@ -5154,73 +5538,73 @@
    "weekday": {
     "n": 68,
     "first": "05:58",
-    "last": "00:45",
+    "last": "00:52",
     "fastest_min": 32,
-    "median_min": 44
+    "median_min": 45
    },
    "saturday": {
     "n": 66,
-    "first": "00:35",
+    "first": "00:36",
     "last": "00:45",
     "fastest_min": 32,
-    "median_min": 44
+    "median_min": 45
    },
    "sunday": {
     "n": 68,
-    "first": "00:35",
-    "last": "00:45",
+    "first": "00:36",
+    "last": "00:52",
     "fastest_min": 32,
-    "median_min": 44
+    "median_min": 45
    }
   },
   {
    "from": "Winterthur",
    "to": "Thun",
    "weekday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 115,
-    "median_min": 115
+    "n": 14,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 113,
+    "median_min": 114
    },
    "saturday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 115,
-    "median_min": 115
+    "n": 14,
+    "first": "06:30",
+    "last": "22:30",
+    "fastest_min": 113,
+    "median_min": 114
    },
    "sunday": {
     "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 115,
-    "median_min": 115
+    "first": "06:30",
+    "last": "18:30",
+    "fastest_min": 113,
+    "median_min": 113
    }
   },
   {
    "from": "Winterthur",
    "to": "Visp",
    "weekday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 152,
-    "median_min": 153
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 154,
+    "median_min": 154
    },
    "saturday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 153,
-    "median_min": 153
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 154,
+    "median_min": 154
    },
    "sunday": {
-    "n": 13,
-    "first": "06:31",
-    "last": "18:31",
-    "fastest_min": 152,
-    "median_min": 153
+    "n": 6,
+    "first": "07:30",
+    "last": "17:30",
+    "fastest_min": 154,
+    "median_min": 154
    }
   },
   {
@@ -5230,21 +5614,21 @@
     "n": 139,
     "first": "04:30",
     "last": "00:28",
-    "fastest_min": 12,
+    "fastest_min": 13,
     "median_min": 14
    },
    "saturday": {
     "n": 131,
     "first": "04:42",
     "last": "00:28",
-    "fastest_min": 12,
+    "fastest_min": 13,
     "median_min": 14
    },
    "sunday": {
     "n": 133,
     "first": "04:42",
     "last": "00:28",
-    "fastest_min": 12,
+    "fastest_min": 13,
     "median_min": 14
    }
   },
@@ -5252,49 +5636,49 @@
    "from": "Winterthur",
    "to": "Zurich HB",
    "weekday": {
-    "n": 285,
-    "first": "04:42",
+    "n": 284,
+    "first": "04:30",
     "last": "00:28",
-    "fastest_min": 19,
-    "median_min": 25
+    "fastest_min": 20,
+    "median_min": 26
    },
    "saturday": {
-    "n": 292,
+    "n": 278,
     "first": "00:35",
     "last": "00:28",
-    "fastest_min": 19,
-    "median_min": 25
+    "fastest_min": 20,
+    "median_min": 26
    },
    "sunday": {
-    "n": 294,
+    "n": 280,
     "first": "00:35",
     "last": "00:28",
-    "fastest_min": 19,
-    "median_min": 25
+    "fastest_min": 20,
+    "median_min": 26
    }
   },
   {
    "from": "Zermatt",
    "to": "Visp",
    "weekday": {
-    "n": 32,
-    "first": "05:37",
-    "last": "22:06",
-    "fastest_min": 70,
+    "n": 33,
+    "first": "05:35",
+    "last": "22:12",
+    "fastest_min": 62,
     "median_min": 72
    },
    "saturday": {
-    "n": 32,
-    "first": "05:37",
-    "last": "22:06",
-    "fastest_min": 70,
+    "n": 33,
+    "first": "05:35",
+    "last": "22:12",
+    "fastest_min": 62,
     "median_min": 72
    },
    "sunday": {
-    "n": 32,
-    "first": "05:37",
-    "last": "22:06",
-    "fastest_min": 70,
+    "n": 33,
+    "first": "05:35",
+    "last": "22:12",
+    "fastest_min": 62,
     "median_min": 72
    }
   },
@@ -5352,23 +5736,23 @@
    "from": "Zurich Airport",
    "to": "Brig",
    "weekday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
     "fastest_min": 147,
     "median_min": 147
    },
    "saturday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
     "fastest_min": 147,
     "median_min": 147
    },
    "sunday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
     "fastest_min": 147,
     "median_min": 147
    }
@@ -5412,15 +5796,15 @@
     "n": 10,
     "first": "06:09",
     "last": "20:09",
-    "fastest_min": 205,
-    "median_min": 206
+    "fastest_min": 196,
+    "median_min": 196
    },
    "sunday": {
     "n": 9,
     "first": "06:09",
     "last": "18:09",
-    "fastest_min": 206,
-    "median_min": 206
+    "fastest_min": 196,
+    "median_min": 196
    }
   },
   {
@@ -5437,15 +5821,40 @@
     "n": 10,
     "first": "06:09",
     "last": "20:09",
-    "fastest_min": 215,
-    "median_min": 215
+    "fastest_min": 208,
+    "median_min": 208
    },
    "sunday": {
     "n": 9,
     "first": "06:09",
     "last": "18:09",
-    "fastest_min": 215,
-    "median_min": 215
+    "fastest_min": 208,
+    "median_min": 208
+   }
+  },
+  {
+   "from": "Zurich Airport",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 8,
+    "first": "06:46",
+    "last": "22:46",
+    "fastest_min": 133,
+    "median_min": 133
+   },
+   "saturday": {
+    "n": 8,
+    "first": "06:46",
+    "last": "22:46",
+    "fastest_min": 133,
+    "median_min": 133
+   },
+   "sunday": {
+    "n": 7,
+    "first": "06:46",
+    "last": "18:46",
+    "fastest_min": 133,
+    "median_min": 133
    }
   },
   {
@@ -5477,21 +5886,21 @@
    "from": "Zurich Airport",
    "to": "Luzern",
    "weekday": {
-    "n": 11,
-    "first": "06:15",
+    "n": 2,
+    "first": "08:15",
     "last": "20:15",
     "fastest_min": 70,
     "median_min": 70
    },
    "saturday": {
-    "n": 14,
+    "n": 15,
     "first": "06:15",
     "last": "20:15",
     "fastest_min": 70,
     "median_min": 70
    },
    "sunday": {
-    "n": 14,
+    "n": 15,
     "first": "06:15",
     "last": "20:15",
     "fastest_min": 70,
@@ -5527,99 +5936,99 @@
    "from": "Zurich Airport",
    "to": "Spiez",
    "weekday": {
-    "n": 13,
+    "n": 14,
     "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 111,
-    "median_min": 111
+    "last": "22:46",
+    "fastest_min": 108,
+    "median_min": 109
    },
    "saturday": {
-    "n": 13,
+    "n": 14,
     "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 111,
-    "median_min": 111
+    "last": "22:46",
+    "fastest_min": 108,
+    "median_min": 109
    },
    "sunday": {
     "n": 13,
     "first": "06:46",
     "last": "18:46",
-    "fastest_min": 111,
-    "median_min": 111
+    "fastest_min": 108,
+    "median_min": 108
    }
   },
   {
    "from": "Zurich Airport",
    "to": "St. Gallen",
    "weekday": {
-    "n": 66,
-    "first": "05:51",
-    "last": "00:30",
+    "n": 67,
+    "first": "05:43",
+    "last": "00:37",
     "fastest_min": 47,
-    "median_min": 59
+    "median_min": 60
    },
    "saturday": {
-    "n": 59,
-    "first": "05:51",
+    "n": 60,
+    "first": "05:43",
     "last": "00:30",
     "fastest_min": 47,
-    "median_min": 59
+    "median_min": 60
    },
    "sunday": {
     "n": 62,
     "first": "05:51",
-    "last": "00:30",
+    "last": "00:38",
     "fastest_min": 47,
-    "median_min": 59
+    "median_min": 60
    }
   },
   {
    "from": "Zurich Airport",
    "to": "Thun",
    "weekday": {
-    "n": 13,
+    "n": 14,
     "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 100,
-    "median_min": 100
+    "last": "22:46",
+    "fastest_min": 97,
+    "median_min": 98
    },
    "saturday": {
-    "n": 13,
+    "n": 14,
     "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 100,
-    "median_min": 100
+    "last": "22:46",
+    "fastest_min": 97,
+    "median_min": 98
    },
    "sunday": {
     "n": 13,
     "first": "06:46",
     "last": "18:46",
-    "fastest_min": 100,
-    "median_min": 100
+    "fastest_min": 97,
+    "median_min": 97
    }
   },
   {
    "from": "Zurich Airport",
    "to": "Visp",
    "weekday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 137,
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
+    "fastest_min": 138,
     "median_min": 138
    },
    "saturday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
     "fastest_min": 138,
     "median_min": 138
    },
    "sunday": {
-    "n": 13,
-    "first": "06:46",
-    "last": "18:46",
-    "fastest_min": 137,
+    "n": 6,
+    "first": "07:46",
+    "last": "17:46",
+    "fastest_min": 138,
     "median_min": 138
    }
   },
@@ -5627,23 +6036,23 @@
    "from": "Zurich Airport",
    "to": "Winterthur",
    "weekday": {
-    "n": 135,
+    "n": 136,
     "first": "05:15",
-    "last": "00:30",
+    "last": "00:37",
     "fastest_min": 13,
     "median_min": 14
    },
    "saturday": {
     "n": 129,
-    "first": "04:18",
+    "first": "05:15",
     "last": "00:30",
     "fastest_min": 13,
     "median_min": 14
    },
    "sunday": {
-    "n": 132,
-    "first": "04:18",
-    "last": "00:30",
+    "n": 131,
+    "first": "05:15",
+    "last": "00:38",
     "fastest_min": 13,
     "median_min": 14
    }
@@ -5652,23 +6061,23 @@
    "from": "Zurich Airport",
    "to": "Zurich HB",
    "weekday": {
-    "n": 234,
-    "first": "05:00",
-    "last": "00:42",
+    "n": 235,
+    "first": "04:47",
+    "last": "00:43",
     "fastest_min": 9,
     "median_min": 11
    },
    "saturday": {
     "n": 227,
     "first": "05:00",
-    "last": "00:42",
+    "last": "00:43",
     "fastest_min": 9,
     "median_min": 12
    },
    "sunday": {
     "n": 229,
     "first": "05:00",
-    "last": "00:42",
+    "last": "00:47",
     "fastest_min": 9,
     "median_min": 11
    }
@@ -5677,50 +6086,50 @@
    "from": "Zurich HB",
    "to": "Basel SBB",
    "weekday": {
-    "n": 88,
+    "n": 90,
     "first": "05:08",
     "last": "00:08",
     "fastest_min": 52,
     "median_min": 68
    },
    "saturday": {
-    "n": 92,
-    "first": "05:08",
-    "last": "01:08",
-    "fastest_min": 52,
-    "median_min": 68
+    "n": 60,
+    "first": "05:36",
+    "last": "23:36",
+    "fastest_min": 58,
+    "median_min": 73
    },
    "sunday": {
-    "n": 90,
-    "first": "05:08",
-    "last": "00:08",
-    "fastest_min": 52,
-    "median_min": 68
+    "n": 58,
+    "first": "05:36",
+    "last": "23:36",
+    "fastest_min": 58,
+    "median_min": 73
    }
   },
   {
    "from": "Zurich HB",
    "to": "Bellinzona",
    "weekday": {
-    "n": 31,
+    "n": 29,
     "first": "06:05",
     "last": "23:05",
-    "fastest_min": 97,
-    "median_min": 99
+    "fastest_min": 99,
+    "median_min": 159
    },
    "saturday": {
-    "n": 31,
+    "n": 29,
     "first": "06:05",
     "last": "23:05",
-    "fastest_min": 97,
-    "median_min": 99
+    "fastest_min": 99,
+    "median_min": 159
    },
    "sunday": {
-    "n": 30,
+    "n": 27,
     "first": "06:05",
-    "last": "20:33",
-    "fastest_min": 97,
-    "median_min": 99
+    "last": "20:05",
+    "fastest_min": 99,
+    "median_min": 159
    }
   },
   {
@@ -5752,23 +6161,23 @@
    "from": "Zurich HB",
    "to": "Brig",
    "weekday": {
-    "n": 14,
+    "n": 7,
     "first": "06:02",
-    "last": "19:02",
+    "last": "18:02",
     "fastest_min": 131,
     "median_min": 131
    },
    "saturday": {
-    "n": 15,
+    "n": 8,
     "first": "06:02",
-    "last": "19:02",
+    "last": "18:02",
     "fastest_min": 120,
     "median_min": 131
    },
    "sunday": {
-    "n": 14,
+    "n": 7,
     "first": "06:02",
-    "last": "19:02",
+    "last": "18:02",
     "fastest_min": 131,
     "median_min": 131
    }
@@ -5777,23 +6186,23 @@
    "from": "Zurich HB",
    "to": "Chur",
    "weekday": {
-    "n": 50,
+    "n": 51,
     "first": "05:12",
-    "last": "23:12",
+    "last": "00:24",
     "fastest_min": 74,
     "median_min": 75
    },
    "saturday": {
-    "n": 50,
-    "first": "06:07",
+    "n": 52,
+    "first": "01:20",
     "last": "00:23",
     "fastest_min": 74,
     "median_min": 75
    },
    "sunday": {
-    "n": 49,
-    "first": "06:07",
-    "last": "23:12",
+    "n": 52,
+    "first": "01:20",
+    "last": "00:24",
     "fastest_min": 74,
     "median_min": 75
    }
@@ -5837,15 +6246,15 @@
     "n": 15,
     "first": "05:19",
     "last": "20:32",
-    "fastest_min": 182,
-    "median_min": 183
+    "fastest_min": 173,
+    "median_min": 173
    },
    "sunday": {
     "n": 14,
     "first": "05:19",
     "last": "18:32",
-    "fastest_min": 183,
-    "median_min": 183
+    "fastest_min": 173,
+    "median_min": 173
    }
   },
   {
@@ -5862,15 +6271,40 @@
     "n": 15,
     "first": "05:19",
     "last": "20:32",
-    "fastest_min": 192,
-    "median_min": 192
+    "fastest_min": 185,
+    "median_min": 185
    },
    "sunday": {
     "n": 14,
     "first": "05:19",
     "last": "18:32",
-    "fastest_min": 192,
-    "median_min": 192
+    "fastest_min": 185,
+    "median_min": 185
+   }
+  },
+  {
+   "from": "Zurich HB",
+   "to": "Interlaken Ost",
+   "weekday": {
+    "n": 8,
+    "first": "07:02",
+    "last": "23:02",
+    "fastest_min": 117,
+    "median_min": 117
+   },
+   "saturday": {
+    "n": 8,
+    "first": "07:02",
+    "last": "23:02",
+    "fastest_min": 117,
+    "median_min": 117
+   },
+   "sunday": {
+    "n": 7,
+    "first": "07:02",
+    "last": "19:02",
+    "fastest_min": 117,
+    "median_min": 117
    }
   },
   {
@@ -5927,25 +6361,25 @@
    "from": "Zurich HB",
    "to": "Lugano",
    "weekday": {
-    "n": 22,
+    "n": 20,
     "first": "06:33",
     "last": "21:05",
-    "fastest_min": 113,
-    "median_min": 115
+    "fastest_min": 115,
+    "median_min": 169
    },
    "saturday": {
-    "n": 23,
-    "first": "06:33",
+    "n": 21,
+    "first": "07:05",
     "last": "23:05",
-    "fastest_min": 113,
-    "median_min": 115
+    "fastest_min": 115,
+    "median_min": 163
    },
    "sunday": {
-    "n": 22,
+    "n": 19,
     "first": "06:33",
-    "last": "20:33",
-    "fastest_min": 113,
-    "median_min": 115
+    "last": "19:05",
+    "fastest_min": 115,
+    "median_min": 175
    }
   },
   {
@@ -6002,25 +6436,25 @@
    "from": "Zurich HB",
    "to": "Spiez",
    "weekday": {
-    "n": 14,
+    "n": 15,
     "first": "06:02",
-    "last": "19:02",
-    "fastest_min": 95,
+    "last": "23:02",
+    "fastest_min": 92,
     "median_min": 95
    },
    "saturday": {
-    "n": 15,
+    "n": 16,
     "first": "06:02",
-    "last": "19:02",
+    "last": "23:02",
     "fastest_min": 81,
-    "median_min": 95
+    "median_min": 93
    },
    "sunday": {
     "n": 14,
     "first": "06:02",
     "last": "19:02",
-    "fastest_min": 95,
-    "median_min": 95
+    "fastest_min": 92,
+    "median_min": 93
    }
   },
   {
@@ -6028,22 +6462,22 @@
    "to": "St. Gallen",
    "weekday": {
     "n": 67,
-    "first": "05:35",
-    "last": "00:17",
-    "fastest_min": 55,
+    "first": "05:32",
+    "last": "00:24",
+    "fastest_min": 58,
     "median_min": 74
    },
    "saturday": {
     "n": 60,
-    "first": "05:35",
+    "first": "05:32",
     "last": "00:17",
-    "fastest_min": 55,
+    "fastest_min": 58,
     "median_min": 74
    },
    "sunday": {
     "n": 62,
     "first": "05:37",
-    "last": "00:17",
+    "last": "00:24",
     "fastest_min": 58,
     "median_min": 74
    }
@@ -6052,49 +6486,49 @@
    "from": "Zurich HB",
    "to": "Thun",
    "weekday": {
-    "n": 14,
+    "n": 15,
     "first": "06:02",
-    "last": "19:02",
-    "fastest_min": 84,
+    "last": "23:02",
+    "fastest_min": 81,
     "median_min": 84
    },
    "saturday": {
-    "n": 15,
+    "n": 16,
     "first": "06:02",
-    "last": "19:02",
+    "last": "23:02",
     "fastest_min": 71,
-    "median_min": 84
+    "median_min": 82
    },
    "sunday": {
     "n": 14,
     "first": "06:02",
     "last": "19:02",
-    "fastest_min": 84,
-    "median_min": 84
+    "fastest_min": 81,
+    "median_min": 82
    }
   },
   {
    "from": "Zurich HB",
    "to": "Visp",
    "weekday": {
-    "n": 14,
+    "n": 7,
     "first": "06:02",
-    "last": "19:02",
-    "fastest_min": 121,
+    "last": "18:02",
+    "fastest_min": 122,
     "median_min": 122
    },
    "saturday": {
-    "n": 15,
+    "n": 8,
     "first": "06:02",
-    "last": "19:02",
+    "last": "18:02",
     "fastest_min": 111,
     "median_min": 122
    },
    "sunday": {
-    "n": 14,
+    "n": 7,
     "first": "06:02",
-    "last": "19:02",
-    "fastest_min": 121,
+    "last": "18:02",
+    "fastest_min": 122,
     "median_min": 122
    }
   },
@@ -6102,24 +6536,24 @@
    "from": "Zurich HB",
    "to": "Winterthur",
    "weekday": {
-    "n": 281,
+    "n": 279,
     "first": "05:02",
-    "last": "00:25",
-    "fastest_min": 20,
+    "last": "00:24",
+    "fastest_min": 21,
     "median_min": 25
    },
    "saturday": {
-    "n": 288,
+    "n": 274,
     "first": "01:05",
-    "last": "00:25",
-    "fastest_min": 20,
+    "last": "00:24",
+    "fastest_min": 21,
     "median_min": 25
    },
    "sunday": {
-    "n": 290,
+    "n": 276,
     "first": "01:05",
-    "last": "00:25",
-    "fastest_min": 20,
+    "last": "00:24",
+    "fastest_min": 21,
     "median_min": 25
    }
   },
@@ -6127,14 +6561,14 @@
    "from": "Zurich HB",
    "to": "Zurich Airport",
    "weekday": {
-    "n": 234,
+    "n": 235,
     "first": "04:33",
-    "last": "00:17",
+    "last": "00:24",
     "fastest_min": 9,
-    "median_min": 12
+    "median_min": 11
    },
    "saturday": {
-    "n": 228,
+    "n": 229,
     "first": "04:05",
     "last": "00:17",
     "fastest_min": 9,
@@ -6143,9 +6577,9 @@
    "sunday": {
     "n": 231,
     "first": "04:05",
-    "last": "00:17",
+    "last": "00:24",
     "fastest_min": 9,
-    "median_min": 12
+    "median_min": 11
    }
   }
  ]

@@ -9,7 +9,7 @@ Zip: https://rata.digitraffic.fi/api/v1/trains/gtfs-passenger-stops.zip (sin cla
 import csv, io, json, sys, zipfile, unicodedata, datetime, statistics, collections, itertools
 
 ZIP, OUT = sys.argv[1], sys.argv[2]
-REF = {'weekday': datetime.date(2026, 12, 1), 'saturday': datetime.date(2026, 12, 5), 'sunday': datetime.date(2026, 12, 6)}
+REF = {'weekday': datetime.date(2027, 1, 12), 'saturday': datetime.date(2027, 1, 16), 'sunday': datetime.date(2027, 1, 17)}
 norm = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('ø', 'o').replace('æ', 'ae')) if unicodedata.category(c) != 'Mn').strip()
 # nombre de estación en el GTFS (normalizado) -> nombre que mostramos
 STATIONS = {'helsinki': 'Helsinki', 'pasila': 'Pasila', 'tikkurila': 'Tikkurila', 'lentoasema': 'Helsinki Airport', 'tampere': 'Tampere', 'turku': 'Turku', 'turku satama': 'Turku satama', 'oulu': 'Oulu', 'rovaniemi': 'Rovaniemi', 'kolari': 'Kolari', 'kemijarvi': 'Kemijärvi', 'kemi': 'Kemi', 'joensuu': 'Joensuu', 'kuopio': 'Kuopio', 'lahti': 'Lahti', 'jyvaskyla': 'Jyväskylä', 'seinajoki': 'Seinäjoki', 'vaasa': 'Vaasa', 'kajaani': 'Kajaani', 'savonlinna': 'Savonlinna', 'kouvola': 'Kouvola', 'hameenlinna': 'Hämeenlinna', 'riihimaki': 'Riihimäki', 'pori': 'Pori', 'kokkola': 'Kokkola', 'ylivieska': 'Ylivieska', 'iisalmi': 'Iisalmi', 'mikkeli': 'Mikkeli', 'lappeenranta': 'Lappeenranta', 'imatra': 'Imatra', 'hanko': 'Hanko', 'salo': 'Salo', 'kerava': 'Kerava', 'tornio': 'Tornio'}
