@@ -2212,25 +2212,25 @@
    "from": "Bludenz",
    "to": "Bad Gastein",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 345,
-    "median_min": 364
+    "median_min": 345
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 345,
-    "median_min": 364
+    "median_min": 345
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 345,
-    "median_min": 364
+    "median_min": 345
    }
   },
   {
@@ -2512,21 +2512,21 @@
    "from": "Bludenz",
    "to": "Linz",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:25",
     "last": "23:40",
     "fastest_min": 284,
     "median_min": 284
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 284,
     "median_min": 284
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 284,
@@ -2637,21 +2637,21 @@
    "from": "Bludenz",
    "to": "St. Pölten",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:25",
     "last": "23:40",
     "fastest_min": 331,
     "median_min": 331
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 331,
     "median_min": 331
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 331,
@@ -2687,25 +2687,25 @@
    "from": "Bludenz",
    "to": "Villach",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 410,
-    "median_min": 428
+    "median_min": 410
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 410,
-    "median_min": 428
+    "median_min": 410
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "23:01",
     "last": "23:01",
     "fastest_min": 410,
-    "median_min": 428
+    "median_min": 410
    }
   },
   {
@@ -2737,21 +2737,21 @@
    "from": "Bludenz",
    "to": "Wien Hbf",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:25",
     "last": "23:40",
     "fastest_min": 362,
     "median_min": 362
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 362,
     "median_min": 362
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 362,
@@ -2762,21 +2762,21 @@
    "from": "Bludenz",
    "to": "Wien Meidling",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:25",
     "last": "23:40",
     "fastest_min": 355,
     "median_min": 355
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 355,
     "median_min": 355
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:26",
     "last": "23:40",
     "fastest_min": 355,
@@ -3848,25 +3848,25 @@
    "from": "Feldkirch",
    "to": "Bad Gastein",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 361,
-    "median_min": 380
+    "median_min": 361
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 361,
-    "median_min": 380
+    "median_min": 361
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 361,
-    "median_min": 380
+    "median_min": 361
    }
   },
   {
@@ -4148,21 +4148,21 @@
    "from": "Feldkirch",
    "to": "Linz",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:12",
     "last": "23:24",
     "fastest_min": 297,
     "median_min": 297
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 297,
     "median_min": 297
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 297,
@@ -4273,21 +4273,21 @@
    "from": "Feldkirch",
    "to": "St. Pölten",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:12",
     "last": "23:24",
     "fastest_min": 344,
     "median_min": 344
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 344,
     "median_min": 344
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 344,
@@ -4323,25 +4323,25 @@
    "from": "Feldkirch",
    "to": "Villach",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 426,
-    "median_min": 444
+    "median_min": 426
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 426,
-    "median_min": 444
+    "median_min": 426
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "22:45",
     "last": "22:45",
     "fastest_min": 426,
-    "median_min": 444
+    "median_min": 426
    }
   },
   {
@@ -4373,21 +4373,21 @@
    "from": "Feldkirch",
    "to": "Wien Hbf",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:12",
     "last": "23:24",
     "fastest_min": 375,
     "median_min": 375
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 375,
     "median_min": 375
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 375,
@@ -4398,21 +4398,21 @@
    "from": "Feldkirch",
    "to": "Wien Meidling",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "05:12",
     "last": "23:24",
     "fastest_min": 368,
     "median_min": 368
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 368,
     "median_min": 368
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "06:13",
     "last": "23:24",
     "fastest_min": 368,
@@ -5573,25 +5573,25 @@
    "from": "Innsbruck",
    "to": "Bad Gastein",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 229,
-    "median_min": 248
+    "median_min": 229
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 229,
-    "median_min": 248
+    "median_min": 229
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 229,
-    "median_min": 248
+    "median_min": 229
    }
   },
   {
@@ -5898,25 +5898,25 @@
    "from": "Innsbruck",
    "to": "Linz",
    "weekday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 177,
-    "median_min": 178
+    "median_min": 177
    },
    "saturday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 177,
-    "median_min": 178
+    "median_min": 177
    },
    "sunday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 177,
-    "median_min": 178
+    "median_min": 177
    }
   },
   {
@@ -6023,25 +6023,25 @@
    "from": "Innsbruck",
    "to": "St. Pölten",
    "weekday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 224,
-    "median_min": 225
+    "median_min": 224
    },
    "saturday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 224,
-    "median_min": 225
+    "median_min": 224
    },
    "sunday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 224,
-    "median_min": 225
+    "median_min": 224
    }
   },
   {
@@ -6073,25 +6073,25 @@
    "from": "Innsbruck",
    "to": "Villach",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 294,
-    "median_min": 312
+    "median_min": 294
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 294,
-    "median_min": 312
+    "median_min": 294
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "00:57",
     "last": "00:57",
     "fastest_min": 294,
-    "median_min": 312
+    "median_min": 294
    }
   },
   {
@@ -6123,50 +6123,50 @@
    "from": "Innsbruck",
    "to": "Wien Hbf",
    "weekday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 255,
-    "median_min": 256
+    "median_min": 255
    },
    "saturday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 255,
-    "median_min": 256
+    "median_min": 255
    },
    "sunday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 255,
-    "median_min": 256
+    "median_min": 255
    }
   },
   {
    "from": "Innsbruck",
    "to": "Wien Meidling",
    "weekday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 248,
-    "median_min": 249
+    "median_min": 248
    },
    "saturday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 248,
-    "median_min": 249
+    "median_min": 248
    },
    "sunday": {
-    "n": 19,
+    "n": 18,
     "first": "05:10",
     "last": "01:25",
     "fastest_min": 248,
-    "median_min": 249
+    "median_min": 248
    }
   },
   {
@@ -8123,25 +8123,25 @@
    "from": "Landeck-Zams",
    "to": "Bad Gastein",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 275,
-    "median_min": 294
+    "median_min": 275
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 275,
-    "median_min": 294
+    "median_min": 275
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 275,
-    "median_min": 294
+    "median_min": 275
    }
   },
   {
@@ -8423,21 +8423,21 @@
    "from": "Landeck-Zams",
    "to": "Linz",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "06:22",
     "last": "00:36",
     "fastest_min": 227,
     "median_min": 227
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 227,
     "median_min": 227
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 227,
@@ -8548,21 +8548,21 @@
    "from": "Landeck-Zams",
    "to": "St. Pölten",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "06:22",
     "last": "00:36",
     "fastest_min": 274,
     "median_min": 274
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 274,
     "median_min": 274
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 274,
@@ -8598,25 +8598,25 @@
    "from": "Landeck-Zams",
    "to": "Villach",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 340,
-    "median_min": 358
+    "median_min": 340
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 340,
-    "median_min": 358
+    "median_min": 340
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "00:11",
     "last": "00:11",
     "fastest_min": 340,
-    "median_min": 358
+    "median_min": 340
    }
   },
   {
@@ -8648,21 +8648,21 @@
    "from": "Landeck-Zams",
    "to": "Wien Hbf",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "06:22",
     "last": "00:36",
     "fastest_min": 305,
     "median_min": 305
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 305,
     "median_min": 305
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 305,
@@ -8673,21 +8673,21 @@
    "from": "Landeck-Zams",
    "to": "Wien Meidling",
    "weekday": {
-    "n": 16,
+    "n": 15,
     "first": "06:22",
     "last": "00:36",
     "fastest_min": 298,
     "median_min": 298
    },
    "saturday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 298,
     "median_min": 298
    },
    "sunday": {
-    "n": 15,
+    "n": 14,
     "first": "07:27",
     "last": "00:36",
     "fastest_min": 298,
@@ -12670,25 +12670,25 @@
    "from": "St. Anton am Arlberg",
    "to": "Bad Gastein",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 300,
-    "median_min": 319
+    "median_min": 300
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 300,
-    "median_min": 319
+    "median_min": 300
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 300,
-    "median_min": 319
+    "median_min": 300
    }
   },
   {
@@ -13138,25 +13138,25 @@
    "from": "St. Anton am Arlberg",
    "to": "Villach",
    "weekday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 365,
-    "median_min": 383
+    "median_min": 365
    },
    "saturday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 365,
-    "median_min": 383
+    "median_min": 365
    },
    "sunday": {
-    "n": 2,
+    "n": 1,
     "first": "23:46",
     "last": "23:46",
     "fastest_min": 365,
-    "median_min": 383
+    "median_min": 365
    }
   },
   {

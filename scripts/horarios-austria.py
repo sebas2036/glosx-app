@@ -84,7 +84,12 @@ for (a, b), byk in sorted(res.items()):
         tr = byk.get(k)
         if not tr: continue
         # ÖBB publica el mismo tren con dos números (trenes acoplados, NJ/EN con varios números): uno por salida+llegada
-        uniq = set(tr.values())
+        # trenes nocturnos que se dividen (Nightjet Zúrich–Innsbruck: NJ 467 a Wien Hbf y EN 40467 a Budapest, misma salida y
+        # distinta llegada): una sola salida es un solo tren; se queda la parte más rápida. Solo NJ/EN: en el resto no se fusiona.
+        night = {}
+        for (ag_, num_), (dep_, dur_) in tr.items():
+            if num_.split(' ')[0] in ('NJ', 'EN'): night[dep_] = min(dur_, night.get(dep_, dur_))
+        uniq = {v for (ag_, num_), v in tr.items() if num_.split(' ')[0] not in ('NJ', 'EN')} | set(night.items())
         deps = sorted(v[0] for v in uniq); durs = [v[1] // 60 for v in uniq]
         rec[k] = {'n': len(deps), 'first': fmt(deps[0]), 'last': fmt(deps[-1]), 'fastest_min': min(durs), 'median_min': int(statistics.median(durs))}
     if 'weekday' in rec and rec['weekday']['n'] >= 1: out.append(rec)
