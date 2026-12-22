@@ -13,6 +13,12 @@ ONLY = [a for a in sys.argv[1:] if not a.startswith('--')]
 OUT = '' if (PUBLICAR or SOLO_TT) else '_proto/'
 DEPS = 'assets/data/deps/' if PUBLICAR else '_proto/deps/'
 DAY = '20270112'
+# Noruega: del 12 al 25-ene-2027 hay obras (horarios alterados); martes 16-feb-2027 = semana normal, igual a las siguientes.
+# Los textos se arman con la fecha general y al final se cambia por esta (los dos días son martes).
+DAY_NO = '20270216'
+DATE_NO = {'en': ('12 January 2027', '16 February 2027'), 'es': ('12 de enero de 2027', '16 de febrero de 2027'), 'de': ('12. Januar 2027', '16. Februar 2027'),
+           'fr': ('12 janvier 2027', '16 février 2027'), 'it': ('12 gennaio 2027', '16 febbraio 2027'), 'pt': ('12 de janeiro de 2027', '16 de fevereiro de 2027'),
+           'ja': ('2027年1月12日', '2027年2月16日'), 'zh': ('2027年1月12日', '2027年2月16日')}
 LANGS = ['en', 'es', 'de', 'fr', 'it', 'pt', 'ja', 'zh']
 
 
@@ -432,6 +438,9 @@ def main():
     sel = ONLY or LOTE
     todo = eu.departures_many([r for r in sel if r not in CHAIN], [DAY]) if [r for r in sel if r not in CHAIN] else {}
     if [r for r in sel if r in CHAIN]: todo.update(eu.departures_chain([r for r in sel if r in CHAIN], [DAY]))
+    no = [r for r in sel if eu.ROUTES[r][0] == 'entur']
+    if no:
+        for (r, _), v in eu.departures_many(no, [DAY_NO]).items(): todo[(r, DAY)] = v
     old_n = {k: v['n'] for k, v in todo.items()}   # cifras de un solo viaje: las que ya están publicadas en las rutas MERGE
     if [r for r in sel if r in MERGE]:
         for k, v in eu.departures_chain([r for r in sel if r in MERGE], [DAY]).items():
@@ -459,11 +468,13 @@ def main():
         for l in LANGS:
             src = f'rutas/{slug}/{"" if l == "en" else l + "/"}index.html'
             h = open(src, encoding='utf8').read(); ch = []
-            if 'id="salidas"' in h and REEMPLAZAR and slug in MERGE:
+            if 'id="salidas"' in h and REEMPLAZAR and (slug in MERGE or eu.ROUTES[slug][0] == 'entur'):
                 i0 = h.find('id="salidas"'); s0 = h.rfind(kb.CSS, 0, i0); e0 = h.find('</section>', i0) + len('</section>')
                 if s0 == -1 or e0 < len('</section>'): raise SystemExit(f'{src}: no se encontró el bloque de salidas para reemplazar')
                 if h[e0:e0 + 5] == '\n    ': e0 += 5
                 h = h[:s0] + h[e0:]; ch.append('tabla de salidas anterior quitada')
+                # la frase de omio_fix usa «6 h 52 min», un estilo que change_duration no cubre
+                if om != fast: h = h.replace('%d h %d min' % divmod(om, 60), '%d h %d min' % divmod(fast, 60))
                 on_ = old_n[(slug, DAY)]
                 if on_ != n:
                     opf_ = OPF.get(eu.ROUTES[slug][0])
@@ -545,6 +556,7 @@ def main():
             if n == 1:
                 for a_, b_ in ONE[l]: h = h.replace(a_, b_)
                 for a_, b_ in (ONE_OP[l] if OPF.get(eu.ROUTES[slug][0]) else []): h = re.sub(a_, b_, h)
+            if eu.ROUTES[slug][0] == 'entur': h = h.replace(*DATE_NO[l])
             dst = OUT + src; os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'w', encoding='utf8').write(h)
             log[f'{slug}/{l}'] = ch
     print(json.dumps(log, ensure_ascii=False, indent=1))

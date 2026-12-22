@@ -13,7 +13,7 @@ import collections, csv, datetime, io, json, os, sys, zipfile
 GT = '/Volumes/X9 Pro/gtfs-data'
 FEEDS = {
     'sbb2027': f'{GT}/sbb2027/gtfs_fp2027_20261215.zip',
-    'entur': f'{GT}/entur/entur_gtfs.zip',
+    'entur': f'{GT}/entur2027/entur_gtfs.zip',  # bajado el 21-dic-2026
     'renfe2027': f'{GT}/renfe2027/google_transit.zip',
     'oebb2027': f'{GT}/oebb2027/GTFS_Fahrplan_2027.zip',
     'trafiklab': f'{GT}/trafiklab/sweden_gtfs.zip',
