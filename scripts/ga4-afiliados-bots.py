@@ -94,5 +94,34 @@ def main():
     print(f'cambiadas {cambiadas} (de versión anterior: {actualizadas}; portadas: {len(portadas)} {portadas}) · ya estaban {ya} · sin cargador conocido {sin}' + (' [prueba, sin escribir]' if DRY else ''))
 
 
+def agregar_ga4():
+    """--agregar-ga4 (21-dic-2026): GA4 completo (este bloque + gtag) en las páginas que tienen botones de
+    afiliado pero no GA4 y no llevan noindex (los hubs de horarios por país: Suiza, Austria, Suecia, Noruega,
+    Finlandia). El bloque se copia de una ruta que ya lo tiene, así queda idéntico al del resto del sitio."""
+    ref = open(os.path.join(ROOT, 'rutas/madrid-barcelona/index.html'), encoding='utf8').read()
+    i = ref.index('<script>' + MARCA)
+    j = ref.index('</script>', ref.index("gtag('config', 'G-XPTSM1EJQJ')")) + len('</script>')
+    bloque = '  <!-- GA4: igual que el resto del sitio (robots fuera + affiliate_click con cid) -->\n  ' + ref[i:j] + '\n'
+    hechas = []
+    for d, dirs, fs in os.walk(ROOT):
+        rel = os.path.relpath(d, ROOT)
+        if rel.split(os.sep)[0] in ('.git', '_proto', 'node_modules', '_backups'):
+            dirs[:] = []
+            continue
+        for f in fs:
+            if not f.endswith('.html'):
+                continue
+            p = os.path.join(d, f)
+            t = open(p, encoding='utf8').read()
+            if 'G-XPTSM1EJQJ' in t or '/affiliate/' not in t or re.search(r'<meta[^>]+noindex', t, re.I) or '</head>' not in t:
+                continue
+            hechas.append(os.path.relpath(p, ROOT))
+            if not DRY:
+                open(p, 'w', encoding='utf8').write(t.replace('</head>', bloque + '</head>', 1))
+    print(f'GA4 agregado a {len(hechas)} páginas' + (' [prueba, sin escribir]' if DRY else ''))
+    for h in sorted(hechas):
+        print('  ', h)
+
+
 if __name__ == '__main__':
-    main()
+    agregar_ga4() if '--agregar-ga4' in sys.argv else main()

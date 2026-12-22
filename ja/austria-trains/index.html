@@ -61,6 +61,36 @@
   <meta name="twitter:title" content="オーストリアの列車時刻（ÖBBオープンデータ）· glosx.app" />
   <meta name="twitter:description" content="オーストリアの鉄道368区間の始発・終電・1日の直通本数・最速所要時間を、ÖBBのオープン時刻表（GTFS、CC BY 4.0）から集計。表とCSV付き。" />
   <meta name="twitter:image" content="https://glosx.app/og-image.jpg" />
+  <!-- GA4: igual que el resto del sitio (robots fuera + affiliate_click con cid) -->
+  <script>/* glosx-aff v2 */(function(){var n=navigator,u=n.userAgent||"",s=window.screen||{};window.__glosxBot=!!(n.webdriver||/HeadlessChrome/.test(u)||(/Windows|Macintosh|Linux|CrOS/.test(u)&&!/Mobile|Android|iPhone|iPad/.test(u)&&s.width===375&&s.height===812));var P={"europe-train":["omio","train"],"redirect":["omio","train"],"klook-train":["klook","train"],"klook-china-train":["klook","train"],"klook-jrpass":["klook","pass"],"klook-hotel":["klook","hotel"],"klook-experiences":["klook","tour"],"klook-activity":["klook","tour"],"trip-hotel":["trip","hotel"],"booking-hotel":["booking","hotel"],"rakuten-hotel":["rakuten","hotel"],"yesim":["yesim","esim"],"kiwitaxi":["kiwitaxi","taxi"],"getyourguide":["getyourguide","tour"],"tiqets":["tiqets","tickets"],"storage":["radicalstorage","storage"],"klook-lapland":["klook","tour"],"rentacar":["economybookings","car"],"booking":["booking","hotel"]};function id(){return Math.random().toString(36).slice(2,8)+Date.now().toString(36).slice(-4)}window.glosxAff=function(h){try{var x=new URL(h,location.href),m=x.pathname.match(/\/affiliate\/([a-z0-9-]+)/);if(!m||x.searchParams.get("cid"))return h;var c=id();x.searchParams.set("cid",c);var p=P[m[1]]||[m[1],"other"],r=(location.pathname.match(/\/rutas\/([^\/]+)/)||[])[1]||((x.searchParams.get("from")||"")+(x.searchParams.get("to")?"-"+x.searchParams.get("to"):""));if(typeof gtag==="function")gtag("event","affiliate_click",{partner:p[0],kind:p[1],link:m[1],route:(r||"").toLowerCase().slice(0,80),page_lang:document.documentElement.lang||"en",from_path:location.pathname,cid:c,transport_type:"beacon"});return x.toString()}catch(e){return h}};function k(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="/affiliate/"]');if(!a)return;try{var x=new URL(a.href);x.searchParams.delete("cid");a.href=window.glosxAff(x.toString())}catch(_){}}document.addEventListener("click",k,true);document.addEventListener("auxclick",k,true);var o=window.open;window.open=function(h){if(typeof h==="string"&&h.indexOf("/affiliate/")>-1)arguments[0]=window.glosxAff(h);return o.apply(window,arguments)}})();/* GA4 se carga con la primera interacción real (mover el mouse, tocar, scroll, tecla): los robots que solo abren la página no se cuentan como visitas. Los eventos quedan en dataLayer hasta entonces. */(function(){var E=["pointermove","pointerdown","scroll","keydown","touchstart"],d=0;function L(){if(d||window.__glosxBot)return;d=1;E.forEach(function(e){removeEventListener(e,L,true)});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-XPTSM1EJQJ";document.head.appendChild(s)}E.forEach(function(e){addEventListener(e,L,{capture:true,passive:true})})})();</script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      try {
+        if (location.hash.indexOf('dev') !== -1) localStorage.setItem('glosx_dev_ga', '1');
+        if (localStorage.getItem('glosx_dev_ga') === '1') gtag('set', 'traffic_type', 'internal');
+      } catch (e) {}
+      try {
+        if (navigator.webdriver) gtag('set', 'traffic_type', 'internal');
+      } catch (e) {}
+      // localhost/127.0.0.1 = server local de desarrollo -- nunca debe
+      // contarse como trafico real en GA4 (se detecto el 01-sep-2026,
+      // pageviews de pruebas locales inflando el realtime de produccion
+      // porque el mismo Measurement ID esta hardcodeado en todos lados).
+      try {
+        if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) gtag('set', 'traffic_type', 'internal');
+      } catch (e) {}
+    })();
+    gtag('js', new Date());
+    gtag('config', 'G-XPTSM1EJQJ');
+    window.trackPartnerClick = function (src) {
+      try {
+        var dest = (window.event && window.event.currentTarget && window.event.currentTarget.href) || undefined;
+        gtag('event', 'klook_click', { source: src || 'unknown', destination: dest });
+      } catch (e) {}
+    };
+  </script>
 </head>
 <body>
   <nav>
