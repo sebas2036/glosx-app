@@ -11,3 +11,13 @@ promo-bot.env
 
 # Salida generada por el orquestador de promoción — descartable, no se versiona
 scripts/promo/campañas/
+
+# Internos: no se publican en glosx.app. Siguen en esta carpeta y se versionan aparte (../glosx-interno.git)
+/scripts/
+/docs/
+/tests/
+/.cursor/
+/CHANGELOG.md
+/ITINERARIOS-SEO-GEO.md
+/JAPON-SEO-PENDIENTE.md
+__pycache__/

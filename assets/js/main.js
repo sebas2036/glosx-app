@@ -2658,7 +2658,7 @@
       name: 'Gran Hotel Miramar',
       loc: 'Malaga, Spain',
       stars: 5,
-      photo: 'https://www.granhotelmiramarmalaga.com/wp-content/blogs.dir/1833/files/home/malaga-new.jpg',
+      photo: '/assets/img/hoteles/gran-hotel-miramar.webp',
       url: `${PROXY_BASE}/trip-hotel?city=malaga`,
     },
     interlaken: {
@@ -2693,7 +2693,7 @@
       name: "De L'Europe Amsterdam",
       loc: 'Amsterdam, Netherlands',
       stars: 5,
-      photo: 'https://www.deleurope.com/wp-content/uploads/2024/02/homepage-hero-1.webp',
+      photo: '/assets/img/hoteles/de-leurope-amsterdam.webp',
       url: `${PROXY_BASE}/trip-hotel?city=amsterdam`,
     },
     rome: {
@@ -2742,7 +2742,7 @@
       name: 'Baur au Lac',
       loc: 'Zurich, Switzerland',
       stars: 5,
-      photo: 'https://www.bauraulac.ch/upload/rm/ba/ll/bal-lakeside-corner-suite-lounge-area-4.jpg',
+      photo: '/assets/img/hoteles/baur-au-lac.webp',
       url: `${PROXY_BASE}/trip-hotel?city=zurich`,
     },
     budapest: {
@@ -2826,14 +2826,14 @@
       name: 'The Balmoral',
       loc: 'Edinburgh, United Kingdom',
       stars: 5,
-      photo: 'https://www.roccofortehotels.com/media/d54dutp2/2-rfh-the-balmoral-facade-0474-jg-sep-18.jpg',
+      photo: '/assets/img/hoteles/balmoral.webp',
       url: `${PROXY_BASE}/trip-hotel?city=edinburgh`,
     },
     brussels: {
       name: 'Hotel Amigo',
       loc: 'Brussels, Belgium',
       stars: 5,
-      photo: 'https://www.roccofortehotels.com/media/caro2u4r/3b-rfh-hotel-amigo-blaton-suite-j1113_rfa_230-th-nov-19-lr.jpg',
+      photo: '/assets/img/hoteles/hotel-amigo.webp',
       url: `${PROXY_BASE}/trip-hotel?city=brussels`,
     },
     milan: {
@@ -2896,7 +2896,7 @@
       name: 'Turin Palace Hotel',
       loc: 'Turin, Italy',
       stars: 4,
-      photo: 'https://www.turinpalacehotel.com/wp-content/uploads/2025/02/dscf2986-hdr.jpg',
+      photo: '/assets/img/hoteles/turin-ciudad.webp',
       url: `${PROXY_BASE}/trip-hotel?city=turin`,
     },
     monaco: {
@@ -2910,7 +2910,7 @@
       name: 'Villa Florentine',
       loc: 'Lyon, France',
       stars: 5,
-      photo: 'https://upload.wikimedia.org/wikipedia/commons/e/ef/Villa_Florentine_%40_Lyon_%2836389389615%29.jpg',
+      photo: '/assets/img/hoteles/villa-florentine.webp',
       url: `${PROXY_BASE}/trip-hotel?city=lyon`,
     },
     manchester: {
@@ -2945,7 +2945,7 @@
       name: 'InterContinental Bordeaux – Le Grand Hôtel',
       loc: 'Bordeaux, France',
       stars: 5,
-      photo: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/Fa%C3%A7ade_Grand_H%C3%B4tel_de_Bordeaux.jpg',
+      photo: '/assets/img/hoteles/grand-hotel-bordeaux.webp',
       url: `${PROXY_BASE}/trip-hotel?city=bordeaux`,
     },
     graz: {
@@ -2994,7 +2994,7 @@
       name: 'Mont Cervin Palace',
       loc: 'Zermatt, Switzerland',
       stars: 5,
-      photo: 'https://www.montcervinpalace.ch/wp-content/uploads/2023/11/winter_mcp-exterior-6-1.jpg',
+      photo: '/assets/img/hoteles/mont-cervin-palace.webp',
       url: `${PROXY_BASE}/trip-hotel?city=zermatt`,
     },
     liverpool: {
@@ -3022,7 +3022,7 @@
       name: 'Grand Hotel Excelsior Vittoria',
       loc: 'Sorrento, Italy',
       stars: 5,
-      photo: 'https://upload.wikimedia.org/wikipedia/commons/f/f3/Excelsior_Vittoria_hotel%2C_Sorrento.jpg',
+      photo: '/assets/img/hoteles/excelsior-vittoria.webp',
       url: `${PROXY_BASE}/trip-hotel?city=sorrento`,
     },
     positano: {
@@ -3036,7 +3036,7 @@
       name: 'Hotel Reina Petronila',
       loc: 'Zaragoza, Spain',
       stars: 5,
-      photo: 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Zaragoza_-_Complejo_Aragonia_-_Hotel_Reina_Petronila_1.jpg',
+      photo: '/assets/img/hoteles/reina-petronila.webp',
       url: `${PROXY_BASE}/trip-hotel?city=zaragoza`,
     },
     girona: {
