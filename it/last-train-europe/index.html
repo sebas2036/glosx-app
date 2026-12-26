@@ -96,11 +96,13 @@
       } catch (e) {}
     };
   </script>
+  <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
+<style id="glx-lang-fix">nav:not(#z) .lang-wrapper .lang-dropdown{position:absolute!important;width:auto!important;min-width:160px!important;max-width:none!important;margin-top:0!important;box-shadow:0 12px 28px rgba(20,21,26,.16)!important}@media(max-width:374px){nav:not(#z) .lang-wrapper .lang-dropdown{right:-14px!important}}</style>
 </head>
 <body>
   <nav>
     <a href="/it/">WoW Train</a>
-    <a href="/it/rutas/">&larr; Tutti i percorsi</a>
+    <div class="nav-right"><div class="lang-wrapper" data-lang-chip><button type="button" class="lang-btn" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><span id="langCode">IT</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown" id="langDropdown"><a class="lang-option" href="/last-train-europe/" hreflang="en" lang="en">English</a><a class="lang-option" href="/es/ultimo-tren-europa/" hreflang="es" lang="es">Español</a><a class="lang-option" href="/fr/last-train-europe/" hreflang="fr" lang="fr">Français</a><a class="lang-option" href="/de/last-train-europe/" hreflang="de" lang="de">Deutsch</a><a class="lang-option active" href="/it/last-train-europe/" hreflang="it" lang="it">Italiano</a><a class="lang-option" href="/pt/last-train-europe/" hreflang="pt" lang="pt">Português</a><a class="lang-option" href="/ja/last-train-europe/" hreflang="ja" lang="ja">日本語</a><a class="lang-option" href="/zh/last-train-europe/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></div><a href="/it/rutas/">&larr; Tutti i percorsi</a></div>
   </nav>
   <header>
     <h1>A che ora parte l’ultimo treno?</h1>
@@ -162,5 +164,6 @@
     <p data-i18n="footer_copy">© 2026 GLOSX — Tutti i diritti riservati.</p>
     <p class="disclaimer" data-i18n="footer_disclaimer">WoW Train è una piattaforma di viaggio indipendente. Le prenotazioni vengono elaborate secondo i termini del partner corrispondente; non siamo parte di tale transazione. Potremmo ricevere una commissione sugli acquisti qualificati senza costi aggiuntivi per te.</p>
   </footer>
+  <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>
 </html>

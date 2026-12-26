@@ -89,11 +89,12 @@
       } catch (e) {}
     };
   </script>
+<style id="glx-lang-fix">nav:not(#z) .lang-wrapper .lang-dropdown{position:absolute!important;width:auto!important;min-width:160px!important;max-width:none!important;margin-top:0!important;box-shadow:0 12px 28px rgba(20,21,26,.16)!important}@media(max-width:374px){nav:not(#z) .lang-wrapper .lang-dropdown{right:-14px!important}}</style>
 </head>
 <body>
   <nav>
     <a href="/es/">WoW Train</a>
-    <div class="nav-right"><a href="/es/rutas/" style="font-weight:600;text-decoration:none;color:inherit">&larr; Todas las rutas</a></div>
+    <div class="nav-right"><div class="lang-wrapper" data-lang-chip><button type="button" class="lang-btn" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><span id="langCode">ES</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown" id="langDropdown"><a class="lang-option" href="/en/horarios-trenes-espana/" hreflang="en" lang="en">English</a><a class="lang-option active" href="/horarios-trenes-espana/" hreflang="es" lang="es">Español</a><a class="lang-option" href="/fr/horarios-trenes-espana/" hreflang="fr" lang="fr">Français</a><a class="lang-option" href="/de/horarios-trenes-espana/" hreflang="de" lang="de">Deutsch</a><a class="lang-option" href="/it/horarios-trenes-espana/" hreflang="it" lang="it">Italiano</a><a class="lang-option" href="/pt/horarios-trenes-espana/" hreflang="pt" lang="pt">Português</a><a class="lang-option" href="/ja/horarios-trenes-espana/" hreflang="ja" lang="ja">日本語</a><a class="lang-option" href="/zh/horarios-trenes-espana/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></div><a href="/es/rutas/" style="font-weight:600;text-decoration:none;color:inherit">&larr; Todas las rutas</a></div>
   </nav>
   <header>
     <h1>Horarios de trenes en España con datos abiertos <span style="color:#C10016">· glosx.app</span></h1>
@@ -191,5 +192,6 @@
     <p data-i18n="footer_copy">© 2026 GLOSX — Todos los derechos reservados.</p>
     <p class="disclaimer" data-i18n="footer_disclaimer">WoW Train es una plataforma de viajes independiente. Las reservas se procesan bajo los términos del socio correspondiente (como Omio y Klook); no somos parte de esa transacción. Podemos recibir una comisión por compras cualificadas sin costo adicional para usted.</p>
   </footer>
+  <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>
 </html>

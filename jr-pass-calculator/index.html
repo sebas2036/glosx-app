@@ -114,11 +114,13 @@
     @media (min-width:760px) { header h1 { font-size:40px; } .kpi { grid-template-columns:repeat(3,minmax(0,1fr)); } .calc { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); align-items:start; } }
     @media (prefers-reduced-motion:reduce) { .bar i { transition:none; } }
   </style>
+  <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
+<style id="glx-lang-fix">nav:not(#z) .lang-wrapper .lang-dropdown{position:absolute!important;width:auto!important;min-width:160px!important;max-width:none!important;margin-top:0!important;box-shadow:0 12px 28px rgba(20,21,26,.16)!important}@media(max-width:374px){nav:not(#z) .lang-wrapper .lang-dropdown{right:-14px!important}}</style>
 </head>
 <body>
   <nav>
     <a href="/">WoW Train</a>
-    <a href="/rutas/">&larr; All routes</a>
+    <div class="nav-right"><div class="lang-wrapper" data-lang-chip><button type="button" class="lang-btn" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><span id="langCode">EN</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown" id="langDropdown"><a class="lang-option active" href="/jr-pass-calculator/" hreflang="en" lang="en">English</a><a class="lang-option" href="/es/calculadora-jr-pass/" hreflang="es" lang="es">Español</a></div></div><a href="/rutas/">&larr; All routes</a></div>
   </nav>
   <header>
     <h1>Is the JR Pass worth it for your trip?</h1>
@@ -235,5 +237,6 @@
     cta.addEventListener('click',function(){try{gtag('event','klook_click',{partner:'klook',placement:'jr_pass_calculator',link_text:cta.textContent})}catch(e){}});
   })();
   </script>
+  <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>
 </html>
