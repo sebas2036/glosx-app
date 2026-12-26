@@ -69,219 +69,14 @@
   </script>
 
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #fafaf8; --surface: #ffffff; --border: rgba(20,21,26,0.14);
-      --primary: #C10016; --primary2: #C10016; --text: #14151a; --muted: #55565f;
-      --glow: rgba(193,0,22,0.18);
-    }
-    body {
-      background-color: #edd0b4;
-      background-image: linear-gradient(135deg, #edd0b4 0%, #fffbf7 45%, #d6ae87 100%);
-      background-attachment: fixed;
-      background-repeat: no-repeat;
-      background-size: cover;
-      color: var(--text);
-      font-family: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 18px 40px;
-      background: rgba(250,250,248,0.92); backdrop-filter: blur(20px);
-      border-bottom: 1.5px solid var(--text);
-    }
-    .nav-logo {
-      font-size: 20px; font-weight: 800; letter-spacing: -0.5px;
-      color: var(--text);
-      text-decoration: none;
-    }
-    .nav-links { display: flex; gap: 24px; align-items: center; }
-    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--text); }
-    .nav-cta {
-      background: var(--primary);
-      color: #fff !important; padding: 8px 18px; border-radius: 100px;
-      font-weight: 700 !important; font-size: 13px !important;
-    }
-
-    /* Hero */
-    .hero {
-      min-height: 100vh;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      text-align: center; padding: 100px 24px 60px;
-      position: relative;
-    }
-    .hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: none;
-      pointer-events: none;
-    }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(193,0,22,0.08); border: 1px solid rgba(193,0,22,0.25);
-      border-radius: 100px; padding: 6px 16px; margin-bottom: 28px;
-      font-size: 12px; font-weight: 700; letter-spacing: 1.5px;
-      color: var(--primary2); text-transform: uppercase;
-    }
-    .eyebrow-dot { width: 6px; height: 6px; background: var(--primary2); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
-    @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.3; } }
-    h1 {
-      font-size: clamp(36px, 6vw, 72px); font-weight: 800; letter-spacing: -2px;
-      line-height: 1.05; margin-bottom: 20px; max-width: 820px;
-    }
-    h1 span { color: var(--primary); }
-    .hero-sub {
-      font-size: clamp(16px, 2vw, 20px); color: var(--muted); line-height: 1.65;
-      max-width: 580px; margin-bottom: 40px;
-    }
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-bottom: 56px; }
-    .btn-primary {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--primary);
-      color: #fff; font-weight: 700; font-size: 16px;
-      padding: 14px 30px; border-radius: 100px; text-decoration: none;
-      box-shadow: none; transition: transform 0.2s, filter 0.2s;
-    }
-    .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.08); text-decoration: none; }
-    .btn-secondary {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: #fff; border: 1.5px solid var(--border);
-      color: var(--text); font-weight: 600; font-size: 15px;
-      padding: 14px 28px; border-radius: 100px; text-decoration: none; transition: border-color 0.2s;
-    }
-    .btn-secondary:hover { border-color: var(--primary); text-decoration: none; }
-
-    /* Demo box */
-    .demo-shell {
-      width: 100%; max-width: 680px;
-      background: var(--surface); border: 1.5px solid var(--border);
-      border-radius: 20px; overflow: hidden;
-      box-shadow: 0 20px 50px rgba(20,21,26,0.12);
-    }
-    .demo-bar {
-      background: #f3f2ef; padding: 12px 16px;
-      display: flex; align-items: center; gap: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-    .demo-dot { width: 10px; height: 10px; border-radius: 50%; }
-    .demo-url { flex:1; background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 4px 12px; font-size: 12px; color: var(--muted); }
-    .demo-body { padding: 24px; }
-    .demo-label { font-size: 11px; font-weight: 700; letter-spacing: 1px; color: var(--muted); text-transform: uppercase; margin-bottom: 10px; }
-    .demo-input {
-      background: #fafaf8; border: 1.5px solid var(--border);
-      border-radius: 12px; padding: 14px 16px; font-size: 15px; color: var(--text);
-      width: 100%; line-height: 1.6; margin-bottom: 16px;
-    }
-    .demo-result {
-      background: rgba(193,0,22,0.05); border: 1px solid rgba(193,0,22,0.18);
-      border-radius: 12px; padding: 16px;
-    }
-    .demo-result-title { font-size: 13px; font-weight: 700; color: var(--primary2); margin-bottom: 10px; }
-    .demo-leg { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
-    .demo-leg:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-    .demo-leg-icon { width: 32px; height: 32px; background: rgba(193,0,22,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
-    .demo-leg-text { flex: 1; }
-    .demo-leg-route { font-size: 14px; font-weight: 700; color: var(--text); }
-    .demo-leg-detail { font-size: 12px; color: var(--muted); margin-top: 2px; }
-    .demo-leg-price { font-size: 13px; font-weight: 700; color: var(--primary2); white-space: nowrap; }
-
-    /* Sections */
-    section { max-width: 1100px; margin: 0 auto; padding: 80px 24px; }
-    .section-label {
-      font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
-      color: var(--primary2); margin-bottom: 14px;
-    }
-    h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -1px; margin-bottom: 14px; }
-    .section-sub { font-size: 17px; color: var(--muted); line-height: 1.7; max-width: 560px; margin-bottom: 50px; }
-    hr.divider { border: none; border-top: 1px solid var(--border); margin: 0; }
-
-    /* How it works */
-    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
-    .step {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 18px; padding: 28px 26px;
-      transition: border-color 0.2s;
-    }
-    .step:hover { border-color: var(--primary); }
-    .step-num {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: rgba(193,0,22,0.08);
-      border: 1px solid rgba(193,0,22,0.25);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 17px; font-weight: 800; color: var(--primary2);
-      margin-bottom: 18px;
-    }
-    .step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
-    .step p { font-size: 14px; color: var(--muted); line-height: 1.7; }
-
-    /* Why section */
-    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .why-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 24px;
-    }
-    .why-icon { font-size: 28px; margin-bottom: 14px; }
-    .why-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
-    .why-card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
-
-    /* Routes grid */
-    .routes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
-    .route-pill {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; padding: 14px 16px;
-      display: flex; flex-direction: column; gap: 4px;
-      text-decoration: none; transition: border-color 0.2s, background 0.2s;
-    }
-    .route-pill:hover { border-color: var(--primary); background: rgba(193,0,22,0.05); text-decoration: none; }
-    .route-pill-name { font-size: 14px; font-weight: 700; color: var(--text); }
-    .route-pill-time { font-size: 12px; color: var(--muted); }
-
-    /* CTA final */
-    .cta-section {
-      text-align: center; padding: 100px 24px;
-      background: #fff;
-    }
-    .cta-section h2 { margin-bottom: 14px; }
-    .cta-section p { font-size: 18px; color: var(--muted); max-width: 500px; margin: 0 auto 36px; line-height: 1.7; }
-
-    /* Omio CTA */
-    .klook-strip {
-      max-width: 680px; margin: 0 auto;
-      display: flex; align-items: center; gap: 16px;
-      background: linear-gradient(135deg, rgba(255,106,43,0.12), rgba(255,106,43,0.05));
-      border: 1px solid rgba(255,106,43,0.3);
-      border-radius: 16px; padding: 18px 22px;
-      text-decoration: none; transition: border-color 0.2s;
-    }
-    .klook-strip:hover { border-color: rgba(255,106,43,0.6); text-decoration: none; }
-    .klook-strip img { width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0; }
-    .klook-strip-text { flex: 1; }
-    .klook-strip-title { font-size: 15px; font-weight: 700; color: var(--text); display: block; margin-bottom: 2px; }
-    .klook-strip-sub { font-size: 13px; color: var(--muted); }
-    .klook-strip-arrow { font-size: 20px; color: #FF6A2B; font-weight: 700; }
-
-    footer {
-      text-align: center; padding: 40px 24px;
-      font-size: 13px; color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-    footer a { color: var(--muted); text-decoration: none; }
-    footer a:hover { color: var(--primary2); }
-
-    @media (max-width: 640px) {
-      nav { padding: 14px 20px; }
-      .nav-links { display: none; }
-      .hero { padding: 90px 20px 50px; }
-    }
-  </style>
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','pt');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="preload" as="image" href="/assets/img/hero/planificador-tren-700.webp" media="(max-width:760px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/hero/planificador-tren-1400.webp" media="(min-width:760.02px)" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/planificador.css?v=1">
+  <script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+  <script src="/assets/js/tema.js?v=1" defer></script>
 </head>
 <body>
 
@@ -292,10 +87,11 @@
     <a href="/pt/blog.html" data-i18n="nav_blog">Blog</a>
     <a href="/pt/" class="nav-cta" data-i18n="nav_try_planner">Experimentar o planejador</a>
   </div>
-<div class="lang-wrapper" data-lang-chip><button type="button" class="lang-btn" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><span id="langCode">EN</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown" id="langDropdown"><a class="lang-option active" href="/pt/ai-planner/" hreflang="en" lang="en">English</a><a class="lang-option" href="/es/ai-planner/" hreflang="es" lang="es">Español</a><a class="lang-option" href="/fr/ai-planner/" hreflang="fr" lang="fr">Français</a><a class="lang-option" href="/de/ai-planner/" hreflang="de" lang="de">Deutsch</a><a class="lang-option" href="/it/ai-planner/" hreflang="it" lang="it">Italiano</a><a class="lang-option" href="/pt/ai-planner/" hreflang="pt" lang="pt">Português</a><a class="lang-option" href="/ja/ai-planner/" hreflang="ja" lang="ja">日本語</a><a class="lang-option" href="/zh/ai-planner/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></div></nav>
+<div class="lang-wrapper" data-lang-chip><button type="button" class="lang-btn" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><span id="langCode">PT</span><span style="font-size:10px;opacity:0.6">▾</span></button><div class="lang-dropdown" id="langDropdown"><a class="lang-option active" href="/pt/ai-planner/" hreflang="en" lang="en">English</a><a class="lang-option" href="/es/ai-planner/" hreflang="es" lang="es">Español</a><a class="lang-option" href="/fr/ai-planner/" hreflang="fr" lang="fr">Français</a><a class="lang-option" href="/de/ai-planner/" hreflang="de" lang="de">Deutsch</a><a class="lang-option" href="/it/ai-planner/" hreflang="it" lang="it">Italiano</a><a class="lang-option" href="/pt/ai-planner/" hreflang="pt" lang="pt">Português</a><a class="lang-option" href="/ja/ai-planner/" hreflang="ja" lang="ja">日本語</a><a class="lang-option" href="/zh/ai-planner/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></div></nav>
 
 <!-- Hero -->
 <section class="hero">
+  <picture><source media="(max-width:760px)" srcset="/assets/img/hero/planificador-tren-700.webp"><img src="/assets/img/hero/planificador-tren-1400.webp" alt="" width="1400" height="900" fetchpriority="high"></picture>
   <div class="eyebrow">
     <span class="eyebrow-dot"></span>
     <span data-i18n="ai_eyebrow">Com IA · Grátis · Europa, Japão, China e EUA</span>
@@ -307,49 +103,17 @@
     <a href="#how-it-works" class="btn-secondary" data-i18n="ai_btn_how">Ver como funciona</a>
   </div>
 
-  <!-- Demo mockup -->
-  <div class="demo-shell">
-    <div class="demo-bar">
-      <div class="demo-dot" style="background:#ff5f57"></div>
-      <div class="demo-dot" style="background:#febc2e"></div>
-      <div class="demo-dot" style="background:#28c840"></div>
-      <div class="demo-url">glosx.app — WoW Train AI Planner</div>
-    </div>
-    <div class="demo-body">
-      <div class="demo-label" data-i18n="ai_demo_label">A descrição da sua viagem</div>
-      <div class="demo-input" data-i18n="ai_demo_input">"Quero viajar de Londres a Roma em 7 dias, parando em Paris e Milão. Procuro as rotas mais rápidas."</div>
-      <div class="demo-result">
-        <div class="demo-result-title" data-i18n="ai_demo_result_title">Itinerário gerado por IA — 3 trechos</div>
-        <div class="demo-leg">
-          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
-          <div class="demo-leg-text">
-            <div class="demo-leg-route">London → Paris</div>
-            <div class="demo-leg-detail" data-i18n="ai_demo_leg1_detail">Eurostar · 2h20 · St Pancras → Gare du Nord</div>
-          </div>
-          <div class="demo-leg-price">from €39</div>
-        </div>
-        <div class="demo-leg">
-          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
-          <div class="demo-leg-text">
-            <div class="demo-leg-route">Paris → Milan</div>
-            <div class="demo-leg-detail" data-i18n="ai_demo_leg2_detail">TGV Lyria · 3h55 · Gare de Lyon → Centrale</div>
-          </div>
-          <div class="demo-leg-price">from €29</div>
-        </div>
-        <div class="demo-leg">
-          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
-          <div class="demo-leg-text">
-            <div class="demo-leg-route">Milan → Rome</div>
-            <div class="demo-leg-detail" data-i18n="ai_demo_leg3_detail">Frecciarossa · 2h55 · Centrale → Termini</div>
-          </div>
-          <div class="demo-leg-price">from €19</div>
-        </div>
-      </div>
-    </div>
-  </div>
 </section>
 
-<hr class="divider" />
+<ol class="g-indice" aria-label="Guia passo a passo: da ideia à viagem reservada">
+  <li><a href="#paso-1"><b>1</b> <span>Escolha o destino</span><small>glosx.app</small></a></li>
+  <li><a href="#paso-2"><b>2</b> <span>Veja os horários</span><small>glosx.app</small></a></li>
+  <li><a href="#paso-3"><b>3</b> <span>Compre o trem</span><small>Omio · Klook</small></a></li>
+  <li><a href="#paso-4"><b>4</b> <span>Reserve o hotel</span><small>Trip.com · Booking · Rakuten</small></a></li>
+  <li><a href="#paso-5"><b>5</b> <span>Prepare internet e seguro</span><small>Yesim · EKTA</small></a></li>
+  <li><a href="#paso-6"><b>6</b> <span>Resolva traslados e bagagem</span><small>Kiwitaxi · Radical Storage</small></a></li>
+  <li><a href="#paso-7"><b>7</b> <span>Reserve ingressos e passeios</span><small>GetYourGuide · Klook · Tiqets</small></a></li>
+</ol>
 
 <!-- How it works -->
 <section id="how-it-works">
@@ -373,9 +137,125 @@
       <p data-i18n="ai_step3_p">Cada trecho leva ao parceiro certo: Omio na Europa e nos EUA, Klook no Japão e na China. Não é preciso criar conta: é só clicar e reservar.</p>
     </div>
   </div>
+  <!-- Demo mockup -->
+  <div class="demo-shell">
+    <div><div class="demo-label" data-i18n="ai_demo_label">A descrição da sua viagem</div>
+      <div class="demo-input" data-i18n="ai_demo_input">"Quero viajar de Londres a Roma em 7 dias, parando em Paris e Milão. Procuro as rotas mais rápidas."</div></div>
+      <div class="demo-result">
+        <div class="demo-result-title" data-i18n="ai_demo_result_title">Itinerário gerado por IA — 3 trechos</div>
+        <a class="demo-leg" href="/rutas/london-paris/pt/">
+          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
+          <div class="demo-leg-text">
+            <div class="demo-leg-route">Londres → Paris</div>
+            <div class="demo-leg-detail" data-i18n="ai_demo_leg1_detail">Eurostar · 2h30 · St Pancras → Gare du Nord</div>
+          </div>
+        </a>
+        <a class="demo-leg" href="/rutas/paris-milan/pt/">
+          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
+          <div class="demo-leg-text">
+            <div class="demo-leg-route">Paris → Milão</div>
+            <div class="demo-leg-detail" data-i18n="ai_demo_leg2_detail">TGV · 7h · Gare de Lyon → Centrale</div>
+          </div>
+        </a>
+        <a class="demo-leg" href="/rutas/milan-rome/pt/">
+          <div class="demo-leg-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="6" y1="19" x2="4" y2="21"/><line x1="18" y1="19" x2="20" y2="21"/></svg></div>
+          <div class="demo-leg-text">
+            <div class="demo-leg-route">Milão → Roma</div>
+            <div class="demo-leg-detail" data-i18n="ai_demo_leg3_detail">Frecciarossa · 3h · Centrale → Termini</div>
+          </div>
+        </a>
+      </div>
+  </div>
 </section>
 
-<hr class="divider" />
+<!-- Guía -->
+<section id="guia">
+  <h2>Guia passo a passo: da ideia à viagem reservada</h2>
+  <p class="section-sub">Sete passos, na ordem mais prática. Em cada um mostramos qual ferramenta da glosx usar e qual parceiro conclui a reserva.</p>
+  <p class="g-aviso">A glosx.app não cobra nem processa pagamentos: a reserva é sempre feita no site do parceiro. Se você reservar pelos nossos links, podemos receber uma comissão, sem custo extra para você.</p>
+  <ol class="g-pasos">
+    <li class="g-paso" id="paso-1">
+      <div><div class="g-num" aria-hidden="true">1</div><h3>Escolha o destino</h3></div>
+      <div>
+        <p class="g-txt">Se você já tem uma ideia, descreva-a na página inicial e a IA monta o trajeto. Ainda em dúvida? Veja o que fazer em cada cidade, siga um roteiro por dias ou deixe a roleta escolher.</p>
+        <div class="g-prop"><a href="/pt/">Planejar com IA</a><a href="/que-hacer/pt/">O que fazer por cidade</a><a href="/itinerarios/pt/">Roteiros dia a dia</a><a href="/pt/hoy/">Roleta de destinos</a></div>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-2">
+      <div><div class="g-num" aria-hidden="true">2</div><h3>Veja os horários</h3></div>
+      <div>
+        <p class="g-txt">Cada página de rota mostra a duração, a estação e o operador; muitas trazem também as partidas de um dia útil. Vai chegar tarde? Confira a que horas sai o último trem.</p>
+        <div class="g-prop"><a href="/pt/rutas/">Todas as rotas</a><a href="/pt/last-train-europe/">Último trem na Europa</a><a href="/pt/guide-how-to-travel-europe-by-train.html">Guia da Europa</a><a href="/pt/guia-comboio-japao/">Guia do Japão</a><a href="/pt/guia-comboio-china/">Guia da China</a><a href="/pt/guia-comboio-eua/">Guia dos EUA</a></div>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-3">
+      <div><div class="g-num" aria-hidden="true">3</div><h3>Compre o trem</h3></div>
+      <div>
+        <p class="g-txt">Abra a página da sua rota e toque no botão de reserva: o trajeto já vai preenchido e você só escolhe a data. O parceiro muda conforme o país.</p>
+        <div class="g-prop"><a href="/pt/rutas/">Todas as rotas</a></div>
+        <article class="g-socio"><header><img src="/assets/img/fav/omio.com-128.png" alt="" width="36" height="36" loading="lazy"><div><h4>Omio</h4><p>Trens na Europa e nos Estados Unidos</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Comparar e comprar passagens de vários operadores em um só lugar.</dd></div><div><dt>Como funciona</dt><dd>A partir de uma página de rota, abre com a origem e o destino preenchidos. Escolha data e trem e pague na Omio.</dd></div><div><dt>Antes de pagar</dt><dd>Confira o nome exato da estação e se a tarifa permite troca ou reembolso.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train" target="_blank" rel="noopener sponsored">Abrir a Omio<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/klook.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Klook</h4><p>Trens no Japão e na China</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Reservar o Shinkansen e outros trens do Japão, e a alta velocidade da China.</dd></div><div><dt>Como funciona</dt><dd>Abre com o seu trajeto preenchido. Escolha a data, o trem e a classe e informe os dados de cada viajante.</dd></div><div><dt>Antes de pagar</dt><dd>Na China, escreva o nome e o número como no passaporte. No Japão, veja como a passagem é retirada ou usada.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/klook-train?from=tokyo&amp;to=kyoto" target="_blank" rel="noopener sponsored">Exemplo: Tóquio–Quioto<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a><a href="https://voxa-production-dc15.up.railway.app/affiliate/klook-china-train" target="_blank" rel="noopener sponsored">Trens na China<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-4">
+      <div><div class="g-num" aria-hidden="true">4</div><h3>Reserve o hotel</h3></div>
+      <div>
+        <p class="g-txt">Fique perto da estação se for trocar de cidade com frequência. Compare as mesmas datas em dois sites antes de decidir: o preço e as condições podem ser diferentes.</p>
+        <div class="g-prop"><a href="/pt/#hoteles">Busca de hotéis</a></div>
+        <article class="g-socio"><header><img src="/assets/img/fav/trip.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Trip.com</h4><p>Hotéis em todas as regiões</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Buscar hotel na Europa, nos Estados Unidos, no Japão e na China.</dd></div><div><dt>Como funciona</dt><dd>Os links das nossas rotas e roteiros abrem a lista de hotéis daquela cidade. Informe suas datas e filtre por região.</dd></div><div><dt>Antes de pagar</dt><dd>Veja o total com impostos e o prazo para cancelar grátis, se houver.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/trip-hotel?sub=guia-planificador" target="_blank" rel="noopener sponsored">Ver hotéis na Trip.com<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/booking.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Booking.com · Rakuten Travel · Klook</h4><p>Para comparar o hotel</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Ter um segundo preço: Booking.com na Europa e nos Estados Unidos, Rakuten Travel no Japão e Klook na China.</dd></div><div><dt>Como funciona</dt><dd>Busque a mesma cidade e as mesmas datas que viu na Trip.com.</dd></div><div><dt>Antes de pagar</dt><dd>Compare o mesmo quarto, com o mesmo café da manhã e as mesmas condições. A Rakuten Travel abre em inglês.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/booking-hotel?sub=guia-planificador" target="_blank" rel="noopener sponsored">Booking.com<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a><a href="https://voxa-production-dc15.up.railway.app/affiliate/rakuten-hotel?sub=guia-planificador" target="_blank" rel="noopener sponsored">Rakuten Travel<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a><a href="https://voxa-production-dc15.up.railway.app/affiliate/klook-hotel?city=Beijing&amp;sub=guia-planificador" target="_blank" rel="noopener sponsored">Klook: hotéis em Pequim<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-5">
+      <div><div class="g-num" aria-hidden="true">5</div><h3>Prepare internet e seguro</h3></div>
+      <div>
+        <p class="g-txt">Deixe os dois prontos antes de sair. Com dados no celular você mostra a passagem, encontra a plataforma e muda de plano no caminho.</p>
+        <article class="g-socio"><header><img src="/assets/img/fav/yesim.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Yesim</h4><p>Internet no celular</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Ter dados móveis no exterior com um eSIM, sem trocar o chip. A Yesim informa cobertura em mais de 170 países.</dd></div><div><dt>Como funciona</dt><dd>Escolha destino e plano, pague e receba um código QR. Instale em poucos minutos e ative durante a viagem.</dd></div><div><dt>Antes de pagar</dt><dd>Confirme que o seu celular aceita eSIM e não está bloqueado pela operadora.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/yesim" target="_blank" rel="noopener sponsored">Ver eSIM na Yesim<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/ektatraveling.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>EKTA</h4><p>Seguro de viagem</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Contratar pela internet um seguro médico para viagens ao exterior.</dd></div><div><dt>Como funciona</dt><dd>Informe país e datas, escolha a cobertura, preencha seus dados e receba a apólice por e-mail.</dd></div><div><dt>Antes de pagar</dt><dd>Leia o que cobre e o que não cobre. Escreva o nome como no passaporte e, se já estiver viajando, marque essa opção.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/insurance" target="_blank" rel="noopener sponsored">Ver seguros na EKTA<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-6">
+      <div><div class="g-num" aria-hidden="true">6</div><h3>Resolva traslados e bagagem</h3></div>
+      <div>
+        <p class="g-txt">O trem costuma deixar você no centro, mas o aeroporto fica longe. E se você sai do hotel de manhã e o trem é à tarde, pode guardar as malas.</p>
+        <article class="g-socio"><header><img src="/assets/img/fav/kiwitaxi.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Kiwitaxi</h4><p>Traslado com motorista</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Ir do aeroporto ao hotel ou à estação em carro privado. A Kiwitaxi informa serviço em mais de 100 países.</dd></div><div><dt>Como funciona</dt><dd>Informe origem e destino e escolha o tipo de carro. O preço é por veículo e o motorista espera com uma placa com o seu nome.</dd></div><div><dt>Antes de pagar</dt><dd>Veja o prazo para cancelar grátis, que depende do tipo de carro, e avise se levar bagagem volumosa.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/kiwitaxi" target="_blank" rel="noopener sponsored">Reservar na Kiwitaxi<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/radicalstorage.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Radical Storage</h4><p>Guarda de bagagem</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Deixar as malas por algumas horas em hotéis e lojas parceiras, perto de estações e áreas turísticas.</dd></div><div><dt>Como funciona</dt><dd>Encontre um ponto no mapa, reserve on-line e mostre a confirmação ao deixar e ao retirar.</dd></div><div><dt>Antes de pagar</dt><dd>Confira o horário do local e o tamanho das malas. O cancelamento com reembolso vai até 60 minutos antes.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/storage" target="_blank" rel="noopener sponsored">Buscar na Radical Storage<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+      </div>
+    </li>
+    <li class="g-paso" id="paso-7">
+      <div><div class="g-num" aria-hidden="true">7</div><h3>Reserve ingressos e passeios</h3></div>
+      <div>
+        <p class="g-txt">Os lugares mais visitados esgotam por data e horário. Reserve quando já tiver os trens, para escolher um horário que combine com a viagem.</p>
+        <div class="g-prop"><a href="/que-hacer/pt/">O que fazer por cidade</a></div>
+        <article class="g-socio"><header><img src="/assets/img/fav/getyourguide.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>GetYourGuide</h4><p>Passeios e excursões</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Reservar visitas guiadas, excursões e ingressos, principalmente na Europa e nos Estados Unidos.</dd></div><div><dt>Como funciona</dt><dd>Em “O que fazer”, cada atividade abre a sua busca na GetYourGuide. Escolha dia, horário e idioma.</dd></div><div><dt>Antes de pagar</dt><dd>Confirme o idioma do guia, o ponto de encontro e até quando dá para cancelar.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/getyourguide?sub=guia-planificador" target="_blank" rel="noopener sponsored">Ver GetYourGuide<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/klook.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Klook</h4><p>Atividades no Japão e na China</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Comprar ingressos e atividades no Japão e na China, como parques temáticos, mirantes e museus.</dd></div><div><dt>Como funciona</dt><dd>Em “O que fazer”, muitos ingressos abrem a página exata na Klook. Escolha a data e receba o comprovante.</dd></div><div><dt>Antes de pagar</dt><dd>Veja se o ingresso tem hora marcada e se é preciso trocá-lo antes de entrar.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/klook-experiences?lang=pt&amp;sub=guia-planificador" target="_blank" rel="noopener sponsored">Ver atividades na Klook<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+        <article class="g-socio"><header><img src="/assets/img/fav/tiqets.com.png" alt="" width="36" height="36" loading="lazy"><div><h4>Tiqets</h4><p>Museus e atrações</p></div></header>
+          <dl><div><dt>Para que serve</dt><dd>Comprar ingressos de museus e monumentos e levá-los no celular.</dd></div><div><dt>Como funciona</dt><dd>Busque a cidade ou o museu, escolha data e horário e mostre o ingresso na entrada.</dd></div><div><dt>Antes de pagar</dt><dd>Confira o horário de acesso e as condições de cancelamento daquele lugar.</dd></div></dl>
+          <div class="g-ir"><a href="https://voxa-production-dc15.up.railway.app/affiliate/tiqets" target="_blank" rel="noopener sponsored">Ver ingressos na Tiqets<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a></div></article>
+      </div>
+    </li>
+  </ol>
+</section>
 
 <!-- Why section -->
 <section>
@@ -416,8 +296,6 @@
   </div>
 </section>
 
-<hr class="divider" />
-
 <!-- Popular routes -->
 <section>
   <div class="section-label" data-i18n="ai_routes_label">Rotas populares</div>
@@ -425,63 +303,61 @@
   <p class="section-sub" data-i18n="ai_routes_sub">Comece com uma dessas rotas de trem populares na Europa ou descreva sua própria viagem personalizada.</p>
   <div class="routes-grid">
     <a href="/rutas/london-paris/pt/" class="route-pill">
-      <span class="route-pill-name">London → Paris</span>
-      <span class="route-pill-time">2h 20m · Eurostar</span>
+      <span class="route-pill-name">Londres → Paris</span>
+      <span class="route-pill-time">2h30 · Eurostar</span>
     </a>
     <a href="/rutas/paris-amsterdam/pt/" class="route-pill">
-      <span class="route-pill-name">Paris → Amsterdam</span>
-      <span class="route-pill-time">3h 20m · Eurostar</span>
+      <span class="route-pill-name">Paris → Amesterdão</span>
+      <span class="route-pill-time">3h30 · Eurostar</span>
     </a>
     <a href="/rutas/madrid-barcelona/pt/" class="route-pill">
       <span class="route-pill-name">Madrid → Barcelona</span>
-      <span class="route-pill-time">2h 30m · AVE</span>
+      <span class="route-pill-time">3h02 · AVE</span>
     </a>
     <a href="/rutas/rome-florence/pt/" class="route-pill">
-      <span class="route-pill-name">Rome → Florence</span>
-      <span class="route-pill-time">1h 30m · Frecciarossa</span>
+      <span class="route-pill-name">Roma → Florença</span>
+      <span class="route-pill-time">1h30 · Frecciarossa</span>
     </a>
     <a href="/rutas/paris-lyon/pt/" class="route-pill">
       <span class="route-pill-name">Paris → Lyon</span>
       <span class="route-pill-time">2h · TGV</span>
     </a>
     <a href="/rutas/vienna-prague/pt/" class="route-pill">
-      <span class="route-pill-name">Vienna → Prague</span>
+      <span class="route-pill-name">Viena → Praga</span>
       <span class="route-pill-time">4h · Railjet</span>
     </a>
     <a href="/rutas/amsterdam-berlin/pt/" class="route-pill">
-      <span class="route-pill-name">Amsterdam → Berlin</span>
-      <span class="route-pill-time">6h 10m · IC/ICE</span>
+      <span class="route-pill-name">Amesterdão → Berlim</span>
+      <span class="route-pill-time">6h30 · IC/ICE</span>
     </a>
     <a href="/rutas/zurich-milan/pt/" class="route-pill">
-      <span class="route-pill-name">Zurich → Milan</span>
-      <span class="route-pill-time">3h 20m · EuroCity</span>
+      <span class="route-pill-name">Zurique → Milão</span>
+      <span class="route-pill-time">3h30 · EuroCity</span>
     </a>
     <a href="/rutas/munich-berlin/pt/" class="route-pill">
-      <span class="route-pill-name">Munich → Berlin</span>
+      <span class="route-pill-name">Munique → Berlim</span>
       <span class="route-pill-time">4h · ICE</span>
     </a>
     <a href="/rutas/paris-nice/pt/" class="route-pill">
       <span class="route-pill-name">Paris → Nice</span>
-      <span class="route-pill-time">5h 30m · TGV</span>
+      <span class="route-pill-time">5h30 · TGV</span>
     </a>
     <a href="/rutas/milan-rome/pt/" class="route-pill">
-      <span class="route-pill-name">Milan → Rome</span>
-      <span class="route-pill-time">2h 55m · Frecciarossa</span>
+      <span class="route-pill-name">Milão → Roma</span>
+      <span class="route-pill-time">3h · Frecciarossa</span>
     </a>
     <a href="/rutas/paris-london/pt/" class="route-pill">
-      <span class="route-pill-name">Paris → London</span>
-      <span class="route-pill-time">2h 20m · Eurostar</span>
+      <span class="route-pill-name">Paris → Londres</span>
+      <span class="route-pill-time">2h30 · Eurostar</span>
     </a>
   </div>
 </section>
 
-<hr class="divider" />
-
 <!-- Book on Omio -->
-<section style="padding: 60px 24px; max-width: 760px; margin: 0 auto; text-align: center;">
+<section>
   <div class="section-label" data-i18n="ai_book_label">Reserve suas passagens</div>
-  <h2 style="margin-bottom:12px;" data-i18n="ai_book_h2">Pronto para reservar?</h2>
-  <p style="font-size:16px; color:var(--muted); margin-bottom:28px; line-height:1.7;" data-i18n="ai_book_p">Quando a IA montar seu itinerário, reserve cada trecho com nosso parceiro daquela região: Omio na Europa e nos EUA, Klook no Japão e na China.</p>
+  <h2 data-i18n="ai_book_h2">Pronto para reservar?</h2>
+  <p class="section-sub" data-i18n="ai_book_p">Quando a IA montar seu itinerário, reserve cada trecho com nosso parceiro daquela região: Omio na Europa e nos EUA, Klook no Japão e na China.</p>
   <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=London&to=Paris" class="klook-strip" target="_blank" rel="noopener sponsored" onclick="gtag('event','klook_click',{source:'ai_planner_page',route:'general'});">
     <img src="/assets/img/fav/omio.com.png" alt="Omio" />
     <span class="klook-strip-text">
@@ -497,7 +373,7 @@
   <div class="section-label" data-i18n="ai_final_label">Grátis · Sem necessidade de cadastro</div>
   <h2 data-i18n="ai_final_h2">Descreva sua viagem. Nós planejamos os trens.</h2>
   <p data-i18n="ai_final_p">De uma escapada rápida de fim de semana a uma aventura de trem de um mês pela Europa — a IA cuida do trajeto para você focar na viagem.</p>
-  <a href="/pt/" class="btn-primary" style="font-size:17px; padding:16px 36px;" data-i18n="ai_final_btn">Comece a planejar de graça →</a>
+  <a href="/pt/" class="btn-primary" data-i18n="ai_final_btn">Comece a planejar de graça →</a>
 </div>
 
 <footer>
@@ -538,47 +414,8 @@
     <p data-i18n="footer_copy">© 2026 GLOSX — Todos os direitos reservados.</p>
     <p class="disclaimer" data-i18n="footer_disclaimer">WoW Train é uma plataforma de viagens independente. As reservas são processadas segundo os termos do parceiro correspondente; não somos parte dessa transação. Podemos receber uma comissão por compras qualificadas sem custo adicional para si.</p>
   </footer>
-
-
-<script>
-  var TRANSLATIONS_AI = {
-    zh: {"nav_routes":"线路","nav_blog":"博客","nav_try_planner":"试试规划器","ai_eyebrow":"AI 驱动 · 免费 · 欧洲、日本、中国和美国","ai_h1":"专为火车出行打造的<br><span>AI 旅行规划器</span>","ai_hero_sub":"用平常的话描述你的行程，几秒钟就能得到完整的火车行程：线路、时刻、运营商和订票链接。","ai_btn_plan_now":"马上规划我的行程 →","ai_btn_how":"看看怎么用","ai_demo_label":"你的行程描述","ai_demo_input":"“我想用 7 天从伦敦去罗马，途经巴黎和米兰，想要最快的线路。”","ai_demo_result_title":"AI 生成的行程 — 3 段","ai_demo_leg1_detail":"欧洲之星 · 2 小时 20 分 · 圣潘克拉斯站 → 巴黎北站","ai_demo_leg2_detail":"TGV Lyria · 3 小时 55 分 · 巴黎里昂站 → 米兰中央车站","ai_demo_leg3_detail":"Frecciarossa · 2 小时 55 分 · 米兰中央车站 → 罗马特米尼站","ai_how_label":"使用方法","ai_how_h2":"三步规划完美的火车旅行","ai_how_sub":"不用填表，不用下拉菜单，也不用在好几个订票网站之间来回切换。只要说出你想去哪里。","ai_step1_h3":"描述你的行程","ai_step1_p":"用平常的话写下行程：城市、日期、几天、一定要去的地方。AI 能听懂“我有 10 天，想去阿尔卑斯山”这样的自然说法。","ai_step2_h3":"拿到你的行程","ai_step2_p":"AI 会规划完整的线路：最佳火车衔接、行程时长、运营商（TGV、欧洲之星、AVE、Frecciarossa），还会提示沿途风景和出行时间。","ai_step3_h3":"通过合作伙伴预订","ai_step3_p":"每一段都会链接到对应地区的合作伙伴：欧洲和美国是 Omio，日本和中国是 Klook。无需另外注册账号，点一下就能订。","ai_why_label":"为什么选 WoW Train","ai_why_h2":"比一家家运营商分别查询更省事","ai_why_sub":"以前规划跨国欧洲之旅，要分别查 SNCF、Renfe、Trenitalia 和德铁。现在不用了。","ai_why1_h3":"覆盖欧洲 30 多个国家，以及日本、中国和美国","ai_why1_p":"从葡萄牙到波兰，从挪威到希腊，还有日本的新干线、中国的高铁和美国的 Amtrak，AI 熟悉各条线路和最佳衔接。","ai_why2_h3":"几秒钟，而不是几小时","ai_why2_p":"以前要查两个小时的 7 国行程，现在不到 10 秒就能完成。省下的时间留给旅行本身。","ai_why3_h3":"完全免费","ai_why3_p":"无需订阅，无需注册。AI 规划器完全免费，你只需为自己选择预订的火车票付费。","ai_why4_h3":"专为火车打造","ai_why4_p":"和通用 AI 工具不同，WoW Train 专为欧洲铁路旅行而设计：熟悉运营商、订座要求、风景线路和行程时间。","ai_why5_h3":"直接订票链接","ai_why5_p":"行程中的每一段都链接到出售该车票的合作伙伴（Omio 或 Klook），一键比较和预订，不用在标签页之间复制站名。","ai_why6_h3":"包含夜车","ai_why6_p":"在长途路段，AI 会推荐能为你节省时间和住宿费用的夜车（ÖBB Nightjet、European Sleeper）。","ai_routes_label":"热门线路","ai_routes_h2":"用这些行程试试 AI","ai_routes_sub":"从这些热门的欧洲火车线路开始，或者描述你自己的行程。","ai_book_label":"预订车票","ai_book_h2":"准备好预订了吗？","ai_book_p":"AI 规划好行程后，每一段都可以在该地区的合作伙伴处预订：欧洲和美国是 Omio，日本和中国是 Klook。","ai_klook_title":"在 Omio 比较欧洲火车票","ai_klook_sub":"所有运营商的价格、时刻和预订","ai_final_label":"免费 · 无需注册","ai_final_h2":"说出你的行程，火车交给我们规划。","ai_final_p":"无论是短途周末游，还是一个月的欧洲铁路之旅，AI 都会帮你排好线路，你只管享受旅程。","ai_final_btn":"免费开始规划 →","ai_footer_home":"WoW Train AI 规划器","ai_footer_routes":"全部线路","ai_footer_about":"关于我们","ai_footer_copyright":"© 2026 GLOSX。保留所有权利。"},
-    ja: {"nav_routes":"ルート","nav_blog":"ブログ","nav_try_planner":"プランナーを試す","ai_eyebrow":"AI搭載 · 無料 · ヨーロッパ・日本・中国・アメリカ","ai_h1":"鉄道の旅のための<br><span>AI旅行プランナー</span>","ai_hero_sub":"旅の希望をふだんの言葉で書くだけ。ルート、時刻、運行会社、予約リンクまでそろった鉄道旅程が数秒で完成します。","ai_btn_plan_now":"今すぐ旅程を作る →","ai_btn_how":"使い方を見る","ai_demo_label":"旅の希望","ai_demo_input":"「7日間でロンドンからローマへ。パリとミラノに立ち寄りたい。いちばん速いルートで。」","ai_demo_result_title":"AIが作った旅程 — 3区間","ai_demo_leg1_detail":"ユーロスター · 2時間20分 · セント・パンクラス → パリ北駅","ai_demo_leg2_detail":"TGV Lyria · 3時間55分 · パリ・リヨン駅 → ミラノ中央駅","ai_demo_leg3_detail":"Frecciarossa · 2時間55分 · ミラノ中央駅 → ローマ・テルミニ駅","ai_how_label":"使い方","ai_how_h2":"理想の鉄道旅行まで3ステップ","ai_how_sub":"入力フォームもプルダウンも、いくつもの予約サイトを行き来する必要もありません。希望を書くだけです。","ai_step1_h3":"旅の希望を書く","ai_step1_p":"都市、日付、日数、ぜひ行きたい場所などを、ふだんの言葉で入力します。「10日間でアルプスを見たい」のような書き方でもAIは理解します。","ai_step2_h3":"旅程を受け取る","ai_step2_p":"AIが、最適な乗り継ぎ、所要時間、運行会社（TGV、ユーロスター、AVE、Frecciarossa）、車窓の見どころや時間帯のアドバイスまで含めたルートを組み立てます。","ai_step3_h3":"パートナーで予約","ai_step3_p":"各区間は地域ごとのパートナーにつながります。ヨーロッパとアメリカはOmio、日本と中国はKlookです。追加のアカウントは不要で、クリックするだけです。","ai_why_label":"WoW Trainを選ぶ理由","ai_why_h2":"鉄道会社ごとに調べるより簡単","ai_why_sub":"複数の国をまわる旅行では、SNCF、Renfe、Trenitalia、ドイツ鉄道を別々に調べる必要がありました。もうその必要はありません。","ai_why1_h3":"ヨーロッパ30か国以上と日本・中国・アメリカ","ai_why1_p":"ポルトガルからポーランド、ノルウェーからギリシャまで、さらに日本の新幹線、中国の高速鉄道、アメリカのAmtrakまで、AIは路線と最適な乗り継ぎを把握しています。","ai_why2_h3":"数時間ではなく数秒で","ai_why2_p":"調べるのに2時間かかっていた7か国の旅程が、10秒足らずで完成します。浮いた時間は旅そのものに使えます。","ai_why3_h3":"完全無料","ai_why3_p":"定額料金も会員登録もありません。AIプランナーは完全無料で、支払うのは予約する列車の切符代だけです。","ai_why4_h3":"鉄道専用","ai_why4_p":"一般的なAIツールと違い、WoW Trainはヨーロッパの鉄道旅行のために作られています。運行会社、座席予約の要否、景色のよいルート、所要時間を把握しています。","ai_why5_h3":"予約リンクつき","ai_why5_p":"旅程の各区間は、その切符を販売するパートナー（OmioまたはKlook）につながるので、ワンクリックで比較・予約できます。タブ間で駅名をコピーする必要はありません。","ai_why6_h3":"夜行列車にも対応","ai_why6_p":"長距離の区間では、時間と宿泊費を節約できる夜行列車（ÖBB Nightjet、European Sleeper）もAIが提案します。","ai_routes_label":"人気のルート","ai_routes_h2":"このルートでAIを試す","ai_routes_sub":"人気のヨーロッパ鉄道ルートから始めるか、自分だけの旅の希望を書いてみましょう。","ai_book_label":"切符を予約","ai_book_h2":"予約の準備はできましたか？","ai_book_p":"AIが旅程を作ったら、各区間をその地域のパートナーで予約します。ヨーロッパとアメリカはOmio、日本と中国はKlookです。","ai_klook_title":"ヨーロッパの列車の切符をOmioで比較","ai_klook_sub":"全運行会社の料金、時刻、予約をまとめて","ai_final_label":"無料 · 登録不要","ai_final_h2":"旅の希望を書くだけ。列車は私たちが組み立てます。","ai_final_p":"週末の小旅行から1か月のヨーロッパ鉄道の旅まで。ルートはAIにまかせて、旅そのものを楽しんでください。","ai_final_btn":"無料で旅程を作る →","ai_footer_home":"WoW Train AIプランナー","ai_footer_routes":"すべてのルート","ai_footer_about":"このサイトについて","ai_footer_copyright":"© 2026 GLOSX. All rights reserved."},
-    en: {"nav_routes":"Routes","nav_blog":"Blog","nav_try_planner":"Try the Planner","ai_eyebrow":"AI-Powered · Free · Europe, Japan, China and the US","ai_h1":"The <span>AI Travel Planner</span><br>Built for Train Trips","ai_hero_sub":"Describe your trip in plain language. Get a complete train itinerary with routes, schedules, operators and booking links — in seconds.","ai_btn_plan_now":"Plan my trip now →","ai_btn_how":"See how it works","ai_demo_label":"Your trip description","ai_demo_input":"\"I want to travel from London to Rome in 7 days, stopping in Paris and Milan. Looking for the fastest routes.\"","ai_demo_result_title":"AI-generated itinerary — 3 legs","ai_demo_leg1_detail":"Eurostar · 2h 20m · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3h 55m · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2h 55m · Centrale → Termini","ai_how_label":"How it works","ai_how_h2":"Three steps to your perfect train trip","ai_how_sub":"No forms, no dropdowns, no juggling multiple booking sites. Just describe what you want.","ai_step1_h3":"Describe your trip","ai_step1_p":"Type your trip in plain language — cities, dates, how many days, must-see stops. The AI understands natural requests like \"I have 10 days and want to see the Alps.\"","ai_step2_h3":"Get your itinerary","ai_step2_p":"The AI builds a complete route with the best train connections, journey times, operators (TGV, Eurostar, AVE, Frecciarossa) and notes on scenic value and timing.","ai_step3_h3":"Book with our partners","ai_step3_p":"Each leg links to the right partner: Omio in Europe and the United States, Klook in Japan and China. No extra accounts needed — just click and book.","ai_why_label":"Why WoW Train","ai_why_h2":"Better than searching operator by operator","ai_why_sub":"Planning a multi-country Europe trip used to mean juggling SNCF, Renfe, Trenitalia and Deutsche Bahn separately. Not anymore.","ai_why1_h3":"30+ countries in Europe, plus Japan, China and the US","ai_why1_p":"From Portugal to Poland and from Norway to Greece, plus the Shinkansen in Japan, high-speed trains in China and Amtrak in the United States — the AI knows the routes and the best connections.","ai_why2_h3":"Seconds, not hours","ai_why2_p":"A 7-country itinerary that used to take 2 hours of research is ready in under 10 seconds. Spend the time saved enjoying the trip.","ai_why3_h3":"100% free","ai_why3_p":"No subscription, no sign-up. The AI planner is completely free. You only pay for the train tickets you choose to book.","ai_why4_h3":"Built for trains","ai_why4_p":"Unlike general AI tools, WoW Train is built specifically for European rail travel — it knows operators, reservation requirements, scenic routes and travel times.","ai_why5_h3":"Direct booking links","ai_why5_p":"Every leg of your itinerary links to the partner that sells it (Omio or Klook), so you can compare and book in one click — no more copying station names between tabs.","ai_why6_h3":"Night trains included","ai_why6_p":"The AI recommends night trains (ÖBB Nightjet, European Sleeper) where they save you time and accommodation costs on long-distance legs.","ai_routes_label":"Popular routes","ai_routes_h2":"Try the AI on these trips","ai_routes_sub":"Start with one of these popular European train routes or describe your own custom trip.","ai_book_label":"Book your tickets","ai_book_h2":"Ready to book?","ai_book_p":"Once the AI builds your itinerary, book each leg with our partner for that region: Omio in Europe and the US, Klook in Japan and China.","ai_klook_title":"Compare European train tickets on Omio","ai_klook_sub":"Prices, schedules and booking across all operators","ai_final_label":"Free · No sign-up required","ai_final_h2":"Describe your trip. We plan the trains.","ai_final_p":"From a quick weekend getaway to a month-long rail adventure across Europe — the AI handles the routing so you can focus on the journey.","ai_final_btn":"Start planning for free →","ai_footer_home":"WoW Train AI Planner","ai_footer_routes":"All Routes","ai_footer_about":"About","ai_footer_copyright":"© 2026 GLOSX. All rights reserved."},
-    es: {"nav_routes":"Rutas","nav_blog":"Blog","nav_try_planner":"Probar el planificador","ai_eyebrow":"Con IA · Gratis · Europa, Japón, China y EE. UU.","ai_h1":"El <span>planificador de viajes con IA</span><br>hecho para viajar en tren","ai_hero_sub":"Describe tu viaje en lenguaje normal. Obtén un itinerario de tren completo con rutas, horarios, operadores y links de reserva — en segundos.","ai_btn_plan_now":"Planificar mi viaje ahora →","ai_btn_how":"Ver cómo funciona","ai_demo_label":"La descripción de tu viaje","ai_demo_input":"\"Quiero viajar de Londres a Roma en 7 días, parando en París y Milán. Busco las rutas más rápidas.\"","ai_demo_result_title":"Itinerario generado por IA — 3 tramos","ai_demo_leg1_detail":"Eurostar · 2h 20m · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3h 55m · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2h 55m · Centrale → Termini","ai_how_label":"Cómo funciona","ai_how_h2":"Tres pasos para tu viaje en tren perfecto","ai_how_sub":"Sin formularios, sin menús desplegables, sin hacer malabares entre varios sitios de reserva. Solo describe lo que quieres.","ai_step1_h3":"Describe tu viaje","ai_step1_p":"Escribe tu viaje en lenguaje normal — ciudades, fechas, cuántos días, paradas imperdibles. La IA entiende pedidos naturales como \"tengo 10 días y quiero ver los Alpes\".","ai_step2_h3":"Recibe tu itinerario","ai_step2_p":"La IA arma una ruta completa con las mejores conexiones de tren, tiempos de viaje, operadores (TGV, Eurostar, AVE, Frecciarossa) y notas sobre el valor panorámico y los horarios.","ai_step3_h3":"Reserva con nuestros socios","ai_step3_p":"Cada tramo lleva al socio que corresponde: Omio en Europa y Estados Unidos, Klook en Japón y China. Sin cuentas extra: haces clic y reservas.","ai_why_label":"Por qué WoW Train","ai_why_h2":"Mejor que buscar operador por operador","ai_why_sub":"Planificar un viaje por varios países de Europa solía significar hacer malabares entre SNCF, Renfe, Trenitalia y Deutsche Bahn por separado. Ya no más.","ai_why1_h3":"Más de 30 países de Europa, y también Japón, China y EE. UU.","ai_why1_p":"De Portugal a Polonia y de Noruega a Grecia, además del Shinkansen en Japón, la alta velocidad en China y Amtrak en Estados Unidos: la IA conoce las rutas y las mejores conexiones.","ai_why2_h3":"Segundos, no horas","ai_why2_p":"Un itinerario por 7 países que antes llevaba 2 horas de investigación está listo en menos de 10 segundos. Usa el tiempo que ahorras para disfrutar el viaje.","ai_why3_h3":"100% gratis","ai_why3_p":"Sin suscripción, sin registro. El planificador de IA es completamente gratis. Solo pagas por los billetes de tren que decidas reservar.","ai_why4_h3":"Hecho para trenes","ai_why4_p":"A diferencia de las herramientas de IA generales, WoW Train está hecho específicamente para viajar en tren por Europa — conoce operadores, requisitos de reserva, rutas panorámicas y tiempos de viaje.","ai_why5_h3":"Links de reserva directos","ai_why5_p":"Cada tramo de tu itinerario lleva al socio que lo vende (Omio o Klook), así comparas y reservas con un clic, sin copiar nombres de estaciones entre pestañas.","ai_why6_h3":"Trenes nocturnos incluidos","ai_why6_p":"La IA recomienda trenes nocturnos (ÖBB Nightjet, European Sleeper) cuando te ahorran tiempo y costos de alojamiento en tramos de larga distancia.","ai_routes_label":"Rutas populares","ai_routes_h2":"Prueba la IA con estos viajes","ai_routes_sub":"Empieza con una de estas rutas de tren populares en Europa o describe tu propio viaje a medida.","ai_book_label":"Reserva tus billetes","ai_book_h2":"¿Listo para reservar?","ai_book_p":"Cuando la IA arma tu itinerario, reservas cada tramo con nuestro socio de esa región: Omio en Europa y EE. UU., Klook en Japón y China.","ai_klook_title":"Comparar billetes de tren europeos en Omio","ai_klook_sub":"Precios, horarios y reserva de todos los operadores","ai_final_label":"Gratis · Sin necesidad de registro","ai_final_h2":"Describe tu viaje. Nosotros planificamos los trenes.","ai_final_p":"Desde una escapada rápida de fin de semana hasta una aventura de un mes en tren por Europa — la IA se encarga de la ruta para que te enfoques en el viaje.","ai_final_btn":"Empieza a planificar gratis →","ai_footer_home":"WoW Train Planificador IA","ai_footer_routes":"Todas las rutas","ai_footer_about":"Nosotros","ai_footer_copyright":"© 2026 GLOSX. Todos los derechos reservados."},
-    fr: {"nav_routes":"Itinéraires","nav_blog":"Blog","nav_try_planner":"Essayer le planificateur","ai_eyebrow":"Propulsé par l’IA · Gratuit · Europe, Japon, Chine et États-Unis","ai_h1":"Le <span>planificateur de voyage IA</span><br>pensé pour le train","ai_hero_sub":"Décrivez votre voyage en langage courant. Obtenez un itinéraire de train complet avec trajets, horaires, opérateurs et liens de réservation — en quelques secondes.","ai_btn_plan_now":"Planifier mon voyage →","ai_btn_how":"Voir comment ça marche","ai_demo_label":"Description de votre voyage","ai_demo_input":"« Je veux voyager de Londres à Rome en 7 jours, avec des arrêts à Paris et Milan. Je cherche les trajets les plus rapides. »","ai_demo_result_title":"Itinéraire généré par IA — 3 étapes","ai_demo_leg1_detail":"Eurostar · 2h20 · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3h55 · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2h55 · Centrale → Termini","ai_how_label":"Comment ça marche","ai_how_h2":"Trois étapes vers votre voyage en train idéal","ai_how_sub":"Pas de formulaires, pas de menus déroulants, pas besoin de jongler entre plusieurs sites de réservation. Décrivez simplement ce que vous voulez.","ai_step1_h3":"Décrivez votre voyage","ai_step1_p":"Décrivez votre voyage en langage courant — villes, dates, nombre de jours, étapes incontournables. L'IA comprend des demandes naturelles comme « j'ai 10 jours et je veux voir les Alpes ».","ai_step2_h3":"Recevez votre itinéraire","ai_step2_p":"L'IA construit un itinéraire complet avec les meilleures correspondances, les temps de trajet, les opérateurs (TGV, Eurostar, AVE, Frecciarossa) et des notes sur l'intérêt paysager et les horaires.","ai_step3_h3":"Réservez chez nos partenaires","ai_step3_p":"Chaque trajet mène au bon partenaire : Omio en Europe et aux États-Unis, Klook au Japon et en Chine. Aucun compte supplémentaire : un clic et vous réservez.","ai_why_label":"Pourquoi WoW Train","ai_why_h2":"Mieux que chercher opérateur par opérateur","ai_why_sub":"Planifier un voyage multi-pays en Europe signifiait jongler séparément entre SNCF, Renfe, Trenitalia et Deutsche Bahn. Plus maintenant.","ai_why1_h3":"Plus de 30 pays d’Europe, ainsi que le Japon, la Chine et les États-Unis","ai_why1_p":"Du Portugal à la Pologne et de la Norvège à la Grèce, ainsi que le Shinkansen au Japon, la grande vitesse en Chine et Amtrak aux États-Unis : l’IA connaît les lignes et les meilleures correspondances.","ai_why2_h3":"Des secondes, pas des heures","ai_why2_p":"Un itinéraire dans 7 pays qui prenait auparavant 2 heures de recherche est prêt en moins de 10 secondes. Profitez du temps gagné pour savourer le voyage.","ai_why3_h3":"100% gratuit","ai_why3_p":"Sans abonnement, sans inscription. Le planificateur IA est entièrement gratuit. Vous ne payez que les billets de train que vous choisissez de réserver.","ai_why4_h3":"Conçu pour les trains","ai_why4_p":"Contrairement aux outils d'IA généralistes, WoW Train est conçu spécifiquement pour les voyages en train en Europe — il connaît les opérateurs, les exigences de réservation, les trajets panoramiques et les temps de trajet.","ai_why5_h3":"Liens de réservation directs","ai_why5_p":"Chaque trajet de votre itinéraire mène au partenaire qui le vend (Omio ou Klook) : vous comparez et réservez en un clic, sans recopier les noms de gares d’un onglet à l’autre.","ai_why6_h3":"Trains de nuit inclus","ai_why6_p":"L'IA recommande des trains de nuit (ÖBB Nightjet, European Sleeper) lorsqu'ils vous font gagner du temps et des frais d'hébergement sur les longs trajets.","ai_routes_label":"Itinéraires populaires","ai_routes_h2":"Essayez l'IA sur ces voyages","ai_routes_sub":"Commencez par l'un de ces trajets en train populaires en Europe ou décrivez votre propre voyage sur mesure.","ai_book_label":"Réservez vos billets","ai_book_h2":"Prêt à réserver ?","ai_book_p":"Une fois votre itinéraire prêt, réservez chaque trajet chez notre partenaire pour cette région : Omio en Europe et aux États-Unis, Klook au Japon et en Chine.","ai_klook_title":"Comparer les billets de train européens sur Omio","ai_klook_sub":"Prix, horaires et réservation pour tous les opérateurs","ai_final_label":"Gratuit · Sans inscription","ai_final_h2":"Décrivez votre voyage. Nous planifions les trains.","ai_final_p":"D'une escapade rapide le week-end à une aventure ferroviaire d'un mois à travers l'Europe — l'IA s'occupe de l'itinéraire pour que vous puissiez profiter du voyage.","ai_final_btn":"Commencer à planifier gratuitement →","ai_footer_home":"WoW Train Planificateur IA","ai_footer_routes":"Tous les itinéraires","ai_footer_about":"À propos","ai_footer_copyright":"© 2026 GLOSX. Tous droits réservés."},
-    de: {"nav_routes":"Strecken","nav_blog":"Blog","nav_try_planner":"Planer ausprobieren","ai_eyebrow":"KI-gestützt · Kostenlos · Europa, Japan, China und USA","ai_h1":"Der <span>KI-Reiseplaner</span><br>für Reisen mit dem Zug","ai_hero_sub":"Beschreibe deine Reise in normaler Sprache. Erhalte einen kompletten Zugreiseplan mit Strecken, Fahrplänen, Betreibern und Buchungslinks — in Sekunden.","ai_btn_plan_now":"Jetzt Reise planen →","ai_btn_how":"So funktioniert es","ai_demo_label":"Deine Reisebeschreibung","ai_demo_input":"„Ich möchte in 7 Tagen von London nach Rom reisen, mit Zwischenstopps in Paris und Mailand. Ich suche die schnellsten Strecken.\"","ai_demo_result_title":"KI-generierte Route — 3 Etappen","ai_demo_leg1_detail":"Eurostar · 2 Std. 20 · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3 Std. 55 · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2 Std. 55 · Centrale → Termini","ai_how_label":"So funktioniert es","ai_how_h2":"Drei Schritte zu deiner perfekten Zugreise","ai_how_sub":"Keine Formulare, keine Dropdowns, kein Jonglieren mit mehreren Buchungsseiten. Beschreibe einfach, was du willst.","ai_step1_h3":"Beschreibe deine Reise","ai_step1_p":"Beschreibe deine Reise in normaler Sprache — Städte, Daten, Anzahl der Tage, unbedingt zu sehende Stopps. Die KI versteht natürliche Anfragen wie „Ich habe 10 Tage und möchte die Alpen sehen\".","ai_step2_h3":"Erhalte deinen Reiseplan","ai_step2_p":"Die KI erstellt eine komplette Route mit den besten Zugverbindungen, Reisezeiten, Betreibern (TGV, Eurostar, AVE, Frecciarossa) und Hinweisen zu landschaftlichem Wert und Timing.","ai_step3_h3":"Bei unseren Partnern buchen","ai_step3_p":"Jede Etappe führt zum passenden Partner: Omio in Europa und den USA, Klook in Japan und China. Kein zusätzliches Konto nötig – einfach klicken und buchen.","ai_why_label":"Warum WoW Train","ai_why_h2":"Besser als jeden Betreiber einzeln zu durchsuchen","ai_why_sub":"Eine Mehrländer-Reise durch Europa zu planen bedeutete früher, SNCF, Renfe, Trenitalia und Deutsche Bahn einzeln zu jonglieren. Nicht mehr.","ai_why1_h3":"Über 30 Länder in Europa, dazu Japan, China und die USA","ai_why1_p":"Von Portugal bis Polen und von Norwegen bis Griechenland, dazu der Shinkansen in Japan, die Schnellzüge in China und Amtrak in den USA – die KI kennt die Strecken und die besten Verbindungen.","ai_why2_h3":"Sekunden, keine Stunden","ai_why2_p":"Eine Route durch 7 Länder, für die früher 2 Stunden Recherche nötig waren, ist in unter 10 Sekunden fertig. Nutze die gesparte Zeit, um die Reise zu genießen.","ai_why3_h3":"100 % kostenlos","ai_why3_p":"Kein Abo, keine Anmeldung. Der KI-Planer ist völlig kostenlos. Du zahlst nur für die Zugtickets, die du buchen möchtest.","ai_why4_h3":"Für Züge gemacht","ai_why4_p":"Im Gegensatz zu allgemeinen KI-Tools ist WoW Train speziell für Zugreisen in Europa gebaut — es kennt Betreiber, Reservierungspflichten, Panoramastrecken und Reisezeiten.","ai_why5_h3":"Direkte Buchungslinks","ai_why5_p":"Jede Etappe deines Reiseplans führt zum Partner, der sie verkauft (Omio oder Klook), so vergleichst und buchst du mit einem Klick – ohne Bahnhofsnamen zwischen Tabs zu kopieren.","ai_why6_h3":"Nachtzüge inklusive","ai_why6_p":"Die KI empfiehlt Nachtzüge (ÖBB Nightjet, European Sleeper), wenn sie dir bei langen Strecken Zeit und Übernachtungskosten sparen.","ai_routes_label":"Beliebte Strecken","ai_routes_h2":"Probiere die KI mit diesen Reisen","ai_routes_sub":"Starte mit einer dieser beliebten europäischen Zugstrecken oder beschreibe deine eigene individuelle Reise.","ai_book_label":"Buche deine Tickets","ai_book_h2":"Bereit zu buchen?","ai_book_p":"Sobald die KI deinen Reiseplan erstellt hat, buchst du jede Etappe bei unserem Partner für diese Region: Omio in Europa und den USA, Klook in Japan und China.","ai_klook_title":"Europäische Zugtickets bei Omio vergleichen","ai_klook_sub":"Preise, Fahrpläne und Buchung für alle Betreiber","ai_final_label":"Kostenlos · Keine Anmeldung nötig","ai_final_h2":"Beschreibe deine Reise. Wir planen die Züge.","ai_final_p":"Vom kurzen Wochenendtrip bis zum einmonatigen Bahnabenteuer durch Europa — die KI übernimmt die Routenplanung, damit du dich auf die Reise konzentrieren kannst.","ai_final_btn":"Jetzt kostenlos planen →","ai_footer_home":"WoW Train KI-Planer","ai_footer_routes":"Alle Strecken","ai_footer_about":"Über uns","ai_footer_copyright":"© 2026 GLOSX. Alle Rechte vorbehalten."},
-    it: {"nav_routes":"Percorsi","nav_blog":"Blog","nav_try_planner":"Prova il pianificatore","ai_eyebrow":"Basato su IA · Gratuito · Europa, Giappone, Cina e Stati Uniti","ai_h1":"Il <span>pianificatore di viaggi IA</span><br>pensato per il treno","ai_hero_sub":"Descrivi il tuo viaggio in linguaggio semplice. Ottieni un itinerario in treno completo con percorsi, orari, operatori e link di prenotazione — in pochi secondi.","ai_btn_plan_now":"Pianifica il mio viaggio →","ai_btn_how":"Scopri come funziona","ai_demo_label":"La descrizione del tuo viaggio","ai_demo_input":"\"Voglio viaggiare da Londra a Roma in 7 giorni, con tappe a Parigi e Milano. Cerco i percorsi più veloci.\"","ai_demo_result_title":"Itinerario generato dall'IA — 3 tappe","ai_demo_leg1_detail":"Eurostar · 2h 20m · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3h 55m · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2h 55m · Centrale → Termini","ai_how_label":"Come funziona","ai_how_h2":"Tre passaggi per il tuo viaggio in treno perfetto","ai_how_sub":"Niente moduli, niente menu a tendina, niente destreggiarsi tra più siti di prenotazione. Descrivi semplicemente cosa vuoi.","ai_step1_h3":"Descrivi il tuo viaggio","ai_step1_p":"Scrivi il tuo viaggio in linguaggio semplice — città, date, quanti giorni, tappe imperdibili. L'IA comprende richieste naturali come \"ho 10 giorni e voglio vedere le Alpi\".","ai_step2_h3":"Ricevi il tuo itinerario","ai_step2_p":"L'IA crea un percorso completo con i migliori collegamenti ferroviari, tempi di viaggio, operatori (TGV, Eurostar, AVE, Frecciarossa) e note sul valore panoramico e sugli orari.","ai_step3_h3":"Prenota con i nostri partner","ai_step3_p":"Ogni tratta porta al partner giusto: Omio in Europa e negli Stati Uniti, Klook in Giappone e in Cina. Nessun account in più: un clic e prenoti.","ai_why_label":"Perché WoW Train","ai_why_h2":"Meglio che cercare operatore per operatore","ai_why_sub":"Pianificare un viaggio multi-paese in Europa significava destreggiarsi separatamente tra SNCF, Renfe, Trenitalia e Deutsche Bahn. Non più.","ai_why1_h3":"Oltre 30 paesi in Europa, più Giappone, Cina e Stati Uniti","ai_why1_p":"Dal Portogallo alla Polonia e dalla Norvegia alla Grecia, più lo Shinkansen in Giappone, l’alta velocità in Cina e Amtrak negli Stati Uniti: l’IA conosce le linee e le coincidenze migliori.","ai_why2_h3":"Secondi, non ore","ai_why2_p":"Un itinerario in 7 paesi che prima richiedeva 2 ore di ricerca è pronto in meno di 10 secondi. Usa il tempo risparmiato per goderti il viaggio.","ai_why3_h3":"100% gratuito","ai_why3_p":"Nessun abbonamento, nessuna registrazione. Il pianificatore IA è completamente gratuito. Paghi solo i biglietti del treno che scegli di prenotare.","ai_why4_h3":"Pensato per i treni","ai_why4_p":"A differenza degli strumenti IA generici, WoW Train è pensato specificamente per i viaggi in treno in Europa — conosce operatori, requisiti di prenotazione, percorsi panoramici e tempi di viaggio.","ai_why5_h3":"Link di prenotazione diretti","ai_why5_p":"Ogni tratta del tuo itinerario porta al partner che la vende (Omio o Klook): confronti e prenoti con un clic, senza copiare i nomi delle stazioni tra le schede.","ai_why6_h3":"Treni notturni inclusi","ai_why6_p":"L'IA consiglia treni notturni (ÖBB Nightjet, European Sleeper) quando ti fanno risparmiare tempo e costi di alloggio sulle tratte a lunga percorrenza.","ai_routes_label":"Percorsi popolari","ai_routes_h2":"Prova l'IA con questi viaggi","ai_routes_sub":"Inizia con uno di questi percorsi in treno popolari in Europa o descrivi il tuo viaggio personalizzato.","ai_book_label":"Prenota i tuoi biglietti","ai_book_h2":"Pronto a prenotare?","ai_book_p":"Quando l’IA ha creato il tuo itinerario, prenoti ogni tratta con il nostro partner per quella regione: Omio in Europa e negli Stati Uniti, Klook in Giappone e in Cina.","ai_klook_title":"Confronta i biglietti del treno europei su Omio","ai_klook_sub":"Prezzi, orari e prenotazione per tutti gli operatori","ai_final_label":"Gratuito · Nessuna registrazione richiesta","ai_final_h2":"Descrivi il tuo viaggio. Noi pianifichiamo i treni.","ai_final_p":"Da una rapida fuga nel weekend a un'avventura in treno di un mese in tutta Europa — l'IA si occupa del percorso così puoi concentrarti sul viaggio.","ai_final_btn":"Inizia a pianificare gratis →","ai_footer_home":"WoW Train Pianificatore IA","ai_footer_routes":"Tutti i percorsi","ai_footer_about":"Chi siamo","ai_footer_copyright":"© 2026 GLOSX. Tutti i diritti riservati."},
-    pt: {"nav_routes":"Rotas","nav_blog":"Blog","nav_try_planner":"Experimentar o planejador","ai_eyebrow":"Com IA · Grátis · Europa, Japão, China e EUA","ai_h1":"O <span>planejador de viagens com IA</span><br>feito para viajar de trem","ai_hero_sub":"Descreva sua viagem em linguagem simples. Receba um itinerário de trem completo com rotas, horários, operadoras e links de reserva — em segundos.","ai_btn_plan_now":"Planejar minha viagem →","ai_btn_how":"Ver como funciona","ai_demo_label":"A descrição da sua viagem","ai_demo_input":"\"Quero viajar de Londres a Roma em 7 dias, parando em Paris e Milão. Procuro as rotas mais rápidas.\"","ai_demo_result_title":"Itinerário gerado por IA — 3 trechos","ai_demo_leg1_detail":"Eurostar · 2h20 · St Pancras → Gare du Nord","ai_demo_leg2_detail":"TGV Lyria · 3h55 · Gare de Lyon → Centrale","ai_demo_leg3_detail":"Frecciarossa · 2h55 · Centrale → Termini","ai_how_label":"Como funciona","ai_how_h2":"Três passos para sua viagem de trem perfeita","ai_how_sub":"Sem formulários, sem menus suspensos, sem fazer malabarismo entre vários sites de reserva. Apenas descreva o que você quer.","ai_step1_h3":"Descreva sua viagem","ai_step1_p":"Digite sua viagem em linguagem simples — cidades, datas, quantos dias, paradas imperdíveis. A IA entende pedidos naturais como \"tenho 10 dias e quero ver os Alpes\".","ai_step2_h3":"Receba seu itinerário","ai_step2_p":"A IA monta uma rota completa com as melhores conexões de trem, tempos de viagem, operadoras (TGV, Eurostar, AVE, Frecciarossa) e notas sobre valor panorâmico e horários.","ai_step3_h3":"Reserve com nossos parceiros","ai_step3_p":"Cada trecho leva ao parceiro certo: Omio na Europa e nos EUA, Klook no Japão e na China. Não é preciso criar conta: é só clicar e reservar.","ai_why_label":"Por que WoW Train","ai_why_h2":"Melhor do que buscar operadora por operadora","ai_why_sub":"Planejar uma viagem por vários países da Europa costumava significar lidar separadamente com SNCF, Renfe, Trenitalia e Deutsche Bahn. Não mais.","ai_why1_h3":"Mais de 30 países na Europa, além de Japão, China e EUA","ai_why1_p":"De Portugal à Polônia e da Noruega à Grécia, além do Shinkansen no Japão, da alta velocidade na China e da Amtrak nos EUA: a IA conhece as linhas e as melhores conexões.","ai_why2_h3":"Segundos, não horas","ai_why2_p":"Um itinerário por 7 países que antes levava 2 horas de pesquisa fica pronto em menos de 10 segundos. Use o tempo economizado para aproveitar a viagem.","ai_why3_h3":"100% grátis","ai_why3_p":"Sem assinatura, sem cadastro. O planejador de IA é totalmente gratuito. Você só paga pelas passagens de trem que escolher reservar.","ai_why4_h3":"Feito para trens","ai_why4_p":"Diferente de ferramentas de IA genéricas, o WoW Train é feito especificamente para viagens de trem pela Europa — conhece operadoras, exigências de reserva, rotas panorâmicas e tempos de viagem.","ai_why5_h3":"Links de reserva diretos","ai_why5_p":"Cada trecho do seu itinerário leva ao parceiro que o vende (Omio ou Klook), para você comparar e reservar com um clique, sem copiar nomes de estações entre abas.","ai_why6_h3":"Trens noturnos incluídos","ai_why6_p":"A IA recomenda trens noturnos (ÖBB Nightjet, European Sleeper) quando eles economizam tempo e custos de hospedagem em trechos de longa distância.","ai_routes_label":"Rotas populares","ai_routes_h2":"Experimente a IA nessas viagens","ai_routes_sub":"Comece com uma dessas rotas de trem populares na Europa ou descreva sua própria viagem personalizada.","ai_book_label":"Reserve suas passagens","ai_book_h2":"Pronto para reservar?","ai_book_p":"Quando a IA montar seu itinerário, reserve cada trecho com nosso parceiro daquela região: Omio na Europa e nos EUA, Klook no Japão e na China.","ai_klook_title":"Comparar passagens de trem europeias na Omio","ai_klook_sub":"Preços, horários e reserva de todas as operadoras","ai_final_label":"Grátis · Sem necessidade de cadastro","ai_final_h2":"Descreva sua viagem. Nós planejamos os trens.","ai_final_p":"De uma escapada rápida de fim de semana a uma aventura de trem de um mês pela Europa — a IA cuida do trajeto para você focar na viagem.","ai_final_btn":"Comece a planejar de graça →","ai_footer_home":"WoW Train Planejador IA","ai_footer_routes":"Todas as rotas","ai_footer_about":"Sobre","ai_footer_copyright":"© 2026 GLOSX. Todos os direitos reservados."}
-  };
-  function detectLangAI() {
-    if (localStorage.getItem('glosx_lang_manual') === '1') {
-      var saved = localStorage.getItem('glosx_lang');
-      if (saved && TRANSLATIONS_AI[saved]) return saved;
-    }
-    var param = new URLSearchParams(location.search).get('lang');
-    if (param && TRANSLATIONS_AI[param]) return param;
-    var browserLangs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
-    for (var i = 0; i < browserLangs.length; i++) {
-      var code = (browserLangs[i] || '').split('-')[0].toLowerCase();
-      if (TRANSLATIONS_AI[code]) return code;
-    }
-    return 'en';
-  }
-  function applyLangAI(lang) {
-    var dict = TRANSLATIONS_AI[lang] || TRANSLATIONS_AI.en;
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      if (dict[key] !== undefined) el.textContent = dict[key];
-    });
-    var h1 = document.getElementById('aiHeroH1');
-    if (h1 && dict.ai_h1) h1.innerHTML = dict.ai_h1;
-  }
-  applyLangAI(detectLangAI());
-</script>
-  <script src="/assets/js/omio-bridge.js?v=15" defer></script>
-  <script src="/assets/js/klook-bridge.js?v=5" defer></script>
+  <script src="/assets/js/omio-bridge.js?v=16" defer></script>
+  <script src="/assets/js/klook-bridge.js?v=6" defer></script>
   <script src="/assets/js/lang-chip.js?v=1" defer></script>
 </body>
 </html>
