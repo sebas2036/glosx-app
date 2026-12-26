@@ -12,7 +12,7 @@
   'use strict';
   var sw = document.getElementById('regionSwitch');
   if (!sw || sw.querySelector('.region-btn[data-region="usa"]')) return;
-  var SRC = '/assets/js/usa.js?v=18';
+  var SRC = '/assets/js/usa.js?v=19';
   var L = { en: 'USA', es: 'EE.\u00a0UU.', fr: '\u00c9tats-Unis', de: 'USA', it: 'USA', pt: 'EUA', ja: '\u30a2\u30e1\u30ea\u30ab', zh: '\u7f8e\u56fd' };
   var lang = function () { return (document.documentElement.lang || 'en').slice(0, 2); };
   var btn = document.createElement('button');

@@ -157,16 +157,20 @@
 
   // Índice para leer lo que escribe la persona (el nombre más largo primero)
   var IDX = [];
-  US_CITIES.forEach(function (c) { [c.display, c.slug].concat(c.keywords).forEach(function (k) { var f = fold(k); if (f.length > 2) IDX.push([f, c.slug]); }); });
+  US_CITIES.forEach(function (c) { [c.display, c.slug].concat(c.keywords).forEach(function (k) { var f = fold(k); if (f.length > 2 || isCjk(f)) IDX.push([f, c.slug]); }); });
   IDX.sort(function (a, b) { return b[0].length - a[0].length; });
+  function isCjk(k) { return k.length > 1 && /^[\u3040-\u30ff\u3400-\u9fff]+$/.test(k); }
   function findCities(text) {
     var s = ' ' + fold(text) + ' ', hits = [];
     IDX.forEach(function (p) {
-      var i = s.indexOf(' ' + p[0] + ' ');
+      // japonés y chino no separan las palabras con espacios
+      var cjk = isCjk(p[0]), nd = cjk ? p[0] : ' ' + p[0] + ' ', off = cjk ? 1 : 0;
+      var i = s.indexOf(nd);
       while (i !== -1) {
+        i -= off;
         var end = i + p[0].length + 1;
         if (!hits.some(function (h) { return i < h[1] && end > h[0]; })) hits.push([i, end, p[1]]);
-        i = s.indexOf(' ' + p[0] + ' ', i + 1);
+        i = s.indexOf(nd, i + off + 1);
       }
     });
     hits.sort(function (a, b) { return a[0] - b[0]; });
@@ -177,7 +181,7 @@
   var EU_IDX = window._GLOSX_CITIES.map(function (c) { return [c.display, c.slug].concat(c.keywords || []).map(fold); });
   function euScore(text) {
     var s = ' ' + fold(text) + ' ';
-    return EU_IDX.filter(function (ks) { return ks.some(function (k) { return k.length > 2 && s.indexOf(' ' + k + ' ') !== -1; }); }).length;
+    return EU_IDX.filter(function (ks) { return ks.some(function (k) { return isCjk(k) ? s.indexOf(k) !== -1 : k.length > 2 && s.indexOf(' ' + k + ' ') !== -1; }); }).length;
   }
 
   var on = false, saved = null, built = false, els = {}, featured = 0, advKey = null;
@@ -315,6 +319,13 @@
     if (!on) enter(true);
     return usaGo();
   }
+  // Viaje armado por la IA con ciudades de EE. UU.: se entra al modo EE. UU. antes de mostrarlo (reserva en Omio con los nombres de EE. UU.)
+  window.glosxUsaMatch = function (names, d) {
+    if (on || !wantsUsa(names)) return false;
+    var loc = function (n) { var c = findCities(n); return c.length === 1 ? nm(c[0]) : n; };
+    d.tramos.forEach(function (x) { x.origen = loc(x.origen); x.destino = loc(x.destino); });
+    enter(true); return true;
+  };
   var prevGenerate = window.generateAIRoute;
   window.generateAIRoute = function () { return go(prevGenerate, this, arguments); };
   // Enter: en fase de captura en el documento, antes que el de japan.js (que está en el propio campo)

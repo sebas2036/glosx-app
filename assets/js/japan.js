@@ -305,10 +305,11 @@
   // de ciudades dentro del texto (el más largo primero, así "Shin Osaka" gana a "Osaka").
   function fold(x) {
     return String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-      .replace(/から|到|至/g, ' ')
+      .replace(/東京都/g, '東京 ').replace(/から|到|至/g, ' ')
       .replace(/[^a-z0-9\u3040-\u30ff\u3400-\u9fff]+/g, ' ')
       .replace(/\s+/g, ' ').trim();
   }
+  function isCjk(k) { return k.length > 1 && /^[\u3040-\u30ff\u3400-\u9fff]+$/.test(k); }
   var kwIndex = null;
   function getKwIndex() {
     if (kwIndex) return kwIndex;
@@ -328,10 +329,11 @@
     var t = ' ' + fold(text) + ' ';
     var found = [];
     getKwIndex().forEach(function (p) {
-      var needle = ' ' + p[0] + ' ';
+      // japonés y chino no separan las palabras con espacios («大阪を7日間», «上海10天»)
+      var cjk = isCjk(p[0]), needle = cjk ? p[0] : ' ' + p[0] + ' ';
       var idx = t.indexOf(needle);
       while (idx !== -1) {
-        var s0 = idx + 1, e0 = idx + needle.length - 1;
+        var s0 = cjk ? idx : idx + 1, e0 = cjk ? idx + needle.length : idx + needle.length - 1;
         var clash = found.some(function (f) { return s0 < f.e && e0 > f.s; });
         if (!clash) found.push({ s: s0, e: e0, slug: p[1] });
         idx = t.indexOf(needle, idx + 1);
@@ -399,8 +401,8 @@
   function scoreIn(r, text) {
     var t = ' ' + fold(text) + ' ', n = 0, used = [];
     idxFor(r).forEach(function (k) {
-      var i = t.indexOf(' ' + k + ' ');
-      if (i !== -1 && !used.some(function (u) { return i < u[1] && i + k.length + 1 > u[0]; })) { used.push([i, i + k.length + 1]); n++; }
+      var i = isCjk(k) ? t.indexOf(k) - 1 : t.indexOf(' ' + k + ' ');
+      if (i > -1 && !used.some(function (u) { return i < u[1] && i + k.length + 1 > u[0]; })) { used.push([i, i + k.length + 1]); n++; }
     });
     return n;
   }
@@ -1970,14 +1972,14 @@
   // ── Resultado del planificador: textos que la IA devuelve en inglés ("2 hours 30 minutes", "A to B via C") ──
   (function () {
     var lg = lang(); if (lg === 'en') return;
-    var H = { es: ['h', 'min', 'por'], fr: ['h', 'min', 'via'], it: ['h', 'min', 'via'], de: ['Std.', 'Min.', 'über'], pt: ['h', 'min', 'via'], ja: ['時間', '分', '経由'] }[lg];
+    var H = { es: ['h', 'min', 'por'], fr: ['h', 'min', 'via'], it: ['h', 'min', 'via'], de: ['Std.', 'Min.', 'über'], pt: ['h', 'min', 'via'], ja: ['時間', '分', '経由'], zh: ['小时', '分', '经'] }[lg];
     if (!H) return;
     var res = document.getElementById('aiResults'); if (!res || !window.MutationObserver) return;
     var rx = /(\d+)\s*(?:hours?|hrs?|h)\b(?:\s*(?:and\s*)?(\d+)\s*(?:minutes?|mins?|min)(?!\.))?|(\d+)\s*(?:minutes?|mins?)\b(?!\.)/gi;   // (?!\.): no vuelve a traducir "Min." (alemán), que antes crecía en bucle con puntos
     function fix(txt) {
       var t = txt.replace(rx, function (m, h, mm, only) {
-        if (only) return lg === 'ja' ? only + H[1] : only + ' ' + H[1];
-        if (lg === 'ja') return h + H[0] + (mm ? mm + H[1] : '');
+        if (only) return lg === 'ja' || lg === 'zh' ? only + H[1] : only + ' ' + H[1];
+        if (lg === 'ja' || lg === 'zh') return h + H[0] + (mm ? mm + H[1] : '');
         return h + ' ' + H[0] + (mm ? ' ' + mm + ' ' + H[1] : '');
       });
       t = t.replace(/\s+via\s+/g, ' ' + H[2] + ' ');
@@ -2004,6 +2006,17 @@
   (function () {
     if (!window.fetch || window.__glosxPlannerFetch) return;
     window.__glosxPlannerFetch = true;
+    // Si la IA arma un viaje por Japón, China o EE. UU. (p. ej. «una semana en China»), se pasa a esa región antes de mostrarlo:
+    // así los tramos llevan el horario y el socio que corresponden (Klook u Omio) y no el enlace de Europa.
+    function matchRegion(d) {
+      if (!d || !Array.isArray(d.tramos) || !d.tramos.length || region !== 'europe') return;
+      var names = [d.tramos[0].origen].concat(d.tramos.map(function (x) { return x.destino; })).join(', ');
+      var text = inputEl.value, r = detectRegion(names);
+      if (r === 'japan' || r === 'china') setRegion(r);
+      else if (typeof window.glosxUsaMatch !== 'function' || !window.glosxUsaMatch(names, d)) return;
+      inputEl.value = text;
+      var aurora = document.getElementById('aiInputAurora'); if (aurora) aurora.classList.add('active');
+    }
     var orig = window.fetch.bind(window);
     var CITY_LABEL = function (c) { return String(c).replace(/\b\w/g, function (x) { return x.toUpperCase(); }); };
     window.fetch = function (input, init) {
@@ -2018,6 +2031,10 @@
         if (resp.status === 429) {
           return new Response(JSON.stringify({ valido: false, mensajeError: window.glosxPlannerMsg('rate') }), { status: 200, headers: { 'Content-Type': 'application/json' } });
         }
+        var ready = resp.clone().json().then(function (d) {
+          matchRegion(d);
+          return new Response(JSON.stringify(d), { status: resp.status, headers: { 'Content-Type': 'application/json' } });
+        }).catch(function () { return resp; });
         resp.clone().json().then(function (d) {
           if (d && d.ciudades_faltantes && d.ciudades_faltantes.length) {
             var txt = window.glosxPlannerMsg('inc').replace('{x}', d.ciudades_faltantes.map(CITY_LABEL).join(', '));
@@ -2030,7 +2047,7 @@
             }, 900);
           }
         }).catch(function () {});
-        return resp;
+        return ready;
       }).catch(function (e) {
         clearTimeout(to); clearTimeout(still);
         if (timedOut) return new Response(JSON.stringify({ valido: false, mensajeError: window.glosxPlannerMsg('slow') }), { status: 200, headers: { 'Content-Type': 'application/json' } });
