@@ -271,3 +271,6 @@ html body.home-v2:not(#z#z) #download{background-color:#14161c!important}
 html body.home-v2:not(#z#z) p.disclaimer{opacity:1!important}
 /* En Hoteles solo se marca el botón de Hoteles */
 html body.home-v2.hotels-mode:not(#z#z) .search-card>.region-switch .region-btn.on:not(.region-hotels){background:transparent!important;box-shadow:none!important;border-color:transparent!important;outline:0!important}
+/* Oscuro: título y frase de «rutas más buscadas» (portadas en inglés y japonés) */
+html.oscuro body.home-v2:not(#z#z) main~section>h2,html.oscuro body.home-v2:not(#z#z) main section>h2[style]{color:var(--tinta)!important}
+html.oscuro body.home-v2:not(#z#z) main~section>p,html.oscuro body.home-v2:not(#z#z) main section>p[style]{color:var(--gris)!important}
