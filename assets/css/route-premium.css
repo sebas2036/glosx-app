@@ -129,3 +129,210 @@ body.home-v2 .search-card .ai-segment > .pi { grid-column: 1 / -1; grid-row: 3; 
 
 /* portada de ruta más baja en el celular: el tiempo de viaje y el botón de reservar se ven sin bajar */
 @media (max-width: 600px) { .route-hero { height: 52vh !important; min-height: 320px !important; } }
+
+/* Diseño de las páginas de ruta (25-dic-2026), claro y oscuro. Solo aspecto. Se genera con voxa/maqueta-rutas/construir.py */
+@font-face{font-family:"Espera 800";font-weight:800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold");size-adjust:96.8%}
+@font-face{font-family:"Espera 400";src:local("Arial"),local("ArialMT"),local("Roboto"),local("Roboto-Regular");size-adjust:99.3%}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z):has(>.route-hero){--fondo:#fff;--hoja:#fff;--papel:#f3f4f6;--linea:#dfe0e4;--tinta:#14151a;--gris:#55575f;--marca:#C10016;--marcatxt:#C10016;--sombra:0 22px 44px -22px rgba(20,21,26,.34);--barra:rgba(255,255,255,.96);--bg:var(--fondo);--surface:var(--hoja);--border:var(--linea);--text:var(--tinta);--muted:var(--gris);background:var(--fondo);color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z):has(>.route-hero):has(.klook-cta[href*="/affiliate/klook"]){--marca:#CF4B00;--marcatxt:#B84300}
+html:has([rel=canonical][href*="/rutas/"]).oscuro{background:#0c0d10}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:not(#z#z):has(>.route-hero){--fondo:#0c0d10;--hoja:#17181d;--papel:#22242b;--linea:#33363f;--tinta:#f4f4f6;--gris:#a8abb6;--marcatxt:#ff8a8f;--sombra:0 0 0 1px #26282f;--barra:rgba(12,13,16,.94)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:not(#z#z):has(>.route-hero):has(.klook-cta[href*="/affiliate/klook"]){--marcatxt:#ff9d63}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav{padding:14px 40px!important;background:var(--barra)!important;border-bottom:1px solid var(--linea)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .wt-logo-word{color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-back{color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .lang-btn{background:none!important;border-color:var(--linea)!important;color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .lang-dropdown{background:var(--hoja);border-color:var(--linea)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .lang-option{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .lang-option:is(:hover,.active){background:var(--papel)!important;color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero{height:72vh!important;min-height:500px!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero::after{display:block!important;content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,13,16,0) 34%,rgba(12,13,16,.62) 100%)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{max-width:1080px;padding:0 48px 116px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .badge{background:none;border:0;padding:0;margin:0 0 8px;font-size:17px;font-weight:500;letter-spacing:0;text-transform:none;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero h1{font-size:clamp(38px,6vw,80px);line-height:1;letter-spacing:-.045em;font-weight:800;margin:0 0 14px;text-wrap:balance;text-shadow:0 2px 26px rgba(0,0,0,.45)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .meta{font-size:14px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{position:relative;z-index:2;max-width:1080px;margin:-72px auto 0;padding:44px 48px 72px;background:var(--hoja);border-radius:14px;box-shadow:var(--sombra)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main :is(p,li,strong,.faq-a){color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main>:is(p,ul),html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .deep-guide>:is(p,ul),html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .faq-a{max-width:70ch}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .lead{font-size:clamp(19px,1.9vw,24px);line-height:1.5;color:var(--tinta);margin-bottom:28px;max-width:44ch;letter-spacing:-.01em;text-wrap:pretty}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main h2{font-size:clamp(26px,3vw,38px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:64px 0 16px;color:var(--tinta);text-wrap:balance}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main h3{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main a:not([class]){color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta{background:var(--papel);border:0;border-radius:14px;padding:22px 24px;margin:0 0 20px;box-shadow:none}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta-title{color:var(--tinta);font-size:19px;letter-spacing:-.015em}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta-city{color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta-sub{color:var(--gris)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta-btn{border-radius:10px;padding:14px 24px;box-shadow:none!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta:not([href*="europe-train"]) .klook-cta-btn{background:var(--marca);color:#fff}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .cta-btn{border-radius:10px;box-shadow:none!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main :is(.train-segment,.hotel-card,.rp){background:var(--hoja);border:1px solid var(--linea);border-radius:14px;box-shadow:none;margin:20px 0}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .train-segment-detail strong{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .hotel-card-image{width:112px;height:112px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .hotel-card :is(.economic-link,.transfer-link){color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-eyebrow{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-title{font-size:22px;letter-spacing:-.025em}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-map{height:340px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-row.is-train .rp-ico{color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-row.is-train .rp-bar i{background:var(--marca)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-bar{background:var(--papel)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-pin{background:var(--marca)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-sum{gap:0;border-block:1px solid var(--linea);margin:22px 0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-sum div{background:none;border:0;border-radius:0;padding:18px 16px 18px 0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-sum b{font-size:clamp(24px,2.8vw,34px);letter-spacing:-.03em;line-height:1.1;color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main :is(.dep-sum span,.dep-lead,.dep-note,.dep th,.dep td small,.dep-hlab,.tg-src){color:var(--gris)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-wrap{background:none;border:0;border-radius:0}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep table{font-size:15px;color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep th{font-size:13px;padding-left:0;border-bottom-color:var(--linea)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep td{padding:11px 10px 11px 0;border-bottom-color:var(--linea)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep tr.fast td{background:none;font-weight:700;color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep-cls li{background:var(--papel);border:0;color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep-hours i{background:var(--marca);opacity:1}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep summary{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main table:not(.dep table) :is(th,td){border-color:var(--linea)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main table[style] th{color:var(--gris)!important;font-size:13px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main [style*="color:#55565f"]{color:var(--gris)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .faq-item{border-color:var(--linea)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .faq-q{font-size:19px;letter-spacing:-.02em}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .related-routes{border-color:var(--linea)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .related-link{background:var(--papel);border:0;border-radius:10px;color:var(--tinta);padding:10px 16px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .related-link:hover{color:var(--marcatxt)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rte-bar{background:none;border:0;border-radius:0;padding:0;margin:0 0 18px;font-size:14px;font-weight:500;color:var(--gris)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rte-bar-btn{background:none;border-color:var(--linea);border-radius:10px;color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>footer{border-color:transparent;color:var(--gris);padding-top:48px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>footer :is(a,p,span){color:var(--gris)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) :is(a,button,summary):focus-visible{outline:3px solid var(--marcatxt)!important;outline-offset:3px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .tg-phr li{background:var(--papel)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .tg-guide{background:var(--papel);border:0}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main :is(.tg-phr i,.tg-phr span,.svc small){color:var(--gris)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) .glx-social a{border-color:var(--linea);color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) .glx-social svg{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) nav .nav-right{margin-left:auto}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema{margin-left:16px}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema{flex:none;position:relative;width:48px;height:26px;padding:0;border:1px solid var(--linea);border-radius:13px;background:var(--papel);cursor:pointer}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema::after{content:"";position:absolute;inset:-9px 0}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema svg{position:absolute;top:2px;left:2px;width:20px;height:20px;padding:4px;box-sizing:border-box;border-radius:50%;background:var(--tinta);transition:transform .2s ease-out}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema path{fill:none;stroke:var(--fondo);stroke-width:2.4;stroke-linecap:round}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema .luna{display:none;fill:var(--fondo)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro nav .tema svg{transform:translateX(22px)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro nav .tema .sol{display:none}
+html:has([rel=canonical][href*="/rutas/"]).oscuro nav .tema .luna{display:block}
+@media(prefers-reduced-motion:reduce){
+html:has([rel=canonical][href*="/rutas/"]) nav .tema svg{transition:none}
+}
+@media(max-width:1128px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{margin-left:20px;margin-right:20px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{padding-left:68px;padding-right:68px}
+}
+@media(max-width:700px){
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav{padding:10px 14px!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-right{gap:10px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero{height:54vh!important;min-height:380px!important;margin-top:0!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{padding:0 26px 72px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .badge{font-size:15px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero h1{margin-bottom:10px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{margin:-44px 10px 0;padding:24px 16px 48px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .klook-cta{padding:16px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main h2{margin-top:48px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-map{height:260px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-sum div{padding:12px 8px 12px 0}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .hotel-card-image{width:80px;height:80px}
+}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main :is(.tg-phr li,.tg-guide,.route-alert,.cta,.rte){background:var(--papel)!important;border-color:var(--linea)!important;color:var(--tinta)!important}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main .rp-map .leaflet-tile-pane{filter:grayscale(1) invert(1) brightness(.85) contrast(.9)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main :is(.rp-map,.leaflet-container){background:#1c1e24!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-title{margin:4px 0 0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rp-note{color:var(--gris)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main .rp-map .leaflet-layer{filter:invert(1) hue-rotate(180deg) grayscale(.55) brightness(.9)}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main .rp-map .leaflet-tile-pane{filter:none!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-map path.leaflet-interactive,html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .rp-map .leaflet-overlay-pane path{stroke:var(--marca)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-back{white-space:nowrap}
+html:has([rel=canonical][href*="/rutas/"]).oscuro body:has(>.route-hero) main .leaflet-control-attribution{background:rgba(12,13,16,.8);color:var(--gris)}
+@media(max-width:700px){
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-back{font-size:13px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .wt-logo{margin-right:6px!important;gap:7px!important}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .wt-logo-word{font-size:16px!important}
+html:has([rel=canonical][href*="/rutas/"]) nav .tema{margin-left:10px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero{height:46vh!important;min-height:340px!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .lead{font-size:18px;line-height:1.45;margin-bottom:18px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rte-bar{margin-bottom:12px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep table{font-size:13.5px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep th{font-size:12px;padding-right:7px;white-space:normal;vertical-align:bottom}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep td{padding-right:7px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .train-segment .cta-btn{display:block;text-align:center}
+}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .train-segment-detail{color:var(--tinta)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .tl-note{color:var(--gris)!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{max-width:1180px;width:100%;box-sizing:border-box;padding:0 0 124px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{--aire:112px;display:grid;grid-template-columns:minmax(0,1fr);max-width:1180px;margin:-84px auto 0;padding:0 0 96px;background:none;border-radius:0;box-shadow:none}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>*{min-width:0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main h2:not(.rp-title,.rte-h){font-size:clamp(32px,3.9vw,56px);line-height:1.02;letter-spacing:-.04em;margin:var(--aire) 0 28px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta){order:-1;background:var(--hoja);border-radius:14px;box-shadow:var(--sombra);padding:36px 40px;margin:0 0 56px;gap:28px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-logo{width:68px;height:68px;border-radius:14px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-title{font-size:clamp(23px,2.5vw,34px);line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-sub{font-size:16px;margin-top:8px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-btn{font-size:19px;font-weight:700;padding:22px 44px;white-space:nowrap}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.lead{font-size:clamp(20px,2.2vw,30px);line-height:1.4;letter-spacing:-.02em;max-width:36ch;margin:0 0 28px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep-sum b{font-size:clamp(28px,3.9vw,56px);letter-spacing:-.045em}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .dep h3{font-size:20px;letter-spacing:-.02em;margin-top:36px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep table{font-size:16px}
+@media(min-width:1000px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>*{grid-column:1/-1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.lead{grid-column:1/-1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.deep-guide,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.tg,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-content:start}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>h2:has(+:is(p,ul)),html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>:is(.deep-guide,.tg)>h2{grid-column:1;grid-row:span 3;align-self:start}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>h2~:is(p,ul,table),html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>:is(.deep-guide,.tg)>:not(h2){grid-column:2}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>h2+:is(p,ul),html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>:is(.deep-guide,.tg)>h2+:is(p,ul){margin-top:calc(var(--aire) + 6px)}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>hr~*{grid-column:1/-1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq>*{grid-column:2}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq>.rte{grid-column:1/-1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq>h2{grid-column:1;grid-row:2/span 60}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq>h2:first-child{grid-row:1/span 60}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.faq>h2+.faq-item{margin-top:calc(var(--aire) - 14px)}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main>:is(p,ul),html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main :is(.deep-guide,.tg)>:is(p,ul){font-size:18px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto 1fr;border:0;border-radius:0;background:none;margin:72px 0 0;column-gap:56px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp>*{grid-column:1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp>.rp-map{grid-column:2;grid-row:1/span 3;height:480px;border-radius:14px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp :is(.rp-head,.rp-modes,.rp-note){padding-left:0;padding-right:0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp .rp-title{font-size:clamp(32px,3.2vw,44px);line-height:1.04;letter-spacing:-.04em;margin-top:8px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.rp>.rp-note{background:none}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.hotel-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:48px;padding:32px;background:var(--papel);border:0;margin:0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.hotel-card .hotel-card-header{margin:0;gap:32px;align-items:center}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.hotel-card .hotel-card-image{width:260px;height:200px;border-radius:10px;object-fit:cover}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.hotel-card .hotel-card-name{font-size:30px;letter-spacing:-.035em;line-height:1.1}
+}
+@media(max-width:1220px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{margin-left:20px;margin-right:20px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{padding-left:20px;padding-right:20px}
+}
+@media(max-width:700px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main{--aire:72px;margin:-56px 14px 0;padding-bottom:56px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero .hero-content{padding:0 20px 78px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta){padding:22px 20px 20px;margin-bottom:32px;gap:16px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-logo{width:48px;height:48px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-sub{font-size:14px;margin-top:4px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta:not(.esim-cta) .klook-cta-btn{font-size:18px;padding:17px 20px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero) main .dep table{font-size:13.5px}
+}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.esim-cta{margin-top:40px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .rte-h{margin-top:0}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.hotel-card{margin-top:0}
+@media(max-width:700px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main .train-segment .cta-btn{font-size:15px;padding-left:12px;padding-right:12px}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main h2:not(.rp-title,.rte-h){margin-bottom:18px}
+}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z):has(>.route-hero) :is(.itin-bridge,.qh-bridge) a,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z):has(>.route-hero) a:is(.itin-bridge,.qh-bridge){color:var(--marcatxt)!important}
+@media(min-width:1000px){
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>hr~p{grid-column:2;text-align:left}
+}
+@media(max-width:374px){
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-right{gap:6px}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>nav .nav-back{white-space:normal;font-size:12px;line-height:1.2}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main table[style]{font-size:12.5px!important}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main table[style] :is(th,td){font-size:12px!important;padding-left:4px!important;padding-right:4px!important;overflow-wrap:anywhere}
+}
+html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>footer .disclaimer{opacity:1}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero h1,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-title,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-title *{font-family:Figtree,"Espera 800",-apple-system,sans-serif}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.lead,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-sub{font-family:Figtree,"Espera 400",-apple-system,sans-serif}
+html:has([rel=canonical][href*="/rutas/"]) nav:not(:has(.tema)) .nav-right{margin-right:64px}
+@media(max-width:700px){html:has([rel=canonical][href*="/rutas/"]) nav:not(:has(.tema)) .nav-right{margin-right:58px}}
