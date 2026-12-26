@@ -1361,7 +1361,8 @@
           if (ai) { ai.value = u.trainTxt.replace('{c}', cName); ai.focus(); try { ai.setSelectionRange(ai.value.length, ai.value.length); } catch (e) {} ai.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
         }, target !== current ? 250 : 0);
       });
-      side.appendChild(tr);
+      // Las Vegas no tiene trenes de pasajeros: ahí no se ofrece planificar el tren
+      if (!/^las vegas\b/i.test(String(p.city_en || '').trim())) side.appendChild(tr);
       // esenciales de viaje bajo el itinerario (mismos aliados de la sección Esenciales; sin datos del visitante)
       var ESS = {
         es: ['Esenciales para tu viaje', ['Traslado desde el aeropuerto', 'eSIM de datos', 'Entradas a atracciones', 'Guardar equipaje']],
