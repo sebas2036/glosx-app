@@ -275,6 +275,11 @@
       .qh-more:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
     }
   </style>
+<link rel="stylesheet" href="/assets/css/guias.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/27600024/pexels-photo-27600024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/27600024/pexels-photo-27600024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:760.02px)" fetchpriority="high">
 </head>
 <body>
   <nav>
@@ -286,10 +291,12 @@
   </nav>
 
   <main>
+    <div class="qh-top">
     <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="/it/" style="color:inherit">Home</a> › <a href="/que-hacer/it/" style="color:inherit">Cosa fare</a> › Boston</p>
     <h1>Cosa fare a Boston: biglietti, tour e attività</h1>
-    <img class="qh-hero" src="https://images.pexels.com/photos/27600024/pexels-photo-27600024.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Skyline e porto di Boston al tramonto" width="940" height="650" loading="eager" />
+    <picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/27600024/pexels-photo-27600024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop"><img class="qh-hero" src="https://images.pexels.com/photos/27600024/pexels-photo-27600024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Skyline e porto di Boston al tramonto" width="940" height="650" loading="eager" fetchpriority="high" /></picture>
     <p class="qh-credit">Foto: <a href="https://www.pexels.com/photo/a-city-skyline-with-a-large-body-of-water-in-the-background-27600024/" target="_blank" rel="noopener">Pexels</a></p>
+    </div>
     <p class="qh-tldr">Boston è la città del Freedom Trail, del Fenway Park, di Harvard oltre il fiume e del pesce fresco sul porto. Con l’Amtrak, Providence è a 33 minuti e New York a 3 h 41.</p>
 
     <h2>Dati chiave</h2>
@@ -321,7 +328,7 @@
 
     <h2>Come arrivare a Boston in treno</h2>
     <p class="qh-lead">Tratte in treno da e per Boston su WoW Train, per durata:</p>
-    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">Tratta</th><th scope="col">Treno più veloce</th></tr></thead><tbody><tr><td><a href="/rutas/boston-providence/it/">Treno da Boston a Providence</a></td><td><strong>33 min</strong></td></tr><tr><td><a href="/rutas/boston-new-london/it/">Treno da Boston a New London</a></td><td><strong>1 h 32 min</strong></td></tr><tr><td><a href="/rutas/boston-new-haven/it/">Treno da Boston a New Haven</a></td><td><strong>2 h 04 min</strong></td></tr><tr><td><a href="/rutas/boston-portland-maine/it/">Treno da Boston a Portland (Maine)</a></td><td><strong>2 h 26 min</strong></td></tr><tr><td><a href="/rutas/boston-bridgeport/it/">Treno da Boston a Bridgeport</a></td><td><strong>2 h 42 min</strong></td></tr><tr><td><a href="/rutas/boston-stamford/it/">Treno da Boston a Stamford</a></td><td><strong>2 h 44 min</strong></td></tr><tr><td><a href="/rutas/new-york-boston/it/">Treno da New York a Boston</a></td><td><strong>3 h 41 min</strong></td></tr><tr><td><a href="/rutas/boston-newark/it/">Treno da Boston a Newark</a></td><td><strong>4 h 08 min</strong></td></tr><tr><td><a href="/rutas/boston-albany/it/">Treno da Boston a Albany</a></td><td><strong>5 h 05 min</strong></td></tr><tr><td><a href="/rutas/boston-philadelphia/it/">Treno da Boston a Filadelfia</a></td><td><strong>5 h 06 min</strong></td></tr><tr><td><a href="/rutas/boston-trenton/it/">Treno da Boston a Trenton</a></td><td><strong>5 h 18 min</strong></td></tr><tr><td><a href="/rutas/boston-wilmington/it/">Treno da Boston a Wilmington</a></td><td><strong>5 h 27 min</strong></td></tr></tbody></table></div>
+    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">Tratta</th><th scope="col">Treno più veloce</th></tr></thead><tbody><tr><td><a href="/rutas/boston-providence/it/">Treno da Boston a Providence</a></td><td><strong>33 min</strong></td></tr><tr><td><a href="/rutas/boston-new-london/it/">Treno da Boston a New London</a></td><td><strong>1 h 32 min</strong></td></tr><tr><td><a href="/rutas/boston-new-haven/it/">Treno da Boston a New Haven</a></td><td><strong>2 h 04 min</strong></td></tr><tr><td><a href="/rutas/boston-portland-maine/it/">Treno da Boston a Portland (Maine)</a></td><td><strong>2 h 26 min</strong></td></tr><tr><td><a href="/rutas/boston-bridgeport/it/">Treno da Boston a Bridgeport</a></td><td><strong>2 h 42 min</strong></td></tr><tr><td><a href="/rutas/boston-stamford/it/">Treno da Boston a Stamford</a></td><td><strong>2 h 44 min</strong></td></tr><tr><td><a href="/rutas/new-york-boston/it/">Treno da New York a Boston</a></td><td><strong>3 h 41 min</strong></td></tr><tr><td><a href="/rutas/boston-newark/it/">Treno da Boston a Newark</a></td><td><strong>4 h 08 min</strong></td></tr><tr><td><a href="/rutas/boston-philadelphia/it/">Treno da Boston a Filadelfia</a></td><td><strong>5 h 06 min</strong></td></tr><tr><td><a href="/rutas/boston-trenton/it/">Treno da Boston a Trenton</a></td><td><strong>5 h 18 min</strong></td></tr><tr><td><a href="/rutas/boston-albany/it/">Treno da Boston a Albany</a></td><td><strong>5 h 20 min</strong></td></tr><tr><td><a href="/rutas/boston-wilmington/it/">Treno da Boston a Wilmington</a></td><td><strong>5 h 32 min</strong></td></tr></tbody></table></div>
 
     <div class="qh-cta"><a href="/it/#usa" onclick="itLang('it');itClick('que-boston-plan')">Pianifica il viaggio con l’IA</a></div>
 

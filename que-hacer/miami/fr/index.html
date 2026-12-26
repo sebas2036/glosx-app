@@ -275,6 +275,11 @@
       .qh-more:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
     }
   </style>
+<link rel="stylesheet" href="/assets/css/guias.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/38602765/pexels-photo-38602765.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/38602765/pexels-photo-38602765.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:760.02px)" fetchpriority="high">
 </head>
 <body>
   <nav>
@@ -286,10 +291,12 @@
   </nav>
 
   <main>
+    <div class="qh-top">
     <p class="it-crumb" style="font-size:13px;color:var(--muted);margin:0 0 6px"><a href="/fr/" style="color:inherit">Accueil</a> › <a href="/que-hacer/fr/" style="color:inherit">Que faire</a> › Miami</p>
     <h1>Que faire à Miami : billets, visites et activités</h1>
-    <img class="qh-hero" src="https://images.pexels.com/photos/38602765/pexels-photo-38602765.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Quartier Art déco de South Beach, Miami" width="940" height="650" loading="eager" />
+    <picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/38602765/pexels-photo-38602765.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop"><img class="qh-hero" src="https://images.pexels.com/photos/38602765/pexels-photo-38602765.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Quartier Art déco de South Beach, Miami" width="940" height="650" loading="eager" fetchpriority="high" /></picture>
     <p class="qh-credit">Photo: <a href="https://www.pexels.com/photo/south-beach-art-deco-district-street-view-38602765/" target="_blank" rel="noopener">Pexels</a></p>
+    </div>
     <p class="qh-tldr">Miami est la ville de South Beach et de son quartier Art déco, de Little Havana, des fresques de Wynwood et des balades en hydroglisseur dans les Everglades. En train, Fort Lauderdale est à 33 minutes et Orlando à 3 h 25 avec Brightline.</p>
 
     <h2>Repères</h2>
@@ -321,7 +328,7 @@
 
     <h2>Comment aller à Miami en train</h2>
     <p class="qh-lead">Itinéraires en train depuis et vers Miami sur WoW Train, par durée :</p>
-    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">Itinéraire</th><th scope="col">Train le plus rapide</th></tr></thead><tbody><tr><td><a href="/rutas/miami-aventura/fr/">Train de Miami à Aventura</a></td><td><strong>17 min</strong></td></tr><tr><td><a href="/rutas/miami-fort-lauderdale/fr/">Train de Miami à Fort Lauderdale</a></td><td><strong>33 min</strong></td></tr><tr><td><a href="/rutas/miami-boca-raton/fr/">Train de Miami à Boca Raton</a></td><td><strong>51 min</strong></td></tr><tr><td><a href="/rutas/miami-west-palm-beach/fr/">Train de Miami à West Palm Beach</a></td><td><strong>1 h 11 min</strong></td></tr><tr><td><a href="/rutas/miami-orlando/fr/">Train de Miami à Orlando</a></td><td><strong>3 h 25 min</strong></td></tr><tr><td><a href="/rutas/miami-tampa/fr/">Train de Miami à Tampa</a></td><td><strong>5 h 26 min</strong></td></tr><tr><td><a href="/rutas/miami-jacksonville/fr/">Train de Miami à Jacksonville</a></td><td><strong>8 h 46 min</strong></td></tr><tr><td><a href="/rutas/miami-savannah/fr/">Train de Miami à Savannah</a></td><td><strong>11 h 32 min</strong></td></tr><tr><td><a href="/rutas/miami-charleston/fr/">Train de Miami à Charleston</a></td><td><strong>13 h 20 min</strong></td></tr><tr><td><a href="/rutas/miami-raleigh/fr/">Train de Miami à Raleigh</a></td><td><strong>22 h 01 min</strong></td></tr><tr><td><a href="/rutas/washington-miami/fr/">Train de Washington à Miami</a></td><td><strong>23 h 20 min</strong></td></tr><tr><td><a href="/rutas/miami-baltimore/fr/">Train de Miami à Baltimore</a></td><td><strong>24 h 45 min</strong></td></tr></tbody></table></div>
+    <div style="overflow-x:auto"><table class="qh-table"><thead><tr><th scope="col">Itinéraire</th><th scope="col">Train le plus rapide</th></tr></thead><tbody><tr><td><a href="/rutas/miami-aventura/fr/">Train de Miami à Aventura</a></td><td><strong>17 min</strong></td></tr><tr><td><a href="/rutas/miami-fort-lauderdale/fr/">Train de Miami à Fort Lauderdale</a></td><td><strong>33 min</strong></td></tr><tr><td><a href="/rutas/miami-boca-raton/fr/">Train de Miami à Boca Raton</a></td><td><strong>51 min</strong></td></tr><tr><td><a href="/rutas/miami-west-palm-beach/fr/">Train de Miami à West Palm Beach</a></td><td><strong>1 h 11 min</strong></td></tr><tr><td><a href="/rutas/miami-orlando/fr/">Train de Miami à Orlando</a></td><td><strong>3 h 25 min</strong></td></tr><tr><td><a href="/rutas/miami-tampa/fr/">Train de Miami à Tampa</a></td><td><strong>5 h 26 min</strong></td></tr><tr><td><a href="/rutas/miami-jacksonville/fr/">Train de Miami à Jacksonville</a></td><td><strong>8 h 46 min</strong></td></tr><tr><td><a href="/rutas/miami-savannah/fr/">Train de Miami à Savannah</a></td><td><strong>11 h 32 min</strong></td></tr><tr><td><a href="/rutas/miami-charleston/fr/">Train de Miami à Charleston</a></td><td><strong>13 h 20 min</strong></td></tr><tr><td><a href="/rutas/miami-raleigh/fr/">Train de Miami à Raleigh</a></td><td><strong>22 h 01 min</strong></td></tr><tr><td><a href="/rutas/washington-miami/fr/">Train de Washington à Miami</a></td><td><strong>23 h 20 min</strong></td></tr><tr><td><a href="/rutas/miami-baltimore/fr/">Train de Miami à Baltimore</a></td><td><strong>25 h 02 min</strong></td></tr></tbody></table></div>
 
     <div class="qh-cta"><a href="/itinerarios/3-days-in-miami/fr/" onclick="itClick('que-miami-itin')">Voir l’itinéraire de 3 jours à Miami</a><a href="/fr/#usa" onclick="itLang('fr');itClick('que-miami-plan')">Planifiez votre voyage avec l’IA</a></div>
 
