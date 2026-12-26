@@ -334,5 +334,6 @@ html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main table
 html:has([rel=canonical][href*="/rutas/"]) body:has(>.route-hero)>footer .disclaimer{opacity:1}
 html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero h1,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-title,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-title *{font-family:Figtree,"Espera 800",-apple-system,sans-serif}
 html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.lead,html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z)>.route-hero~main>.klook-cta .klook-cta-sub{font-family:Figtree,"Espera 400",-apple-system,sans-serif}
+html:has([rel=canonical][href*="/rutas/"]) body:not(#z#z):has(>.route-hero)>nav .lang-btn:is(:hover,:focus,[aria-expanded=true]){background:var(--papel)!important;color:var(--tinta)!important}
 html:has([rel=canonical][href*="/rutas/"]) nav:not(:has(.tema)) .nav-right{margin-right:64px}
 @media(max-width:700px){html:has([rel=canonical][href*="/rutas/"]) nav:not(:has(.tema)) .nav-right{margin-right:58px}}

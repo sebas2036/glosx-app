@@ -283,3 +283,10 @@ html body.home-v2:not(#z#z) .search-card .ai-generate-btn{margin-top:10px!import
 }
 @media(max-width:374px){html body.home-v2:not(#z#z) .search-tabs{gap:0 8px;padding:6px 12px 0!important}html body.home-v2:not(#z#z) .search-tabs .search-tab{font-size:12.5px}html:lang(ja) body.home-v2:not(#z#z) .search-tabs .search-tab{font-size:12px}}
 @media(max-width:340px){html body.home-v2:not(#z#z) .search-tabs{gap:0 6px;padding:6px 10px 0!important}html body.home-v2:not(#z#z) .search-tabs .search-tab{font-size:11.5px}}
+/* Oscuro: menús desplegables de la barra (idioma, blogueros y esenciales) */
+html.oscuro body.home-v2:not(#z#z) nav :is(.lang-dropdown,.partners-dropdown){background:#17181d!important;border:1px solid #33363f!important;box-shadow:0 22px 44px -16px rgba(0,0,0,.7)!important}
+html.oscuro body.home-v2:not(#z#z) nav .lang-dropdown .lang-option{color:#f4f4f6!important;background:none!important}
+html.oscuro body.home-v2:not(#z#z) nav .lang-dropdown .lang-option:is(:hover,:focus-visible,.active){background:#2b2e37!important;color:#fff!important}
+html.oscuro body.home-v2:not(#z#z) nav .lang-dropdown .lang-option.active{font-weight:700}
+html.oscuro body.home-v2:not(#z#z) nav .lang-btn:is(:hover,:focus){background:#2b2e37!important;color:#fff!important}
+html:not(.oscuro) body.home-v2:not(#z#z) nav .lang-dropdown .lang-option:is(:hover,:focus-visible){background:#eef0f4!important;color:#14151a!important}

@@ -57,4 +57,6 @@ html body:not(#z#z)>header{padding-top:36px}
 @media(max-width:700px){
 nav .tema{margin-left:10px}
 }
+html body:not(#z#z)>nav .lang-btn:is(:hover,:focus,[aria-expanded=true]){background:var(--papel)!important;color:var(--tinta)!important}
+html.oscuro body:not(#z#z) .trust-showcase,html.oscuro body:not(#z#z) .trust-showcase a{color:#a9abb6!important}
 nav:not(:has(.tema)) .nav-right{margin-right:64px}
