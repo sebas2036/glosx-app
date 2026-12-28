@@ -1,7 +1,7 @@
 {
   "name": "WoW Train",
   "short_name": "WoW Train",
-  "description": "AI-powered European train route planner. Describe your trip and get a full itinerary.",
+  "description": "AI-powered train route planner for Europe, Japan, China and the USA. Describe your trip and get a full itinerary.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafaf8",

@@ -45,6 +45,16 @@
     if (!loading) loading = fetch('/assets/data/pair-data.json').then(function (r) { return r.json(); }).then(function (d) { data = d; return d; }).catch(function () { return null; });
     return loading;
   }
+  // Un solo tiempo por viaje: el que muestra el panel de la página de la ruta (route-data.json); si no hay página, el de pair-data.json.
+  var routes = null;
+  function loadRoutes() {
+    if (!routes) routes = fetch('/assets/data/route-data.json').then(function (r) { return r.json(); }).catch(function () { return null; });
+    return routes;
+  }
+  function ownTime(rd, url) {
+    var m = /\/rutas\/([^\/?]+)\//.exec(url || ''), v = m && rd && rd[m[1]];
+    return (v && !v.jp && !v.cn && v.m && v.m.train) || 0;
+  }
   function norm(slug) { return String(slug || '').toLowerCase().replace(/-(hbf|central|station|centrale|termini|ost|west)$/, ''); }
   function cityId(d, slug) { return d.c[slug] || d.c[norm(slug)]; }
 
@@ -223,7 +233,7 @@
     else seg.insertBefore(panel, seg.querySelector('a.ai-segment-buy') || null);
   }
 
-  function fill(seg, d) {
+  function fill(seg, d, rd) {
     if (seg.getAttribute('data-pi')) return;
     var desc = seg.querySelector('.ai-segment-desc'), time = seg.querySelector('.ai-segment-time'), body = seg.querySelector('.ai-segment-body');
     // Tarjetas compactas vacías: se arman completas. Tarjetas de la IA (traen su propio texto o duración): si el resultado es de UN solo tramo
@@ -248,6 +258,8 @@
     var parts = raw ? raw.split('|') : [];
     var vals = parts[0] ? parts[0].split(',').map(Number) : [];
     var prices = parts[1] ? parts[1].split(',').map(Number) : [];
+    var g = guideUrl(a, b), own = ownTime(rd, g);
+    if (own && vals[0] > 0) vals[0] = own;
     // Solo tren (5-dic-2026): se quitan autobús, avión y ferri del comparador; queda la línea «Tren · ≈ 27 €».
     var present = MODES.filter(function (k, i) { return k === 'train' && vals[i] > 0; });
     var html = '';
@@ -262,7 +274,7 @@
       }).join('') + '</div><p class="rp-note pi-note">' + esc(t.note) + '</p>';
       if (vals[0] > 0 && time && !isAi) time.textContent = fmt(vals[0], t);
     }
-    var g = guideUrl(a, b);
+    if (time && !multi && (own || vals[0] > 0)) time.textContent = fmt(own || vals[0], t);
     // Rutas armadas por la IA sin página propia: la misma tarjeta de guía, que lleva a las rutas del destino (buscador de /rutas/)
     if (!g && isAi) {
       var dn0 = ((seg.querySelector('.ai-segment-route') || {}).textContent || '').split('\u2192')[1];
@@ -478,7 +490,7 @@
     });
     var segs = document.querySelectorAll('.ai-segment:not([data-pi])');
     if (!segs.length) return;
-    load().then(function (d) { segs.forEach(function (s) { fill(s, d); }); });
+    Promise.all([load(), loadRoutes()]).then(function (x) { segs.forEach(function (s) { fill(s, x[0], x[1]); }); });
   }
 
   // Limitado (no 'debounce'): si otra pieza de la página modifica el DOM sin parar, el escaneo igual corre cada ~80 ms.
