@@ -1,5 +1,7 @@
 # WoW Train (`glosx.app`)
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/glosx-app "Verified by NoLoginTools.org")
+
 Free AI-powered rail trip planner and open-data timetable explorer covering **30 countries in Europe, plus Japan, China, and the United States**.
 
 - **Live Web App:** [https://glosx.app/](https://glosx.app/)
