@@ -45,17 +45,22 @@ Calculated by glosx.app from official open GTFS/timetable data; each page states
 - [Trains in Norway](https://glosx.app/norway-trains/): from Entur open data.
 - [Trains in Sweden](https://glosx.app/sweden-trains/): from Trafiklab open data.
 - [Trains in Finland](https://glosx.app/finland-trains/): from Digitraffic open data.
+- [How late is the last train in Europe?](https://glosx.app/last-train-europe/): last direct weekday train between the main cities of Switzerland, Austria, Sweden, Finland, Norway and Spain, from official open timetables.
 
 ## Country Train Guides (Operators, Train Types & Main Routes)
 - [Trains in Germany](https://glosx.app/germany-trains/): Deutsche Bahn, ICE, and regional trains.
 - [Trains in Spain](https://glosx.app/spain-trains/): Renfe AVE, Avlo, Ouigo, and Iryo.
 - [Trains in Italy](https://glosx.app/italy-trains/): Trenitalia Frecciarossa, Italo, and regional trains.
 - [Trains in France](https://glosx.app/france-trains/): TGV INOUI, OUIGO, Intercités, and TER.
+- [Trains in Belgium and the Netherlands](https://glosx.app/benelux-trains/): Eurostar, NS and SNCB trains, main stations and 11 popular routes.
 - [Trains in China](https://glosx.app/china-trains/): G, T and K high-speed trains, passport ticketing, and major stations.
 - [Trains in the United States](https://glosx.app/usa-trains/): Amtrak corridors, Brightline in Florida and long-distance trains, with 288 routes and timetable data from the official GTFS feeds
 
+## Blog
+- [Train travel blog](https://glosx.app/blog.html): train travel guides, scenic routes and practical tips for Europe, Japan, China and the United States.
+
 ## Languages
-Available in 8 languages with dedicated localized paths: English, Spanish, French, Italian, Japanese, and more. Every route guide and core section is accessible in all supported languages.
+Available in 8 languages with dedicated localized paths: English, Spanish, French, German, Italian, Portuguese, Japanese and Simplified Chinese.
 
 ## About
 - [About](https://glosx.app/about.html)
