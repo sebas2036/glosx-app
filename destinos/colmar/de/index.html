@@ -192,6 +192,12 @@
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','de');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/itinerarios.css?v=1">
+<link rel="stylesheet" href="/assets/css/destinos.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/4835800/pexels-photo-4835800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop&amp;crop=right" media="(max-width:760px)">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/4835800/pexels-photo-4835800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:761px)">
 </head>
 <body>
   <nav>
@@ -203,66 +209,55 @@
   </nav>
 
   <main>
+    <div class="it-top"><picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/4835800/pexels-photo-4835800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop&amp;crop=right"><img class="it-hero" style="object-position:72% 50%" src="https://images.pexels.com/photos/4835800/pexels-photo-4835800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Mit dem Zug nach Colmar" width="1600" height="1073" loading="eager" fetchpriority="high" /></picture>
     <span class="badge">Geheimtipp · Frankreich</span>
     <h1>Mit dem Zug nach Colmar</h1>
     <p class="meta">Von WoW Train · Aktualisiert im Januar 2027 · 3 Min. Lesezeit</p>
-
-    <div class="hero">
-      <div class="hero-media">
-        <div class="video-wrap">
+    <p class="it-credit">Foto: <a href="https://www.pexels.com/photo/white-and-brown-concrete-houses-4835800/" rel="noopener nofollow" target="_blank">Monika Baumgartner</a> / Pexels</p></div>
+    <p class="it-tldr">Fachwerkhäuser in Bonbonfarben, blumengesäumte Kanäle, Kopfsteingassen – Colmar ist das „Klein-Venedig“ des Elsass und eine der schönsten Städte Frankreichs. Das Beste: Ab Paris bist du in kaum mehr als zwei Stunden dort.</p>
+    <p class="it-top-cta"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=paris&to=colmar"
+           class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+           onclick="trackPartnerClick('dest_colmar_en')">TGV Paris – Colmar ansehen →</a></p>
+    <div class="ds-intro ds-colmar"><div class="secret">
+          <strong>Vom TGV zu Fuß in die Altstadt</strong> Du brauchst weder Auto noch Umstieg. Es gibt einen <strong>direkten TGV von Paris nach Colmar</strong> in etwa <strong>2 Std. 20 Min.</strong>, und der <strong>Bahnhof Colmar</strong> liegt 10–15 flache Gehminuten von Altstadt und Klein-Venedig entfernt. Aus dem Zug steigen, und du bist fast da.
+        </div><div class="video-wrap">
           <video src="/destinos/video/colmar.mp4" poster="/destinos/video/colmar-poster.jpg"
                  controls playsinline preload="metadata" muted loop></video>
-        </div>
-        <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=paris&to=colmar"
-           class="cta-btn-inline" target="_blank" rel="noopener sponsored"
-           onclick="trackPartnerClick('dest_colmar_en')">Züge nach Colmar →</a>
-      </div>
-      <div class="hero-text">
-        <p class="lead">
-          Fachwerkhäuser in Bonbonfarben, blumengesäumte Kanäle, Kopfsteingassen – Colmar ist das „Klein-Venedig“ des Elsass und eine der schönsten Städte Frankreichs. Das Beste: Ab Paris bist du in kaum mehr als zwei Stunden dort.
-        </p>
-        <div class="secret">
-          <strong>Ein Auto braucht es nicht:</strong> Du brauchst weder Auto noch Umstieg. Es gibt einen <strong>direkten TGV von Paris nach Colmar</strong> in etwa <strong>2 Std. 20 Min.</strong>, und der <strong>Bahnhof Colmar</strong> liegt 10–15 flache Gehminuten von Altstadt und Klein-Venedig entfernt. Aus dem Zug steigen, und du bist fast da.
-        </div>
-      </div>
-    </div>
-
+        </div></div>
     <h2>Von Paris mit nur einem Zug</h2>
     <p>
       Direkte Hochgeschwindigkeitszüge fahren mehrmals täglich von <strong>Paris</strong> (Gare de l’Est) nach <strong>Colmar</strong>, die schnellsten in etwa <strong>2 Std. 20 Min.</strong>. Wenn du von woanders kommst – Straßburg, Basel oder weiter –, liegt Colmar direkt an der Elsass-Hauptstrecke, Anschlüsse sind also einfach und häufig.
     </p>
 
     <h2>Vom Bahnsteig nach Klein-Venedig</h2>
-    <ul>
+    <ul class="ds-list ds-pasos">
       <li><strong>1.</strong> Steig in <strong>Paris Gare de l’Est</strong> in einen direkten TGV nach Colmar (oder mit Umstieg in Straßburg).</li>
       <li><strong>2.</strong> Ankunft am Bahnhof <strong>Colmar</strong>, mitten in der Stadt.</li>
       <li><strong>3.</strong> 10–15 Minuten zu Fuß in die Altstadt und nach Klein-Venedig – kein Transfer nötig.</li>
     </ul>
 
     <h2>Weihnachtsmärkte oder blühende Kanäle</h2>
-    <ul>
+    <ul class="ds-list">
       <li><strong>Beste Reisezeit:</strong> Dezember für die berühmten Weihnachtsmärkte; Frühling und Frühsommer für die Blumen an den Kanälen.</li>
       <li><strong>Komm früh oder übernachte</strong> – Tagesausflügler füllen mittags die Altstadt; Morgen und Abende sind zauberhaft ruhig.</li>
       <li><strong>Kombinier es</strong> mit Straßburg oder der Elsässer Weinstraße – alles leicht mit dem Zug erreichbar.</li>
     </ul>
 
-    <hr/>
-
-    <p>
+    <p class="ds-fin">
       Es gibt einen <strong>direkten TGV ab Paris</strong>: Buch deinen Platz, und Klein-Venedig ist nur ein paar Schritte entfernt.
     </p>
 
-    <div class="cta">
+    <div class="it-cta">
       <h3>Bereit für Klein-Venedig?</h3>
       <p>Aktuelle Züge Paris → Colmar für dein Datum.</p>
       <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=paris&to=colmar"
-         class="cta-btn" target="_blank" rel="noopener sponsored"
-         onclick="trackPartnerClick('dest_colmar_en')">Züge nach Colmar →</a>
-      <p style="margin-top:12px;font-size:12px;color:#55565f;">Öffnet sich in einem neuen Tab – du kannst jederzeit hierher zurückkommen.</p>
+         class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+         onclick="trackPartnerClick('dest_colmar_en')">Uhrzeit nach Colmar wählen →</a>
+      <p class="ds-nota">Gekauft wird bei Omio, in einem eigenen Tab.</p>
     </div>
     <!-- dest-more:start -->
     <h2>Wohin nach dem Elsass</h2>
-    <ul><li><a href="/destinos/bruges/de/">Brügge</a></li><li><a href="/destinos/hallstatt/de/">Hallstatt</a></li><li><a href="/destinos/lake-bled/de/">Bleder See</a></li><li><a href="/destinos/lauterbrunnen/de/">Lauterbrunnen</a></li><li><a href="/destinos/lucerne/de/">Luzern</a></li><li><a href="/destinos/salzburg/de/">Salzburg</a></li><li><a href="/destinos/zermatt/de/">Zermatt</a></li></ul>
+    <ul class="it-grid"><li><a href="/destinos/bruges/de/">Brügge</a></li><li><a href="/destinos/hallstatt/de/">Hallstatt</a></li><li><a href="/destinos/lake-bled/de/">Bleder See</a></li><li><a href="/destinos/lauterbrunnen/de/">Lauterbrunnen</a></li><li><a href="/destinos/lucerne/de/">Luzern</a></li><li><a href="/destinos/salzburg/de/">Salzburg</a></li><li><a href="/destinos/zermatt/de/">Zermatt</a></li></ul>
     <!-- dest-more:end -->
   </main>
 

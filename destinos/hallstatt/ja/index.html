@@ -195,6 +195,12 @@
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','ja');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/itinerarios.css?v=1">
+<link rel="stylesheet" href="/assets/css/destinos.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop" media="(max-width:760px)">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:761px)">
 </head>
 <body>
   <nav>
@@ -206,37 +212,28 @@
   </nav>
 
   <main>
+    <div class="it-top"><picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop"><img class="it-hero" style="object-position:50% 50%" src="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="列車でハルシュタットへ" width="1600" height="1067" loading="eager" fetchpriority="high" /></picture>
     <span class="badge">知られざる目的地 · オーストリア</span>
     <h1>列車でハルシュタットへ</h1>
     <p class="meta">WoW Train · 2027年1月更新 · 約3分で読めます</p>
-
-    <div class="hero">
-      <div class="hero-media">
-        <div class="video-wrap">
+    <p class="it-credit">写真: <a href="https://www.pexels.com/photo/scenic-view-of-hallstatt-village-and-lake-34514019/" rel="noopener nofollow" target="_blank">Frank Wesneck</a> / Pexels</p></div>
+    <p class="it-tldr">鏡のようなアルプスの湖と山々に囲まれた、おとぎ話のような村。ハルシュタットは行きにくそうに見えますが、列車なら見事にたどり着けます。最後は小さな船が湖の上で迎えてくれる、魔法のようなひとときです。</p>
+    <p class="it-top-cta"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg"
+           class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+           onclick="trackPartnerClick('dest_hallstatt_en')">ウィーン〜ザルツブルクの列車 →</a></p>
+    <div class="ds-intro ds-hallstatt"><div class="secret">
+          <strong>列車を降りたら、次は渡し船です</strong>ハルシュタット駅は村の<em>対岸</em>にあります。ほぼすべての列車に合わせて小さな船（<em>シュテファニー号</em>）が待っていて、約10分で旧市街へ渡してくれます。湖の上から村が近づいてくるこの到着こそ、アルプスで最高の入り方です。
+        </div><div class="video-wrap">
           <video src="/destinos/video/hallstatt.mp4" poster="/destinos/video/hallstatt-poster.jpg"
                  controls playsinline preload="metadata" muted loop></video>
-        </div>
-        <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg"
-           class="cta-btn-inline" target="_blank" rel="noopener sponsored"
-           onclick="trackPartnerClick('dest_hallstatt_en')">時刻表と切符を見る →</a>
-      </div>
-      <div class="hero-text">
-        <p class="lead">
-          鏡のようなアルプスの湖と山々に囲まれた、おとぎ話のような村。ハルシュタットは行きにくそうに見えますが、列車なら見事にたどり着けます。最後は小さな船が湖の上で迎えてくれる、魔法のようなひとときです。
-        </p>
-        <div class="secret">
-          <strong>列車を降りたら、次は渡し船です：</strong>ハルシュタット駅は村の<em>対岸</em>にあります。ほぼすべての列車に合わせて小さな船（<em>シュテファニー号</em>）が待っていて、約10分で旧市街へ渡してくれます。湖の上から村が近づいてくるこの到着こそ、アルプスで最高の入り方です。
-        </div>
-      </div>
-    </div>
-
+        </div></div>
     <h2>ザルツブルクから湖沿いの路線へ</h2>
     <p>
       一般的なのは<strong>ザルツブルク</strong>からです。全区間を走る直通列車はなく、たいてい<strong>アットナング＝プッフハイム</strong>で1回乗り換え、湖沿いを走る景色のよいザルツカンマーグート線で<strong>ハルシュタット駅</strong>へ。乗り継ぎ次第で全体で<strong>約2時間半〜3時間半</strong>です。
     </p>
 
     <h2>乗り換えと渡し船</h2>
-    <ul>
+    <ul class="ds-list ds-pasos">
       <li><strong>1.</strong> <strong>ザルツブルク中央駅</strong>からアットナング＝プッフハイム方面へ。</li>
       <li><strong>2.</strong> <strong>アットナング＝プッフハイム</strong>でシュタイナッハ＝イルドニング／オーバートラウン方面のザルツカンマーグート線に乗り換え。</li>
       <li><strong>3.</strong> <strong>ハルシュタット</strong>駅で下車（湖の対岸ですが、これで正解です）。</li>
@@ -244,22 +241,15 @@
     </ul>
 
     <h2>ハルシュタットへ行く前に確かめること</h2>
-    <ul>
+    <ul class="ds-list">
       <li><strong>ベストシーズン：</strong>5〜9月。船の本数が最も多く、湖の光も一番きれいです。</li>
       <li><strong>日帰りなら最終の船を確認。</strong>反対岸に取り残されないように。</li>
       <li><strong>早めに出発。</strong>昼のハルシュタットは混雑します。始発近くの列車なら村をほぼ独り占めできます。</li>
       <li><strong>通しの切符を買い、</strong>リアルタイム検索で最適な乗り継ぎを見つけましょう。</li>
     </ul>
 
-    <hr/>
-
-    <p>
-      玄関口は<strong>ザルツブルク</strong>。そこで列車を予約し、景色のよい地域線と湖の船で村へ。
-    </p>
-    <p class="tl-secondary" style="text-align:center;margin:10px 0 8px;font-size:14px;color:#55565f;">
-      すべての鉄道会社を比較したいですか？<a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_hallstatt_en')">時刻を確認して予約 →</a>
-    </p>
-    <p class="tl-note" style="text-align:center;margin:0 0 8px;font-size:12px;color:#55565f;">新しいタブで開きます。いつでもここに戻れます。</p>
+    
+    <div class="it-cta"><p class="ds-preg">湖へ出かける準備はできましたか？</p><p>玄関口は<strong>ザルツブルク</strong>。そこで列車を予約し、景色のよい地域線と湖の船で村へ。</p><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_hallstatt_en')" class="it-btn it-btn-red">ザルツブルク行きを探す →</a><p class="ds-nota">Omioは隣のタブに開くので、渡し船の手順は手元に残ります。</p></div>
         <div class="photo-grid">
       <img src="https://images.pexels.com/photos/12710527/pexels-photo-12710527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Hallstatt rooftops and lake with mountain backdrop" loading="lazy" />
       <img src="https://images.pexels.com/photos/14562794/pexels-photo-14562794.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Hallstatt village by the lake with mountains" loading="lazy" />
@@ -267,7 +257,7 @@
     </div>
     <!-- dest-more:start -->
     <h2>遠回りしてでも行きたい場所</h2>
-    <ul><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/lake-bled/ja/">ブレッド湖</a></li><li><a href="/destinos/lauterbrunnen/ja/">ラウターブルンネン</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
+    <ul class="it-grid"><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/lake-bled/ja/">ブレッド湖</a></li><li><a href="/destinos/lauterbrunnen/ja/">ラウターブルンネン</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
     <!-- dest-more:end -->
     </main>
 

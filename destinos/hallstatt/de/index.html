@@ -195,6 +195,12 @@
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','de');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/itinerarios.css?v=1">
+<link rel="stylesheet" href="/assets/css/destinos.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop" media="(max-width:760px)">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:761px)">
 </head>
 <body>
   <nav>
@@ -206,37 +212,28 @@
   </nav>
 
   <main>
+    <div class="it-top"><picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop"><img class="it-hero" style="object-position:50% 50%" src="https://images.pexels.com/photos/34514019/pexels-photo-34514019.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Mit dem Zug nach Hallstatt" width="1600" height="1067" loading="eager" fetchpriority="high" /></picture>
     <span class="badge">Geheimtipp · Österreich</span>
     <h1>Mit dem Zug nach Hallstatt</h1>
     <p class="meta">Von WoW Train · Aktualisiert im Januar 2027 · 3 Min. Lesezeit</p>
-
-    <div class="hero">
-      <div class="hero-media">
-        <div class="video-wrap">
+    <p class="it-credit">Foto: <a href="https://www.pexels.com/photo/scenic-view-of-hallstatt-village-and-lake-34514019/" rel="noopener nofollow" target="_blank">Frank Wesneck</a> / Pexels</p></div>
+    <p class="it-tldr">Ein Märchendorf an einem spiegelglatten Alpensee, umringt von Bergen. Hallstatt wirkt unerreichbar – doch der Zug schafft es wunderbar, und der letzte Schritt ist pure Magie: ein kleines Schiff, das dich auf dem Wasser abholt.</p>
+    <p class="it-top-cta"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg"
+           class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+           onclick="trackPartnerClick('dest_hallstatt_en')">Züge Wien – Salzburg →</a></p>
+    <div class="ds-intro ds-hallstatt"><div class="secret">
+          <strong>Nach dem Zug kommt noch eine Fähre</strong> Der Bahnhof Hallstatt liegt am <em>gegenüberliegenden</em> Seeufer. Ein kleines Schiff (die <em>Stefanie</em>) wartet auf fast jeden ankommenden Zug und bringt dich in etwa 10 Minuten in die Altstadt. So anzukommen – über das Wasser, das Dorf vor dir – ist der schönste Empfang der Alpen.
+        </div><div class="video-wrap">
           <video src="/destinos/video/hallstatt.mp4" poster="/destinos/video/hallstatt-poster.jpg"
                  controls playsinline preload="metadata" muted loop></video>
-        </div>
-        <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg"
-           class="cta-btn-inline" target="_blank" rel="noopener sponsored"
-           onclick="trackPartnerClick('dest_hallstatt_en')">Fahrpläne und Tickets ansehen →</a>
-      </div>
-      <div class="hero-text">
-        <p class="lead">
-          Ein Märchendorf an einem spiegelglatten Alpensee, umringt von Bergen. Hallstatt wirkt unerreichbar – doch der Zug schafft es wunderbar, und der letzte Schritt ist pure Magie: ein kleines Schiff, das dich auf dem Wasser abholt.
-        </p>
-        <div class="secret">
-          <strong>Nach dem Zug kommt noch eine Fähre:</strong> Der Bahnhof Hallstatt liegt am <em>gegenüberliegenden</em> Seeufer. Ein kleines Schiff (die <em>Stefanie</em>) wartet auf fast jeden ankommenden Zug und bringt dich in etwa 10 Minuten in die Altstadt. So anzukommen – über das Wasser, das Dorf vor dir – ist der schönste Empfang der Alpen.
-        </div>
-      </div>
-    </div>
-
+        </div></div>
     <h2>Ab Salzburg an den Seen entlang</h2>
     <p>
       Am häufigsten startet man in <strong>Salzburg</strong>. Es gibt keinen durchgehenden Direktzug – du steigst einmal um, meist in <strong>Attnang-Puchheim</strong>, in die malerische Salzkammergutbahn, die an den Seen entlang bis <strong>Hallstatt Bahnhof</strong> fährt. Die ganze Fahrt dauert je nach Anschluss etwa <strong>2½–3½ Stunden</strong>.
     </p>
 
     <h2>Wo man umsteigt und übers Wasser kommt</h2>
-    <ul>
+    <ul class="ds-list ds-pasos">
       <li><strong>1.</strong> Steig in <strong>Salzburg Hauptbahnhof</strong> Richtung Attnang-Puchheim ein.</li>
       <li><strong>2.</strong> Steig in <strong>Attnang-Puchheim</strong> in die Salzkammergut-Regionalbahn Richtung Stainach-Irdning / Obertraun um.</li>
       <li><strong>3.</strong> Steig am Bahnhof <strong>Hallstatt</strong> aus (am anderen Seeufer – das ist richtig so).</li>
@@ -244,22 +241,15 @@
     </ul>
 
     <h2>Vor Hallstatt kurz prüfen</h2>
-    <ul>
+    <ul class="ds-list">
       <li><strong>Beste Monate:</strong> Mai bis September, wenn das Schiff am häufigsten fährt und das Licht auf dem See am schönsten ist.</li>
       <li><strong>Prüf das letzte Schiff,</strong> wenn du einen Tagesausflug machst, damit du nicht am falschen Ufer festsitzt.</li>
       <li><strong>Fahr früh.</strong> Mittags ist Hallstatt voll – mit den ersten Zügen hast du das Dorf fast für dich.</li>
       <li><strong>Kauf ein durchgehendes Ticket</strong> und lass die Live-Suche die beste Verbindung finden.</li>
     </ul>
 
-    <hr/>
-
-    <p>
-      Das Tor ist <strong>Salzburg</strong>: Buch dort deinen Zug, dann geht es mit der malerischen Regionalbahn und dem Seeschiff ins Dorf.
-    </p>
-    <p class="tl-secondary" style="text-align:center;margin:10px 0 8px;font-size:14px;color:#55565f;">
-      Lieber alle Bahnbetreiber vergleichen? <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_hallstatt_en')">Fahrpläne prüfen und buchen →</a>
-    </p>
-    <p class="tl-note" style="text-align:center;margin:0 0 8px;font-size:12px;color:#55565f;">Öffnet sich in einem neuen Tab – du kannst jederzeit hierher zurückkommen.</p>
+    
+    <div class="it-cta"><p class="ds-preg">Bereit für die Fahrt zum See?</p><p>Das Tor ist <strong>Salzburg</strong>: Buch dort deinen Zug, dann geht es mit der malerischen Regionalbahn und dem Seeschiff ins Dorf.</p><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=salzburg" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_hallstatt_en')" class="it-btn it-btn-red">Meinen Zug nach Salzburg finden →</a><p class="ds-nota">Omio geht daneben auf, die Schritte zur Fähre behältst du.</p></div>
         <div class="photo-grid">
       <img src="https://images.pexels.com/photos/12710527/pexels-photo-12710527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Hallstatt rooftops and lake with mountain backdrop" loading="lazy" />
       <img src="https://images.pexels.com/photos/14562794/pexels-photo-14562794.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Hallstatt village by the lake with mountains" loading="lazy" />
@@ -267,7 +257,7 @@
     </div>
     <!-- dest-more:start -->
     <h2>Weitere Orte, die den Umweg lohnen</h2>
-    <ul><li><a href="/destinos/bruges/de/">Brügge</a></li><li><a href="/destinos/colmar/de/">Colmar</a></li><li><a href="/destinos/lake-bled/de/">Bleder See</a></li><li><a href="/destinos/lauterbrunnen/de/">Lauterbrunnen</a></li><li><a href="/destinos/lucerne/de/">Luzern</a></li><li><a href="/destinos/salzburg/de/">Salzburg</a></li><li><a href="/destinos/zermatt/de/">Zermatt</a></li></ul>
+    <ul class="it-grid"><li><a href="/destinos/bruges/de/">Brügge</a></li><li><a href="/destinos/colmar/de/">Colmar</a></li><li><a href="/destinos/lake-bled/de/">Bleder See</a></li><li><a href="/destinos/lauterbrunnen/de/">Lauterbrunnen</a></li><li><a href="/destinos/lucerne/de/">Luzern</a></li><li><a href="/destinos/salzburg/de/">Salzburg</a></li><li><a href="/destinos/zermatt/de/">Zermatt</a></li></ul>
     <!-- dest-more:end -->
     </main>
 

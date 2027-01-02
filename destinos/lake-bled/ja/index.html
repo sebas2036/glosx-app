@@ -195,6 +195,12 @@
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','ja');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/itinerarios.css?v=1">
+<link rel="stylesheet" href="/assets/css/destinos.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/11279531/pexels-photo-11279531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop" media="(max-width:760px)">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/11279531/pexels-photo-11279531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:761px)">
 </head>
 <body>
   <nav>
@@ -206,30 +212,21 @@
   </nav>
 
   <main>
+    <div class="it-top"><picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/11279531/pexels-photo-11279531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop"><img class="it-hero" style="object-position:50% 50%" src="https://images.pexels.com/photos/11279531/pexels-photo-11279531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="列車でブレッド湖へ" width="1600" height="1060" loading="eager" fetchpriority="high" /></picture>
     <span class="badge">知られざる目的地 · スロベニア</span>
     <h1>列車でブレッド湖へ</h1>
     <p class="meta">WoW Train · 2027年1月更新 · 約3分で読めます</p>
-
-    <div class="hero">
-      <div class="hero-media">
-        <div class="video-wrap">
+    <p class="it-credit">写真: <a href="https://www.pexels.com/photo/a-house-near-a-blue-lake-11279531/" rel="noopener nofollow" target="_blank">Schubërt Schneider</a> / Pexels</p></div>
+    <p class="it-tldr">エメラルド色の湖に浮かぶ島の教会、断崖の上の城、それを囲むユリアン・アルプス。ブレッド湖はヨーロッパで最も写真に撮られる場所のひとつで、どの駅を目指すかさえ知っていれば、列車で最も行きやすい場所のひとつでもあります。</p>
+    <p class="it-top-cta"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=ljubljana"
+           class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+           onclick="trackPartnerClick('dest_bled_en')">ウィーン〜リュブリャナの列車 →</a></p>
+    <div class="ds-intro ds-lake-bled"><div class="secret">
+          <strong>駅名をよく確かめて</strong>ブレッドには駅が<em>2つ</em>あります。<strong>レスツェ・ブレッド</strong>は幹線上（速くて本数が多い）ですが湖から約4km、バスかタクシーですぐです。<strong>ブレッド・イェゼロ</strong>は湖のすぐ上ですが、遅めで景色のよい<em>ボーヒン鉄道</em>の駅です。速さならレスツェ・ブレッド、眺めならブレッド・イェゼロ。
+        </div><div class="video-wrap">
           <video src="/destinos/video/bled.mp4" poster="/destinos/video/bled-poster.jpg"
                  controls playsinline preload="metadata" muted loop></video>
-        </div>
-        <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=ljubljana"
-           class="cta-btn-inline" target="_blank" rel="noopener sponsored"
-           onclick="trackPartnerClick('dest_bled_en')">時刻表と切符を見る →</a>
-      </div>
-      <div class="hero-text">
-        <p class="lead">
-          エメラルド色の湖に浮かぶ島の教会、断崖の上の城、それを囲むユリアン・アルプス。ブレッド湖はヨーロッパで最も写真に撮られる場所のひとつで、どの駅を目指すかさえ知っていれば、列車で最も行きやすい場所のひとつでもあります。
-        </p>
-        <div class="secret">
-          <strong>駅名をよく確かめて：</strong>ブレッドには駅が<em>2つ</em>あります。<strong>レスツェ・ブレッド</strong>は幹線上（速くて本数が多い）ですが湖から約4km、バスかタクシーですぐです。<strong>ブレッド・イェゼロ</strong>は湖のすぐ上ですが、遅めで景色のよい<em>ボーヒン鉄道</em>の駅です。速さならレスツェ・ブレッド、眺めならブレッド・イェゼロ。
-        </div>
-      </div>
-    </div>
-
+        </div></div>
     <h2>出発点はリュブリャナ</h2>
     <p>
       玄関口はスロベニアの首都<strong>リュブリャナ</strong>。そこから地域列車で<strong>レスツェ・ブレッド</strong>まで<strong>約40〜55分</strong>、1日を通して本数も多めです。レスツェ・ブレッドからは路線バスかタクシーで数分で湖畔に着きます。
@@ -239,28 +236,21 @@
     </p>
 
     <h2>レスツェで降りるか、湖畔で降りるか</h2>
-    <ul>
+    <ul class="ds-list ds-pasos">
       <li><strong>1.</strong> <strong>リュブリャナ</strong>（スロベニアの鉄道拠点）へ。</li>
       <li><strong>2.</strong> 地域列車で<strong>レスツェ・ブレッド</strong>（速い幹線）へ。景色重視ならボーヒン線の<strong>ブレッド・イェゼロ</strong>へ。</li>
       <li><strong>3.</strong> レスツェ・ブレッドからはバスかタクシーで湖へすぐ。ブレッド・イェゼロ駅はもう湖のそばです。</li>
     </ul>
 
     <h2>泳ぐ、漕ぐ、眺める：どの月に行く？</h2>
-    <ul>
+    <ul class="ds-list">
       <li><strong>ベストシーズン：</strong>泳げて島への手漕ぎボートも出る6〜9月。春と秋は比較的空いています。</li>
       <li><strong>写真を撮るなら</strong>（断崖の城からの定番の眺め）、日帰り客が来る前の早い時間に。</li>
       <li><strong>組み合わせて</strong>ヨーロッパで最も過小評価されている山岳路線のひとつ、ボーヒン鉄道にも。</li>
     </ul>
 
-    <hr/>
-
-    <p>
-      玄関口は<strong>リュブリャナ</strong>。そこで列車を予約すれば、湖まで地域列車ですぐです。
-    </p>
-    <p class="tl-secondary" style="text-align:center;margin:10px 0 8px;font-size:14px;color:#55565f;">
-      すべての鉄道会社を比較したいですか？<a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=ljubljana" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_bled_en')">時刻を確認して予約 →</a>
-    </p>
-    <p class="tl-note" style="text-align:center;margin:0 0 8px;font-size:12px;color:#55565f;">新しいタブで開きます。いつでもここに戻れます。</p>
+    
+    <div class="it-cta"><p class="ds-preg">ウィーンから向かいますか？</p><p>玄関口は<strong>リュブリャナ</strong>。そこで列車を予約すれば、湖まで地域列車ですぐです。</p><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=vienna&to=ljubljana" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_bled_en')" class="it-btn it-btn-red">リュブリャナに着く列車を調べる →</a><p class="ds-nota">時刻はOmioに表示され、このページは閉じません。</p></div>
         <div class="photo-grid">
       <img src="https://images.pexels.com/photos/11003575/pexels-photo-11003575.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Bled Castle and St. Martin's Church, Slovenia" loading="lazy" />
       <img src="https://images.pexels.com/photos/258136/pexels-photo-258136.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Lake Bled with church on island, Julian Alps" loading="lazy" />
@@ -268,7 +258,7 @@
     </div>
     <!-- dest-more:start -->
     <h2>ユリアン・アルプスの次は</h2>
-    <ul><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/hallstatt/ja/">ハルシュタット</a></li><li><a href="/destinos/lauterbrunnen/ja/">ラウターブルンネン</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
+    <ul class="it-grid"><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/hallstatt/ja/">ハルシュタット</a></li><li><a href="/destinos/lauterbrunnen/ja/">ラウターブルンネン</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
     <!-- dest-more:end -->
     </main>
 

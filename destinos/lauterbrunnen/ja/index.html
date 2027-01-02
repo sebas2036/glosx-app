@@ -195,6 +195,12 @@
   <link rel="stylesheet" href="/assets/css/omio-handoff.css?v=9">
   <link rel="stylesheet" href="/assets/css/lang-chip.css?v=1">
 <script>try{localStorage.setItem('glosx_lang','ja');localStorage.setItem('glosx_lang_manual','1');}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/itinerarios.css?v=1">
+<link rel="stylesheet" href="/assets/css/destinos.css?v=1">
+<script>try{if(localStorage.getItem("wt-tema")==="oscuro")document.documentElement.classList.add("oscuro")}catch(e){}</script>
+<script src="/assets/js/tema.js?v=1" defer></script>
+<link rel="preload" as="image" href="https://images.pexels.com/photos/41688168/pexels-photo-41688168.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop&amp;crop=right" media="(max-width:760px)">
+<link rel="preload" as="image" href="https://images.pexels.com/photos/41688168/pexels-photo-41688168.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" media="(min-width:761px)">
 </head>
 <body>
   <nav>
@@ -206,58 +212,42 @@
   </nav>
 
   <main>
+    <div class="it-top"><picture><source media="(max-width:760px)" srcset="https://images.pexels.com/photos/41688168/pexels-photo-41688168.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=840&amp;fit=crop&amp;crop=right"><img class="it-hero" style="object-position:80% 50%" src="https://images.pexels.com/photos/41688168/pexels-photo-41688168.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="列車でラウターブルンネンへ" width="1600" height="1200" loading="eager" fetchpriority="high" /></picture>
     <span class="badge">知られざる目的地 · スイス</span>
     <h1>列車でラウターブルンネンへ</h1>
     <p class="meta">WoW Train · 2027年1月更新 · 約3分で読めます</p>
-
-    <div class="hero">
-      <div class="hero-media">
-        <div class="video-wrap">
+    <p class="it-credit">写真: <a href="https://www.pexels.com/photo/stunning-view-of-lauterbrunnen-valley-in-spring-41688168/" rel="noopener nofollow" target="_blank">MT Akhtar</a> / Pexels</p></div>
+    <p class="it-tldr">切り立った岩壁の下に72の滝が流れる谷。崖から約300mを落ちるシュタウプバッハの滝もそのひとつです。ラウターブルンネンはベルナーオーバーラントの中心で、そこへ向かう列車の旅自体が魅力の半分です。</p>
+    <p class="it-top-cta"><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=interlaken&to=lauterbrunnen"
+           class="it-btn it-btn-red" target="_blank" rel="noopener sponsored"
+           onclick="trackPartnerClick('dest_lauterbrunnen_en')">インターラーケンからラウターブルンネンへ →</a></p>
+    <div class="ds-intro ds-lauterbrunnen"><div class="secret">
+          <strong>最後は登山列車です</strong>ラウターブルンネンへの幹線直通列車はありません。<strong>インターラーケン・オスト</strong>で狭軌の<em>ベルナーオーバーラント鉄道（BOB）</em>に乗り換えます。約20分、両側にそびえる崖の間を谷へ上っていく山岳鉄道で、接続も合っていて、乗ること自体が忘れられない体験です。
+        </div><div class="video-wrap">
           <video src="/destinos/video/lauterbrunnen.mp4" poster="/destinos/video/lauterbrunnen-poster.jpg"
                  controls playsinline preload="metadata" muted loop></video>
-        </div>
-        <a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=interlaken&to=lauterbrunnen"
-           class="cta-btn-inline" target="_blank" rel="noopener sponsored"
-           onclick="trackPartnerClick('dest_lauterbrunnen_en')">時刻表と切符を見る →</a>
-      </div>
-      <div class="hero-text">
-        <p class="lead">
-          切り立った岩壁の下に72の滝が流れる谷。崖から約300mを落ちるシュタウプバッハの滝もそのひとつです。ラウターブルンネンはベルナーオーバーラントの中心で、そこへ向かう列車の旅自体が魅力の半分です。
-        </p>
-        <div class="secret">
-          <strong>最後は登山列車です：</strong>ラウターブルンネンへの幹線直通列車はありません。<strong>インターラーケン・オスト</strong>で狭軌の<em>ベルナーオーバーラント鉄道（BOB）</em>に乗り換えます。約20分、両側にそびえる崖の間を谷へ上っていく山岳鉄道で、接続も合っていて、乗ること自体が忘れられない体験です。
-        </div>
-      </div>
-    </div>
-
+        </div></div>
     <h2>谷の入口、インターラーケン・オスト</h2>
     <p>
       玄関口は<strong>インターラーケン・オスト</strong>。チューリッヒ、ベルン、バーゼルなどから速くて本数の多いSBBの列車で行けます（チューリッヒから約2時間）。インターラーケン・オストからはベルナーオーバーラント鉄道で約20分で<strong>ラウターブルンネン</strong>へ。
     </p>
 
     <h2>岩壁の間を登る列車に乗り換える</h2>
-    <ul>
+    <ul class="ds-list ds-pasos">
       <li><strong>1.</strong> <strong>インターラーケン・オスト</strong>（ベルナーオーバーラントの拠点）へ。</li>
       <li><strong>2.</strong> ラウターブルンネン行きの<strong>ベルナーオーバーラント鉄道</strong>に乗り換え（接続あり）。</li>
       <li><strong>3.</strong> 谷の真ん中にある<strong>ラウターブルンネン</strong>駅に到着。</li>
     </ul>
 
     <h2>滝の水量が多い季節</h2>
-    <ul>
+    <ul class="ds-list">
       <li><strong>ベストシーズン：</strong>滝の水量が最大で、高地のトレイルが開く6〜10月。</li>
       <li><strong>インターラーケンから上るときは右側の席に。</strong>谷の最初の景色が見られます。</li>
       <li><strong>ここを拠点に</strong> — ラウターブルンネンはヴェンゲン、ミューレン、ユングフラウ地方への出発点です。</li>
     </ul>
 
-    <hr/>
-
-    <p>
-      玄関口は<strong>インターラーケン・オスト</strong>。そこで列車を予約すれば、あとは短い山岳鉄道で谷へ。
-    </p>
-    <p class="tl-secondary" style="text-align:center;margin:10px 0 8px;font-size:14px;color:#55565f;">
-      すべての鉄道会社を比較したいですか？<a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=interlaken&to=lauterbrunnen" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_lauterbrunnen_en')">時刻を確認して予約 →</a>
-    </p>
-    <p class="tl-note" style="text-align:center;margin:0 0 8px;font-size:12px;color:#55565f;">新しいタブで開きます。いつでもここに戻れます。</p>
+    
+    <div class="it-cta"><p class="ds-preg">もうインターラーケンにいますか？</p><p>玄関口は<strong>インターラーケン・オスト</strong>。そこで列車を予約すれば、あとは短い山岳鉄道で谷へ。</p><a href="https://voxa-production-dc15.up.railway.app/affiliate/europe-train?from=interlaken&to=lauterbrunnen" target="_blank" rel="noopener sponsored" onclick="trackPartnerClick('dest_lauterbrunnen_en')" class="it-btn it-btn-red">谷へ上る列車を確認 →</a><p class="ds-nota">新しい画面でOmioへ。谷の案内にはあとで戻れます。</p></div>
         <div class="photo-grid">
       <img src="https://images.pexels.com/photos/5964635/pexels-photo-5964635.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Rocky rough mountains near bushy green plants under bright blue sunny cloudy sky" loading="lazy" />
       <img src="https://images.pexels.com/photos/5210148/pexels-photo-5210148.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500" alt="Asphalt walkway near wild river in scenic countryside with small chalets amidst powerful snowy rocky mountains in Lauterbrunnen valley" loading="lazy" />
@@ -265,7 +255,7 @@
     </div>
     <!-- dest-more:start -->
     <h2>山と湖と運河の町をもっと</h2>
-    <ul><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/hallstatt/ja/">ハルシュタット</a></li><li><a href="/destinos/lake-bled/ja/">ブレッド湖</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
+    <ul class="it-grid"><li><a href="/destinos/bruges/ja/">ブルージュ</a></li><li><a href="/destinos/colmar/ja/">コルマール</a></li><li><a href="/destinos/hallstatt/ja/">ハルシュタット</a></li><li><a href="/destinos/lake-bled/ja/">ブレッド湖</a></li><li><a href="/destinos/lucerne/ja/">ルツェルン</a></li><li><a href="/destinos/salzburg/ja/">ザルツブルク</a></li><li><a href="/destinos/zermatt/ja/">ツェルマット</a></li></ul>
     <!-- dest-more:end -->
     </main>
 
